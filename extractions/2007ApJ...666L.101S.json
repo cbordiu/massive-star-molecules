@@ -1,0 +1,241 @@
+{
+ "bibcode": "2007ApJ...666L.101S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "813dd434a20695603cb79876e42786a2db8a030ab665368d39f629abdca3f254",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 29291,
+    "sha256": "b232f05eb4e6416d7355f365a030632c8f58e1810e1e70f62ed6d504b1c0637f"
+   }
+  },
+  "source_sha256": "b232f05eb4e6416d7355f365a030632c8f58e1810e1e70f62ed6d504b1c0637f",
+  "started": "2026-11-06T20:18:51+00:00",
+  "finished": "2026-11-06T20:19:16+00:00",
+  "conversation_id": "96dace65-bfbd-4c1e-bfd2-20659f9408ed",
+  "usage": {
+   "input_tokens": 21701,
+   "output_tokens": 1981,
+   "thinking_tokens": 436,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 16912,
+   "total_tokens": 23682,
+   "cost_usd": 0.1758814
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:19:08+00:00",
+    "seconds": 16.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "96dace65-bfbd-4c1e-bfd2-20659f9408ed",
+    "usage": {
+     "input_tokens": 21701,
+     "output_tokens": 1981,
+     "thinking_tokens": 436,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 16912,
+     "total_tokens": 23682,
+     "cost_usd": 0.1758814
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "9b40bee831e92f37945a505f8b2299f35566d5a4f6b50f29b36284841d2b7b8b",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:19:16+00:00",
+     "seconds": 8.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "fda15464-65e4-4502-81ae-d8261f2dc216",
+     "usage": {
+      "input_tokens": 34832,
+      "output_tokens": 653,
+      "thinking_tokens": 339,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 31523,
+      "total_tokens": 35485,
+      "cost_usd": 0.2659134
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2007ApJ...666L.101S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new EVLA searches for excited-state OH masers at 6030 and 6035 MHz toward the hypergiant NML Cyg and gives upper limits; AU Gem is a Mira, so it is not an evolved massive star.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"No emission was found over 4.2σ (34.2 mJy beam-1 ) in the 6030 MHz data, nor was any emission found over 4.9σ (35.3 mJy beam-1 ) in the 6035 MHz data within the beam of the Jewell et al. (1985) observations.\"}},\"targets\":[\"NML Cyg\"],\"paper_notes\":\"The paper reports VLA OH maser observations of the Mira AU Gem (not an evolved massive star, so not extracted) and EVLA searches for excited-state OH masers at 6030/6035 MHz in the hypergiant NML Cyg. Neither line was detected in NML Cyg; the paper does not claim the tentative 6035 MHz features.\",\"observations\":[{\"targets\":[\"NML Cyg\"],\"facility\":\"EVLA C-band (6030 MHz OH)\",\"spectral_coverage\":\"6030 MHz\",\"sensitivity\":\"8.2 mJy beam-1 per 0.61 km s-1 channel\",\"beam\":\"0.56×0.23, 118\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 2007 May 26/30                       | 6030                                 | 1563                                 | 0.61                                 | 0.56×0.23, 118                       | 8.2 c                                |\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"EVLA C-band (6035 MHz OH)\",\"spectral_coverage\":\"6035 MHz\",\"sensitivity\":\"7.1 mJy beam-1 per 0.61 km s-1 channel\",\"beam\":\"0.58×0.23, 118\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| 2007 May 26/30                       | 6035                                 | 1563                                 | 0.61                                 | 0.58×0.23, 118                       | 7.1 d                                |\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"6030 MHz\",\"6035 MHz\"],\"region\":\"\",\"facility\":\"EVLA C-band\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"35.3\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mJy beam-1 (peak flux density, 6035 MHz)\",\"method\":\"4.9σ, rms 7.1 mJy beam-1 per channel; the 6030 MHz limit is 34.2 mJy beam-1 (4.2σ)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"nor was any emission found over 4.9σ (35.3 mJy beam-1 ) in the 6035 MHz data\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"No emission was found over 4.2σ (34.2 mJy beam-1 ) in the 6030 MHz data, nor was any emission found over 4.9σ (35.3 mJy beam-1 ) in the 6035 MHz data within the beam of the Jewell et al. (1985) observations.\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van Genderen et al. 1982; Schuster et al. 2006\",\"note\":\"supergiant, recently more often referred to as a hypergiant\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"0\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":0,\"origin\":\"adopted\",\"cited\":\"Zhou 1981; Diamond et al. 1984\",\"note\":\"about 0 (± 4) km s-1\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2007ApJ...666L.101S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new EVLA searches for excited-state OH masers at 6030 and 6035 MHz toward the hypergiant NML Cyg and gives upper limits; AU Gem is a Mira, so it is not an evolved massive star.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.2",
+    "quote": "No emission was found over 4.2σ (34.2 mJy beam-1 ) in the 6030 MHz data, nor was any emission found over 4.9σ (35.3 mJy beam-1 ) in the 6035 MHz data within the beam of the Jewell et al. (1985) observations."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports VLA OH maser observations of the Mira AU Gem (not an evolved massive star, so not extracted) and EVLA searches for excited-state OH masers at 6030/6035 MHz in the hypergiant NML Cyg. Neither line was detected in NML Cyg; the paper does not claim the tentative 6035 MHz features.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "EVLA C-band (6030 MHz OH)",
+    "spectral_coverage": "6030 MHz",
+    "sensitivity": "8.2 mJy beam-1 per 0.61 km s-1 channel",
+    "beam": "0.56×0.23, 118",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 2007 May 26/30                       | 6030                                 | 1563                                 | 0.61                                 | 0.56×0.23, 118                       | 8.2 c                                |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "EVLA C-band (6035 MHz OH)",
+    "spectral_coverage": "6035 MHz",
+    "sensitivity": "7.1 mJy beam-1 per 0.61 km s-1 channel",
+    "beam": "0.58×0.23, 118",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| 2007 May 26/30                       | 6035                                 | 1563                                 | 0.61                                 | 0.58×0.23, 118                       | 7.1 d                                |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "6030 MHz",
+     "6035 MHz"
+    ],
+    "region": "",
+    "facility": "EVLA C-band",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "35.3",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy beam-1 (peak flux density, 6035 MHz)",
+      "method": "4.9σ, rms 7.1 mJy beam-1 per channel; the 6030 MHz limit is 34.2 mJy beam-1 (4.2σ)",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3.2",
+       "quote": "nor was any emission found over 4.9σ (35.3 mJy beam-1 ) in the 6035 MHz data"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.2",
+     "quote": "No emission was found over 4.2σ (34.2 mJy beam-1 ) in the 6030 MHz data, nor was any emission found over 4.9σ (35.3 mJy beam-1 ) in the 6035 MHz data within the beam of the Jewell et al. (1985) observations."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "35.3",
+       "tokens": [
+        "35.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van Genderen et al. 1982; Schuster et al. 2006",
+    "note": "supergiant, recently more often referred to as a hypergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "0",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 0,
+    "origin": "adopted",
+    "cited": "Zhou 1981; Diamond et al. 1984",
+    "note": "about 0 (± 4) km s-1",
+    "audit": {
+     "tokens": [
+      "0"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2007,
+ "audit_summary": {
+  "exact": 1
+ }
+}

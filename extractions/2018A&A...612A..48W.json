@@ -1,0 +1,1005 @@
+{
+ "bibcode": "2018A&A...612A..48W",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "dc0254f65cb7e810e2574816cdad06568f5f7e9297907ba7f15b62d6d4793663",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 214246,
+    "sha256": "a8d8c86dd3bf6db39da5ec734fa8616d3eeeb4ec03accd4c4c989d56243a0e7c"
+   }
+  },
+  "source_sha256": "a8d8c86dd3bf6db39da5ec734fa8616d3eeeb4ec03accd4c4c989d56243a0e7c",
+  "started": "2026-11-07T09:31:41+00:00",
+  "finished": "2026-11-07T09:32:53+00:00",
+  "conversation_id": "bdbfb722-e048-4fe2-baff-df7c0c7d6346",
+  "usage": {
+   "input_tokens": 99044,
+   "output_tokens": 7081,
+   "thinking_tokens": 2632,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 94255,
+   "total_tokens": 106125,
+   "cost_usd": 0.8966254
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:32:36+00:00",
+    "seconds": 54.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "bdbfb722-e048-4fe2-baff-df7c0c7d6346",
+    "usage": {
+     "input_tokens": 99044,
+     "output_tokens": 7081,
+     "thinking_tokens": 2632,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 94255,
+     "total_tokens": 106125,
+     "cost_usd": 0.8966254
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "9e661bd1fd6aa6a964b6f9a47eb1ce83e4c30f8d4af68a1f28a5f211aad89811",
+   "notes": "Added three VY CMa stellar parameters: the radius in AU and in cm, and the 35–45 km/s range of terminal expansion velocities; no species records were missing.",
+   "added": [
+    "parameter VY CMa radius=6.60",
+    "parameter VY CMa radius=9.88e13",
+    "parameter VY CMa expansion_velocity=35-45"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:32:53+00:00",
+     "seconds": 16.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "1d5b2130-c59a-46a0-a289-530b5e956eb4",
+     "usage": {
+      "input_tokens": 192716,
+      "output_tokens": 1629,
+      "thinking_tokens": 740,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 189407,
+      "total_tokens": 194345,
+      "cost_usd": 1.5485054
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2018A&A...612A..48W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VLA, Herschel/HIFI and IRTF/TEXES NH3 observations and non-LTE modelling of the circumstellar envelopes of the red supergiant VY CMa and the yellow hypergiant IRC+10420.",
+   "evidence": {
+    "page": 10,
+    "location": "Sect. 5",
+    "quote": "With the VLA, we detect all covered metastable (J = K) inversion transitions from all four targets, including (J; K) = (1; 1) to (4; 4) for IK Tau, (1; 1) to (6; 6) for VY CMa and OH231.8+4.2, and (1; 1) and (2; 2) for IRC+10420."
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper reports NH3 inversion (VLA), rotational (Herschel/HIFI) and rovibrational (IRTF/TEXES; archival McMath data) observations of four O-rich stars, with radiative transfer modelling. Only the massive stars VY CMa (red supergiant) and IRC+10420 (yellow hypergiant) are extracted; IK Tau (AGB star) and OH231.8+4.2 (pre-planetary nebula) are not evolved massive stars.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLA K band (WIDAR, D configuration, 13A-325)",
+    "spectral_coverage": "NH3 (1,1) to (6,6) inversion lines, 23.29-25.26 GHz",
+    "sensitivity": "0.8 mJy/beam per 3 km/s channel",
+    "beam": "4\"",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The rms noise in each channel map (�V = 3kms �1 ) is roughly 0:8 mJybeam �1 and the restoring beam is about 4 00 in FWHM."
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "VLA K band (2004, D configuration, AM797)",
+    "spectral_coverage": "NH3 (1,1) and (2,2) inversion lines",
+    "sensitivity": "σ = 0.69 mJy/beam for (1,1) and 0.68 mJy/beam for (2,2)",
+    "beam": "3.7\"",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The two groundstate metastable inversion transitions of NH3, (J; K) = (1; 1) and (2; 2), were observed with the NRAO 3 VLA in 2004 for IK Tau and IRC+10420 (legacy ID: AM797)."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa",
+     "IRC+10420"
+    ],
+    "facility": "Herschel HIFI (bands 1b, 5a, 7a, 7b)",
+    "spectral_coverage": "NH3 JK = 1-0 (572.5 GHz), 2-1 (~1168-1215 GHz), 3-2 (~1764-1810 GHz)",
+    "sensitivity": "",
+    "beam": "12\" (J=3-2) to 37\" (J=1-0)",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "much smaller than the FWHM of the telescope beam, which ranges from about 12 00 (J = 3-2) to 37 00 (J = 1-0)."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "IRTF TEXES (high-resolution mode, R ~ 1e5)",
+    "spectral_coverage": "settings near 10.3 (966), 10.5 (950) and 10.7 µm (930 cm-1); 14 NH3 ν2 rovibrational transitions",
+    "sensitivity": "",
+    "beam": "0.9\"",
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "In this article, we present the spectra of IK Tau and VY CMa in three wavelength (wavenumber) settings near 10.3 (966), 10.5 (950) and 10.7�m (930 cm �1 ), covering in total 14 rovibrational transitions as listed in Table 2."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa",
+     "IRC+10420"
+    ],
+    "facility": "McMath Solar Telescope Berkeley heterodyne receiver (archival, digitised)",
+    "spectral_coverage": "NH3 aR(0,0) and aQ(2,2) (VY CMa); aR(0,0) (IRC+10420)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.4",
+     "quote": "We also compare the old aR(0; 0) and aQ(2; 2) spectra of VY CMa and the aR(0; 0) spectrum of IRC+10420 as detected with the Berkeley heterodyne receiver at the McMath Solar Telescope."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)",
+     "(3,3)",
+     "(4,4)",
+     "(5,5)",
+     "(6,6)",
+     "10(s)-00(a)",
+     "21(s)-11(a)",
+     "20(a)-10(s)",
+     "21(a)-11(s)",
+     "30(s)-20(a)",
+     "31(s)-21(a)",
+     "32(s)-22(a)",
+     "31(a)-21(s)",
+     "32(a)-22(s)",
+     "sQ(1,1)",
+     "sQ(2,2)",
+     "sQ(3,3)",
+     "sQ(4,4)",
+     "sQ(5,5)",
+     "sQ(6,6)",
+     "aR(0,0)",
+     "sP(1,0)",
+     "aQ(1,1)",
+     "aQ(2,2)",
+     "aQ(3,3)",
+     "aQ(4,4)",
+     "aQ(5,5)",
+     "aQ(6,6)"
+    ],
+    "region": "CSE within ~2-4\"; emission peak offset <1\" south-west, possibly associated with the SW Clump; MIR absorption near end of wind acceleration zone",
+    "facility": "VLA; Herschel HIFI; IRTF TEXES",
+    "observations": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "7e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2 (peak f0)",
+      "method": "non-LTE radiative transfer (RATRAN) with IR pumping, Gaussian abundance profile",
+      "evidence": {
+       "page": 20,
+       "location": "Sect. 5.2.4",
+       "quote": "We used the same description of NH3 abundance as in Eq. (10) and found that Rin = 60R? = 0 00 : 35, Re = 350R? = 2 00 , and f0 = 7 � 10 �7 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5",
+     "quote": "In the MIR spectra, all 14 rovibrational transitions from IK Tau and 12 unblended transitions from VY CMa are detected in absorption."
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)",
+     "10(s)-00(a)",
+     "20(a)-10(s)",
+     "21(a)-11(s)",
+     "aR(0,0)"
+    ],
+    "region": "clumpy CSE, emission along east-west, bright clump ~2\" west of the star; no central peak",
+    "facility": "VLA; Herschel HIFI",
+    "observations": [
+     1,
+     2,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-7 - 1e-6",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer (RATRAN), two density models",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 5.4.4",
+       "quote": "Because of the ambiguity of the gas density and abundance, we are unable to conclusively determine the NH3 abundance in the CSE of IRC+10420, which is likely in the range �10 �7 -10 �6 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5",
+     "quote": "With the VLA, we detect all covered metastable (J = K) inversion transitions from all four targets, including (J; K) = (1; 1) to (4; 4) for IK Tau, (1; 1) to (6; 6) for VY CMa and OH231.8+4.2, and (1; 1) and (2; 2) for IRC+10420."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": "trigonometric parallax"
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1420",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1420,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3490",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3490,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Alcolea et al. 2013",
+    "note": "LSR"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "adopted in NH3 model to fit line ratios"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "yellow hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "5000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. 1993",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "radius",
+    "value": "1.75",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Oudmaijer & de Wit 2013",
+    "note": "0.35 mas"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "teff",
+    "value": "8250",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 8250,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "systemic_velocity",
+    "value": "75",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 75,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "LSR"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 37,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "1e-4-1e-3",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00055,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016",
+    "note": "variable mass-loss rate"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2018A&A...612A..48W\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own VLA, Herschel/HIFI and IRTF/TEXES NH3 observations and non-LTE modelling of the circumstellar envelopes of the red supergiant VY CMa and the yellow hypergiant IRC+10420.\",\"evidence\":{\"page\":10,\"location\":\"Sect. 5\",\"quote\":\"With the VLA, we detect all covered metastable (J = K) inversion transitions from all four targets, including (J; K) = (1; 1) to (4; 4) for IK Tau, (1; 1) to (6; 6) for VY CMa and OH231.8+4.2, and (1; 1) and (2; 2) for IRC+10420.\"}},\"targets\":[\"VY CMa\",\"IRC+10420\"],\"paper_notes\":\"The paper reports NH3 inversion (VLA), rotational (Herschel/HIFI) and rovibrational (IRTF/TEXES; archival McMath data) observations of four O-rich stars, with radiative transfer modelling. Only the massive stars VY CMa (red supergiant) and IRC+10420 (yellow hypergiant) are extracted; IK Tau (AGB star) and OH231.8+4.2 (pre-planetary nebula) are not evolved massive stars.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"VLA K band (WIDAR, D configuration, 13A-325)\",\"spectral_coverage\":\"NH3 (1,1) to (6,6) inversion lines, 23.29-25.26 GHz\",\"sensitivity\":\"0.8 mJy/beam per 3 km/s channel\",\"beam\":\"4\\\"\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"The rms noise in each channel map (�V = 3kms �1 ) is roughly 0:8 mJybeam �1 and the restoring beam is about 4 00 in FWHM.\"}},{\"targets\":[\"IRC+10420\"],\"facility\":\"VLA K band (2004, D configuration, AM797)\",\"spectral_coverage\":\"NH3 (1,1) and (2,2) inversion lines\",\"sensitivity\":\"σ = 0.69 mJy/beam for (1,1) and 0.68 mJy/beam for (2,2)\",\"beam\":\"3.7\\\"\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"The two groundstate metastable inversion transitions of NH3, (J; K) = (1; 1) and (2; 2), were observed with the NRAO 3 VLA in 2004 for IK Tau and IRC+10420 (legacy ID: AM797).\"}},{\"targets\":[\"VY CMa\",\"IRC+10420\"],\"facility\":\"Herschel HIFI (bands 1b, 5a, 7a, 7b)\",\"spectral_coverage\":\"NH3 JK = 1-0 (572.5 GHz), 2-1 (~1168-1215 GHz), 3-2 (~1764-1810 GHz)\",\"sensitivity\":\"\",\"beam\":\"12\\\" (J=3-2) to 37\\\" (J=1-0)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"much smaller than the FWHM of the telescope beam, which ranges from about 12 00 (J = 3-2) to 37 00 (J = 1-0).\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"IRTF TEXES (high-resolution mode, R ~ 1e5)\",\"spectral_coverage\":\"settings near 10.3 (966), 10.5 (950) and 10.7 µm (930 cm-1); 14 NH3 ν2 rovibrational transitions\",\"sensitivity\":\"\",\"beam\":\"0.9\\\"\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.4\",\"quote\":\"In this article, we present the spectra of IK Tau and VY CMa in three wavelength (wavenumber) settings near 10.3 (966), 10.5 (950) and 10.7�m (930 cm �1 ), covering in total 14 rovibrational transitions as listed in Table 2.\"}},{\"targets\":[\"VY CMa\",\"IRC+10420\"],\"facility\":\"McMath Solar Telescope Berkeley heterodyne receiver (archival, digitised)\",\"spectral_coverage\":\"NH3 aR(0,0) and aQ(2,2) (VY CMa); aR(0,0) (IRC+10420)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.4\",\"quote\":\"We also compare the old aR(0; 0) and aQ(2; 2) spectra of VY CMa and the aR(0; 0) spectrum of IRC+10420 as detected with the Berkeley heterodyne receiver at the McMath Solar Telescope.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(1,1)\",\"(2,2)\",\"(3,3)\",\"(4,4)\",\"(5,5)\",\"(6,6)\",\"10(s)-00(a)\",\"21(s)-11(a)\",\"20(a)-10(s)\",\"21(a)-11(s)\",\"30(s)-20(a)\",\"31(s)-21(a)\",\"32(s)-22(a)\",\"31(a)-21(s)\",\"32(a)-22(s)\",\"sQ(1,1)\",\"sQ(2,2)\",\"sQ(3,3)\",\"sQ(4,4)\",\"sQ(5,5)\",\"sQ(6,6)\",\"aR(0,0)\",\"sP(1,0)\",\"aQ(1,1)\",\"aQ(2,2)\",\"aQ(3,3)\",\"aQ(4,4)\",\"aQ(5,5)\",\"aQ(6,6)\"],\"region\":\"CSE within ~2-4\\\"; emission peak offset <1\\\" south-west, possibly associated with the SW Clump; MIR absorption near end of wind acceleration zone\",\"facility\":\"VLA; Herschel HIFI; IRTF TEXES\",\"observations\":[0,2,3,4],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2 (peak f0)\",\"method\":\"non-LTE radiative transfer (RATRAN) with IR pumping, Gaussian abundance profile\",\"evidence\":{\"page\":20,\"location\":\"Sect. 5.2.4\",\"quote\":\"We used the same description of NH3 abundance as in Eq. (10) and found that Rin = 60R? = 0 00 : 35, Re = 350R? = 2 00 , and f0 = 7 � 10 �7 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 5\",\"quote\":\"In the MIR spectra, all 14 rovibrational transitions from IK Tau and 12 unblended transitions from VY CMa are detected in absorption.\"}},{\"target\":\"IRC+10420\",\"species\":\"NH3\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(1,1)\",\"(2,2)\",\"10(s)-00(a)\",\"20(a)-10(s)\",\"21(a)-11(s)\",\"aR(0,0)\"],\"region\":\"clumpy CSE, emission along east-west, bright clump ~2\\\" west of the star; no central peak\",\"facility\":\"VLA; Herschel HIFI\",\"observations\":[1,2,4],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1e-7 - 1e-6\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer (RATRAN), two density models\",\"evidence\":{\"page\":27,\"location\":\"Sect. 5.4.4\",\"quote\":\"Because of the ambiguity of the gas density and abundance, we are unable to conclusively determine the NH3 abundance in the CSE of IRC+10420, which is likely in the range �10 �7 -10 �6 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 5\",\"quote\":\"With the VLA, we detect all covered metastable (J = K) inversion transitions from all four targets, including (J; K) = (1; 1) to (4; 4) for IK Tau, (1; 1) to (6; 6) for VY CMa and OH231.8+4.2, and (1; 1) and (2; 2) for IRC+10420.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.14\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.14,\"origin\":\"adopted\",\"cited\":\"Choi et al. 2008\",\"note\":\"trigonometric parallax\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1420\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1420,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3490\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3490,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"adopted\",\"cited\":\"Alcolea et al. 2013\",\"note\":\"LSR\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"35\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":35,\"origin\":\"adopted\",\"cited\":\"Decin et al. 2006\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0002,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"adopted in NH3 model to fit line ratios\"},{\"target\":\"IRC+10420\",\"param\":\"spectral_type\",\"value\":\"yellow hypergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"distance\",\"value\":\"5000\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Jones et al. 1993\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"radius\",\"value\":\"1.75\",\"unit\":\"AU\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Oudmaijer & de Wit 2013\",\"note\":\"0.35 mas\"},{\"target\":\"IRC+10420\",\"param\":\"teff\",\"value\":\"8250\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":8250,\"origin\":\"adopted\",\"cited\":\"Shenoy et al. 2016\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"systemic_velocity\",\"value\":\"75\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":75,\"origin\":\"adopted\",\"cited\":\"Castro-Carrizo et al. 2007\",\"note\":\"LSR\"},{\"target\":\"IRC+10420\",\"param\":\"expansion_velocity\",\"value\":\"37\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":37,\"origin\":\"adopted\",\"cited\":\"Castro-Carrizo et al. 2007\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"1e-4-1e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.00055,\"origin\":\"adopted\",\"cited\":\"Shenoy et al. 2016\",\"note\":\"variable mass-loss rate\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2018A&A...612A..48W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VLA, Herschel/HIFI and IRTF/TEXES NH3 observations and non-LTE modelling of the circumstellar envelopes of the red supergiant VY CMa and the yellow hypergiant IRC+10420.",
+   "evidence": {
+    "page": 10,
+    "location": "Sect. 5",
+    "quote": "With the VLA, we detect all covered metastable (J = K) inversion transitions from all four targets, including (J; K) = (1; 1) to (4; 4) for IK Tau, (1; 1) to (6; 6) for VY CMa and OH231.8+4.2, and (1; 1) and (2; 2) for IRC+10420."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 10
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper reports NH3 inversion (VLA), rotational (Herschel/HIFI) and rovibrational (IRTF/TEXES; archival McMath data) observations of four O-rich stars, with radiative transfer modelling. Only the massive stars VY CMa (red supergiant) and IRC+10420 (yellow hypergiant) are extracted; IK Tau (AGB star) and OH231.8+4.2 (pre-planetary nebula) are not evolved massive stars.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLA K band (WIDAR, D configuration, 13A-325)",
+    "spectral_coverage": "NH3 (1,1) to (6,6) inversion lines, 23.29-25.26 GHz",
+    "sensitivity": "0.8 mJy/beam per 3 km/s channel",
+    "beam": "4\"",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The rms noise in each channel map (�V = 3kms �1 ) is roughly 0:8 mJybeam �1 and the restoring beam is about 4 00 in FWHM."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "VLA K band (2004, D configuration, AM797)",
+    "spectral_coverage": "NH3 (1,1) and (2,2) inversion lines",
+    "sensitivity": "σ = 0.69 mJy/beam for (1,1) and 0.68 mJy/beam for (2,2)",
+    "beam": "3.7\"",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "The two groundstate metastable inversion transitions of NH3, (J; K) = (1; 1) and (2; 2), were observed with the NRAO 3 VLA in 2004 for IK Tau and IRC+10420 (legacy ID: AM797)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "VY CMa",
+     "IRC+10420"
+    ],
+    "facility": "Herschel HIFI (bands 1b, 5a, 7a, 7b)",
+    "spectral_coverage": "NH3 JK = 1-0 (572.5 GHz), 2-1 (~1168-1215 GHz), 3-2 (~1764-1810 GHz)",
+    "sensitivity": "",
+    "beam": "12\" (J=3-2) to 37\" (J=1-0)",
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "much smaller than the FWHM of the telescope beam, which ranges from about 12 00 (J = 3-2) to 37 00 (J = 1-0)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 6
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "IRTF TEXES (high-resolution mode, R ~ 1e5)",
+    "spectral_coverage": "settings near 10.3 (966), 10.5 (950) and 10.7 µm (930 cm-1); 14 NH3 ν2 rovibrational transitions",
+    "sensitivity": "",
+    "beam": "0.9\"",
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.4",
+     "quote": "In this article, we present the spectra of IK Tau and VY CMa in three wavelength (wavenumber) settings near 10.3 (966), 10.5 (950) and 10.7�m (930 cm �1 ), covering in total 14 rovibrational transitions as listed in Table 2."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 7
+    }
+   },
+   {
+    "targets": [
+     "VY CMa",
+     "IRC+10420"
+    ],
+    "facility": "McMath Solar Telescope Berkeley heterodyne receiver (archival, digitised)",
+    "spectral_coverage": "NH3 aR(0,0) and aQ(2,2) (VY CMa); aR(0,0) (IRC+10420)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.4",
+     "quote": "We also compare the old aR(0; 0) and aQ(2; 2) spectra of VY CMa and the aR(0; 0) spectrum of IRC+10420 as detected with the Berkeley heterodyne receiver at the McMath Solar Telescope."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 8
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)",
+     "(3,3)",
+     "(4,4)",
+     "(5,5)",
+     "(6,6)",
+     "10(s)-00(a)",
+     "21(s)-11(a)",
+     "20(a)-10(s)",
+     "21(a)-11(s)",
+     "30(s)-20(a)",
+     "31(s)-21(a)",
+     "32(s)-22(a)",
+     "31(a)-21(s)",
+     "32(a)-22(s)",
+     "sQ(1,1)",
+     "sQ(2,2)",
+     "sQ(3,3)",
+     "sQ(4,4)",
+     "sQ(5,5)",
+     "sQ(6,6)",
+     "aR(0,0)",
+     "sP(1,0)",
+     "aQ(1,1)",
+     "aQ(2,2)",
+     "aQ(3,3)",
+     "aQ(4,4)",
+     "aQ(5,5)",
+     "aQ(6,6)"
+    ],
+    "region": "CSE within ~2-4\"; emission peak offset <1\" south-west, possibly associated with the SW Clump; MIR absorption near end of wind acceleration zone",
+    "facility": "VLA; Herschel HIFI; IRTF TEXES",
+    "observations": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "7e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2 (peak f0)",
+      "method": "non-LTE radiative transfer (RATRAN) with IR pumping, Gaussian abundance profile",
+      "evidence": {
+       "page": 20,
+       "location": "Sect. 5.2.4",
+       "quote": "We used the same description of NH3 abundance as in Eq. (10) and found that Rin = 60R? = 0 00 : 35, Re = 350R? = 2 00 , and f0 = 7 � 10 �7 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5",
+     "quote": "In the MIR spectra, all 14 rovibrational transitions from IK Tau and 12 unblended transitions from VY CMa are detected in absorption."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "7e-7",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 20
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "NH3",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(1,1)",
+     "(2,2)",
+     "10(s)-00(a)",
+     "20(a)-10(s)",
+     "21(a)-11(s)",
+     "aR(0,0)"
+    ],
+    "region": "clumpy CSE, emission along east-west, bright clump ~2\" west of the star; no central peak",
+    "facility": "VLA; Herschel HIFI",
+    "observations": [
+     1,
+     2,
+     4
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-7 - 1e-6",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer (RATRAN), two density models",
+      "evidence": {
+       "page": 27,
+       "location": "Sect. 5.4.4",
+       "quote": "Because of the ambiguity of the gas density and abundance, we are unable to conclusively determine the NH3 abundance in the CSE of IRC+10420, which is likely in the range �10 �7 -10 �6 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5",
+     "quote": "With the VLA, we detect all covered metastable (J = K) inversion transitions from all four targets, including (J; K) = (1; 1) to (4; 4) for IK Tau, (1; 1) to (6; 6) for VY CMa and OH231.8+4.2, and (1; 1) and (2; 2) for IRC+10420."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "1e-7 - 1e-6",
+       "tokens": [
+        "10-7",
+        "10-6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 27
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": "trigonometric parallax",
+    "audit": {
+     "tokens": [
+      "1.14"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1420",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 1420,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1420"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3490",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3490,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3490"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Alcolea et al. 2013",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "adopted in NH3 model to fit line ratios",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "yellow hypergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "5000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. 1993",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "radius",
+    "value": "1.75",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Oudmaijer & de Wit 2013",
+    "note": "0.35 mas",
+    "audit": {
+     "tokens": [
+      "1.75"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "teff",
+    "value": "8250",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 8250,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8250"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "systemic_velocity",
+    "value": "75",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 75,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "75"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 37,
+    "origin": "adopted",
+    "cited": "Castro-Carrizo et al. 2007",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "1e-4-1e-3",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00055,
+    "origin": "adopted",
+    "cited": "Shenoy et al. 2016",
+    "note": "variable mass-loss rate",
+    "audit": {
+     "tokens": [
+      "10-4",
+      "10-3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "6.60",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "Table 3; 5.8 mas",
+    "audit": {
+     "tokens": [
+      "6.60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "9.88e13",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "R* = 1420 R_sun = 9.88e13 cm",
+    "audit": {
+     "tokens": [
+      "9.88"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35-45",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Decin et al. 2006; Muller et al. 2007; Ziurys et al. 2007",
+    "note": "commonly adopted terminal expansion velocity from more abundant molecules",
+    "audit": {
+     "tokens": [
+      "35",
+      "45"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2018,
+ "audit_summary": {
+  "exact": 2
+ }
+}

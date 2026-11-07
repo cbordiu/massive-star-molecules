@@ -1,0 +1,617 @@
+{
+ "bibcode": "2002A&A...394..975D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c346ac92456ac0b69e3a4cdcd758f0954721c3c2a4b9f668937efa72e8ea1aa8",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 43032,
+    "sha256": "85d940aefa351a1f75e78dbd8ce50bd6bf869f3137a2f9d7bb310249251c8aa1"
+   }
+  },
+  "source_sha256": "85d940aefa351a1f75e78dbd8ce50bd6bf869f3137a2f9d7bb310249251c8aa1",
+  "started": "2026-11-06T20:00:28+00:00",
+  "finished": "2026-11-06T20:01:20+00:00",
+  "conversation_id": "f884c07a-f6e1-4202-9126-e0d55b4c7ba7",
+  "usage": {
+   "input_tokens": 25955,
+   "output_tokens": 3623,
+   "thinking_tokens": 1287,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 21166,
+   "total_tokens": 29578,
+   "cost_usd": 0.2427534
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:01:11+00:00",
+    "seconds": 43.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f884c07a-f6e1-4202-9126-e0d55b4c7ba7",
+    "usage": {
+     "input_tokens": 25955,
+     "output_tokens": 3623,
+     "thinking_tokens": 1287,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 21166,
+     "total_tokens": 29578,
+     "cost_usd": 0.2427534
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "f705a4d15f146d49d0f5e08517522d252994b961d26dc65e805930b13d0278be",
+   "notes": "Added NML Cyg's systemic velocity from Table 1 (+00.0 km/s, probably a placeholder); nothing else was missing.",
+   "added": [
+    "parameter NML Cyg systemic_velocity=+00.0"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:01:20+00:00",
+     "seconds": 8.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b3f4ce51-150f-4e2a-b208-c53df2f8069a",
+     "usage": {
+      "input_tokens": 44401,
+      "output_tokens": 711,
+      "thinking_tokens": 258,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 41092,
+      "total_tokens": 45112,
+      "cost_usd": 0.34362539999999997
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2002A&A...394..975D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own Effelsberg searches for 6 GHz excited OH maser lines toward red supergiants (S Per, VY CMa, NML Cyg), with 3σ upper limits.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3.2",
+    "quote": "For NML Cyg, we reached a sensitivity of 20 mJy (at 3σ level) over the observed LSR velocity range."
+   }
+  },
+  "targets": [
+   "S Per",
+   "VY Cma",
+   "NML Cyg"
+  ],
+  "paper_notes": "This is an Effelsberg 100-m survey of the four 6 GHz (2Π3/2 J=5/2) excited OH lines in 64 late-type stars. Most targets are AGB stars, post-AGB objects or planetary nebulae, so they are out of scope. Records were extracted only for the three red supergiants (S Per, VY Cma, NML Cyg), all with OH non-detections and 3σ flux-density limits. The earlier claimed 6035 MHz detection in NML Cyg is not confirmed: the paper calls a ~3σ feature \"not convincing\" and the Fig. 3 caption says \"No detection reported\", so it is recorded as not_detected.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "VY Cma",
+     "NML Cyg"
+    ],
+    "facility": "Effelsberg 100-m, 6 GHz HEMT receiver (LCP), AK90 autocorrelator",
+    "spectral_coverage": "OH 2Π3/2 J=5/2 lines at 6016.746, 6030.747, 6035.092 and 6049.084 MHz (two 20 MHz bands)",
+    "sensitivity": "average 3σ ~80 mJy at 0.29 km/s channel; per-source 3σ limits in Table 1",
+    "beam": "HPBW 130\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "The average noise level reached in our survey is (at 3σ with a channel width of 0.29 kms-1 ) around 80 mJy"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "2Π3/2 J=5/2 F=3-3 (6035 MHz)",
+     "F=2-2 (6030 MHz)",
+     "F=3-2 (6049 MHz)",
+     "F=2-3 (6016 MHz)"
+    ],
+    "region": "unresolved",
+    "facility": "Effelsberg 100-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.08",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (3σ flux density limit)",
+      "method": "3σ, 0.29 km/s channel, LCP, HPBW 130\"",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "-932/1005,(-38.0)                          | 0.08"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "Of the 64 sources observed, no one exhibits a clear emission or absorption signal."
+    }
+   },
+   {
+    "target": "VY Cma",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "2Π3/2 J=5/2 F=3-3 (6035 MHz)",
+     "F=2-2 (6030 MHz)",
+     "F=3-2 (6049 MHz)",
+     "F=2-3 (6016 MHz)"
+    ],
+    "region": "unresolved",
+    "facility": "Effelsberg 100-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.07",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (3σ flux density limit)",
+      "method": "3σ, 0.29 km/s channel, LCP, HPBW 130\"",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "-872/1065,(+22.0)                          | 0.07"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "Of the 64 sources observed, no one exhibits a clear emission or absorption signal."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "2Π3/2 J=5/2 F=3-3 (6035 MHz)",
+     "F=2-2 (6030 MHz)",
+     "F=3-2 (6049 MHz)",
+     "F=2-3 (6016 MHz)"
+    ],
+    "region": "unresolved; ~3σ feature at about -17 km/s considered not convincing",
+    "facility": "Effelsberg 100-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "20",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (3σ flux density limit)",
+      "method": "3σ, rms ~6 mJy at 1σ, LCP, HPBW 130\"",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "For NML Cyg, we reached a sensitivity of 20 mJy (at 3σ level) over the observed LSR velocity range."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 5",
+     "quote": "We do not confirm the tentative detection of NML Cyg."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Supergiant classification in Table 1"
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-38.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR systemic velocity in Table 1"
+   },
+   {
+    "target": "VY Cma",
+    "param": "spectral_type",
+    "value": "SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Supergiant classification in Table 1"
+   },
+   {
+    "target": "VY Cma",
+    "param": "systemic_velocity",
+    "value": "+22.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR systemic velocity in Table 1"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Supergiant classification in Table 1"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2002A&A...394..975D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own Effelsberg searches for 6 GHz excited OH maser lines toward red supergiants (S Per, VY CMa, NML Cyg), with 3σ upper limits.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"For NML Cyg, we reached a sensitivity of 20 mJy (at 3σ level) over the observed LSR velocity range.\"}},\"targets\":[\"S Per\",\"VY Cma\",\"NML Cyg\"],\"paper_notes\":\"This is an Effelsberg 100-m survey of the four 6 GHz (2Π3/2 J=5/2) excited OH lines in 64 late-type stars. Most targets are AGB stars, post-AGB objects or planetary nebulae, so they are out of scope. Records were extracted only for the three red supergiants (S Per, VY Cma, NML Cyg), all with OH non-detections and 3σ flux-density limits. The earlier claimed 6035 MHz detection in NML Cyg is not confirmed: the paper calls a ~3σ feature \\\"not convincing\\\" and the Fig. 3 caption says \\\"No detection reported\\\", so it is recorded as not_detected.\",\"observations\":[{\"targets\":[\"S Per\",\"VY Cma\",\"NML Cyg\"],\"facility\":\"Effelsberg 100-m, 6 GHz HEMT receiver (LCP), AK90 autocorrelator\",\"spectral_coverage\":\"OH 2Π3/2 J=5/2 lines at 6016.746, 6030.747, 6035.092 and 6049.084 MHz (two 20 MHz bands)\",\"sensitivity\":\"average 3σ ~80 mJy at 0.29 km/s channel; per-source 3σ limits in Table 1\",\"beam\":\"HPBW 130\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"The average noise level reached in our survey is (at 3σ with a channel width of 0.29 kms-1 ) around 80 mJy\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"2Π3/2 J=5/2 F=3-3 (6035 MHz)\",\"F=2-2 (6030 MHz)\",\"F=3-2 (6049 MHz)\",\"F=2-3 (6016 MHz)\"],\"region\":\"unresolved\",\"facility\":\"Effelsberg 100-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"0.08\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy (3σ flux density limit)\",\"method\":\"3σ, 0.29 km/s channel, LCP, HPBW 130\\\"\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"-932/1005,(-38.0)                          | 0.08\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"Of the 64 sources observed, no one exhibits a clear emission or absorption signal.\"}},{\"target\":\"VY Cma\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"2Π3/2 J=5/2 F=3-3 (6035 MHz)\",\"F=2-2 (6030 MHz)\",\"F=3-2 (6049 MHz)\",\"F=2-3 (6016 MHz)\"],\"region\":\"unresolved\",\"facility\":\"Effelsberg 100-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"0.07\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy (3σ flux density limit)\",\"method\":\"3σ, 0.29 km/s channel, LCP, HPBW 130\\\"\",\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"-872/1065,(+22.0)                          | 0.07\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"Of the 64 sources observed, no one exhibits a clear emission or absorption signal.\"}},{\"target\":\"NML Cyg\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"2Π3/2 J=5/2 F=3-3 (6035 MHz)\",\"F=2-2 (6030 MHz)\",\"F=3-2 (6049 MHz)\",\"F=2-3 (6016 MHz)\"],\"region\":\"unresolved; ~3σ feature at about -17 km/s considered not convincing\",\"facility\":\"Effelsberg 100-m\",\"observations\":[0],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"20\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mJy (3σ flux density limit)\",\"method\":\"3σ, rms ~6 mJy at 1σ, LCP, HPBW 130\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"For NML Cyg, we reached a sensitivity of 20 mJy (at 3σ level) over the observed LSR velocity range.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 5\",\"quote\":\"We do not confirm the tentative detection of NML Cyg.\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"spectral_type\",\"value\":\"SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Supergiant classification in Table 1\"},{\"target\":\"S Per\",\"param\":\"systemic_velocity\",\"value\":\"-38.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-38,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR systemic velocity in Table 1\"},{\"target\":\"VY Cma\",\"param\":\"spectral_type\",\"value\":\"SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Supergiant classification in Table 1\"},{\"target\":\"VY Cma\",\"param\":\"systemic_velocity\",\"value\":\"+22.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR systemic velocity in Table 1\"},{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Supergiant classification in Table 1\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2002A&A...394..975D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own Effelsberg searches for 6 GHz excited OH maser lines toward red supergiants (S Per, VY CMa, NML Cyg), with 3σ upper limits.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3.2",
+    "quote": "For NML Cyg, we reached a sensitivity of 20 mJy (at 3σ level) over the observed LSR velocity range."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "S Per",
+   "VY Cma",
+   "NML Cyg"
+  ],
+  "paper_notes": "This is an Effelsberg 100-m survey of the four 6 GHz (2Π3/2 J=5/2) excited OH lines in 64 late-type stars. Most targets are AGB stars, post-AGB objects or planetary nebulae, so they are out of scope. Records were extracted only for the three red supergiants (S Per, VY Cma, NML Cyg), all with OH non-detections and 3σ flux-density limits. The earlier claimed 6035 MHz detection in NML Cyg is not confirmed: the paper calls a ~3σ feature \"not convincing\" and the Fig. 3 caption says \"No detection reported\", so it is recorded as not_detected.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "VY Cma",
+     "NML Cyg"
+    ],
+    "facility": "Effelsberg 100-m, 6 GHz HEMT receiver (LCP), AK90 autocorrelator",
+    "spectral_coverage": "OH 2Π3/2 J=5/2 lines at 6016.746, 6030.747, 6035.092 and 6049.084 MHz (two 20 MHz bands)",
+    "sensitivity": "average 3σ ~80 mJy at 0.29 km/s channel; per-source 3σ limits in Table 1",
+    "beam": "HPBW 130\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "The average noise level reached in our survey is (at 3σ with a channel width of 0.29 kms-1 ) around 80 mJy"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "2Π3/2 J=5/2 F=3-3 (6035 MHz)",
+     "F=2-2 (6030 MHz)",
+     "F=3-2 (6049 MHz)",
+     "F=2-3 (6016 MHz)"
+    ],
+    "region": "unresolved",
+    "facility": "Effelsberg 100-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.08",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (3σ flux density limit)",
+      "method": "3σ, 0.29 km/s channel, LCP, HPBW 130\"",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "-932/1005,(-38.0)                          | 0.08"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "Of the 64 sources observed, no one exhibits a clear emission or absorption signal."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.08",
+       "tokens": [
+        "0.08"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY Cma",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "2Π3/2 J=5/2 F=3-3 (6035 MHz)",
+     "F=2-2 (6030 MHz)",
+     "F=3-2 (6049 MHz)",
+     "F=2-3 (6016 MHz)"
+    ],
+    "region": "unresolved",
+    "facility": "Effelsberg 100-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.07",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (3σ flux density limit)",
+      "method": "3σ, 0.29 km/s channel, LCP, HPBW 130\"",
+      "evidence": {
+       "page": 6,
+       "location": "Table 1",
+       "quote": "-872/1065,(+22.0)                          | 0.07"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "Of the 64 sources observed, no one exhibits a clear emission or absorption signal."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.07",
+       "tokens": [
+        "0.07"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "2Π3/2 J=5/2 F=3-3 (6035 MHz)",
+     "F=2-2 (6030 MHz)",
+     "F=3-2 (6049 MHz)",
+     "F=2-3 (6016 MHz)"
+    ],
+    "region": "unresolved; ~3σ feature at about -17 km/s considered not convincing",
+    "facility": "Effelsberg 100-m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "20",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (3σ flux density limit)",
+      "method": "3σ, rms ~6 mJy at 1σ, LCP, HPBW 130\"",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "For NML Cyg, we reached a sensitivity of 20 mJy (at 3σ level) over the observed LSR velocity range."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 5",
+     "quote": "We do not confirm the tentative detection of NML Cyg."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Supergiant classification in Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-38.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR systemic velocity in Table 1",
+    "audit": {
+     "tokens": [
+      "38.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY Cma",
+    "param": "spectral_type",
+    "value": "SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Supergiant classification in Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY Cma",
+    "param": "systemic_velocity",
+    "value": "+22.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR systemic velocity in Table 1",
+    "audit": {
+     "tokens": [
+      "22.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Supergiant classification in Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "+00.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 0,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR velocity given in parentheses in Table 1; +00.0 appears for many sources and is probably a placeholder, not a measured value",
+    "audit": {
+     "tokens": [
+      "00.0"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2002,
+ "audit_summary": {
+  "exact": 3
+ }
+}

@@ -995,7 +995,10 @@
    "AH Sco"
   ],
   "found_in": [
+   "1977A&A....54..593B",
+   "2008ApJ...681.1574C",
    "2013A&A...554A..76A",
+   "2018A&A...609A..25B",
    "2022A&A...660A..94G",
    "2023A&A...674A.125B",
    "2024A&A...681A..50W",
@@ -1038,6 +1041,7 @@
    "α Her"
   ],
   "found_in": [
+   "2004A&A...421.1149O",
    "2014A&A...561A..47O"
   ],
   "summary": "",
@@ -1075,19 +1079,26 @@
   "status": "queued",
   "names_seen": [
    "Alpha Ori",
+   "Alpha Orionis",
    "Betelgeuse",
    "a Ori",
    "α Ori",
    "α Orionis"
   ],
   "found_in": [
+   "1978ApJ...221..854L",
+   "1979ApJ...233L.135B",
+   "1980ApJ...242L..25K",
    "1981ApJ...251..181J",
    "1994A&A...285..247B",
    "1994AJ....107..747G",
    "1994ApJ...428..329C",
    "2000ApJ...538..801T",
+   "2000ApJ...540L..99T",
    "2003A&A...407..609K",
+   "2004A&A...421.1149O",
    "2006A&A...447..311V",
+   "2006ApJ...637.1040R",
    "2006ApJ...645.1448T",
    "2007A&A...474..599P",
    "2009A&A...503..183O",
@@ -1096,11 +1107,13 @@
    "2010A&A...523A..18D",
    "2011A&A...529A.163O",
    "2012A&A...545A..99T",
+   "2012AJ....144...36O",
    "2014A&A...572A..17M",
    "2018A&A...609A..67K",
    "2018A&A...618A.143N",
    "2024A&A...681A..17D",
    "2024MNRAS.527L..88D",
+   "2026A&A...714A.203D",
    "2026ApJ..1002...80H"
   ],
   "summary": "",
@@ -1720,6 +1733,24 @@
   "ascii": "BU Per"
  },
  {
+  "id": "car",
+  "status": "queued",
+  "names_seen": [
+   "𝜂 Car"
+  ],
+  "found_in": [
+   "2022MNRAS.517...47A"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "𝜂 Car",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "sesame": "vizier.cfa.harvard.edu",
+  "ascii": "𝜂 Car"
+ },
+ {
   "id": "case-176",
   "status": "queued",
   "names_seen": [
@@ -1840,13 +1871,15 @@
   "id": "cd-57-3107",
   "status": "queued",
   "names_seen": [
+   "CD-57 3107",
    "CPD -57°2874",
    "CPD-57 2874"
   ],
   "found_in": [
    "1988ApJ...324.1071M",
    "2015ApJ...800L..20K",
-   "2018MNRAS.480..320M"
+   "2018MNRAS.480..320M",
+   "2021BAAA...62..104A"
   ],
   "summary": "",
   "distance_kpc": null,
@@ -2258,12 +2291,23 @@
    "η Carinae"
   ],
   "found_in": [
+   "2002MNRAS.337.1252S",
+   "2004MNRAS.351L..15S",
    "2005ApJ...629.1034V",
+   "2006ApJ...644.1151S",
    "2006ApJ...645L..41S",
+   "2011AJ....141..202A",
+   "2012ApJ...749L...4L",
+   "2014ApJ...787L...8P",
+   "2014MNRAS.442.3316S",
    "2016ApJ...833...48L",
    "2017ApJ...842...79M",
+   "2018MNRAS.474.4988S",
+   "2019MNRAS.490.1570B",
    "2020ApJ...892L..23M",
    "2020MNRAS.499.5269G",
+   "2022ApJ...933..175G",
+   "2022ApJ...935...76Z",
    "2022ApJ...939L..30B"
   ],
   "summary": "",
@@ -3435,7 +3479,8 @@
    "2010BAAA...53..123M",
    "2010MNRAS.408L...6L",
    "2013A&A...558A..17O",
-   "2016A&A...593A.112K"
+   "2016A&A...593A.112K",
+   "2016BAAA...58..120T"
   ],
   "summary": "",
   "distance_kpc": null,
@@ -3824,6 +3869,8 @@
   ],
   "found_in": [
    "1988ApJ...324.1071M",
+   "2012A&A...538A...6W",
+   "2012A&A...543A..77W",
    "2015ApJ...800L..20K",
    "2018MNRAS.480..320M",
    "2026A&A...706A.309C"
@@ -4750,6 +4797,7 @@
    "IRAS 19312+1950"
   ],
   "found_in": [
+   "2015PASJ...67...95N",
    "2016ApJ...825...16N"
   ],
   "summary": "",
@@ -4932,10 +4980,16 @@
   "id": "irc-+10420",
   "status": "queued",
   "names_seen": [
+   "IRC +10 420",
    "IRC +10420",
    "IRC+10420"
   ],
   "found_in": [
+   "1976ApJ...207L.195G",
+   "1979ApJ...227L..89R",
+   "1979ApJ...228..771M",
+   "1979ApJ...229L..87B",
+   "1980ApJ...240L.159M",
    "1992ApJ...394..320S",
    "1994A&A...285..247B",
    "1995ApJ...448..416M",
@@ -4945,12 +4999,14 @@
    "2007A&A...465..457C",
    "2007A&A...471..551Q",
    "2009ApJ...697..409D",
+   "2010A&A...521L...7M",
    "2010A&A...523A..18D",
    "2012A&A...545A..99T",
    "2013A&A...560L...2Q",
    "2016A&A...589A..74D",
    "2016A&A...592A..51Q",
    "2017ApJ...851...65D",
+   "2018A&A...612A..48W",
    "2022MNRAS.510..383A",
    "2026A&A...709A..83K"
   ],
@@ -5173,7 +5229,8 @@
   ],
   "found_in": [
    "2015ApJ...800L..20K",
-   "2018MNRAS.480..320M"
+   "2018MNRAS.480..320M",
+   "2021BAAA...62..104A"
   ],
   "summary": "",
   "distance_kpc": null,
@@ -5370,6 +5427,7 @@
   ],
   "found_in": [
    "1996ApJ...470..597M",
+   "2012MNRAS.427L..80T",
    "2013A&A...558A..17O",
    "2026ApJ..1000L..49A"
   ],
@@ -5546,6 +5604,7 @@
    "LHA 120-S 35"
   ],
   "found_in": [
+   "2012BAAA...55..155T",
    "2013A&A...558A..17O",
    "2018A&A...612A.113T"
   ],
@@ -6163,7 +6222,9 @@
   ],
   "found_in": [
    "2000ApJ...538..801T",
+   "2000ApJ...540L..99T",
    "2003A&A...407..609K",
+   "2005A&A...436..317P",
    "2006ApJ...645.1448T",
    "2010A&A...523A..18D",
    "2019MNRAS.485.2417M",
@@ -6326,6 +6387,7 @@
    "MY Cep"
   ],
   "found_in": [
+   "1978AJ.....83...32D",
    "2012A&A...541A..36V"
   ],
   "summary": "",
@@ -6533,13 +6595,24 @@
    "NML Cyg"
   ],
   "found_in": [
+   "1975ApJ...196L..35R",
+   "1977ApJ...211..160M",
+   "1978ApJ...220L.113D",
+   "1978ApJ...224..512S",
+   "1979ApJ...233..119B",
    "1994A&A...285..247B",
    "1994MNRAS.270..958Y",
    "1995ApJ...448..416M",
    "1995ApJ...450L..67M",
    "1997Ap&SS.251...55R",
    "1998IrAJ...25....7R",
+   "2000ApJ...545L.149B",
+   "2002A&A...394..975D",
    "2003A&A...407..609K",
+   "2004ApJ...608..480B",
+   "2004ApJ...610..427Z",
+   "2004MNRAS.348...34E",
+   "2007ApJ...666L.101S",
    "2008PASJ...60.1069N",
    "2009ApJ...695.1604Z",
    "2010A&A...523A..18D",
@@ -6581,6 +6654,24 @@
    "[PCC93] 428"
   ],
   "ascii": "NML Cyg"
+ },
+ {
+  "id": "nml-cygni",
+  "status": "queued",
+  "names_seen": [
+   "NML Cygni"
+  ],
+  "found_in": [
+   "1975ApJ...197L..69J"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "NML Cygni",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "sesame": "vizier.cfa.harvard.edu",
+  "ascii": "NML Cygni"
  },
  {
   "id": "oh-025-284-00-156",
@@ -6668,6 +6759,60 @@
   }
  },
  {
+  "id": "oh-31-1-0-2",
+  "status": "queued",
+  "names_seen": [
+   "OH 31.1 - 0.2"
+  ],
+  "found_in": [
+   "1978AJ.....83...32D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "OH 31.1 - 0.2",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "sesame": "vizier.cfa.harvard.edu",
+  "ascii": "OH 31.1 - 0.2"
+ },
+ {
+  "id": "oh-32-8-0-3",
+  "status": "queued",
+  "names_seen": [
+   "OH 32.8 - 0.3"
+  ],
+  "found_in": [
+   "1978AJ.....83...32D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "OH 32.8 - 0.3",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "sesame": "vizier.cfa.harvard.edu",
+  "ascii": "OH 32.8 - 0.3"
+ },
+ {
+  "id": "oh-43-8-0-1",
+  "status": "queued",
+  "names_seen": [
+   "OH 43.8 - 0.1"
+  ],
+  "found_in": [
+   "1978AJ.....83...32D"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "OH 43.8 - 0.1",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "sesame": "vizier.cfa.harvard.edu",
+  "ascii": "OH 43.8 - 0.1"
+ },
+ {
   "id": "omi01-cma",
   "status": "queued",
   "names_seen": [
@@ -6712,6 +6857,24 @@
    }
   },
   "ascii": "omi01 CMa"
+ },
+ {
+  "id": "ori",
+  "status": "queued",
+  "names_seen": [
+   "αOri"
+  ],
+  "found_in": [
+   "2018ApJ...869..157C"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "αOri",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "sesame": "vizier.cfa.harvard.edu",
+  "ascii": "αOri"
  },
  {
   "id": "pmmr-41",
@@ -6759,6 +6922,7 @@
    "PZ Cas"
   ],
   "found_in": [
+   "1977PASP...89..391W",
    "2013ApJ...774..107K"
   ],
   "summary": "",
@@ -6915,6 +7079,46 @@
   "ascii": "RS Per"
  },
  {
+  "id": "rw-cep",
+  "status": "queued",
+  "names_seen": [
+   "RW Cep"
+  ],
+  "found_in": [
+   "1976ApJ...207L.195G"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* RW Cep",
+  "resolved_by": "RW Cep",
+  "name": "RW Cep",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "22 23 07.01",
+  "dec": "+55 57 47.6",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20RW%20Cep",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J22230701+5557477",
+   "AAVSO 2219+55A",
+   "AG+55 1572",
+   "AGKR 20037",
+   "AN 128.1907",
+   "BD+55 2737",
+   "DO 41257",
+   "GC 31299",
+   "GCRV 73164",
+   "GEN# +1.00212466",
+   "GSC 03986-00365",
+   "Gaia DR1 2005991997748954112",
+   "Gaia DR2 2005992002061917312",
+   "Gaia DR3 2005992002061917312",
+   "HD 212466"
+  ],
+  "ascii": "RW Cep"
+ },
+ {
   "id": "s-dor",
   "status": "queued",
   "names_seen": [
@@ -6962,11 +7166,17 @@
    "S Per"
   ],
   "found_in": [
+   "1975ApJ...197L..69J",
+   "1977A&A....54..593B",
+   "1977PASP...89..391W",
+   "1978MNRAS.183..111C",
    "1994MNRAS.270..958Y",
    "1997Ap&SS.251...55R",
    "1998Ap&SS.255..293T",
    "1998IrAJ...25....7R",
    "1999MNRAS.306..954R",
+   "2001A&A...375L...1V",
+   "2002A&A...394..975D",
    "2010ApJ...721..267A",
    "2011A&A...525A..56R",
    "2012A&A...541A..36V",
@@ -7836,6 +8046,46 @@
   "ascii": "SU Per"
  },
  {
+  "id": "sv-hv-11417",
+  "status": "queued",
+  "names_seen": [
+   "IRAS00591-7307"
+  ],
+  "found_in": [
+   "2004MNRAS.355.1348M"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "SV* HV 11417",
+  "resolved_by": "IRAS00591-7307",
+  "name": "SV* HV 11417",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "01 00 48.16",
+  "dec": "-72 51 02.0",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=SV%2A%20HV%2011417",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J01004817-7251020",
+   "DCMC J010048.24-725101.5",
+   "EV* SMC V1596",
+   "Gaia DR2 4685923742225050752",
+   "Gaia DR3 4685923742225050752",
+   "IRAS 00591-7307",
+   "IRAS F00591-7307",
+   "LI-SMC 139",
+   "MSX SMC 181",
+   "MSX6C G301.9677-44.2600",
+   "OGLE J010048.16-725101.7",
+   "OGLE SMC-LPV-14462",
+   "OGLE SMC-SC9 6714",
+   "PMMR 113",
+   "SSTISAGEMA J010048.17-725101.9"
+  ],
+  "ascii": "SV* HV 11417"
+ },
+ {
   "id": "sv-hv-1652",
   "status": "queued",
   "names_seen": [
@@ -7988,6 +8238,46 @@
    "IRAS 02157+5843"
   ],
   "ascii": "T Per"
+ },
+ {
+  "id": "tw-peg",
+  "status": "queued",
+  "names_seen": [
+   "TW Peg"
+  ],
+  "found_in": [
+   "1977A&A....54..593B"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* TW Peg",
+  "resolved_by": "TW Peg",
+  "name": "TW Peg",
+  "otype": "AB*",
+  "type": "Evolved massive star",
+  "ra": "22 03 59.51",
+  "dec": "+28 20 54.2",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20TW%20Peg",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J22035952+2820542",
+   "AAVSO 2159+27",
+   "AG+28 2610",
+   "AGKR 19737",
+   "AN 124.1907",
+   "BD+27 4243",
+   "DO 21129",
+   "GCRV 13862",
+   "GSC 02216-01365",
+   "Gaia DR2 1893506774202354688",
+   "Gaia DR3 1893506774202354688",
+   "HD 209598",
+   "HIC 108928",
+   "HIP 108928",
+   "IRAS 22017+2806"
+  ],
+  "ascii": "TW Peg"
  },
  {
   "id": "uy-sct",
@@ -8279,7 +8569,8 @@
   ],
   "found_in": [
    "2006ApJ...651.1130G",
-   "2023Galax..11...76K"
+   "2023Galax..11...76K",
+   "2026ApJ..1010..128A"
   ],
   "summary": "",
   "distance_kpc": null,
@@ -8412,7 +8703,10 @@
    "V838 Mon"
   ],
   "found_in": [
+   "2005MNRAS.359..624R",
    "2005PASJ...57L..25D",
+   "2011A&A...532A.138T",
+   "2020A&A...638A..17O",
    "2021A&A...655A..32K",
    "2023A&A...670A..13L"
   ],
@@ -8512,9 +8806,18 @@
   "id": "vx-sgr",
   "status": "queued",
   "names_seen": [
+   "VX Sagittarii",
    "VX Sgr"
   ],
   "found_in": [
+   "1977ApJ...211..160M",
+   "1977ApJ...214...60R",
+   "1977MNRAS.180..415B",
+   "1978ApJ...220L.113D",
+   "1978ApJ...224..512S",
+   "1979ApJ...231L..67M",
+   "1980AJ.....85....9A",
+   "1980ApJ...240L.159M",
    "1989ApJ...336..822K",
    "1994A&A...285..247B",
    "1995ApJ...450L..67M",
@@ -8522,16 +8825,20 @@
    "1998IrAJ...25....7R",
    "2003A&A...407..609K",
    "2003MNRAS.344....1M",
+   "2005A&A...434.1029V",
    "2006A&AT...25..399P",
+   "2006ApJ...640..982C",
    "2007ChJAA...7..531C",
    "2010A&A...511A..51C",
    "2010A&A...523A..18D",
+   "2011ApJ...728..149V",
    "2012A&A...546A..16R",
    "2012ApJ...754...47S",
    "2014A&A...561A..47O",
    "2016A&A...589A..74D",
    "2017A&A...603A..77H",
    "2018ApJ...859...14X",
+   "2018NatCo...9.2534Y",
    "2020A&A...638A..19B",
    "2022A&A...660A..94G",
    "2023A&A...674A.125B",
@@ -8576,9 +8883,26 @@
   "status": "queued",
   "names_seen": [
    "VY CMa",
+   "VY Cma",
    "VYCMa"
   ],
   "found_in": [
+   "1976MNRAS.174P..69K",
+   "1977ApJ...211..160M",
+   "1977ApJ...211..170W",
+   "1977ApJ...218..181F",
+   "1977ApJ...218..687M",
+   "1977MNRAS.180..415B",
+   "1977PASP...89..391W",
+   "1978ApJ...220..229R",
+   "1978ApJ...221..137F",
+   "1978ApJ...222..132R",
+   "1978ApJ...224..512S",
+   "1979ApJ...230L..47G",
+   "1979ApJ...233..119B",
+   "1979MNRAS.186..197C",
+   "1980AJ.....85..724M",
+   "1980ApJ...240L.159M",
    "1992ApJ...394..320S",
    "1994A&A...285..247B",
    "1994MNRAS.270..958Y",
@@ -8588,7 +8912,10 @@
    "1997MNRAS.287..663H",
    "1998IrAJ...25....7R",
    "2000ApJ...543..868M",
+   "2001ApJ...557..844H",
+   "2002A&A...394..975D",
    "2003A&A...407..609K",
+   "2004ApJ...610..427Z",
    "2004ApJ...616L..47S",
    "2006A&A...454L.107M",
    "2006A&A...456..549D",
@@ -8598,9 +8925,14 @@
    "2008PASJ...60.1007C",
    "2009AJ....137.3558S",
    "2009ApJ...695.1604Z",
+   "2010A&A...510A..80P",
    "2010A&A...518L.145R",
+   "2010A&A...521L...7M",
+   "2010A&A...521L..51H",
    "2010A&A...523A..18D",
    "2010ApJ...712L..93T",
+   "2010ApJ...720L.102T",
+   "2010ApJS..190..348T",
    "2012A&A...540L..12W",
    "2012ApJ...744...23Z",
    "2012ApJ...746...42F",
@@ -8609,14 +8941,19 @@
    "2013A&A...559A..93A",
    "2013A&A...559L...8P",
    "2013ApJS..209...38K",
+   "2013MNRAS.436.1708R",
    "2014A&A...561A..47O",
    "2014A&A...572L...9R",
    "2014MNRAS.437..532M",
    "2016A&A...589A..74D",
    "2016A&A...592A..76D",
+   "2016MNRAS.461.2309R",
    "2017A&A...603A..77H",
    "2017A&A...603A..92V",
+   "2017ApJ...843...94N",
    "2017PASJ...69L..10S",
+   "2018A&A...609A..25B",
+   "2018A&A...612A..48W",
    "2018A&A...618A.143N",
    "2019A&A...627A.114K",
    "2019ApJ...874L..26H",
@@ -8666,6 +9003,46 @@
     "reason": "2023A&A...669A..56Q writes the name without a space (VYCMa), which SIMBAD does not resolve."
    }
   }
+ },
+ {
+  "id": "w-cep",
+  "status": "queued",
+  "names_seen": [
+   "W Cep"
+  ],
+  "found_in": [
+   "1976ApJ...207L.195G"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* W Cep",
+  "resolved_by": "W Cep",
+  "name": "W Cep",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "22 36 27.56",
+  "dec": "+58 25 33.9",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20W%20Cep",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J22362757+5825340",
+   "AAVSO 2232+57",
+   "AG+58 1470",
+   "BD+57 2568",
+   "GC 31569",
+   "GCRV 73356",
+   "GEN# +1.00214369",
+   "GSC 03995-00937",
+   "Gaia DR1 2008330487185075328",
+   "Gaia DR2 2008330491486269440",
+   "Gaia DR3 2008330491486269440",
+   "HD 214369",
+   "HIC 111592",
+   "HIP 111592",
+   "IRAS 22345+5809"
+  ],
+  "ascii": "W Cep"
  },
  {
   "id": "w-per",
@@ -8832,6 +9209,7 @@
    "1996A&A...306L..29V",
    "1998A&A...337..141V",
    "2001A&A...368..950V",
+   "2004MNRAS.355.1348M",
    "2008A&A...484..371O",
    "2016MNRAS.462.2995M",
    "2026MNRAS.546ag012V"
@@ -9291,9 +9669,11 @@
   "id": "wray-15-406",
   "status": "queued",
   "names_seen": [
-   "Hen 3-298"
+   "Hen 3-298",
+   "Hen3-298"
   ],
   "found_in": [
+   "2005A&A...436..653M",
    "2013A&A...558A..17O",
    "2018MNRAS.480..320M"
   ],
@@ -9320,6 +9700,40 @@
    "WRAY 15-406"
   ],
   "ascii": "WRAY 15-406"
+ },
+ {
+  "id": "wray-15-413",
+  "status": "queued",
+  "names_seen": [
+   "Hen3-303"
+  ],
+  "found_in": [
+   "2005A&A...436..653M"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "WRAY 15-413",
+  "resolved_by": "Hen3-303",
+  "name": "WRAY 15-413",
+  "otype": "LP?",
+  "type": "Evolved massive star",
+  "ra": "09 38 34.55",
+  "dec": "-54 20 14.5",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WRAY%2015-413",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J09383455-5420144",
+   "AKARI-IRC-V1 J0938345-542013",
+   "Gaia DR2 5308850371274904192",
+   "Gaia DR3 5308850371274904192",
+   "Hen 3-303",
+   "IRAS 09369-5406",
+   "TIC 440546363",
+   "WISE J093834.55-542014.7",
+   "WRAY 15-413"
+  ],
+  "ascii": "WRAY 15-413"
  },
  {
   "id": "wray-16-232",

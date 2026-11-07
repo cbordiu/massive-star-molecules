@@ -1,0 +1,594 @@
+{
+ "bibcode": "2000ApJ...540L..99T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "ee48f53143c11da0174f32cb1c6efa7f1e1a9e044eed0703ac6f19d523918fbd",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 23321,
+    "sha256": "1bbe080b572ef714dd4f254247620cd7f8e036719db2a13e7a2c3c047078c588"
+   }
+  },
+  "source_sha256": "1bbe080b572ef714dd4f254247620cd7f8e036719db2a13e7a2c3c047078c588",
+  "started": "2026-11-06T19:56:39+00:00",
+  "finished": "2026-11-06T19:57:14+00:00",
+  "conversation_id": "6204ff58-0dc0-4b3e-82ac-cfe13328a3c4",
+  "usage": {
+   "input_tokens": 18521,
+   "output_tokens": 2915,
+   "thinking_tokens": 826,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 13732,
+   "total_tokens": 21436,
+   "cost_usd": 0.1691214
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T19:57:02+00:00",
+    "seconds": 23.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6204ff58-0dc0-4b3e-82ac-cfe13328a3c4",
+    "usage": {
+     "input_tokens": 18521,
+     "output_tokens": 2915,
+     "thinking_tokens": 826,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 13732,
+     "total_tokens": 21436,
+     "cost_usd": 0.1691214
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8eb8aad7c313a1601ba35427a054e15b6f8b50088da1ed506e99cb980b7c77a9",
+   "notes": "Added µ Cep MOLsphere inner (≈1300 R⊙) and assumed outer (≈4R*) radii as shell_size stellar parameters; no molecular records missing.",
+   "added": [
+    "parameter µ Cep shell_size=1300",
+    "parameter µ Cep shell_size=4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T19:57:14+00:00",
+     "seconds": 11.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b6314d30-021e-4594-9c22-166b281ed525",
+     "usage": {
+      "input_tokens": 29237,
+      "output_tokens": 1039,
+      "thinking_tokens": 411,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 25928,
+      "total_tokens": 30276,
+      "cost_usd": 0.2288734
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2000ApJ...540L..99T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper analyses archival ISO SWS spectra and detects H2O emission from an extended warm molecular envelope (MOLsphere) around the red supergiant µ Cep, plus weak H2O absorption in α Ori.",
+   "evidence": {
+    "page": 2,
+    "location": "Abstract",
+    "quote": "We report a detection of water in emission in the spectrum of the M2 supergiant star µ Cep (M2Ia) observed by the Short Wavelength Spectrometer (SWS) aboard Infrared Space Observatory (ISO) and now released as the ISO Archives."
+   }
+  },
+  "targets": [
+   "µ Cep",
+   "α Ori"
+  ],
+  "paper_notes": "The paper uses archival ISO SWS spectra (2.4–45 µm) of µ Cep and α Ori. It detects H2O emission (ν2 band and pure rotation lines) from an optically thick MOLsphere around µ Cep, modelled with Tex = 1500 K and Ncol = 3e20 cm-2, and weak non-photospheric H2O absorption in α Ori. CO, OH and SiO bands are attributed to the photosphere, so they were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "µ Cep",
+     "α Ori"
+    ],
+    "facility": "ISO SWS (highest resolution grating mode)",
+    "spectral_coverage": "2.4–45 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "by its highest resolution grating mode (resolution R ≈ 1600 or about 188 km s-1 ) in the region between 2.4 and 45 µm."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "µ Cep",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ν2 fundamental (P and R branches, 6.3 µm)",
+     "pure rotation lines (40 µm region)",
+     "ν1 and ν3 fundamentals (2.7 µm, absorption)"
+    ],
+    "region": "optically thick MOLsphere, inner radius ≈ 2R* (≈1300 R⊙), outer radius ≈ 4R*",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "isothermal spherical MOLsphere model with HITEMP; parameters adopted from Tsuji 2000 and confirmed",
+      "evidence": {
+       "page": 2,
+       "location": "Abstract",
+       "quote": "Tex = 1500K, and Ncol(H2O)= 3 × 1020 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "isothermal spherical MOLsphere model",
+      "evidence": {
+       "page": 2,
+       "location": "Abstract",
+       "quote": "Tex = 1500K, and Ncol(H2O)= 3 × 1020 cm-2"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1300",
+      "error": "",
+      "limit": "none",
+      "unit": "R⊙ (inner radius of the H2O MOLsphere, ≈2R*)",
+      "method": "MOLsphere model fit to ISO emission features",
+      "evidence": {
+       "page": 2,
+       "location": "Abstract",
+       "quote": "optically thick water sphere of the inner radius about two stellar radii (2R∗ ≈ 1300R⊙)"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Abstract",
+     "quote": "We report a detection of water in emission in the spectrum of the M2 supergiant star µ Cep (M2Ia) observed by the Short Wavelength Spectrometer (SWS) aboard Infrared Space Observatory (ISO)"
+    }
+   },
+   {
+    "target": "α Ori",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ν2 fundamental (6.3 µm, absorption)",
+     "pure rotation lines (40.5 µm feature)"
+    ],
+    "region": "MOLsphere (smaller inner radius than in µ Cep)",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "First, the spectrum of α Ori shows only weak absorption features due to H2O (indicated by the dotted lines in Fig.1a)"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "µ Cep",
+    "param": "spectral_type",
+    "value": "M2Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "µ Cep",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Tsuji 2000",
+    "note": "photospheric model parameter"
+   },
+   {
+    "target": "µ Cep",
+    "param": "radius",
+    "value": "650",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 650,
+    "origin": "adopted",
+    "cited": "Tsuji 2000",
+    "note": "photospheric model parameter"
+   },
+   {
+    "target": "µ Cep",
+    "param": "luminosity",
+    "value": "6e4",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 4.78,
+    "origin": "adopted",
+    "cited": "Tsuji 2000",
+    "note": "photospheric model parameter"
+   },
+   {
+    "target": "µ Cep",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3600,
+    "origin": "adopted",
+    "cited": "Tsuji 2000",
+    "note": "photospheric model parameter"
+   },
+   {
+    "target": "α Ori",
+    "param": "spectral_type",
+    "value": "M2Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2000ApJ...540L..99T\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper analyses archival ISO SWS spectra and detects H2O emission from an extended warm molecular envelope (MOLsphere) around the red supergiant µ Cep, plus weak H2O absorption in α Ori.\",\"evidence\":{\"page\":2,\"location\":\"Abstract\",\"quote\":\"We report a detection of water in emission in the spectrum of the M2 supergiant star µ Cep (M2Ia) observed by the Short Wavelength Spectrometer (SWS) aboard Infrared Space Observatory (ISO) and now released as the ISO Archives.\"}},\"targets\":[\"µ Cep\",\"α Ori\"],\"paper_notes\":\"The paper uses archival ISO SWS spectra (2.4–45 µm) of µ Cep and α Ori. It detects H2O emission (ν2 band and pure rotation lines) from an optically thick MOLsphere around µ Cep, modelled with Tex = 1500 K and Ncol = 3e20 cm-2, and weak non-photospheric H2O absorption in α Ori. CO, OH and SiO bands are attributed to the photosphere, so they were not extracted.\",\"observations\":[{\"targets\":[\"µ Cep\",\"α Ori\"],\"facility\":\"ISO SWS (highest resolution grating mode)\",\"spectral_coverage\":\"2.4–45 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"by its highest resolution grating mode (resolution R ≈ 1600 or about 188 km s-1 ) in the region between 2.4 and 45 µm.\"}}],\"records\":[{\"target\":\"µ Cep\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"ν2 fundamental (P and R branches, 6.3 µm)\",\"pure rotation lines (40 µm region)\",\"ν1 and ν3 fundamentals (2.7 µm, absorption)\"],\"region\":\"optically thick MOLsphere, inner radius ≈ 2R* (≈1300 R⊙), outer radius ≈ 4R*\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"isothermal spherical MOLsphere model with HITEMP; parameters adopted from Tsuji 2000 and confirmed\",\"evidence\":{\"page\":2,\"location\":\"Abstract\",\"quote\":\"Tex = 1500K, and Ncol(H2O)= 3 × 1020 cm-2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"isothermal spherical MOLsphere model\",\"evidence\":{\"page\":2,\"location\":\"Abstract\",\"quote\":\"Tex = 1500K, and Ncol(H2O)= 3 × 1020 cm-2\"}},{\"kind\":\"other\",\"value\":\"1300\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"R⊙ (inner radius of the H2O MOLsphere, ≈2R*)\",\"method\":\"MOLsphere model fit to ISO emission features\",\"evidence\":{\"page\":2,\"location\":\"Abstract\",\"quote\":\"optically thick water sphere of the inner radius about two stellar radii (2R∗ ≈ 1300R⊙)\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Abstract\",\"quote\":\"We report a detection of water in emission in the spectrum of the M2 supergiant star µ Cep (M2Ia) observed by the Short Wavelength Spectrometer (SWS) aboard Infrared Space Observatory (ISO)\"}},{\"target\":\"α Ori\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"ν2 fundamental (6.3 µm, absorption)\",\"pure rotation lines (40.5 µm feature)\"],\"region\":\"MOLsphere (smaller inner radius than in µ Cep)\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"First, the spectrum of α Ori shows only weak absorption features due to H2O (indicated by the dotted lines in Fig.1a)\"}}],\"stellar_parameters\":[{\"target\":\"µ Cep\",\"param\":\"spectral_type\",\"value\":\"M2Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Tsuji 2000\",\"note\":\"photospheric model parameter\"},{\"target\":\"µ Cep\",\"param\":\"radius\",\"value\":\"650\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":650,\"origin\":\"adopted\",\"cited\":\"Tsuji 2000\",\"note\":\"photospheric model parameter\"},{\"target\":\"µ Cep\",\"param\":\"luminosity\",\"value\":\"6e4\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":4.78,\"origin\":\"adopted\",\"cited\":\"Tsuji 2000\",\"note\":\"photospheric model parameter\"},{\"target\":\"µ Cep\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":3600,\"origin\":\"adopted\",\"cited\":\"Tsuji 2000\",\"note\":\"photospheric model parameter\"},{\"target\":\"α Ori\",\"param\":\"spectral_type\",\"value\":\"M2Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2000ApJ...540L..99T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper analyses archival ISO SWS spectra and detects H2O emission from an extended warm molecular envelope (MOLsphere) around the red supergiant µ Cep, plus weak H2O absorption in α Ori.",
+   "evidence": {
+    "page": 2,
+    "location": "Abstract",
+    "quote": "We report a detection of water in emission in the spectrum of the M2 supergiant star µ Cep (M2Ia) observed by the Short Wavelength Spectrometer (SWS) aboard Infrared Space Observatory (ISO) and now released as the ISO Archives."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "µ Cep",
+   "α Ori"
+  ],
+  "paper_notes": "The paper uses archival ISO SWS spectra (2.4–45 µm) of µ Cep and α Ori. It detects H2O emission (ν2 band and pure rotation lines) from an optically thick MOLsphere around µ Cep, modelled with Tex = 1500 K and Ncol = 3e20 cm-2, and weak non-photospheric H2O absorption in α Ori. CO, OH and SiO bands are attributed to the photosphere, so they were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "µ Cep",
+     "α Ori"
+    ],
+    "facility": "ISO SWS (highest resolution grating mode)",
+    "spectral_coverage": "2.4–45 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "by its highest resolution grating mode (resolution R ≈ 1600 or about 188 km s-1 ) in the region between 2.4 and 45 µm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "µ Cep",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ν2 fundamental (P and R branches, 6.3 µm)",
+     "pure rotation lines (40 µm region)",
+     "ν1 and ν3 fundamentals (2.7 µm, absorption)"
+    ],
+    "region": "optically thick MOLsphere, inner radius ≈ 2R* (≈1300 R⊙), outer radius ≈ 4R*",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "isothermal spherical MOLsphere model with HITEMP; parameters adopted from Tsuji 2000 and confirmed",
+      "evidence": {
+       "page": 2,
+       "location": "Abstract",
+       "quote": "Tex = 1500K, and Ncol(H2O)= 3 × 1020 cm-2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "isothermal spherical MOLsphere model",
+      "evidence": {
+       "page": 2,
+       "location": "Abstract",
+       "quote": "Tex = 1500K, and Ncol(H2O)= 3 × 1020 cm-2"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "1300",
+      "error": "",
+      "limit": "none",
+      "unit": "R⊙ (inner radius of the H2O MOLsphere, ≈2R*)",
+      "method": "MOLsphere model fit to ISO emission features",
+      "evidence": {
+       "page": 2,
+       "location": "Abstract",
+       "quote": "optically thick water sphere of the inner radius about two stellar radii (2R∗ ≈ 1300R⊙)"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Abstract",
+     "quote": "We report a detection of water in emission in the spectrum of the M2 supergiant star µ Cep (M2Ia) observed by the Short Wavelength Spectrometer (SWS) aboard Infrared Space Observatory (ISO)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e20",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1500",
+       "tokens": [
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1300",
+       "tokens": [
+        "1300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "α Ori",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ν2 fundamental (6.3 µm, absorption)",
+     "pure rotation lines (40.5 µm feature)"
+    ],
+    "region": "MOLsphere (smaller inner radius than in µ Cep)",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "First, the spectrum of α Ori shows only weak absorption features due to H2O (indicated by the dotted lines in Fig.1a)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "µ Cep",
+    "param": "spectral_type",
+    "value": "M2Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cep",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Tsuji 2000",
+    "note": "photospheric model parameter",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cep",
+    "param": "radius",
+    "value": "650",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 650,
+    "origin": "adopted",
+    "cited": "Tsuji 2000",
+    "note": "photospheric model parameter",
+    "audit": {
+     "tokens": [
+      "650"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cep",
+    "param": "luminosity",
+    "value": "6e4",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 4.78,
+    "origin": "adopted",
+    "cited": "Tsuji 2000",
+    "note": "photospheric model parameter",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cep",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3600,
+    "origin": "adopted",
+    "cited": "Tsuji 2000",
+    "note": "photospheric model parameter",
+    "audit": {
+     "tokens": [
+      "3600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "spectral_type",
+    "value": "M2Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cep",
+    "param": "shell_size",
+    "value": "1300",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 1300,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner radius Rin of the H2O MOLsphere, ≈2R*",
+    "audit": {
+     "tokens": [
+      "1300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cep",
+    "param": "shell_size",
+    "value": "4",
+    "unit": "R*",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "assumed outer radius Rout of the H2O MOLsphere (≈4R*), of minor importance",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2000,
+ "audit_summary": {
+  "exact": 2
+ }
+}

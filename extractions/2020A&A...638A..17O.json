@@ -1,0 +1,905 @@
+{
+ "bibcode": "2020A&A...638A..17O",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "2e4481ab738ddeb5742fd41059c0489d7f1c3922ae67dfda0b1c413b7074088c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 49256,
+    "sha256": "f494bb2960d2ab690da3dd4c0822672d7d9d5f00ff10bd3e43a9368c77120ce7"
+   }
+  },
+  "source_sha256": "f494bb2960d2ab690da3dd4c0822672d7d9d5f00ff10bd3e43a9368c77120ce7",
+  "started": "2026-11-07T09:35:26+00:00",
+  "finished": "2026-11-07T09:36:13+00:00",
+  "conversation_id": "340507be-5e3f-4742-bac2-a2158b0a580b",
+  "usage": {
+   "input_tokens": 29599,
+   "output_tokens": 4211,
+   "thinking_tokens": 1101,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 24810,
+   "total_tokens": 33810,
+   "cost_usd": 0.28366539999999996
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:35:58+00:00",
+    "seconds": 31.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "340507be-5e3f-4742-bac2-a2158b0a580b",
+    "usage": {
+     "input_tokens": 29599,
+     "output_tokens": 4211,
+     "thinking_tokens": 1101,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 24810,
+     "total_tokens": 33810,
+     "cost_usd": 0.28366539999999996
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "a3062306586aca3748c005729819fd409486056118248219c04f5aca5b098920",
+   "notes": "I found no missing species or molecular quantities. I added nine stellar parameters the extraction left out: two more distance estimates; two more effective-temperature values; the late-M spectral type from 2002; the stellar diameter; the size of the SiO outflow; the size of the dusty disk; and the merger-mass/companion-separation (binarity) details.",
+   "added": [
+    "parameter V838 Mon distance=5.5 ± 0.6",
+    "parameter V838 Mon distance=6.0+3.4 -1.6",
+    "parameter V838 Mon teff=2000 - 2200",
+    "parameter V838 Mon teff=3342",
+    "parameter V838 Mon spectral_type=late-M",
+    "parameter V838 Mon radius=1.15±0.20",
+    "parameter V838 Mon shell_size=148 × 125 (±30)",
+    "parameter V838 Mon shell_size=25 mas at 8 µm and 70 mas at 13 µm",
+    "parameter V838 Mon binarity=merger of ≃ 8 M⊙ and ≃ 0.3 M⊙ stars; B3V companion at 28-250 au"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:36:13+00:00",
+     "seconds": 15.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b4238728-5c1a-4c6d-ac41-dd652979e802",
+     "usage": {
+      "input_tokens": 52610,
+      "output_tokens": 1624,
+      "thinking_tokens": 442,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 49301,
+      "total_tokens": 54234,
+      "cost_usd": 0.4275574
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2020A&A...638A..17O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLBA observations of SiO masers and ALMA observations of thermal SiO and other molecular lines in the ejecta of V838 Mon. This red-nova merger remnant is an L-type supergiant from a ~8 Msun progenitor, which the paper compares to red supergiants.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "We detected maser emission from the v = 1, J = 1-0 transition at 6 epochs at LSR velocities from ≈ 54 to 58 km s-1 with a peak near 55 km s-1 (Figures 1 and 2)."
+   }
+  },
+  "targets": [
+   "V838 Mon"
+  ],
+  "paper_notes": "The paper uses multi-epoch VLBA astrometry of the 43 GHz SiO v=1 and v=2 J=1-0 masers toward the red nova remnant V838 Mon to measure its distance. It also presents ALMA Band 6 maps of thermal SiO J=5-4 and briefly mentions 12CO, 13CO, AlOH, SO2 and H2S emission. No molecular column densities or abundances are derived, so the records list species and transitions only.",
+  "observations": [
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "VLBA 43 GHz",
+    "spectral_coverage": "SiO v = 1, J = 1 - 0 (43122.080 MHz) and v = 2, J = 1 - 0 (42820.582 MHz)",
+    "sensitivity": "rms 17-27 mJy/beam (Table 1)",
+    "beam": "0.65×0.51 mas to 0.96×0.44 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "two of these IFs were centered at the v = 1, J = 1 - 0 and v = 2, J = 1 - 0 SiO maser transitions, at 43122.080 MHz and 42820.582 MHz, respectively (Müller et al. 2013), and correlated with a channel spacings of 31.25 KHz (0.2 km s-1 )"
+    }
+   },
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz",
+    "sensitivity": "",
+    "beam": "22mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "V838 Mon was observed by ALMA in band 6 with four spectral ranges: 215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz (PI: T. Kamiński)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V838 Mon",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "v = 1, J = 1 - 0",
+     "v = 2, J = 1 - 0",
+     "v = 0, J = 5 - 4"
+    ],
+    "region": "Three maser spots about 5 mas (~30 au) from the star, inside the dusty structure; thermal emission traces an extended outflow from the merger ejecta, 148 × 125 mas in size",
+    "facility": "VLBA; ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We detected maser emission from the v = 1, J = 1-0 transition at 6 epochs at LSR velocities from ≈ 54 to 58 km s-1 with a peak near 55 km s-1 (Figures 1 and 2)."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spatially coincident with the continuum (merger ejecta)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5.3",
+     "quote": "However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spatially coincident with the continuum (merger ejecta)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5.3",
+     "quote": "However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "AlOH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spatially coincident with the continuum (merger ejecta)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5.3",
+     "quote": "However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spatially coincident with the continuum (merger ejecta)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5.3",
+     "quote": "However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spatially coincident with the continuum (merger ejecta)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5.3",
+     "quote": "However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "5.9 ± 0.4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "combined VLBA parallax + distance estimator + light echo + Gaia"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "5.6 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "VLBA parallax 0.166 ± 0.060 mas combined with other distance information (abstract)"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "6.1±0.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.1,
+    "origin": "adopted",
+    "cited": "Sparks et al. (2008)",
+    "note": "light-echo polarimetry"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "L3 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Loebman et al. (2015)",
+    "note": ""
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "2000 - 3000",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Tylenda et al. 2011; Loebman et al. 2015",
+    "note": "measured in 2008-2009; Loebman et al. give 2000-2200 K"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "initial_mass",
+    "value": "≃ 8",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Tylenda & Soker 2006",
+    "note": "mass of the primary in the merger scenario"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "55 ± 5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 55,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR used in the distance estimator"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "binary with B3V companion; separation ~250 AU",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Tylenda et al. 2009",
+    "note": ""
+   },
+   {
+    "target": "V838 Mon",
+    "param": "age",
+    "value": "≲ 25",
+    "unit": "Myr",
+    "limit": "upper",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Afs,ar & Bond (2007)",
+    "note": "age of the host open cluster"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2020A&A...638A..17O\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new VLBA observations of SiO masers and ALMA observations of thermal SiO and other molecular lines in the ejecta of V838 Mon. This red-nova merger remnant is an L-type supergiant from a ~8 Msun progenitor, which the paper compares to red supergiants.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We detected maser emission from the v = 1, J = 1-0 transition at 6 epochs at LSR velocities from ≈ 54 to 58 km s-1 with a peak near 55 km s-1 (Figures 1 and 2).\"}},\"targets\":[\"V838 Mon\"],\"paper_notes\":\"The paper uses multi-epoch VLBA astrometry of the 43 GHz SiO v=1 and v=2 J=1-0 masers toward the red nova remnant V838 Mon to measure its distance. It also presents ALMA Band 6 maps of thermal SiO J=5-4 and briefly mentions 12CO, 13CO, AlOH, SO2 and H2S emission. No molecular column densities or abundances are derived, so the records list species and transitions only.\",\"observations\":[{\"targets\":[\"V838 Mon\"],\"facility\":\"VLBA 43 GHz\",\"spectral_coverage\":\"SiO v = 1, J = 1 - 0 (43122.080 MHz) and v = 2, J = 1 - 0 (42820.582 MHz)\",\"sensitivity\":\"rms 17-27 mJy/beam (Table 1)\",\"beam\":\"0.65×0.51 mas to 0.96×0.44 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"two of these IFs were centered at the v = 1, J = 1 - 0 and v = 2, J = 1 - 0 SiO maser transitions, at 43122.080 MHz and 42820.582 MHz, respectively (Müller et al. 2013), and correlated with a channel spacings of 31.25 KHz (0.2 km s-1 )\"}},{\"targets\":[\"V838 Mon\"],\"facility\":\"ALMA Band 6\",\"spectral_coverage\":\"215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz\",\"sensitivity\":\"\",\"beam\":\"22mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.2\",\"quote\":\"V838 Mon was observed by ALMA in band 6 with four spectral ranges: 215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz (PI: T. Kamiński).\"}}],\"records\":[{\"target\":\"V838 Mon\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"v = 1, J = 1 - 0\",\"v = 2, J = 1 - 0\",\"v = 0, J = 5 - 4\"],\"region\":\"Three maser spots about 5 mas (~30 au) from the star, inside the dusty structure; thermal emission traces an extended outflow from the merger ejecta, 148 × 125 mas in size\",\"facility\":\"VLBA; ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We detected maser emission from the v = 1, J = 1-0 transition at 6 epochs at LSR velocities from ≈ 54 to 58 km s-1 with a peak near 55 km s-1 (Figures 1 and 2).\"}},{\"target\":\"V838 Mon\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spatially coincident with the continuum (merger ejecta)\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 5.3\",\"quote\":\"However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum.\"}},{\"target\":\"V838 Mon\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spatially coincident with the continuum (merger ejecta)\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 5.3\",\"quote\":\"However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum.\"}},{\"target\":\"V838 Mon\",\"species\":\"AlOH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spatially coincident with the continuum (merger ejecta)\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 5.3\",\"quote\":\"However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum.\"}},{\"target\":\"V838 Mon\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spatially coincident with the continuum (merger ejecta)\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 5.3\",\"quote\":\"However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum.\"}},{\"target\":\"V838 Mon\",\"species\":\"H2S\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"spatially coincident with the continuum (merger ejecta)\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 5.3\",\"quote\":\"However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum.\"}}],\"stellar_parameters\":[{\"target\":\"V838 Mon\",\"param\":\"distance\",\"value\":\"5.9 ± 0.4\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5.9,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"combined VLBA parallax + distance estimator + light echo + Gaia\"},{\"target\":\"V838 Mon\",\"param\":\"distance\",\"value\":\"5.6 ± 0.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5.6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"VLBA parallax 0.166 ± 0.060 mas combined with other distance information (abstract)\"},{\"target\":\"V838 Mon\",\"param\":\"distance\",\"value\":\"6.1±0.6\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":6.1,\"origin\":\"adopted\",\"cited\":\"Sparks et al. (2008)\",\"note\":\"light-echo polarimetry\"},{\"target\":\"V838 Mon\",\"param\":\"spectral_type\",\"value\":\"L3 supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Loebman et al. (2015)\",\"note\":\"\"},{\"target\":\"V838 Mon\",\"param\":\"teff\",\"value\":\"2000 - 3000\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":2500,\"origin\":\"adopted\",\"cited\":\"Tylenda et al. 2011; Loebman et al. 2015\",\"note\":\"measured in 2008-2009; Loebman et al. give 2000-2200 K\"},{\"target\":\"V838 Mon\",\"param\":\"initial_mass\",\"value\":\"≃ 8\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":8,\"origin\":\"adopted\",\"cited\":\"Tylenda & Soker 2006\",\"note\":\"mass of the primary in the merger scenario\"},{\"target\":\"V838 Mon\",\"param\":\"systemic_velocity\",\"value\":\"55 ± 5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":55,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR used in the distance estimator\"},{\"target\":\"V838 Mon\",\"param\":\"binarity\",\"value\":\"binary with B3V companion; separation ~250 AU\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Tylenda et al. 2009\",\"note\":\"\"},{\"target\":\"V838 Mon\",\"param\":\"age\",\"value\":\"≲ 25\",\"unit\":\"Myr\",\"limit\":\"upper\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Afs,ar & Bond (2007)\",\"note\":\"age of the host open cluster\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2020A&A...638A..17O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLBA observations of SiO masers and ALMA observations of thermal SiO and other molecular lines in the ejecta of V838 Mon. This red-nova merger remnant is an L-type supergiant from a ~8 Msun progenitor, which the paper compares to red supergiants.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "We detected maser emission from the v = 1, J = 1-0 transition at 6 epochs at LSR velocities from ≈ 54 to 58 km s-1 with a peak near 55 km s-1 (Figures 1 and 2)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "V838 Mon"
+  ],
+  "paper_notes": "The paper uses multi-epoch VLBA astrometry of the 43 GHz SiO v=1 and v=2 J=1-0 masers toward the red nova remnant V838 Mon to measure its distance. It also presents ALMA Band 6 maps of thermal SiO J=5-4 and briefly mentions 12CO, 13CO, AlOH, SO2 and H2S emission. No molecular column densities or abundances are derived, so the records list species and transitions only.",
+  "observations": [
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "VLBA 43 GHz",
+    "spectral_coverage": "SiO v = 1, J = 1 - 0 (43122.080 MHz) and v = 2, J = 1 - 0 (42820.582 MHz)",
+    "sensitivity": "rms 17-27 mJy/beam (Table 1)",
+    "beam": "0.65×0.51 mas to 0.96×0.44 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "two of these IFs were centered at the v = 1, J = 1 - 0 and v = 2, J = 1 - 0 SiO maser transitions, at 43122.080 MHz and 42820.582 MHz, respectively (Müller et al. 2013), and correlated with a channel spacings of 31.25 KHz (0.2 km s-1 )"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz",
+    "sensitivity": "",
+    "beam": "22mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.2",
+     "quote": "V838 Mon was observed by ALMA in band 6 with four spectral ranges: 215.56-217.44, 219.06-220.94, 230.11-231.99, and 232.06-233.94 GHz (PI: T. Kamiński)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V838 Mon",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "v = 1, J = 1 - 0",
+     "v = 2, J = 1 - 0",
+     "v = 0, J = 5 - 4"
+    ],
+    "region": "Three maser spots about 5 mas (~30 au) from the star, inside the dusty structure; thermal emission traces an extended outflow from the merger ejecta, 148 × 125 mas in size",
+    "facility": "VLBA; ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We detected maser emission from the v = 1, J = 1-0 transition at 6 epochs at LSR velocities from ≈ 54 to 58 km s-1 with a peak near 55 km s-1 (Figures 1 and 2)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spatially coincident with the continuum (merger ejecta)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5.3",
+     "quote": "However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spatially coincident with the continuum (merger ejecta)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5.3",
+     "quote": "However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "AlOH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spatially coincident with the continuum (merger ejecta)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5.3",
+     "quote": "However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spatially coincident with the continuum (merger ejecta)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5.3",
+     "quote": "However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "H2S",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "spatially coincident with the continuum (merger ejecta)",
+    "facility": "ALMA Band 6",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5.3",
+     "quote": "However, other lines like 12CO, 13CO, AlOH, SO2, and H2S show emission spatially coincident with the continuum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "5.9 ± 0.4",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "combined VLBA parallax + distance estimator + light echo + Gaia",
+    "audit": {
+     "tokens": [
+      "5.9",
+      "0.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "5.6 ± 0.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "VLBA parallax 0.166 ± 0.060 mas combined with other distance information (abstract)",
+    "audit": {
+     "tokens": [
+      "5.6",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "6.1±0.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.1,
+    "origin": "adopted",
+    "cited": "Sparks et al. (2008)",
+    "note": "light-echo polarimetry",
+    "audit": {
+     "tokens": [
+      "6.1",
+      "0.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "L3 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Loebman et al. (2015)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "2000 - 3000",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Tylenda et al. 2011; Loebman et al. 2015",
+    "note": "measured in 2008-2009; Loebman et al. give 2000-2200 K",
+    "audit": {
+     "tokens": [
+      "2000",
+      "3000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "initial_mass",
+    "value": "≃ 8",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Tylenda & Soker 2006",
+    "note": "mass of the primary in the merger scenario",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "55 ± 5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 55,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vLSR used in the distance estimator",
+    "audit": {
+     "tokens": [
+      "55",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "binary with B3V companion; separation ~250 AU",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Tylenda et al. 2009",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "age",
+    "value": "≲ 25",
+    "unit": "Myr",
+    "limit": "upper",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Afs,ar & Bond (2007)",
+    "note": "age of the host open cluster",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "5.5 ± 0.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 5.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "distance estimator combined with VLBA astrometric PDF",
+    "audit": {
+     "tokens": [
+      "5.5",
+      "0.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "6.0+3.4 -1.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from inversion of VLBA parallax 0.166 ± 0.060 mas (Table 3)",
+    "audit": {
+     "tokens": [
+      "6.0",
+      "3.4",
+      "1.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "2000 - 2200",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 2100,
+    "origin": "adopted",
+    "cited": "Loebman et al. (2015)",
+    "note": "L3 supergiant classification",
+    "audit": {
+     "tokens": [
+      "2000",
+      "2200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "3342",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3342,
+    "origin": "adopted",
+    "cited": "Gaia DR2",
+    "note": "Gaia catalogue value, questioned by the authors",
+    "audit": {
+     "tokens": [
+      "3342"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "late-M",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Munari et al. (2002a)",
+    "note": "cool giant in late 2002",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "radius",
+    "value": "1.15±0.20",
+    "unit": "mas (diameter)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chesneau et al. (2014)",
+    "note": "stellar diameter, ≈6.8 au at 5.9 kpc",
+    "audit": {
+     "tokens": [
+      "1.15",
+      "0.20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_size",
+    "value": "148 × 125 (±30)",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "beam-deconvolved size of the SiO J=5-4 outflow (870×740 au)",
+    "audit": {
+     "tokens": [
+      "148",
+      "125",
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_size",
+    "value": "25 mas at 8 µm and 70 mas at 13 µm",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chesneau et al. (2014)",
+    "note": "major axis of mid-IR dusty disk (147 and 412 au at 5.9 kpc)",
+    "audit": {
+     "tokens": [
+      "25",
+      "8",
+      "70",
+      "13"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "merger of ≃ 8 M⊙ and ≃ 0.3 M⊙ stars; B3V companion at 28-250 au",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Tylenda & Soker 2006",
+    "note": "orbital period 40 to 1000 yr assuming circular orbit",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2020,
+ "audit_summary": {
+  "exact": 6
+ }
+}

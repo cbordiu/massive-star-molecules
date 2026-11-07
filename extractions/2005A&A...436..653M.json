@@ -1,0 +1,628 @@
+{
+ "bibcode": "2005A&A...436..653M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "95bac2177b719cf7f0e9f3ea7cb7e0290b31a4cf3216bf7a16e5e18bbdb98a73",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 39244,
+    "sha256": "f8b1f1c0f4e97077bdec48d783b85d3bc244066c67990e68cae96d155106883f"
+   }
+  },
+  "source_sha256": "f8b1f1c0f4e97077bdec48d783b85d3bc244066c67990e68cae96d155106883f",
+  "started": "2026-11-06T20:08:27+00:00",
+  "finished": "2026-11-06T20:08:59+00:00",
+  "conversation_id": "94e6e3a6-b49b-4a8f-b4f0-ffe151652717",
+  "usage": {
+   "input_tokens": 26548,
+   "output_tokens": 2539,
+   "thinking_tokens": 486,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 21759,
+   "total_tokens": 29087,
+   "cost_usd": 0.2258174
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:08:47+00:00",
+    "seconds": 19.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "94e6e3a6-b49b-4a8f-b4f0-ffe151652717",
+    "usage": {
+     "input_tokens": 26548,
+     "output_tokens": 2539,
+     "thinking_tokens": 486,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 21759,
+     "total_tokens": 29087,
+     "cost_usd": 0.2258174
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "c83d5695d21510ca5edd9e22740489d1b71ace9387abe141542dd90de4b666d0",
+   "notes": "Added the CO-derived disc rotational velocity (17.8 km/s) for Hen3-298, and the adopted Teff of 20000 K and the B-type spectral type for Hen3-303.",
+   "added": [
+    "quantity Hen3-298 CO other=17.8",
+    "parameter Hen3-303 teff=20000",
+    "parameter Hen3-303 spectral_type=B-type"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:08:59+00:00",
+     "seconds": 12.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "e1924658-3b3e-4e22-8778-9b95c565e6c8",
+     "usage": {
+      "input_tokens": 45276,
+      "output_tokens": 1326,
+      "thinking_tokens": 330,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 41967,
+      "total_tokens": 46602,
+      "cost_usd": 0.36292539999999995
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2005A&A...436..653M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own high-resolution K-band spectra that show circumstellar CO band-head emission lines from a rotating disc around the B[e] supergiant candidate Hen3-298.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3.1",
+    "quote": "The IR spectrum (Fig. 2) shows the presence of doublepeaked CO emission lines, supporting the disc-like density distribution of the CS gas around Hen3-298."
+   }
+  },
+  "targets": [
+   "Hen3-298",
+   "Hen3-303"
+  ],
+  "paper_notes": "The paper presents optical and Gemini/Phoenix high-resolution K-band spectra of the B[e] stars Hen3-298 and Hen3-303. Hen3-298 shows double-peaked circumstellar CO 2-0 and 3-1 emission lines with an excitation temperature of about 2000 K. No CO was detected in Hen3-303, which is a lower-luminosity B[e]WD object included here for its CO non-detection.",
+  "observations": [
+   {
+    "targets": [
+     "Hen3-298",
+     "Hen3-303"
+    ],
+    "facility": "Gemini South Phoenix (K band, R~50000), Dec 2002",
+    "spectral_coverage": "2.330 and 2.347 µm (4260 and 4290 cm-1 )",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Spectra of both Hen3-298 and Hen3-303 were obtained on 3 December 2002 in the 2.330 and 2.347 µm (4260 and 4290 cm-1 ) region of the K band."
+    }
+   },
+   {
+    "targets": [
+     "Hen3-298"
+    ],
+    "facility": "Gemini South Phoenix (K band, R~50000), May 2004",
+    "spectral_coverage": "2.304 to 2.347 µm (4260-4340 cm-1 )",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Another spectrum of Hen 3-298 was obtained on 21 May 2004, with the same spectrograph, but with broader wavelength coverage from 2.304 to 2.347 µm (4260-4340 cm-1 )."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Hen3-298",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-0 R0 through 2-0 R 25",
+     "3-1 R17 through 3-1 R 40"
+    ],
+    "region": "rotating circumstellar disc, dust-free zone near the dust sublimation region",
+    "facility": "Gemini South Phoenix",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "line equivalent widths vs excitation energy",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "The line equivalent widths suggest an excitation temperature of ∼2000 K (Fig. 4)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "The IR spectrum (Fig. 2) shows the presence of doublepeaked CO emission lines, supporting the disc-like density distribution of the CS gas around Hen3-298."
+    }
+   },
+   {
+    "target": "Hen3-303",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Gemini South Phoenix",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "No traces of CO bands were detected in the IR spectrum of Hen 3-303."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Hen3-298",
+    "param": "luminosity",
+    "value": "5.1",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 5.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Hen3-298",
+    "param": "distance",
+    "value": "3-4.5",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 3.75,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Norma spiral arm"
+   },
+   {
+    "target": "Hen3-298",
+    "param": "spectral_type",
+    "value": "no earlier than B3",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mid-B adopted for the luminosity"
+   },
+   {
+    "target": "Hen3-298",
+    "param": "systemic_velocity",
+    "value": "+79±0.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 79,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean heliocentric RV of the CO lines"
+   },
+   {
+    "target": "Hen3-298",
+    "param": "teff",
+    "value": "20000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "adopted",
+    "cited": "Kurucz 1994",
+    "note": "model atmosphere used for the SED"
+   },
+   {
+    "target": "Hen3-303",
+    "param": "luminosity",
+    "value": "4.3",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 4.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Hen3-303",
+    "param": "distance",
+    "value": "3-4.5",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 3.75,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "assumed same spiral arm"
+   },
+   {
+    "target": "Hen3-303",
+    "param": "binarity",
+    "value": "suspected (RV difference between optical and IR lines)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2005A&A...436..653M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own high-resolution K-band spectra that show circumstellar CO band-head emission lines from a rotating disc around the B[e] supergiant candidate Hen3-298.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"The IR spectrum (Fig. 2) shows the presence of doublepeaked CO emission lines, supporting the disc-like density distribution of the CS gas around Hen3-298.\"}},\"targets\":[\"Hen3-298\",\"Hen3-303\"],\"paper_notes\":\"The paper presents optical and Gemini/Phoenix high-resolution K-band spectra of the B[e] stars Hen3-298 and Hen3-303. Hen3-298 shows double-peaked circumstellar CO 2-0 and 3-1 emission lines with an excitation temperature of about 2000 K. No CO was detected in Hen3-303, which is a lower-luminosity B[e]WD object included here for its CO non-detection.\",\"observations\":[{\"targets\":[\"Hen3-298\",\"Hen3-303\"],\"facility\":\"Gemini South Phoenix (K band, R~50000), Dec 2002\",\"spectral_coverage\":\"2.330 and 2.347 µm (4260 and 4290 cm-1 )\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Spectra of both Hen3-298 and Hen3-303 were obtained on 3 December 2002 in the 2.330 and 2.347 µm (4260 and 4290 cm-1 ) region of the K band.\"}},{\"targets\":[\"Hen3-298\"],\"facility\":\"Gemini South Phoenix (K band, R~50000), May 2004\",\"spectral_coverage\":\"2.304 to 2.347 µm (4260-4340 cm-1 )\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Another spectrum of Hen 3-298 was obtained on 21 May 2004, with the same spectrograph, but with broader wavelength coverage from 2.304 to 2.347 µm (4260-4340 cm-1 ).\"}}],\"records\":[{\"target\":\"Hen3-298\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2-0 R0 through 2-0 R 25\",\"3-1 R17 through 3-1 R 40\"],\"region\":\"rotating circumstellar disc, dust-free zone near the dust sublimation region\",\"facility\":\"Gemini South Phoenix\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2000\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"line equivalent widths vs excitation energy\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"The line equivalent widths suggest an excitation temperature of ∼2000 K (Fig. 4).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"The IR spectrum (Fig. 2) shows the presence of doublepeaked CO emission lines, supporting the disc-like density distribution of the CS gas around Hen3-298.\"}},{\"target\":\"Hen3-303\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"\",\"facility\":\"Gemini South Phoenix\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"No traces of CO bands were detected in the IR spectrum of Hen 3-303.\"}}],\"stellar_parameters\":[{\"target\":\"Hen3-298\",\"param\":\"luminosity\",\"value\":\"5.1\",\"unit\":\"log L/L_sun\",\"limit\":\"approx\",\"numeric\":5.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Hen3-298\",\"param\":\"distance\",\"value\":\"3-4.5\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":3.75,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Norma spiral arm\"},{\"target\":\"Hen3-298\",\"param\":\"spectral_type\",\"value\":\"no earlier than B3\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"mid-B adopted for the luminosity\"},{\"target\":\"Hen3-298\",\"param\":\"systemic_velocity\",\"value\":\"+79±0.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":79,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"mean heliocentric RV of the CO lines\"},{\"target\":\"Hen3-298\",\"param\":\"teff\",\"value\":\"20000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":20000,\"origin\":\"adopted\",\"cited\":\"Kurucz 1994\",\"note\":\"model atmosphere used for the SED\"},{\"target\":\"Hen3-303\",\"param\":\"luminosity\",\"value\":\"4.3\",\"unit\":\"log L/L_sun\",\"limit\":\"approx\",\"numeric\":4.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Hen3-303\",\"param\":\"distance\",\"value\":\"3-4.5\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":3.75,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"assumed same spiral arm\"},{\"target\":\"Hen3-303\",\"param\":\"binarity\",\"value\":\"suspected (RV difference between optical and IR lines)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2005A&A...436..653M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own high-resolution K-band spectra that show circumstellar CO band-head emission lines from a rotating disc around the B[e] supergiant candidate Hen3-298.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3.1",
+    "quote": "The IR spectrum (Fig. 2) shows the presence of doublepeaked CO emission lines, supporting the disc-like density distribution of the CS gas around Hen3-298."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "Hen3-298",
+   "Hen3-303"
+  ],
+  "paper_notes": "The paper presents optical and Gemini/Phoenix high-resolution K-band spectra of the B[e] stars Hen3-298 and Hen3-303. Hen3-298 shows double-peaked circumstellar CO 2-0 and 3-1 emission lines with an excitation temperature of about 2000 K. No CO was detected in Hen3-303, which is a lower-luminosity B[e]WD object included here for its CO non-detection.",
+  "observations": [
+   {
+    "targets": [
+     "Hen3-298",
+     "Hen3-303"
+    ],
+    "facility": "Gemini South Phoenix (K band, R~50000), Dec 2002",
+    "spectral_coverage": "2.330 and 2.347 µm (4260 and 4290 cm-1 )",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Spectra of both Hen3-298 and Hen3-303 were obtained on 3 December 2002 in the 2.330 and 2.347 µm (4260 and 4290 cm-1 ) region of the K band."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "Hen3-298"
+    ],
+    "facility": "Gemini South Phoenix (K band, R~50000), May 2004",
+    "spectral_coverage": "2.304 to 2.347 µm (4260-4340 cm-1 )",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Another spectrum of Hen 3-298 was obtained on 21 May 2004, with the same spectrograph, but with broader wavelength coverage from 2.304 to 2.347 µm (4260-4340 cm-1 )."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Hen3-298",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-0 R0 through 2-0 R 25",
+     "3-1 R17 through 3-1 R 40"
+    ],
+    "region": "rotating circumstellar disc, dust-free zone near the dust sublimation region",
+    "facility": "Gemini South Phoenix",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "line equivalent widths vs excitation energy",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "The line equivalent widths suggest an excitation temperature of ∼2000 K (Fig. 4)."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "17.8",
+      "error": "±0.4",
+      "limit": "none",
+      "unit": "km s-1 (material rotational velocity of the disc)",
+      "method": "from CO line peak separation",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 3.1",
+       "quote": "The lines peak separation can be used to estimate the material rotational velocity (17.8±0.4 kms-1 )."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "The IR spectrum (Fig. 2) shows the presence of doublepeaked CO emission lines, supporting the disc-like density distribution of the CS gas around Hen3-298."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2000",
+       "tokens": [
+        "2000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "17.8",
+       "tokens": [
+        "17.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Hen3-303",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "Gemini South Phoenix",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "No traces of CO bands were detected in the IR spectrum of Hen 3-303."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Hen3-298",
+    "param": "luminosity",
+    "value": "5.1",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 5.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen3-298",
+    "param": "distance",
+    "value": "3-4.5",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 3.75,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Norma spiral arm",
+    "audit": {
+     "tokens": [
+      "3",
+      "4.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen3-298",
+    "param": "spectral_type",
+    "value": "no earlier than B3",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mid-B adopted for the luminosity",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen3-298",
+    "param": "systemic_velocity",
+    "value": "+79±0.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 79,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean heliocentric RV of the CO lines",
+    "audit": {
+     "tokens": [
+      "79",
+      "0.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen3-298",
+    "param": "teff",
+    "value": "20000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "adopted",
+    "cited": "Kurucz 1994",
+    "note": "model atmosphere used for the SED",
+    "audit": {
+     "tokens": [
+      "20000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen3-303",
+    "param": "luminosity",
+    "value": "4.3",
+    "unit": "log L/L_sun",
+    "limit": "approx",
+    "numeric": 4.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen3-303",
+    "param": "distance",
+    "value": "3-4.5",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 3.75,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "assumed same spiral arm",
+    "audit": {
+     "tokens": [
+      "3",
+      "4.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen3-303",
+    "param": "binarity",
+    "value": "suspected (RV difference between optical and IR lines)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen3-303",
+    "param": "teff",
+    "value": "20000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 20000,
+    "origin": "adopted",
+    "cited": "Kurucz 1994",
+    "note": "model atmosphere used for the SED (Fig. 5 panel b)",
+    "audit": {
+     "tokens": [
+      "20000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen3-303",
+    "param": "spectral_type",
+    "value": "B-type",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "spectral subtype not determined",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2005,
+ "audit_summary": {
+  "exact": 2
+ }
+}

@@ -1,0 +1,1206 @@
+{
+ "bibcode": "2004ApJ...610..427Z",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b4d5288b2c7dab2b26d8aebe36d86b96bdce64cf24c68bce1779e524e0dde17a",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 67523,
+    "sha256": "a72de46ecb7d29364de777f3d17febc6c1abbfcbc7424bdf565a3c767ddf7712"
+   }
+  },
+  "source_sha256": "a72de46ecb7d29364de777f3d17febc6c1abbfcbc7424bdf565a3c767ddf7712",
+  "started": "2026-11-06T20:02:51+00:00",
+  "finished": "2026-11-06T20:03:53+00:00",
+  "conversation_id": "dcb307a6-564b-4bae-8ced-35feeca5af9a",
+  "usage": {
+   "input_tokens": 29147,
+   "output_tokens": 4882,
+   "thinking_tokens": 1537,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 24358,
+   "total_tokens": 34029,
+   "cost_usd": 0.2934694
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:03:29+00:00",
+    "seconds": 38.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "dcb307a6-564b-4bae-8ced-35feeca5af9a",
+    "usage": {
+     "input_tokens": 29147,
+     "output_tokens": 4882,
+     "thinking_tokens": 1537,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 24358,
+     "total_tokens": 34029,
+     "cost_usd": 0.2934694
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "05e34440e005a42f4753d50f39b70d33862932bdd6bfefc31376840767e095a5",
+   "notes": "Added VY CMa H2O transitions and its model mass-loss rate, plus missing stellar parameters (shell inner radii, final outflow velocities and mass-loss lower limits) for NML Cyg and VY CMa, and a radius for VY CMa.",
+   "added": [
+    "quantity VY CMa H2O other=9.0e-4",
+    "transition VY CMa H2O 110 → 101",
+    "transition VY CMa H2O 212 → 101",
+    "transition VY CMa H2O 303 → 212",
+    "transition VY CMa H2O 212 → 110",
+    "transition VY CMa H2O 330 → 221",
+    "transition VY CMa H2O 633 → 524",
+    "transition VY CMa H2O 432 → 303",
+    "transition VY CMa H2O 624 → 515",
+    "transition VY CMa H2O 652 → 541",
+    "transition VY CMa H2O 441 → 312",
+    "transition VY CMa H2O 725 → 616",
+    "parameter NML Cyg shell_size=1.05e15",
+    "parameter NML Cyg expansion_velocity=19",
+    "parameter NML Cyg expansion_velocity=26",
+    "parameter NML Cyg mass_loss_rate=2.4e-4",
+    "parameter NML Cyg mass_loss_rate=4e-4",
+    "parameter VY CMa shell_size=1.15e15",
+    "parameter VY CMa expansion_velocity=17",
+    "parameter VY CMa mass_loss_rate=3.3×104",
+    "parameter VY CMa radius=2.25e14"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:03:53+00:00",
+     "seconds": 23.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "a2f311da-ef27-4212-b054-26977851d3a4",
+     "usage": {
+      "input_tokens": 52211,
+      "output_tokens": 2730,
+      "thinking_tokens": 798,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 48902,
+      "total_tokens": 54941,
+      "cost_usd": 0.44648540000000003
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2004ApJ...610..427Z",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ISO and SWAS observations of circumstellar H2O emission from the red supergiant NML Cyg, and models H2O in VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report new observations of the far infrared and submillimeter water vapor emission of NML Cygnus based on data gathered with the Infrared Space Observatory and the Submillimeter Wave Astronomy Satellite."
+   }
+  },
+  "targets": [
+   "NML Cyg",
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents new ISO SWS/F-P, ISO LWS/F-P and SWAS 557 GHz observations of H2O in NML Cyg. It fits these, together with literature H2O fluxes for VY CMa, using the Zubko & Elitzur outflow model, which gives H2O abundances and mass-loss rates. W Hya is an AGB star used only for comparison and is not extracted. The OH, SiO and H2O maser data and the CO data are only cited from other works.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ISO SWS/F-P",
+    "spectral_coverage": "H2O lines at 35.938-40.760 µm (Table 3)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Table 3",
+     "quote": "| 40.760                                                                                    | p: 633 → 524"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ISO LWS/F-P",
+    "spectral_coverage": "95-125 µm (H2O lines 58.699-125.356 µm, Table 3)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "At 95 µm the resolving power of the instrument is ∼ 9800 and gradually declines to about 9500 at 125 µm."
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "SWAS",
+    "spectral_coverage": "557 GHz ortho-H2O 110 - 101 (538 µm)",
+    "sensitivity": "1 sigma uncertainty of integrated flux 0.18e-20 W cm-2",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The one sigma uncertainty of the fitted integrated flux is 0.18 × 10-20 W cm-2 ."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "110 → 101",
+     "404 → 313",
+     "414 → 303",
+     "212 → 110",
+     "220 → 111",
+     "505 → 414",
+     "515 → 404",
+     "322 → 211",
+     "423 → 312",
+     "432 → 321",
+     "633 → 524",
+     "744 → 633",
+     "624 → 515",
+     "652 → 541"
+    ],
+    "region": "outflow; mid-IR lines from hot gas near the star with P Cygni profiles, far-IR and 557 GHz lines from cooler outer outflow",
+    "facility": "ISO SWS/F-P, ISO LWS/F-P, SWAS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, at Rinner",
+      "method": "Zubko & Elitzur (2000) outflow model / DUSTY",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| H2O abundance at Rinner                                                                        | 4 × 10-5"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho-H2O relative to para-H2O",
+      "method": "model input",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| Ortho-H2O : para-H2O                                                                           | 1"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7e-4",
+      "error": "± 2e-4",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Zubko & Elitzur outflow model fitted to dust continuum and H2O lines",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 5",
+       "quote": "we derived a range of outflow rates of ˙M = 7 ± 2 × 10-4 M⊙ yr-1 and a gas-to-dust ratio 350 ± 30"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The observed line is considerably weaker than the infrared lines, but nevertheless was detectable."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "outflow",
+    "facility": "ISO SWS/LWS and SWAS (literature data, remodelled)",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, at Rinner",
+      "method": "Zubko & Elitzur (2000) outflow model / DUSTY",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| H2O abundance at Rinner                                                                        | 4 × 10-5                                               | 4 × 10-4"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho-H2O relative to para-H2O",
+      "method": "model input",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| Ortho-H2O : para-H2O                                                                           | 1                                                      | 1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 5",
+     "quote": "One major difference, however, is the ten times higher H2O abundance in VY CMa, required by the star's large observed H2O line fluxes."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "2000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Richards et al. (1996)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Morris and Jura (1983)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6 III",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wing, Spinrad & Kuhi, 1967",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "2.6e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "derived from the model, Table 2"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "6.9e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00069,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from the DUSTY outflow model; dynamical lower limit 2.4e-4"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal outflow velocity"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "0",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 0,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vlsr ~ 0 km s-1"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Neufeld et al. (1996)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Neufeld et al. (1996)",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2.1e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 2"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "9.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0009,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from the DUSTY outflow model"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal outflow velocity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "8",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2004ApJ...610..427Z\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ISO and SWAS observations of circumstellar H2O emission from the red supergiant NML Cyg, and models H2O in VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report new observations of the far infrared and submillimeter water vapor emission of NML Cygnus based on data gathered with the Infrared Space Observatory and the Submillimeter Wave Astronomy Satellite.\"}},\"targets\":[\"NML Cyg\",\"VY CMa\"],\"paper_notes\":\"The paper presents new ISO SWS/F-P, ISO LWS/F-P and SWAS 557 GHz observations of H2O in NML Cyg. It fits these, together with literature H2O fluxes for VY CMa, using the Zubko & Elitzur outflow model, which gives H2O abundances and mass-loss rates. W Hya is an AGB star used only for comparison and is not extracted. The OH, SiO and H2O maser data and the CO data are only cited from other works.\",\"observations\":[{\"targets\":[\"NML Cyg\"],\"facility\":\"ISO SWS/F-P\",\"spectral_coverage\":\"H2O lines at 35.938-40.760 µm (Table 3)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":5,\"location\":\"Table 3\",\"quote\":\"| 40.760                                                                                    | p: 633 → 524\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"ISO LWS/F-P\",\"spectral_coverage\":\"95-125 µm (H2O lines 58.699-125.356 µm, Table 3)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"At 95 µm the resolving power of the instrument is ∼ 9800 and gradually declines to about 9500 at 125 µm.\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"SWAS\",\"spectral_coverage\":\"557 GHz ortho-H2O 110 - 101 (538 µm)\",\"sensitivity\":\"1 sigma uncertainty of integrated flux 0.18e-20 W cm-2\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The one sigma uncertainty of the fitted integrated flux is 0.18 × 10-20 W cm-2 .\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"110 → 101\",\"404 → 313\",\"414 → 303\",\"212 → 110\",\"220 → 111\",\"505 → 414\",\"515 → 404\",\"322 → 211\",\"423 → 312\",\"432 → 321\",\"633 → 524\",\"744 → 633\",\"624 → 515\",\"652 → 541\"],\"region\":\"outflow; mid-IR lines from hot gas near the star with P Cygni profiles, far-IR and 557 GHz lines from cooler outer outflow\",\"facility\":\"ISO SWS/F-P, ISO LWS/F-P, SWAS\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2, at Rinner\",\"method\":\"Zubko & Elitzur (2000) outflow model / DUSTY\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| H2O abundance at Rinner                                                                        | 4 × 10-5\"}},{\"kind\":\"abundance_ratio\",\"value\":\"1\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"ortho-H2O relative to para-H2O\",\"method\":\"model input\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| Ortho-H2O : para-H2O                                                                           | 1\"}},{\"kind\":\"other\",\"value\":\"7e-4\",\"error\":\"± 2e-4\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate)\",\"method\":\"Zubko & Elitzur outflow model fitted to dust continuum and H2O lines\",\"evidence\":{\"page\":4,\"location\":\"Sect. 5\",\"quote\":\"we derived a range of outflow rates of ˙M = 7 ± 2 × 10-4 M⊙ yr-1 and a gas-to-dust ratio 350 ± 30\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The observed line is considerably weaker than the infrared lines, but nevertheless was detectable.\"}},{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"outflow\",\"facility\":\"ISO SWS/LWS and SWAS (literature data, remodelled)\",\"observations\":[],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"4e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2, at Rinner\",\"method\":\"Zubko & Elitzur (2000) outflow model / DUSTY\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| H2O abundance at Rinner                                                                        | 4 × 10-5                                               | 4 × 10-4\"}},{\"kind\":\"abundance_ratio\",\"value\":\"1\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"ortho-H2O relative to para-H2O\",\"method\":\"model input\",\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| Ortho-H2O : para-H2O                                                                           | 1                                                      | 1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 5\",\"quote\":\"One major difference, however, is the ten times higher H2O abundance in VY CMa, required by the star's large observed H2O line fluxes.\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"2000\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"adopted\",\"cited\":\"Richards et al. (1996)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Morris and Jura (1983)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"teff\",\"value\":\"2500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2500,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (1997)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"M6 III\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Wing, Spinrad & Kuhi, 1967\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"radius\",\"value\":\"2.6e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"derived from the model, Table 2\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"6.9e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00069,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from the DUSTY outflow model; dynamical lower limit 2.4e-4\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"25\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":25,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal outflow velocity\"},{\"target\":\"NML Cyg\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":20,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"0\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":0,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vlsr ~ 0 km s-1\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Neufeld et al. (1996)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Neufeld et al. (1996)\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"2800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2800,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"2.1e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"9.0e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0009,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from the DUSTY outflow model\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"20\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"terminal outflow velocity\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"8\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2004ApJ...610..427Z",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ISO and SWAS observations of circumstellar H2O emission from the red supergiant NML Cyg, and models H2O in VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report new observations of the far infrared and submillimeter water vapor emission of NML Cygnus based on data gathered with the Infrared Space Observatory and the Submillimeter Wave Astronomy Satellite."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "NML Cyg",
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents new ISO SWS/F-P, ISO LWS/F-P and SWAS 557 GHz observations of H2O in NML Cyg. It fits these, together with literature H2O fluxes for VY CMa, using the Zubko & Elitzur outflow model, which gives H2O abundances and mass-loss rates. W Hya is an AGB star used only for comparison and is not extracted. The OH, SiO and H2O maser data and the CO data are only cited from other works.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ISO SWS/F-P",
+    "spectral_coverage": "H2O lines at 35.938-40.760 µm (Table 3)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Table 3",
+     "quote": "| 40.760                                                                                    | p: 633 → 524"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ISO LWS/F-P",
+    "spectral_coverage": "95-125 µm (H2O lines 58.699-125.356 µm, Table 3)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "At 95 µm the resolving power of the instrument is ∼ 9800 and gradually declines to about 9500 at 125 µm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "SWAS",
+    "spectral_coverage": "557 GHz ortho-H2O 110 - 101 (538 µm)",
+    "sensitivity": "1 sigma uncertainty of integrated flux 0.18e-20 W cm-2",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The one sigma uncertainty of the fitted integrated flux is 0.18 × 10-20 W cm-2 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "110 → 101",
+     "404 → 313",
+     "414 → 303",
+     "212 → 110",
+     "220 → 111",
+     "505 → 414",
+     "515 → 404",
+     "322 → 211",
+     "423 → 312",
+     "432 → 321",
+     "633 → 524",
+     "744 → 633",
+     "624 → 515",
+     "652 → 541"
+    ],
+    "region": "outflow; mid-IR lines from hot gas near the star with P Cygni profiles, far-IR and 557 GHz lines from cooler outer outflow",
+    "facility": "ISO SWS/F-P, ISO LWS/F-P, SWAS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, at Rinner",
+      "method": "Zubko & Elitzur (2000) outflow model / DUSTY",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| H2O abundance at Rinner                                                                        | 4 × 10-5"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho-H2O relative to para-H2O",
+      "method": "model input",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| Ortho-H2O : para-H2O                                                                           | 1"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7e-4",
+      "error": "± 2e-4",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Zubko & Elitzur outflow model fitted to dust continuum and H2O lines",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 5",
+       "quote": "we derived a range of outflow rates of ˙M = 7 ± 2 × 10-4 M⊙ yr-1 and a gas-to-dust ratio 350 ± 30"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The observed line is considerably weaker than the infrared lines, but nevertheless was detectable."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "4e-5",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1",
+       "tokens": [
+        "1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7e-4",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "110 → 101",
+     "212 → 101",
+     "303 → 212",
+     "212 → 110",
+     "330 → 221",
+     "633 → 524",
+     "432 → 303",
+     "624 → 515",
+     "652 → 541",
+     "441 → 312",
+     "725 → 616"
+    ],
+    "region": "outflow",
+    "facility": "ISO SWS/LWS and SWAS (literature data, remodelled)",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2, at Rinner",
+      "method": "Zubko & Elitzur (2000) outflow model / DUSTY",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| H2O abundance at Rinner                                                                        | 4 × 10-5                                               | 4 × 10-4"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1",
+      "error": "",
+      "limit": "none",
+      "unit": "ortho-H2O relative to para-H2O",
+      "method": "model input",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| Ortho-H2O : para-H2O                                                                           | 1                                                      | 1"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "9.0e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Zubko & Elitzur outflow model / DUSTY",
+      "evidence": {
+       "page": 5,
+       "location": "Table 2",
+       "quote": "| Mass loss rate ˙M                                                                              | 6.9 × 10-4                                             | 9.0 × 10-4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 5",
+     "quote": "One major difference, however, is the ten times higher H2O abundance in VY CMa, required by the star's large observed H2O line fluxes."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "4e-4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1",
+       "tokens": [
+        "1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.0e-4",
+       "tokens": [
+        "9.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "2000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Richards et al. (1996)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Morris and Jura (1983)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6 III",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wing, Spinrad & Kuhi, 1967",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "2.6e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "derived from the model, Table 2",
+    "audit": {
+     "tokens": [
+      "2.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "6.9e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00069,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from the DUSTY outflow model; dynamical lower limit 2.4e-4",
+    "audit": {
+     "tokens": [
+      "6.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal outflow velocity",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "0",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 0,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vlsr ~ 0 km s-1",
+    "audit": {
+     "tokens": [
+      "0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Neufeld et al. (1996)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Neufeld et al. (1996)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2.1e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [
+      "2.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "9.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0009,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from the DUSTY outflow model",
+    "audit": {
+     "tokens": [
+      "9.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal outflow velocity",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "8",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "1.05e15",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dust shell inner radius Rinner, Table 2",
+    "audit": {
+     "tokens": [
+      "1.05"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "19",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 19,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "final outflow velocity vf from half-width of 557 GHz line",
+    "audit": {
+     "tokens": [
+      "19"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "26",
+    "unit": "km/s",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "optically thick shell fit to SWAS H2O line (Fig. 3)",
+    "audit": {
+     "tokens": [
+      "26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "2.4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 0.00024,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from momentum/gravity balance, Sect. 8",
+    "audit": {
+     "tokens": [
+      "2.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0004,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from M = L/cv with L = 2e39 erg/s and v = 25 km/s",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "1.15e15",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dust shell inner radius Rinner, Table 2",
+    "audit": {
+     "tokens": [
+      "1.15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "17",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "final outflow velocity vf",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "3.3×104",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 0.00033,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "printed as 3.3×104; presumably 3.3e-4; Sect. 8",
+    "audit": {
+     "tokens": [
+      "3.3",
+      "104"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2.25e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Neufeld et al. (1996)",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "2.25"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2004,
+ "audit_summary": {
+  "exact": 2
+ }
+}

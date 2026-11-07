@@ -1,0 +1,541 @@
+{
+ "bibcode": "2014ApJ...787L...8P",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "fe7a867844ad7a1ceed17bf1edbc827c3c80c76f10baa712c9be2224ebf6acd3",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 29199,
+    "sha256": "a156d6de7d6265dc646db40de4a8b9712fa29ba70cd6054eb0b14a18427f6ae3"
+   }
+  },
+  "source_sha256": "a156d6de7d6265dc646db40de4a8b9712fa29ba70cd6054eb0b14a18427f6ae3",
+  "started": "2026-11-07T09:29:12+00:00",
+  "finished": "2026-11-07T09:29:43+00:00",
+  "conversation_id": "abed4059-8233-4e9b-9ee5-15bdb6c014fc",
+  "usage": {
+   "input_tokens": 21692,
+   "output_tokens": 2634,
+   "thinking_tokens": 911,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 16903,
+   "total_tokens": 24326,
+   "cost_usd": 0.18886940000000002
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:29:33+00:00",
+    "seconds": 21.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "abed4059-8233-4e9b-9ee5-15bdb6c014fc",
+    "usage": {
+     "input_tokens": 21692,
+     "output_tokens": 2634,
+     "thinking_tokens": 911,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 16903,
+     "total_tokens": 24326,
+     "cost_usd": 0.18886940000000002
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "56ffaabcc09072a6d973b0dd03eafa043af9360aa690ddbc5f59519c60b89fdf",
+   "notes": "Added two expansion velocities for the light-echo ejecta: −199 ± 11 km/s measured in this paper and about −200 km/s adopted from R12a; CN has no quantities to add.",
+   "added": [
+    "parameter η Carinae expansion_velocity=-199±11",
+    "parameter η Carinae expansion_velocity=-200"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:29:43+00:00",
+     "seconds": 10.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "fff4727e-e1bc-46ae-a758-b72e2b9d6ecc",
+     "usage": {
+      "input_tokens": 35170,
+      "output_tokens": 954,
+      "thinking_tokens": 281,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 31861,
+      "total_tokens": 36124,
+      "cost_usd": 0.27463740000000003
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2014ApJ...787L...8P",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper's own optical light-echo spectra show strong CN band absorption, which it attributes to nitrogen-rich ejecta from η Car's Great Eruption.",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 4",
+    "quote": "Furthermore, we detect strong CN molecular bands in the red part of the optical spectra, which are seen in the spectra of cool stars (e.g., carbon stars and RSGs) but are not expected to be formed in warmer stellar photospheres with Teff ≳ 5500 K"
+   }
+  },
+  "targets": [
+   "η Carinae"
+  ],
+  "paper_notes": "The paper presents optical imaging and low-resolution spectroscopy (2011–2014) of a light echo from η Car's Great Eruption. Starting about 300 days after peak, CN red-system bands appear, and the paper attributes them to N-rich ejecta that feed the Homunculus. This gives one CN record with no derived quantities.",
+  "observations": [
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "Magellan IMACS / du Pont WFCCD / Gemini South GMOS optical long-slit spectroscopy (light echo)",
+    "spectral_coverage": "optical",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2.2",
+     "quote": "We obtained several low-resolution (R ∼ 700 - 1700) single-slit optical spectra at the LE position between March 2011 and January 2014."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Carinae",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(3,0)",
+     "(4,1)",
+     "(2,0)",
+     "(3,1)",
+     "(1,0)"
+    ],
+    "region": "Great Eruption ejecta seen in light echo (contributing to the Homunculus)",
+    "facility": "Magellan IMACS / du Pont WFCCD / Gemini South GMOS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "The strong absorption features observed in the light echo spectra match the wavelengths of some of the rotationvibration transitions of the CN molecule."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Carinae",
+    "param": "distance",
+    "value": "2.35",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2.35,
+    "origin": "adopted",
+    "cited": "Smith 2006",
+    "note": ""
+   },
+   {
+    "target": "η Carinae",
+    "param": "luminosity",
+    "value": "10^6.7",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 6.7,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001",
+    "note": ""
+   },
+   {
+    "target": "η Carinae",
+    "param": "current_mass",
+    "value": "100",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001",
+    "note": ""
+   },
+   {
+    "target": "η Carinae",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "η Carinae",
+    "param": "spectral_type",
+    "value": "G2-G5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Rest et al. 2012a",
+    "note": "light-echo spectrum at peak of Great Eruption"
+   },
+   {
+    "target": "η Carinae",
+    "param": "teff",
+    "value": "5000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 5000,
+    "origin": "adopted",
+    "cited": "Rest et al. 2012a",
+    "note": "light echo at peak"
+   },
+   {
+    "target": "η Carinae",
+    "param": "teff",
+    "value": "4000 - 4500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 4250,
+    "origin": "adopted",
+    "cited": "Rest et al. 2014, in prep.",
+    "note": "late-time light echo spectra"
+   },
+   {
+    "target": "η Carinae",
+    "param": "binarity",
+    "value": "eccentric binary system",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli 1996",
+    "note": ""
+   },
+   {
+    "target": "η Carinae",
+    "param": "shell_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Smith et al. 2003",
+    "note": "Homunculus nebula"
+   },
+   {
+    "target": "η Carinae",
+    "param": "age",
+    "value": "170",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Currie et al. 1996; Smith & Gehrz 1998; Morse et al. 2001",
+    "note": "time since Homunculus ejection"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2014ApJ...787L...8P\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper's own optical light-echo spectra show strong CN band absorption, which it attributes to nitrogen-rich ejecta from η Car's Great Eruption.\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"Furthermore, we detect strong CN molecular bands in the red part of the optical spectra, which are seen in the spectra of cool stars (e.g., carbon stars and RSGs) but are not expected to be formed in warmer stellar photospheres with Teff ≳ 5500 K\"}},\"targets\":[\"η Carinae\"],\"paper_notes\":\"The paper presents optical imaging and low-resolution spectroscopy (2011–2014) of a light echo from η Car's Great Eruption. Starting about 300 days after peak, CN red-system bands appear, and the paper attributes them to N-rich ejecta that feed the Homunculus. This gives one CN record with no derived quantities.\",\"observations\":[{\"targets\":[\"η Carinae\"],\"facility\":\"Magellan IMACS / du Pont WFCCD / Gemini South GMOS optical long-slit spectroscopy (light echo)\",\"spectral_coverage\":\"optical\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2.2\",\"quote\":\"We obtained several low-resolution (R ∼ 700 - 1700) single-slit optical spectra at the LE position between March 2011 and January 2014.\"}}],\"records\":[{\"target\":\"η Carinae\",\"species\":\"CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(3,0)\",\"(4,1)\",\"(2,0)\",\"(3,1)\",\"(1,0)\"],\"region\":\"Great Eruption ejecta seen in light echo (contributing to the Homunculus)\",\"facility\":\"Magellan IMACS / du Pont WFCCD / Gemini South GMOS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"The strong absorption features observed in the light echo spectra match the wavelengths of some of the rotationvibration transitions of the CN molecule.\"}}],\"stellar_parameters\":[{\"target\":\"η Carinae\",\"param\":\"distance\",\"value\":\"2.35\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":2.35,\"origin\":\"adopted\",\"cited\":\"Smith 2006\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"luminosity\",\"value\":\"10^6.7\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":6.7,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"current_mass\",\"value\":\"100\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":100,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"spectral_type\",\"value\":\"LBV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"spectral_type\",\"value\":\"G2-G5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Rest et al. 2012a\",\"note\":\"light-echo spectrum at peak of Great Eruption\"},{\"target\":\"η Carinae\",\"param\":\"teff\",\"value\":\"5000\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":5000,\"origin\":\"adopted\",\"cited\":\"Rest et al. 2012a\",\"note\":\"light echo at peak\"},{\"target\":\"η Carinae\",\"param\":\"teff\",\"value\":\"4000 - 4500\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":4250,\"origin\":\"adopted\",\"cited\":\"Rest et al. 2014, in prep.\",\"note\":\"late-time light echo spectra\"},{\"target\":\"η Carinae\",\"param\":\"binarity\",\"value\":\"eccentric binary system\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Damineli 1996\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"shell_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Smith et al. 2003\",\"note\":\"Homunculus nebula\"},{\"target\":\"η Carinae\",\"param\":\"age\",\"value\":\"170\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Currie et al. 1996; Smith & Gehrz 1998; Morse et al. 2001\",\"note\":\"time since Homunculus ejection\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2014ApJ...787L...8P",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper's own optical light-echo spectra show strong CN band absorption, which it attributes to nitrogen-rich ejecta from η Car's Great Eruption.",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 4",
+    "quote": "Furthermore, we detect strong CN molecular bands in the red part of the optical spectra, which are seen in the spectra of cool stars (e.g., carbon stars and RSGs) but are not expected to be formed in warmer stellar photospheres with Teff ≳ 5500 K"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 8
+   }
+  },
+  "targets": [
+   "η Carinae"
+  ],
+  "paper_notes": "The paper presents optical imaging and low-resolution spectroscopy (2011–2014) of a light echo from η Car's Great Eruption. Starting about 300 days after peak, CN red-system bands appear, and the paper attributes them to N-rich ejecta that feed the Homunculus. This gives one CN record with no derived quantities.",
+  "observations": [
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "Magellan IMACS / du Pont WFCCD / Gemini South GMOS optical long-slit spectroscopy (light echo)",
+    "spectral_coverage": "optical",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2.2",
+     "quote": "We obtained several low-resolution (R ∼ 700 - 1700) single-slit optical spectra at the LE position between March 2011 and January 2014."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Carinae",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(3,0)",
+     "(4,1)",
+     "(2,0)",
+     "(3,1)",
+     "(1,0)"
+    ],
+    "region": "Great Eruption ejecta seen in light echo (contributing to the Homunculus)",
+    "facility": "Magellan IMACS / du Pont WFCCD / Gemini South GMOS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "The strong absorption features observed in the light echo spectra match the wavelengths of some of the rotationvibration transitions of the CN molecule."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Carinae",
+    "param": "distance",
+    "value": "2.35",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2.35,
+    "origin": "adopted",
+    "cited": "Smith 2006",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "luminosity",
+    "value": "10^6.7",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 6.7,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "106.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "current_mass",
+    "value": "100",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "spectral_type",
+    "value": "G2-G5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Rest et al. 2012a",
+    "note": "light-echo spectrum at peak of Great Eruption",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "teff",
+    "value": "5000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 5000,
+    "origin": "adopted",
+    "cited": "Rest et al. 2012a",
+    "note": "light echo at peak",
+    "audit": {
+     "tokens": [
+      "5000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "teff",
+    "value": "4000 - 4500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 4250,
+    "origin": "adopted",
+    "cited": "Rest et al. 2014, in prep.",
+    "note": "late-time light echo spectra",
+    "audit": {
+     "tokens": [
+      "4000",
+      "4500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "binarity",
+    "value": "eccentric binary system",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli 1996",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "shell_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Smith et al. 2003",
+    "note": "Homunculus nebula",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "age",
+    "value": "170",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Currie et al. 1996; Smith & Gehrz 1998; Morse et al. 2001",
+    "note": "time since Homunculus ejection",
+    "audit": {
+     "tokens": [
+      "170"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "expansion_velocity",
+    "value": "-199±11",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 199,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean velocity of absorption lines (5100-6200 Å) in the light-echo spectra of the Great Eruption ejecta",
+    "audit": {
+     "tokens": [
+      "199",
+      "11"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "expansion_velocity",
+    "value": "-200",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 200,
+    "origin": "adopted",
+    "cited": "Rest et al. 2012a",
+    "note": "line velocities of early-2011 light-echo spectra",
+    "audit": {
+     "tokens": [
+      "200"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2014,
+ "audit_summary": {
+  "exact": 1
+ }
+}

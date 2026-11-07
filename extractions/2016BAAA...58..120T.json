@@ -1,0 +1,344 @@
+{
+ "bibcode": "2016BAAA...58..120T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "2ee53fa0c45c2bfeda94295a9eea85db1fa0ba76c011986a4f833493b436ac85",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 14461,
+    "sha256": "2a7a90c1e54f708ff6fc9fd1f092b56efe8c0d741ce2a705c31fc3fe082cdb08"
+   }
+  },
+  "source_sha256": "2a7a90c1e54f708ff6fc9fd1f092b56efe8c0d741ce2a705c31fc3fe082cdb08",
+  "started": "2026-11-07T09:30:36+00:00",
+  "finished": "2026-11-07T09:31:17+00:00",
+  "conversation_id": "267a8246-f3f7-47bd-b6e1-c0f9ebecb7bc",
+  "usage": {
+   "input_tokens": 33522,
+   "output_tokens": 4430,
+   "thinking_tokens": 337,
+   "cache_read_tokens": 20315,
+   "cache_write_tokens": 13203,
+   "total_tokens": 37952,
+   "cost_usd": 0.198303
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:31:09+00:00",
+    "seconds": 32.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "267a8246-f3f7-47bd-b6e1-c0f9ebecb7bc",
+    "usage": {
+     "input_tokens": 33522,
+     "output_tokens": 4430,
+     "thinking_tokens": 337,
+     "cache_read_tokens": 20315,
+     "cache_write_tokens": 13203,
+     "total_tokens": 37952,
+     "cost_usd": 0.198303
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "7ce2a7a21460dca120ed716b147bf10d6c6751b69917ddc378411e064a411cbf",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:31:17+00:00",
+     "seconds": 8.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "d62a0df2-21cf-4d3b-a4ce-5a82e7da2223",
+     "usage": {
+      "input_tokens": 23154,
+      "output_tokens": 680,
+      "thinking_tokens": 251,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 19845,
+      "total_tokens": 23834,
+      "cost_usd": 0.1730294
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2016BAAA...58..120T\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own FEROS optical and Phoenix near-IR spectra of the B[e] supergiant LHA 120-S 73, showing TiO band emission and CO first-overtone band emission from its circumstellar disk.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 4.3\",\"quote\":\"Our Phoenix spectra clearly resolve the structure of the first and second band head emission as well as individual double-peaked CO roto-vibrational lines in front of the second band head (Fig. 3).\"}},\"targets\":[\"LHA 120-S 73\"],\"paper_notes\":\"The paper uses FEROS optical spectra (TiO band emission), Gemini/Phoenix near-IR spectra (CO first-overtone band heads, modelled for temperature and column density) and T-ReCS mid-IR spectra (dust only) of the LMC B[e] supergiant LHA 120-S 73. Records were extracted for TiO and CO. 13CO is only cited from earlier work, so it gets no record.\",\"observations\":[{\"targets\":[\"LHA 120-S 73\"],\"facility\":\"ESO FEROS (1.52-m and 2.2-m telescopes)\",\"spectral_coverage\":\"3600-9200 Å\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"High-resolution optical spectra (R ∼ 48000) in the range 3600-9200 ˚A were obtained using the FEROS spectrograph at ESO in La Silla (Chile)\"}},{\"targets\":[\"LHA 120-S 73\"],\"facility\":\"Gemini South Phoenix\",\"spectral_coverage\":\"2.288-2.296 µm and 2.320-2.329 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"we obtained high resolution near-infrared spectra (R ∼ 40 000) in the ranges 2.288-2.296 µm and 2.320-2.329 µm\"}}],\"records\":[{\"target\":\"LHA 120-S 73\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"band emission 6158-6180 Å\"],\"region\":\"circumstellar disk\",\"facility\":\"ESO FEROS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 4.2\",\"quote\":\"Thus, LHA 120-S 73 is the fourth object with clear signatures of TiO band emission.\"}},{\"target\":\"LHA 120-S 73\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first band head\",\"second band head\",\"roto-vibrational lines\"],\"region\":\"inner border of the molecular disk; Keplerian rotating ring (34 km/s)\",\"facility\":\"Gemini South Phoenix\",\"observations\":[1],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2850\",\"error\":\"±100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"CO disk code of Kraus et al. (2000), i = 28 deg\",\"evidence\":{\"page\":2,\"location\":\"Sect. 4.3\",\"quote\":\"the best fit is obtained for TCO = 2850±100 K, NCO = (6 ± 1) × 1020 cm-2 and a rotational velocity of 34 km s-1\"}},{\"kind\":\"column_density\",\"value\":\"6e20\",\"error\":\"±1e20\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"CO disk code of Kraus et al. (2000), i = 28 deg\",\"evidence\":{\"page\":2,\"location\":\"Sect. 4.3\",\"quote\":\"the best fit is obtained for TCO = 2850±100 K, NCO = (6 ± 1) × 1020 cm-2 and a rotational velocity of 34 km s-1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 4.3\",\"quote\":\"Our Phoenix spectra clearly resolve the structure of the first and second band head emission as well as individual double-peaked CO roto-vibrational lines in front of the second band head (Fig. 3).\"}}],\"stellar_parameters\":[{\"target\":\"LHA 120-S 73\",\"param\":\"spectral_type\",\"value\":\"B8-type supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Stahl et al. (1983)\",\"note\":\"\"},{\"target\":\"LHA 120-S 73\",\"param\":\"teff\",\"value\":\"12000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":12000,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986)\",\"note\":\"\"},{\"target\":\"LHA 120-S 73\",\"param\":\"luminosity\",\"value\":\"-8.9\",\"unit\":\"Mbol\",\"limit\":\"none\",\"numeric\":5.46,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986)\",\"note\":\"Printed as bolometric magnitude; converted to log L/Lsun using Mbol,sun = 4.74\"},{\"target\":\"LHA 120-S 73\",\"param\":\"radius\",\"value\":\"125\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":125,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986)\",\"note\":\"\"},{\"target\":\"LHA 120-S 73\",\"param\":\"current_mass\",\"value\":\"30\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":30,\"origin\":\"adopted\",\"cited\":\"Zickgraf et al. (1986)\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2016BAAA...58..120T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own FEROS optical and Phoenix near-IR spectra of the B[e] supergiant LHA 120-S 73, showing TiO band emission and CO first-overtone band emission from its circumstellar disk.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 4.3",
+    "quote": "Our Phoenix spectra clearly resolve the structure of the first and second band head emission as well as individual double-peaked CO roto-vibrational lines in front of the second band head (Fig. 3)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "LHA 120-S 73"
+  ],
+  "paper_notes": "The paper uses FEROS optical spectra (TiO band emission), Gemini/Phoenix near-IR spectra (CO first-overtone band heads, modelled for temperature and column density) and T-ReCS mid-IR spectra (dust only) of the LMC B[e] supergiant LHA 120-S 73. Records were extracted for TiO and CO. 13CO is only cited from earlier work, so it gets no record.",
+  "observations": [
+   {
+    "targets": [
+     "LHA 120-S 73"
+    ],
+    "facility": "ESO FEROS (1.52-m and 2.2-m telescopes)",
+    "spectral_coverage": "3600-9200 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "High-resolution optical spectra (R ∼ 48000) in the range 3600-9200 ˚A were obtained using the FEROS spectrograph at ESO in La Silla (Chile)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "LHA 120-S 73"
+    ],
+    "facility": "Gemini South Phoenix",
+    "spectral_coverage": "2.288-2.296 µm and 2.320-2.329 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "we obtained high resolution near-infrared spectra (R ∼ 40 000) in the ranges 2.288-2.296 µm and 2.320-2.329 µm"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "LHA 120-S 73",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "band emission 6158-6180 Å"
+    ],
+    "region": "circumstellar disk",
+    "facility": "ESO FEROS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 4.2",
+     "quote": "Thus, LHA 120-S 73 is the fourth object with clear signatures of TiO band emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "LHA 120-S 73",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first band head",
+     "second band head",
+     "roto-vibrational lines"
+    ],
+    "region": "inner border of the molecular disk; Keplerian rotating ring (34 km/s)",
+    "facility": "Gemini South Phoenix",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2850",
+      "error": "±100",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO disk code of Kraus et al. (2000), i = 28 deg",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 4.3",
+       "quote": "the best fit is obtained for TCO = 2850±100 K, NCO = (6 ± 1) × 1020 cm-2 and a rotational velocity of 34 km s-1"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "6e20",
+      "error": "±1e20",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "CO disk code of Kraus et al. (2000), i = 28 deg",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 4.3",
+       "quote": "the best fit is obtained for TCO = 2850±100 K, NCO = (6 ± 1) × 1020 cm-2 and a rotational velocity of 34 km s-1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 4.3",
+     "quote": "Our Phoenix spectra clearly resolve the structure of the first and second band head emission as well as individual double-peaked CO roto-vibrational lines in front of the second band head (Fig. 3)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2850",
+       "tokens": [
+        "2850"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6e20",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "LHA 120-S 73",
+    "param": "spectral_type",
+    "value": "B8-type supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Stahl et al. (1983)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 73",
+    "param": "teff",
+    "value": "12000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 12000,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "12000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 73",
+    "param": "luminosity",
+    "value": "-8.9",
+    "unit": "Mbol",
+    "limit": "none",
+    "numeric": 5.46,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986)",
+    "note": "Printed as bolometric magnitude; converted to log L/Lsun using Mbol,sun = 4.74",
+    "audit": {
+     "tokens": [
+      "8.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 73",
+    "param": "radius",
+    "value": "125",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 125,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "125"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "LHA 120-S 73",
+    "param": "current_mass",
+    "value": "30",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Zickgraf et al. (1986)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2016,
+ "audit_summary": {
+  "exact": 2
+ }
+}

@@ -1,0 +1,726 @@
+{
+ "bibcode": "2004A&A...421.1149O",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "8a742a3ca2cf13049d5d098eaf0ab48cfcbd207b08ce64552fea4491546eb81b",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 59455,
+    "sha256": "d39fddad278b9f77d81c58103d7938ce0aade757d3cb57f689c579bcbffc6129"
+   }
+  },
+  "source_sha256": "d39fddad278b9f77d81c58103d7938ce0aade757d3cb57f689c579bcbffc6129",
+  "started": "2026-11-06T20:02:23+00:00",
+  "finished": "2026-11-06T20:03:06+00:00",
+  "conversation_id": "48922405-30bd-4f64-a648-d5b397069a18",
+  "usage": {
+   "input_tokens": 31933,
+   "output_tokens": 3760,
+   "thinking_tokens": 1114,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 27144,
+   "total_tokens": 35693,
+   "cost_usd": 0.2933174
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:02:54+00:00",
+    "seconds": 30.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "48922405-30bd-4f64-a648-d5b397069a18",
+    "usage": {
+     "input_tokens": 31933,
+     "output_tokens": 3760,
+     "thinking_tokens": 1114,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 27144,
+     "total_tokens": 35693,
+     "cost_usd": 0.2933174
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "80a27ec9fb8f036dd987d29a1eb407a1a09fd66c9ae2c8e13ffa425c13cda31c",
+   "notes": "Added the best-fit warm H2O envelope radii (1.45 R⋆ for α Ori, 1.4 R⋆ for α Her) as shell_size stellar parameters; no records were missing.",
+   "added": [
+    "parameter α Ori shell_size=1.45",
+    "parameter α Her shell_size=1.4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:03:06+00:00",
+     "seconds": 12.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "245ba231-44b5-4549-b17e-78f090c2e8d3",
+     "usage": {
+      "input_tokens": 56758,
+      "output_tokens": 1162,
+      "thinking_tokens": 420,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 53449,
+      "total_tokens": 57920,
+      "cost_usd": 0.45150140000000005
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2004A&A...421.1149O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses existing 11 µm TEXES, 12 µm and ISO SWS 6 µm spectra of α Ori and α Her with an LTE model of a warm circumstellar H2O envelope (MOLsphere), deriving its temperature and column density.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "It has turned out that the aforementioned observational data for α Ori can be best reproduced with Tmol = 2050 K, Rmol = 1.45 R⋆, Ncol = 2 × 10 20 cm -2 ."
+   }
+  },
+  "targets": [
+   "α Ori",
+   "α Her"
+  ],
+  "paper_notes": "The paper models published 11 µm TEXES spectra of α Ori and α Her, the 12 µm spectra of α Ori from Jennings & Sada, an ISO SWS 6–7 µm archive spectrum of α Ori and the ISI 11 µm angular diameters with a warm H2O envelope (MOLsphere) model. One H2O record per star holds the best-fit temperature and column density. The OH blends and the photospheric CO and CN features are only mentioned, so they get no records.",
+  "observations": [
+   {
+    "targets": [
+     "α Ori",
+     "α Her"
+    ],
+    "facility": "IRTF TEXES (spectra from WHT03a)",
+    "spectral_coverage": "11 µm region (around 11.0856, 11.1494, 11.1713 µm)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 2 caption",
+     "quote": "Spectra in the 11 µm region. The dots represent the spectra of α Ori presented in WHT03a"
+    }
+   },
+   {
+    "targets": [
+     "α Ori"
+    ],
+    "facility": "12 µm high-resolution spectrometer (Jennings & Sada 1998)",
+    "spectral_coverage": "12 µm region",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "Figure 4 shows the synthetic and observed spectra in the 12 µm region."
+    }
+   },
+   {
+    "targets": [
+     "α Ori"
+    ],
+    "facility": "ISO SWS",
+    "spectral_coverage": "6 - 7 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.3",
+     "quote": "Spectrometer (SWS) in the 6 - 7 µm region where weak absorption due to the H2O ν2 fundamental bands was identified by Tsuji (2000b)"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "α Ori",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "pure-rotation lines (11 µm, 12 µm)",
+     "ν2 fundamental bands (6 µm)"
+    ],
+    "region": "warm water vapor envelope (MOLsphere) extending to 1.45 R⋆",
+    "facility": "IRTF TEXES; 12 µm spectrometer; ISO SWS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2050",
+      "error": "±100 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE slab envelope model (Tmol)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "For α Ori, the gas temperature, the H2O column density, and the radius of this H2O envelope were derived to be 2050 K, 2×10 20 cm -2 , and 1.45 R⋆, respectively."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2e20",
+      "error": "factor of ∼ 2",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE envelope model, radial column density (Ncol)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "For α Ori, the gas temperature, the H2O column density, and the radius of this H2O envelope were derived to be 2050 K, 2×10 20 cm -2 , and 1.45 R⋆, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "It has turned out that the aforementioned observational data for α Ori can be best reproduced with Tmol = 2050 K, Rmol = 1.45 R⋆, Ncol = 2 × 10 20 cm -2 ."
+    }
+   },
+   {
+    "target": "α Her",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "pure-rotation lines (11 µm)"
+    ],
+    "region": "warm water vapor envelope (MOLsphere) extending to 1.4 R⋆",
+    "facility": "IRTF TEXES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "±100 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE envelope model (Tmol)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "For α Her, we derived a water vapor gas temperature of 2000 K, a column density of 7 × 10 20 cm -2 , and a radius of 1.4 R⋆."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "7e20",
+      "error": "factor of ∼ 2",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE envelope model, radial column density (Ncol)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "For α Her, we derived a water vapor gas temperature of 2000 K, a column density of 7 × 10 20 cm -2 , and a radius of 1.4 R⋆."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4",
+     "quote": "The parameters of the bestfit model are found to be Tmol = 2000 K, Rmol = 1.4 R⋆, and Ncol = 7 × 10 20 cm -2 ."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "α Ori",
+    "param": "spectral_type",
+    "value": "M1-2 Ia-Ibe",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "α Her",
+    "param": "spectral_type",
+    "value": "M5 Ib-II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "α Ori",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3600,
+    "origin": "adopted",
+    "cited": "Tsuji et al. 1994",
+    "note": ""
+   },
+   {
+    "target": "α Her",
+    "param": "teff",
+    "value": "3200",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3200,
+    "origin": "adopted",
+    "cited": "Tsuji 1981",
+    "note": ""
+   },
+   {
+    "target": "α Ori",
+    "param": "radius",
+    "value": "650",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 650,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed stellar radius in the LTE validity estimate"
+   },
+   {
+    "target": "α Ori",
+    "param": "systemic_velocity",
+    "value": "39",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 39,
+    "origin": "adopted",
+    "cited": "WHT03a",
+    "note": "redshift applied to match the observed spectra"
+   },
+   {
+    "target": "α Her",
+    "param": "systemic_velocity",
+    "value": "-28",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -28,
+    "origin": "adopted",
+    "cited": "WHT03a",
+    "note": "radial velocity applied to match the observed spectrum"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2004A&A...421.1149O\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses existing 11 µm TEXES, 12 µm and ISO SWS 6 µm spectra of α Ori and α Her with an LTE model of a warm circumstellar H2O envelope (MOLsphere), deriving its temperature and column density.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"It has turned out that the aforementioned observational data for α Ori can be best reproduced with Tmol = 2050 K, Rmol = 1.45 R⋆, Ncol = 2 × 10 20 cm -2 .\"}},\"targets\":[\"α Ori\",\"α Her\"],\"paper_notes\":\"The paper models published 11 µm TEXES spectra of α Ori and α Her, the 12 µm spectra of α Ori from Jennings & Sada, an ISO SWS 6–7 µm archive spectrum of α Ori and the ISI 11 µm angular diameters with a warm H2O envelope (MOLsphere) model. One H2O record per star holds the best-fit temperature and column density. The OH blends and the photospheric CO and CN features are only mentioned, so they get no records.\",\"observations\":[{\"targets\":[\"α Ori\",\"α Her\"],\"facility\":\"IRTF TEXES (spectra from WHT03a)\",\"spectral_coverage\":\"11 µm region (around 11.0856, 11.1494, 11.1713 µm)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":4,\"location\":\"Fig. 2 caption\",\"quote\":\"Spectra in the 11 µm region. The dots represent the spectra of α Ori presented in WHT03a\"}},{\"targets\":[\"α Ori\"],\"facility\":\"12 µm high-resolution spectrometer (Jennings & Sada 1998)\",\"spectral_coverage\":\"12 µm region\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.2\",\"quote\":\"Figure 4 shows the synthetic and observed spectra in the 12 µm region.\"}},{\"targets\":[\"α Ori\"],\"facility\":\"ISO SWS\",\"spectral_coverage\":\"6 - 7 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.3\",\"quote\":\"Spectrometer (SWS) in the 6 - 7 µm region where weak absorption due to the H2O ν2 fundamental bands was identified by Tsuji (2000b)\"}}],\"records\":[{\"target\":\"α Ori\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"pure-rotation lines (11 µm, 12 µm)\",\"ν2 fundamental bands (6 µm)\"],\"region\":\"warm water vapor envelope (MOLsphere) extending to 1.45 R⋆\",\"facility\":\"IRTF TEXES; 12 µm spectrometer; ISO SWS\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2050\",\"error\":\"±100 K\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE slab envelope model (Tmol)\",\"evidence\":{\"page\":10,\"location\":\"Sect. 6\",\"quote\":\"For α Ori, the gas temperature, the H2O column density, and the radius of this H2O envelope were derived to be 2050 K, 2×10 20 cm -2 , and 1.45 R⋆, respectively.\"}},{\"kind\":\"column_density\",\"value\":\"2e20\",\"error\":\"factor of ∼ 2\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE envelope model, radial column density (Ncol)\",\"evidence\":{\"page\":10,\"location\":\"Sect. 6\",\"quote\":\"For α Ori, the gas temperature, the H2O column density, and the radius of this H2O envelope were derived to be 2050 K, 2×10 20 cm -2 , and 1.45 R⋆, respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"It has turned out that the aforementioned observational data for α Ori can be best reproduced with Tmol = 2050 K, Rmol = 1.45 R⋆, Ncol = 2 × 10 20 cm -2 .\"}},{\"target\":\"α Her\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"pure-rotation lines (11 µm)\"],\"region\":\"warm water vapor envelope (MOLsphere) extending to 1.4 R⋆\",\"facility\":\"IRTF TEXES\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2000\",\"error\":\"±100 K\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE envelope model (Tmol)\",\"evidence\":{\"page\":10,\"location\":\"Sect. 6\",\"quote\":\"For α Her, we derived a water vapor gas temperature of 2000 K, a column density of 7 × 10 20 cm -2 , and a radius of 1.4 R⋆.\"}},{\"kind\":\"column_density\",\"value\":\"7e20\",\"error\":\"factor of ∼ 2\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE envelope model, radial column density (Ncol)\",\"evidence\":{\"page\":10,\"location\":\"Sect. 6\",\"quote\":\"For α Her, we derived a water vapor gas temperature of 2000 K, a column density of 7 × 10 20 cm -2 , and a radius of 1.4 R⋆.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"The parameters of the bestfit model are found to be Tmol = 2000 K, Rmol = 1.4 R⋆, and Ncol = 7 × 10 20 cm -2 .\"}}],\"stellar_parameters\":[{\"target\":\"α Ori\",\"param\":\"spectral_type\",\"value\":\"M1-2 Ia-Ibe\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"α Her\",\"param\":\"spectral_type\",\"value\":\"M5 Ib-II\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"adopted\",\"cited\":\"Tsuji et al. 1994\",\"note\":\"\"},{\"target\":\"α Her\",\"param\":\"teff\",\"value\":\"3200\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3200,\"origin\":\"adopted\",\"cited\":\"Tsuji 1981\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"radius\",\"value\":\"650\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":650,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed stellar radius in the LTE validity estimate\"},{\"target\":\"α Ori\",\"param\":\"systemic_velocity\",\"value\":\"39\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":39,\"origin\":\"adopted\",\"cited\":\"WHT03a\",\"note\":\"redshift applied to match the observed spectra\"},{\"target\":\"α Her\",\"param\":\"systemic_velocity\",\"value\":\"-28\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-28,\"origin\":\"adopted\",\"cited\":\"WHT03a\",\"note\":\"radial velocity applied to match the observed spectrum\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2004A&A...421.1149O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses existing 11 µm TEXES, 12 µm and ISO SWS 6 µm spectra of α Ori and α Her with an LTE model of a warm circumstellar H2O envelope (MOLsphere), deriving its temperature and column density.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "It has turned out that the aforementioned observational data for α Ori can be best reproduced with Tmol = 2050 K, Rmol = 1.45 R⋆, Ncol = 2 × 10 20 cm -2 ."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "α Ori",
+   "α Her"
+  ],
+  "paper_notes": "The paper models published 11 µm TEXES spectra of α Ori and α Her, the 12 µm spectra of α Ori from Jennings & Sada, an ISO SWS 6–7 µm archive spectrum of α Ori and the ISI 11 µm angular diameters with a warm H2O envelope (MOLsphere) model. One H2O record per star holds the best-fit temperature and column density. The OH blends and the photospheric CO and CN features are only mentioned, so they get no records.",
+  "observations": [
+   {
+    "targets": [
+     "α Ori",
+     "α Her"
+    ],
+    "facility": "IRTF TEXES (spectra from WHT03a)",
+    "spectral_coverage": "11 µm region (around 11.0856, 11.1494, 11.1713 µm)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 2 caption",
+     "quote": "Spectra in the 11 µm region. The dots represent the spectra of α Ori presented in WHT03a"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "α Ori"
+    ],
+    "facility": "12 µm high-resolution spectrometer (Jennings & Sada 1998)",
+    "spectral_coverage": "12 µm region",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.2",
+     "quote": "Figure 4 shows the synthetic and observed spectra in the 12 µm region."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "α Ori"
+    ],
+    "facility": "ISO SWS",
+    "spectral_coverage": "6 - 7 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.3",
+     "quote": "Spectrometer (SWS) in the 6 - 7 µm region where weak absorption due to the H2O ν2 fundamental bands was identified by Tsuji (2000b)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "α Ori",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "pure-rotation lines (11 µm, 12 µm)",
+     "ν2 fundamental bands (6 µm)"
+    ],
+    "region": "warm water vapor envelope (MOLsphere) extending to 1.45 R⋆",
+    "facility": "IRTF TEXES; 12 µm spectrometer; ISO SWS",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2050",
+      "error": "±100 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE slab envelope model (Tmol)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "For α Ori, the gas temperature, the H2O column density, and the radius of this H2O envelope were derived to be 2050 K, 2×10 20 cm -2 , and 1.45 R⋆, respectively."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2e20",
+      "error": "factor of ∼ 2",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE envelope model, radial column density (Ncol)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "For α Ori, the gas temperature, the H2O column density, and the radius of this H2O envelope were derived to be 2050 K, 2×10 20 cm -2 , and 1.45 R⋆, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "It has turned out that the aforementioned observational data for α Ori can be best reproduced with Tmol = 2050 K, Rmol = 1.45 R⋆, Ncol = 2 × 10 20 cm -2 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2050",
+       "tokens": [
+        "2050"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2e20",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "α Her",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "pure-rotation lines (11 µm)"
+    ],
+    "region": "warm water vapor envelope (MOLsphere) extending to 1.4 R⋆",
+    "facility": "IRTF TEXES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "±100 K",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE envelope model (Tmol)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "For α Her, we derived a water vapor gas temperature of 2000 K, a column density of 7 × 10 20 cm -2 , and a radius of 1.4 R⋆."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "7e20",
+      "error": "factor of ∼ 2",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE envelope model, radial column density (Ncol)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 6",
+       "quote": "For α Her, we derived a water vapor gas temperature of 2000 K, a column density of 7 × 10 20 cm -2 , and a radius of 1.4 R⋆."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 4",
+     "quote": "The parameters of the bestfit model are found to be Tmol = 2000 K, Rmol = 1.4 R⋆, and Ncol = 7 × 10 20 cm -2 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "2000",
+       "tokens": [
+        "2000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7e20",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "α Ori",
+    "param": "spectral_type",
+    "value": "M1-2 Ia-Ibe",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Her",
+    "param": "spectral_type",
+    "value": "M5 Ib-II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "teff",
+    "value": "3600",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3600,
+    "origin": "adopted",
+    "cited": "Tsuji et al. 1994",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Her",
+    "param": "teff",
+    "value": "3200",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3200,
+    "origin": "adopted",
+    "cited": "Tsuji 1981",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "radius",
+    "value": "650",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 650,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed stellar radius in the LTE validity estimate",
+    "audit": {
+     "tokens": [
+      "650"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "systemic_velocity",
+    "value": "39",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 39,
+    "origin": "adopted",
+    "cited": "WHT03a",
+    "note": "redshift applied to match the observed spectra",
+    "audit": {
+     "tokens": [
+      "39"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Her",
+    "param": "systemic_velocity",
+    "value": "-28",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -28,
+    "origin": "adopted",
+    "cited": "WHT03a",
+    "note": "radial velocity applied to match the observed spectrum",
+    "audit": {
+     "tokens": [
+      "28"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "shell_size",
+    "value": "1.45",
+    "unit": "R⋆",
+    "limit": "none",
+    "numeric": 1.45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of the warm H2O envelope (best-fit model), uncertainty ±0.1 R⋆",
+    "audit": {
+     "tokens": [
+      "1.45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Her",
+    "param": "shell_size",
+    "value": "1.4",
+    "unit": "R⋆",
+    "limit": "none",
+    "numeric": 1.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer radius of the warm H2O envelope (best-fit model), uncertainty ±0.1 R⋆",
+    "audit": {
+     "tokens": [
+      "1.4"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2004,
+ "audit_summary": {
+  "exact": 2
+ }
+}

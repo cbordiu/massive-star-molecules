@@ -1,0 +1,367 @@
+{
+ "bibcode": "2011AJ....141..202A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "068dbd12bc4613636cc1da8cb9293d2eab39d77126759341427fd370ef4777f3",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 80020,
+    "sha256": "1b45eb6f4bb80ea7f552822f261bdadafe5489a52f7340a0c6429585daff9476"
+   }
+  },
+  "source_sha256": "1b45eb6f4bb80ea7f552822f261bdadafe5489a52f7340a0c6429585daff9476",
+  "started": "2026-11-06T20:31:18+00:00",
+  "finished": "2026-11-06T20:31:45+00:00",
+  "conversation_id": "96c35b7b-b57e-4f73-a7f6-d9bd7b499b17",
+  "usage": {
+   "input_tokens": 37838,
+   "output_tokens": 1851,
+   "thinking_tokens": 499,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 33049,
+   "total_tokens": 39689,
+   "cost_usd": 0.3023774
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:31:35+00:00",
+    "seconds": 16.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "96c35b7b-b57e-4f73-a7f6-d9bd7b499b17",
+    "usage": {
+     "input_tokens": 37838,
+     "output_tokens": 1851,
+     "thinking_tokens": 499,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 33049,
+     "total_tokens": 39689,
+     "cost_usd": 0.3023774
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "2c5133056578849f6b70f07dd7034e85ed518d344f3925eea81b1d74c5a16569",
+   "notes": "I found no missing molecular records; I added five stellar parameters: the Little Homunculus expansion velocity, the knot velocities, the Homunculus size, the ejection epoch and binarity.",
+   "added": [
+    "parameter η Car expansion_velocity=300",
+    "parameter η Car expansion_velocity=60-100",
+    "parameter η Car shell_size=40000",
+    "parameter η Car age=1850.0±4.0",
+    "parameter η Car binarity=binary with a very eccentric orbit"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:31:45+00:00",
+     "seconds": 9.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "5486faef-7b2a-4904-876f-7e45bce66f1c",
+     "usage": {
+      "input_tokens": 66595,
+      "output_tokens": 961,
+      "thinking_tokens": 314,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 63286,
+      "total_tokens": 67556,
+      "cost_usd": 0.5261773999999999
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2011AJ....141..202A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own NICI narrow-band adaptive-optics imaging of η Car in the H2 1-0 S(1) line, which outlines the butterfly nebula inside the Homunculus.",
+   "evidence": {
+    "page": 3,
+    "location": "Abstract",
+    "quote": "Near-infrared adaptive optics imaging with NICI and NaCO reveal what appears to be a three-winged or lobed pattern, the \"butterfly nebula\", outlined by bright Brγ and H2 emission and light scattered by dust."
+   }
+  },
+  "targets": [
+   "η Car"
+  ],
+  "paper_notes": "Gemini/NICI adaptive-optics narrow-band imaging of η Car in Brγ, H2 1-0 S(1) and [Fe II], combined with NaCO images, measures the proper motions of the butterfly-nebula knots. The only molecular data is the continuum-subtracted H2 image, which traces the same pattern as Brγ; the paper derives no molecular quantities, so the single H2 record has none.",
+  "observations": [
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Gemini-South NICI (adaptive optics), H2 1-0 S(1) narrow-band filter",
+    "spectral_coverage": "2.124 µm central wavelength, 0.0261 µm width (H2 1-0 S(1) filter)",
+    "sensitivity": "",
+    "beam": "0.060\" (K-band effective resolution)",
+    "evidence": {
+     "page": 23,
+     "location": "Table 1",
+     "quote": "| H2 1-0 S(1) | Blue      |            2.124 |       0.0261 |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Car",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1-0 S(1)"
+    ],
+    "region": "bright rims of the butterfly nebula (inner Homunculus, equatorial ejecta); pattern essentially identical to Brγ",
+    "facility": "Gemini-South NICI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3",
+     "quote": "The continuum-subtracted narrow-band Brγ and H2 images (Fig.1) show essentially identical patterns of emission due to scattered light by dust."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Car",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Davidson et al 2001, Smith 2002",
+    "note": ""
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "600",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 600,
+    "origin": "adopted",
+    "cited": "",
+    "note": "polar expansion of the Homunculus; the paper points to references in its Introduction"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2011AJ....141..202A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own NICI narrow-band adaptive-optics imaging of η Car in the H2 1-0 S(1) line, which outlines the butterfly nebula inside the Homunculus.\",\"evidence\":{\"page\":3,\"location\":\"Abstract\",\"quote\":\"Near-infrared adaptive optics imaging with NICI and NaCO reveal what appears to be a three-winged or lobed pattern, the \\\"butterfly nebula\\\", outlined by bright Brγ and H2 emission and light scattered by dust.\"}},\"targets\":[\"η Car\"],\"paper_notes\":\"Gemini/NICI adaptive-optics narrow-band imaging of η Car in Brγ, H2 1-0 S(1) and [Fe II], combined with NaCO images, measures the proper motions of the butterfly-nebula knots. The only molecular data is the continuum-subtracted H2 image, which traces the same pattern as Brγ; the paper derives no molecular quantities, so the single H2 record has none.\",\"observations\":[{\"targets\":[\"η Car\"],\"facility\":\"Gemini-South NICI (adaptive optics), H2 1-0 S(1) narrow-band filter\",\"spectral_coverage\":\"2.124 µm central wavelength, 0.0261 µm width (H2 1-0 S(1) filter)\",\"sensitivity\":\"\",\"beam\":\"0.060\\\" (K-band effective resolution)\",\"evidence\":{\"page\":23,\"location\":\"Table 1\",\"quote\":\"| H2 1-0 S(1) | Blue      |            2.124 |       0.0261 |\"}}],\"records\":[{\"target\":\"η Car\",\"species\":\"H2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"1-0 S(1)\"],\"region\":\"bright rims of the butterfly nebula (inner Homunculus, equatorial ejecta); pattern essentially identical to Brγ\",\"facility\":\"Gemini-South NICI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3\",\"quote\":\"The continuum-subtracted narrow-band Brγ and H2 images (Fig.1) show essentially identical patterns of emission due to scattered light by dust.\"}}],\"stellar_parameters\":[{\"target\":\"η Car\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Davidson et al 2001, Smith 2002\",\"note\":\"\"},{\"target\":\"η Car\",\"param\":\"expansion_velocity\",\"value\":\"600\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":600,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"polar expansion of the Homunculus; the paper points to references in its Introduction\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2011AJ....141..202A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own NICI narrow-band adaptive-optics imaging of η Car in the H2 1-0 S(1) line, which outlines the butterfly nebula inside the Homunculus.",
+   "evidence": {
+    "page": 3,
+    "location": "Abstract",
+    "quote": "Near-infrared adaptive optics imaging with NICI and NaCO reveal what appears to be a three-winged or lobed pattern, the \"butterfly nebula\", outlined by bright Brγ and H2 emission and light scattered by dust."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "η Car"
+  ],
+  "paper_notes": "Gemini/NICI adaptive-optics narrow-band imaging of η Car in Brγ, H2 1-0 S(1) and [Fe II], combined with NaCO images, measures the proper motions of the butterfly-nebula knots. The only molecular data is the continuum-subtracted H2 image, which traces the same pattern as Brγ; the paper derives no molecular quantities, so the single H2 record has none.",
+  "observations": [
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Gemini-South NICI (adaptive optics), H2 1-0 S(1) narrow-band filter",
+    "spectral_coverage": "2.124 µm central wavelength, 0.0261 µm width (H2 1-0 S(1) filter)",
+    "sensitivity": "",
+    "beam": "0.060\" (K-band effective resolution)",
+    "evidence": {
+     "page": 23,
+     "location": "Table 1",
+     "quote": "| H2 1-0 S(1) | Blue      |            2.124 |       0.0261 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 23
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Car",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "1-0 S(1)"
+    ],
+    "region": "bright rims of the butterfly nebula (inner Homunculus, equatorial ejecta); pattern essentially identical to Brγ",
+    "facility": "Gemini-South NICI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3",
+     "quote": "The continuum-subtracted narrow-band Brγ and H2 images (Fig.1) show essentially identical patterns of emission due to scattered light by dust."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Car",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Davidson et al 2001, Smith 2002",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "600",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 600,
+    "origin": "adopted",
+    "cited": "",
+    "note": "polar expansion of the Homunculus; the paper points to references in its Introduction",
+    "audit": {
+     "tokens": [
+      "600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "300",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 300,
+    "origin": "adopted",
+    "cited": "Ishibashi et al. 2003",
+    "note": "polar expansion of the Little Homunculus",
+    "audit": {
+     "tokens": [
+      "300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "60-100",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 80,
+    "origin": "this_paper",
+    "note": "total space velocities of the bright clumps/knots in the butterfly nebula",
+    "cited": "",
+    "audit": {
+     "tokens": [
+      "60",
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_size",
+    "value": "40000",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "total polar diameter of the Homunculus (Fig. 11 caption)",
+    "audit": {
+     "tokens": [
+      "40000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "age",
+    "value": "1850.0±4.0",
+    "unit": "ejection epoch (yr AD)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ejection date of the Homunculus lobes from expansion between NaCO and NICI images",
+    "audit": {
+     "tokens": [
+      "1850.0",
+      "4.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "binarity",
+    "value": "binary with a very eccentric orbit",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "central binary system; hot secondary star",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2011,
+ "audit_summary": {
+  "exact": 1
+ }
+}

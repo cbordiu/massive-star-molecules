@@ -1,0 +1,654 @@
+{
+ "bibcode": "2012AJ....144...36O",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "bad800a4b626ce3c1e480e2d1d26dc3d3f48fde4da88164a1e6e0092051ae404",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 70553,
+    "sha256": "897c8693341371d8d271115c90aa7a58036353ecf16c17dc7d73ead88ddec1ea"
+   }
+  },
+  "source_sha256": "897c8693341371d8d271115c90aa7a58036353ecf16c17dc7d73ead88ddec1ea",
+  "started": "2026-11-06T20:32:25+00:00",
+  "finished": "2026-11-06T20:33:04+00:00",
+  "conversation_id": "df0a9202-3987-43b0-89d9-5336e8483cb0",
+  "usage": {
+   "input_tokens": 37316,
+   "output_tokens": 3178,
+   "thinking_tokens": 873,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 32527,
+   "total_tokens": 40494,
+   "cost_usd": 0.32474139999999996
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:32:50+00:00",
+    "seconds": 24.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "df0a9202-3987-43b0-89d9-5336e8483cb0",
+    "usage": {
+     "input_tokens": 37316,
+     "output_tokens": 3178,
+     "thinking_tokens": 873,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 32527,
+     "total_tokens": 40494,
+     "cost_usd": 0.32474139999999996
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "e1f699a391f3d75072f5132954abcb795d95ea0e236740c8f629f86aaea731af",
+   "notes": "Added Herschel-HIFI archival CO J=6-5, 10-9, 16-15 transitions to the S1 CO record, plus the alternative systemic velocity (21.9 km/s, Famaey et al. 2005) and the redshifted S2 radius fit (16″).",
+   "added": [
+    "transition α Ori 12C16O J = 6 - 5",
+    "transition α Ori 12C16O J = 10 - 9",
+    "transition α Ori 12C16O J = 16-15",
+    "parameter α Ori systemic_velocity=21.9",
+    "parameter α Ori shell_size=16"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:33:04+00:00",
+     "seconds": 13.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "2e2ecae0-eb22-4304-af90-c3a6106206d2",
+     "usage": {
+      "input_tokens": 67117,
+      "output_tokens": 1448,
+      "thinking_tokens": 461,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 63808,
+      "total_tokens": 68565,
+      "cost_usd": 0.5400934000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2012AJ....144...36O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new CARMA CO(J=2-1) and SOFIA-GREAT CO(J=12-11) observations of the circumstellar envelope of the red supergiant Betelgeuse.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report radio interferometric observations of the 12C16O 1.3mm J = 2 - 1 emission line in the circumstellar envelope of the M supergiant α Ori and have detected and separated both the S1 and S2 flow components for the first time."
+   }
+  },
+  "targets": [
+   "α Ori"
+  ],
+  "paper_notes": "The paper reports CARMA C/D/E-configuration interferometry of 12C16O J=2-1 and a SOFIA-GREAT 12C16O J=12-11 profile toward Betelgeuse, and separates the inner S1 flow from the outer S2 flow. CO is split into two records, one for S1 and one for S2, because the paper treats them as separate mass-loss episodes with ages of about 380 and 1100 yr. No column densities, abundances or temperatures are derived. The K I and telluric O2 lines are not molecular circumstellar data and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "α Ori"
+    ],
+    "facility": "CARMA (C, D, E configurations) 1.3 mm",
+    "spectral_coverage": "12C16O(J = 2 - 1) line, rest frequency 230.538GHz",
+    "sensitivity": "1σ ∼ 0.03 Jy beam-1 (multi-configuration, 1.3 km s-1 channels)",
+    "beam": "0.9\" (C), 2.1\" (D), 4.4\" (E)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations were carried out in the C, D, and E configurations and consist of on-source profiles of the 12C16O(J = 2 - 1) line which has a rest frequency of 230.538GHz (1.3mm)."
+    }
+   },
+   {
+    "targets": [
+     "α Ori"
+    ],
+    "facility": "SOFIA GREAT",
+    "spectral_coverage": "12C16O(J = 12-11, 1.38 THz, 216.9µm)",
+    "sensitivity": "",
+    "beam": "HPBW ∼ 19\"",
+    "evidence": {
+     "page": 11,
+     "location": "Appendix",
+     "quote": "The 12C16O(J = 12-11, 1.38 THz, 216.9µm) line was observed to examine the dynamics of the higher excitation S1 component."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "α Ori",
+    "species": "12C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 - 1",
+     "J = 12 - 11"
+    ],
+    "region": "inner S1 flow, extending to ~4\" radius",
+    "facility": "CARMA; SOFIA GREAT",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "For the redshifted line emission we again expect the majority of the S2 contribution to be spatially filtered, so we conclude that the majority of the emission in the C configuration spectrum emanates from the inner S1 flow."
+    }
+   },
+   {
+    "target": "α Ori",
+    "species": "12C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 - 1"
+    ],
+    "region": "outer S2 flow, shell extending to ~17\" radius",
+    "facility": "CARMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5",
+     "quote": "An extreme blue wing of the CO spectrum appears in the D and E configuration spectra which we associate with the S2 flow."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "α Ori",
+    "param": "spectral_type",
+    "value": "M2 Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "α Ori",
+    "param": "mass_loss_rate",
+    "value": "3e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 3e-06,
+    "origin": "adopted",
+    "cited": "Glassgold & Huggins 1986; Huggins et al. 1994; Harper et al. 2001",
+    "note": ""
+   },
+   {
+    "target": "α Ori",
+    "param": "systemic_velocity",
+    "value": "+20.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20.7,
+    "origin": "adopted",
+    "cited": "Harper et al. (2008)",
+    "note": "heliocentric; vlsr = 4.8 km s-1"
+   },
+   {
+    "target": "α Ori",
+    "param": "current_mass",
+    "value": "18",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "Harper et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "α Ori",
+    "param": "radius",
+    "value": "950",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 950,
+    "origin": "adopted",
+    "cited": "Harper et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "α Ori",
+    "param": "expansion_velocity",
+    "value": "9.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 9.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean S1 outflow velocity (-9.0 / +10.6 km s-1)"
+   },
+   {
+    "target": "α Ori",
+    "param": "expansion_velocity",
+    "value": "14.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 14.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean S2 outflow velocity (-15.4 / +13.2 km s-1)"
+   },
+   {
+    "target": "α Ori",
+    "param": "shell_size",
+    "value": "17",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S2 flow radius"
+   },
+   {
+    "target": "α Ori",
+    "param": "shell_size",
+    "value": "4",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": 4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S1 flow outer radius"
+   },
+   {
+    "target": "α Ori",
+    "param": "age",
+    "value": "1100",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 1100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of S2 flow"
+   },
+   {
+    "target": "α Ori",
+    "param": "age",
+    "value": "380",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 380,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of S1 flow"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2012AJ....144...36O\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new CARMA CO(J=2-1) and SOFIA-GREAT CO(J=12-11) observations of the circumstellar envelope of the red supergiant Betelgeuse.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report radio interferometric observations of the 12C16O 1.3mm J = 2 - 1 emission line in the circumstellar envelope of the M supergiant α Ori and have detected and separated both the S1 and S2 flow components for the first time.\"}},\"targets\":[\"α Ori\"],\"paper_notes\":\"The paper reports CARMA C/D/E-configuration interferometry of 12C16O J=2-1 and a SOFIA-GREAT 12C16O J=12-11 profile toward Betelgeuse, and separates the inner S1 flow from the outer S2 flow. CO is split into two records, one for S1 and one for S2, because the paper treats them as separate mass-loss episodes with ages of about 380 and 1100 yr. No column densities, abundances or temperatures are derived. The K I and telluric O2 lines are not molecular circumstellar data and were not extracted.\",\"observations\":[{\"targets\":[\"α Ori\"],\"facility\":\"CARMA (C, D, E configurations) 1.3 mm\",\"spectral_coverage\":\"12C16O(J = 2 - 1) line, rest frequency 230.538GHz\",\"sensitivity\":\"1σ ∼ 0.03 Jy beam-1 (multi-configuration, 1.3 km s-1 channels)\",\"beam\":\"0.9\\\" (C), 2.1\\\" (D), 4.4\\\" (E)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The observations were carried out in the C, D, and E configurations and consist of on-source profiles of the 12C16O(J = 2 - 1) line which has a rest frequency of 230.538GHz (1.3mm).\"}},{\"targets\":[\"α Ori\"],\"facility\":\"SOFIA GREAT\",\"spectral_coverage\":\"12C16O(J = 12-11, 1.38 THz, 216.9µm)\",\"sensitivity\":\"\",\"beam\":\"HPBW ∼ 19\\\"\",\"evidence\":{\"page\":11,\"location\":\"Appendix\",\"quote\":\"The 12C16O(J = 12-11, 1.38 THz, 216.9µm) line was observed to examine the dynamics of the higher excitation S1 component.\"}}],\"records\":[{\"target\":\"α Ori\",\"species\":\"12C16O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2 - 1\",\"J = 12 - 11\"],\"region\":\"inner S1 flow, extending to ~4\\\" radius\",\"facility\":\"CARMA; SOFIA GREAT\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"For the redshifted line emission we again expect the majority of the S2 contribution to be spatially filtered, so we conclude that the majority of the emission in the C configuration spectrum emanates from the inner S1 flow.\"}},{\"target\":\"α Ori\",\"species\":\"12C16O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2 - 1\"],\"region\":\"outer S2 flow, shell extending to ~17\\\" radius\",\"facility\":\"CARMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 5\",\"quote\":\"An extreme blue wing of the CO spectrum appears in the D and E configuration spectra which we associate with the S2 flow.\"}}],\"stellar_parameters\":[{\"target\":\"α Ori\",\"param\":\"spectral_type\",\"value\":\"M2 Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"mass_loss_rate\",\"value\":\"3e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.000003,\"origin\":\"adopted\",\"cited\":\"Glassgold & Huggins 1986; Huggins et al. 1994; Harper et al. 2001\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"systemic_velocity\",\"value\":\"+20.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":20.7,\"origin\":\"adopted\",\"cited\":\"Harper et al. (2008)\",\"note\":\"heliocentric; vlsr = 4.8 km s-1\"},{\"target\":\"α Ori\",\"param\":\"current_mass\",\"value\":\"18\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":18,\"origin\":\"adopted\",\"cited\":\"Harper et al. 2008\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"radius\",\"value\":\"950\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":950,\"origin\":\"adopted\",\"cited\":\"Harper et al. 2008\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"expansion_velocity\",\"value\":\"9.8\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":9.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"mean S1 outflow velocity (-9.0 / +10.6 km s-1)\"},{\"target\":\"α Ori\",\"param\":\"expansion_velocity\",\"value\":\"14.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":14.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"mean S2 outflow velocity (-15.4 / +13.2 km s-1)\"},{\"target\":\"α Ori\",\"param\":\"shell_size\",\"value\":\"17\",\"unit\":\"arcsec\",\"limit\":\"none\",\"numeric\":17,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"S2 flow radius\"},{\"target\":\"α Ori\",\"param\":\"shell_size\",\"value\":\"4\",\"unit\":\"arcsec\",\"limit\":\"approx\",\"numeric\":4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"S1 flow outer radius\"},{\"target\":\"α Ori\",\"param\":\"age\",\"value\":\"1100\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":1100,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"age of S2 flow\"},{\"target\":\"α Ori\",\"param\":\"age\",\"value\":\"380\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":380,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"age of S1 flow\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012AJ....144...36O",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new CARMA CO(J=2-1) and SOFIA-GREAT CO(J=12-11) observations of the circumstellar envelope of the red supergiant Betelgeuse.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report radio interferometric observations of the 12C16O 1.3mm J = 2 - 1 emission line in the circumstellar envelope of the M supergiant α Ori and have detected and separated both the S1 and S2 flow components for the first time."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "α Ori"
+  ],
+  "paper_notes": "The paper reports CARMA C/D/E-configuration interferometry of 12C16O J=2-1 and a SOFIA-GREAT 12C16O J=12-11 profile toward Betelgeuse, and separates the inner S1 flow from the outer S2 flow. CO is split into two records, one for S1 and one for S2, because the paper treats them as separate mass-loss episodes with ages of about 380 and 1100 yr. No column densities, abundances or temperatures are derived. The K I and telluric O2 lines are not molecular circumstellar data and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "α Ori"
+    ],
+    "facility": "CARMA (C, D, E configurations) 1.3 mm",
+    "spectral_coverage": "12C16O(J = 2 - 1) line, rest frequency 230.538GHz",
+    "sensitivity": "1σ ∼ 0.03 Jy beam-1 (multi-configuration, 1.3 km s-1 channels)",
+    "beam": "0.9\" (C), 2.1\" (D), 4.4\" (E)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations were carried out in the C, D, and E configurations and consist of on-source profiles of the 12C16O(J = 2 - 1) line which has a rest frequency of 230.538GHz (1.3mm)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "α Ori"
+    ],
+    "facility": "SOFIA GREAT",
+    "spectral_coverage": "12C16O(J = 12-11, 1.38 THz, 216.9µm)",
+    "sensitivity": "",
+    "beam": "HPBW ∼ 19\"",
+    "evidence": {
+     "page": 11,
+     "location": "Appendix",
+     "quote": "The 12C16O(J = 12-11, 1.38 THz, 216.9µm) line was observed to examine the dynamics of the higher excitation S1 component."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 11
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "α Ori",
+    "species": "12C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 - 1",
+     "J = 12 - 11"
+    ],
+    "region": "inner S1 flow, extending to ~4\" radius",
+    "facility": "CARMA; SOFIA GREAT",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "For the redshifted line emission we again expect the majority of the S2 contribution to be spatially filtered, so we conclude that the majority of the emission in the C configuration spectrum emanates from the inner S1 flow."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "α Ori",
+    "species": "12C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 2 - 1",
+     "J = 6 - 5",
+     "J = 10 - 9",
+     "J = 16-15"
+    ],
+    "region": "outer S2 flow, shell extending to ~17\" radius",
+    "facility": "CARMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 5",
+     "quote": "An extreme blue wing of the CO spectrum appears in the D and E configuration spectra which we associate with the S2 flow."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "α Ori",
+    "param": "spectral_type",
+    "value": "M2 Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "mass_loss_rate",
+    "value": "3e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 3e-06,
+    "origin": "adopted",
+    "cited": "Glassgold & Huggins 1986; Huggins et al. 1994; Harper et al. 2001",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "systemic_velocity",
+    "value": "+20.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20.7,
+    "origin": "adopted",
+    "cited": "Harper et al. (2008)",
+    "note": "heliocentric; vlsr = 4.8 km s-1",
+    "audit": {
+     "tokens": [
+      "20.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "current_mass",
+    "value": "18",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "Harper et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "radius",
+    "value": "950",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 950,
+    "origin": "adopted",
+    "cited": "Harper et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "950"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "expansion_velocity",
+    "value": "9.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 9.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean S1 outflow velocity (-9.0 / +10.6 km s-1)",
+    "audit": {
+     "tokens": [
+      "9.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "expansion_velocity",
+    "value": "14.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 14.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean S2 outflow velocity (-15.4 / +13.2 km s-1)",
+    "audit": {
+     "tokens": [
+      "14.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "shell_size",
+    "value": "17",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S2 flow radius",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "shell_size",
+    "value": "4",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": 4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S1 flow outer radius",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "age",
+    "value": "1100",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 1100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of S2 flow",
+    "audit": {
+     "tokens": [
+      "1100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "age",
+    "value": "380",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 380,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of S1 flow",
+    "audit": {
+     "tokens": [
+      "380"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "systemic_velocity",
+    "value": "21.9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 21.9,
+    "origin": "adopted",
+    "cited": "Famaey et al. 2005",
+    "note": "alternative heliocentric radial velocity tested",
+    "audit": {
+     "tokens": [
+      "21.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "shell_size",
+    "value": "16",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 16,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S2 maximum radius from redshifted model fit (outflow velocity 14 km s-1)",
+    "audit": {
+     "tokens": [
+      "16"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2012,
+ "audit_summary": {
+  "exact": 2
+ }
+}

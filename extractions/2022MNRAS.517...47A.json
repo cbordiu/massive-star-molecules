@@ -1,0 +1,422 @@
+{
+ "bibcode": "2022MNRAS.517...47A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d37ba5dfb40064946670ca87230be3f70d8b552761e40530582580eac9ca5381",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 57772,
+    "sha256": "9746ba80ef809658ab3e6ad89cff45a25cbba52fcc0737980efd04c21c4d84a8"
+   }
+  },
+  "source_sha256": "9746ba80ef809658ab3e6ad89cff45a25cbba52fcc0737980efd04c21c4d84a8",
+  "started": "2026-11-07T09:37:29+00:00",
+  "finished": "2026-11-07T09:38:22+00:00",
+  "conversation_id": "6d17e582-99c2-4513-a367-e1b8d28cf711",
+  "usage": {
+   "input_tokens": 31453,
+   "output_tokens": 5340,
+   "thinking_tokens": 2221,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 26664,
+   "total_tokens": 36793,
+   "cost_usd": 0.3210774
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:38:12+00:00",
+    "seconds": 42.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6d17e582-99c2-4513-a367-e1b8d28cf711",
+    "usage": {
+     "input_tokens": 31453,
+     "output_tokens": 5340,
+     "thinking_tokens": 2221,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 26664,
+     "total_tokens": 36793,
+     "cost_usd": 0.3210774
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "334b0e7c1b5cf9d7d39e742ec9145da31dca19413ef866ab04948ade7de7dcdf",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:38:22+00:00",
+     "seconds": 10.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "456563e6-97c1-48d7-b2e4-c9b1f80fdfe7",
+     "usage": {
+      "input_tokens": 55806,
+      "output_tokens": 613,
+      "thinking_tokens": 206,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 52497,
+      "total_tokens": 56419,
+      "cost_usd": 0.4329054
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2022MNRAS.517...47A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses ALMA archive and own data of eta Car, showing CO torus emission and HCN(4-3) absorption it considers real, while ruling out other absorption-line identifications as telluric.\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4\",\"quote\":\"but the strongest reason to believe that they are real is that the frequency difference between them corresponds to the difference between two HCN transitios HCN (J=4-3, F = 3-4) and HCN (J=4-3, F=4-4, I=1e).\"}},\"targets\":[\"𝜂 Car\"],\"paper_notes\":\"Three ALMA datasets of eta Car (Band 6 2015/2017, Band 7 2016) are reanalysed to show that the 231.28 GHz, CO absorption and 354.90/354.93 GHz absorption lines are telluric (O3, CO, CH2Cl2). Only circumstellar molecular content is recorded: CO torus emission, real HCN(4-3) absorption, and the ruled-out CH3OH/13CS identifications as not detected. No quantities are derived.\",\"observations\":[{\"targets\":[\"𝜂 Car\"],\"facility\":\"ALMA Band 6 (project 2017.1.00725.S)\",\"spectral_coverage\":\"centered at 231.9 GHz with a bandwidth of 1.875 GHz\",\"sensitivity\":\"\",\"beam\":\"0.065\\\" x 0.043\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"one of them with high-frequency resolution (948 kHz channel spacing), centered at 231.9 GHz with a bandwidth of 1.875 GHz\"}},{\"targets\":[\"𝜂 Car\"],\"facility\":\"ALMA Band 6 (project 2013.1.00661.S)\",\"spectral_coverage\":\"centered at 230.566, 232.521, 218.520, and 216.645 GHz, with a total bandwidth of 1.875 GHz\",\"sensitivity\":\"\",\"beam\":\"1.3\\\" x 0.99\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"They were centered at 230.566, 232.521, 218.520, and 216.645 GHz, with a total bandwidth of 1.875 GHz.\"}},{\"targets\":[\"𝜂 Car\"],\"facility\":\"ALMA Band 7 (project 2016.1.00585.S)\",\"spectral_coverage\":\"centered at 345.816, 345.361, 354.858, and 356.756 GHz, 937.5 MHz bandwidth each\",\"sensitivity\":\"\",\"beam\":\"0.17\\\" x 0.12\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The higher frequency resolution spectral window was centered at 345.816 GHz, while the others were centered at 345.361, 354.858, and 356.756 GHz.\"}}],\"records\":[{\"target\":\"𝜂 Car\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\"],\"region\":\"disrupted torus (emission); absorption against central continuum attributed to telluric CO\",\"facility\":\"ALMA Band 6 and Band 7\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"we can see the CO torus in emission and strong absorption in front of the central continuum source\"}},{\"target\":\"𝜂 Car\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3, F = 3-4\",\"J=4-3, F=4-4, I=1e\"],\"region\":\"absorption against the central continuum source; emission in 2\\\" radius torus\",\"facility\":\"ALMA Band 7\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 4\",\"quote\":\"but the strongest reason to believe that they are real is that the frequency difference between them corresponds to the difference between two HCN transitios HCN (J=4-3, F = 3-4) and HCN (J=4-3, F=4-4, I=1e).\"}},{\"target\":\"𝜂 Car\",\"species\":\"CH3OH\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(102 − 93) A−\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1 (text in figure layer)\",\"quote\":\"(Smith et al. 2018), as the methanol transition H3 COH (102 − 93 ) 𝐴− ,\"}},{\"target\":\"𝜂 Car\",\"species\":\"13CS\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"although the 13 CS (5-4) transition was also mentioned as a possible identification, in which case, the velocity of the absorbing cloud would be about -80 km s\"}}],\"stellar_parameters\":[{\"target\":\"𝜂 Car\",\"param\":\"current_mass\",\"value\":\"120\",\"unit\":\"M_sun\",\"limit\":\"lower\",\"numeric\":120,\"origin\":\"adopted\",\"cited\":\"Davidson & Humphreys 1997\",\"note\":\"lower limit from Eddington limit\"},{\"target\":\"𝜂 Car\",\"param\":\"luminosity\",\"value\":\"5e6\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":6.7,\"origin\":\"adopted\",\"cited\":\"Davidson & Humphreys 1997\",\"note\":\"bolometric\"},{\"target\":\"𝜂 Car\",\"param\":\"distance\",\"value\":\"2300\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Davidson et al. 1997\",\"note\":\"\"},{\"target\":\"𝜂 Car\",\"param\":\"teff\",\"value\":\"30000\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":30000,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001, 2006; Groh et al. 2012\",\"note\":\"\"},{\"target\":\"𝜂 Car\",\"param\":\"mass_loss_rate\",\"value\":\"1e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.001,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001, 2006; Groh et al. 2012\",\"note\":\"\"},{\"target\":\"𝜂 Car\",\"param\":\"expansion_velocity\",\"value\":\"500\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":500,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001, 2006; Groh et al. 2012\",\"note\":\"terminal wind velocity\"},{\"target\":\"𝜂 Car\",\"param\":\"systemic_velocity\",\"value\":\"-19.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-19.7,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR\"},{\"target\":\"𝜂 Car\",\"param\":\"binarity\",\"value\":\"binary in highly eccentric 5.54 yr orbit; companion Teff 37000-40000 K, 30-40 M_sun\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Damineli 1996\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2022MNRAS.517...47A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses ALMA archive and own data of eta Car, showing CO torus emission and HCN(4-3) absorption it considers real, while ruling out other absorption-line identifications as telluric.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4",
+    "quote": "but the strongest reason to believe that they are real is that the frequency difference between them corresponds to the difference between two HCN transitios HCN (J=4-3, F = 3-4) and HCN (J=4-3, F=4-4, I=1e)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 9
+   }
+  },
+  "targets": [
+   "𝜂 Car"
+  ],
+  "paper_notes": "Three ALMA datasets of eta Car (Band 6 2015/2017, Band 7 2016) are reanalysed to show that the 231.28 GHz, CO absorption and 354.90/354.93 GHz absorption lines are telluric (O3, CO, CH2Cl2). Only circumstellar molecular content is recorded: CO torus emission, real HCN(4-3) absorption, and the ruled-out CH3OH/13CS identifications as not detected. No quantities are derived.",
+  "observations": [
+   {
+    "targets": [
+     "𝜂 Car"
+    ],
+    "facility": "ALMA Band 6 (project 2017.1.00725.S)",
+    "spectral_coverage": "centered at 231.9 GHz with a bandwidth of 1.875 GHz",
+    "sensitivity": "",
+    "beam": "0.065\" x 0.043\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "one of them with high-frequency resolution (948 kHz channel spacing), centered at 231.9 GHz with a bandwidth of 1.875 GHz"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "𝜂 Car"
+    ],
+    "facility": "ALMA Band 6 (project 2013.1.00661.S)",
+    "spectral_coverage": "centered at 230.566, 232.521, 218.520, and 216.645 GHz, with a total bandwidth of 1.875 GHz",
+    "sensitivity": "",
+    "beam": "1.3\" x 0.99\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "They were centered at 230.566, 232.521, 218.520, and 216.645 GHz, with a total bandwidth of 1.875 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "𝜂 Car"
+    ],
+    "facility": "ALMA Band 7 (project 2016.1.00585.S)",
+    "spectral_coverage": "centered at 345.816, 345.361, 354.858, and 356.756 GHz, 937.5 MHz bandwidth each",
+    "sensitivity": "",
+    "beam": "0.17\" x 0.12\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The higher frequency resolution spectral window was centered at 345.816 GHz, while the others were centered at 345.361, 354.858, and 356.756 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "𝜂 Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1",
+     "J=3-2"
+    ],
+    "region": "disrupted torus (emission); absorption against central continuum attributed to telluric CO",
+    "facility": "ALMA Band 6 and Band 7",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "we can see the CO torus in emission and strong absorption in front of the central continuum source"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "𝜂 Car",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3, F = 3-4",
+     "J=4-3, F=4-4, I=1e"
+    ],
+    "region": "absorption against the central continuum source; emission in 2\" radius torus",
+    "facility": "ALMA Band 7",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4",
+     "quote": "but the strongest reason to believe that they are real is that the frequency difference between them corresponds to the difference between two HCN transitios HCN (J=4-3, F = 3-4) and HCN (J=4-3, F=4-4, I=1e)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "𝜂 Car",
+    "species": "CH3OH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(102 − 93) A−"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1 (text in figure layer)",
+     "quote": "(Smith et al. 2018), as the methanol transition H3 COH (102 − 93 ) 𝐴− ,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "𝜂 Car",
+    "species": "13CS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "5-4"
+    ],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "although the 13 CS (5-4) transition was also mentioned as a possible identification, in which case, the velocity of the absorbing cloud would be about -80 km s"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "𝜂 Car",
+    "param": "current_mass",
+    "value": "120",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 120,
+    "origin": "adopted",
+    "cited": "Davidson & Humphreys 1997",
+    "note": "lower limit from Eddington limit",
+    "audit": {
+     "tokens": [
+      "120"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "𝜂 Car",
+    "param": "luminosity",
+    "value": "5e6",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 6.7,
+    "origin": "adopted",
+    "cited": "Davidson & Humphreys 1997",
+    "note": "bolometric",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "𝜂 Car",
+    "param": "distance",
+    "value": "2300",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Davidson et al. 1997",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "𝜂 Car",
+    "param": "teff",
+    "value": "30000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 30000,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001, 2006; Groh et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "30000"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "𝜂 Car",
+    "param": "mass_loss_rate",
+    "value": "1e-3",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.001,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001, 2006; Groh et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10-3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "𝜂 Car",
+    "param": "expansion_velocity",
+    "value": "500",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 500,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001, 2006; Groh et al. 2012",
+    "note": "terminal wind velocity",
+    "audit": {
+     "tokens": [
+      "500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "𝜂 Car",
+    "param": "systemic_velocity",
+    "value": "-19.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -19.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "19.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "𝜂 Car",
+    "param": "binarity",
+    "value": "binary in highly eccentric 5.54 yr orbit; companion Teff 37000-40000 K, 30-40 M_sun",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli 1996",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2022,
+ "audit_summary": {
+  "exact": 4
+ }
+}

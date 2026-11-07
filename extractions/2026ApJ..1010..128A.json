@@ -1,0 +1,464 @@
+{
+ "bibcode": "2026ApJ..1010..128A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d999896827d3a920cb4fac18e33ded0f66e0cc305951c140a3ff438f12d5c496",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 59038,
+    "sha256": "1ad6774a78450b999baa017c35aa45817049434fdbc46ac827a9c78973502b06"
+   }
+  },
+  "source_sha256": "1ad6774a78450b999baa017c35aa45817049434fdbc46ac827a9c78973502b06",
+  "started": "2026-11-07T09:38:35+00:00",
+  "finished": "2026-11-07T09:39:12+00:00",
+  "conversation_id": "45c19850-1441-4b70-94f5-72f9ebb95793",
+  "usage": {
+   "input_tokens": 32990,
+   "output_tokens": 2874,
+   "thinking_tokens": 788,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 28201,
+   "total_tokens": 35864,
+   "cost_usd": 0.2840534
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:39:00+00:00",
+    "seconds": 25.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "45c19850-1441-4b70-94f5-72f9ebb95793",
+    "usage": {
+     "input_tokens": 32990,
+     "output_tokens": 2874,
+     "thinking_tokens": 788,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 28201,
+     "total_tokens": 35864,
+     "cost_usd": 0.2840534
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b8c45274657b46e1c639bdbd8e8c3da4ba201a9bc1b650711b0694aa51741e57",
+   "notes": "Added two stellar parameters for V509 Cas: the linear luminosity of 6.8e5 L_sun from the Fig. 5 caption and the historical mid-1980s temperature of about 5000 K; no molecular records were missing.",
+   "added": [
+    "parameter V509 Cas luminosity=6.8e5",
+    "parameter V509 Cas teff=5000"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:39:12+00:00",
+     "seconds": 12.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "7beaee34-7b5b-4b40-93ee-6dc80185db81",
+     "usage": {
+      "input_tokens": 57614,
+      "output_tokens": 1000,
+      "thinking_tokens": 272,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 54305,
+      "total_tokens": 58614,
+      "cost_usd": 0.4551094
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2026ApJ..1010..128A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own CHARA/MYSTIC spectro-interferometry of the CO first-overtone channels to look for an extended circumstellar CO atmosphere around the yellow hypergiant V509 Cas, and reports a non-detection.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The CO firstovertone channels give a weighted mean CO-to-continuum diameter ratio of 1.011 ± 0.004, below the adopted 3σ detection criterion. We find no significant CO-band angular extension."
+   }
+  },
+  "targets": [
+   "V509 Cas"
+  ],
+  "paper_notes": "CHARA MIRC-X (H) and MYSTIC (K) interferometry of the yellow hypergiant V509 Cas measures its photospheric diameter and looks for an angular extension in the CO first-overtone channels. One CO not_detected record was extracted, with the measured CO-to-continuum diameter ratio. Historical CO spectroscopy is only cited, so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "V509 Cas"
+    ],
+    "facility": "CHARA MYSTIC K band",
+    "spectral_coverage": "2.00 to 2.37 µm",
+    "sensitivity": "",
+    "beam": "approximately 0.7 mas in the K band",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "MYSTIC simultaneously recorded K-band fringes from 2.00 to 2.37 µm at R ≃ 278, corresponding to 62 spectral channels"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V509 Cas",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone (2.30-2.37 µm)"
+    ],
+    "region": "extended warm CO atmosphere close to the star (not resolved beyond the continuum photosphere)",
+    "facility": "CHARA MYSTIC",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.011",
+      "error": "0.004",
+      "limit": "none",
+      "unit": "CO-to-continuum angular diameter ratio (theta_CO/theta_phot)",
+      "method": "weighted mean of uniform-disk fits to adjacent channel pairs; below the 3σ detection criterion, conservative threshold 1.05",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "The CO firstovertone channels give a weighted mean CO-to-continuum diameter ratio of 1.011 ± 0.004, below the adopted 3σ detection criterion."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The CO firstovertone channels give a weighted mean CO-to-continuum diameter ratio of 1.011 ± 0.004, below the adopted 3σ detection criterion. We find no significant CO-band angular extension."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V509 Cas",
+    "param": "spectral_type",
+    "value": "A6 Ia+",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1"
+   },
+   {
+    "target": "V509 Cas",
+    "param": "teff",
+    "value": "7900 ± 200",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 7900,
+    "origin": "adopted",
+    "cited": "Israelian et al. 1999",
+    "note": ""
+   },
+   {
+    "target": "V509 Cas",
+    "param": "distance",
+    "value": "3.368 ± 0.127",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.368,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1"
+   },
+   {
+    "target": "V509 Cas",
+    "param": "radius",
+    "value": "433 ± 17",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 433,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1"
+   },
+   {
+    "target": "V509 Cas",
+    "param": "luminosity",
+    "value": "5.83",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.83,
+    "origin": "adopted",
+    "cited": "Kasikov et al. (2026)",
+    "note": "+0.05 -0.06"
+   },
+   {
+    "target": "V509 Cas",
+    "param": "binarity",
+    "value": "proposed B1 V companion from UV spectroscopy; not detected by CHARA (ΔH>5.28, ΔK>6.48 mag 3σ median)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Stickland & Harmer (1978)",
+    "note": "companion limits derived in this paper"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2026ApJ..1010..128A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own CHARA/MYSTIC spectro-interferometry of the CO first-overtone channels to look for an extended circumstellar CO atmosphere around the yellow hypergiant V509 Cas, and reports a non-detection.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The CO firstovertone channels give a weighted mean CO-to-continuum diameter ratio of 1.011 ± 0.004, below the adopted 3σ detection criterion. We find no significant CO-band angular extension.\"}},\"targets\":[\"V509 Cas\"],\"paper_notes\":\"CHARA MIRC-X (H) and MYSTIC (K) interferometry of the yellow hypergiant V509 Cas measures its photospheric diameter and looks for an angular extension in the CO first-overtone channels. One CO not_detected record was extracted, with the measured CO-to-continuum diameter ratio. Historical CO spectroscopy is only cited, so it was not extracted.\",\"observations\":[{\"targets\":[\"V509 Cas\"],\"facility\":\"CHARA MYSTIC K band\",\"spectral_coverage\":\"2.00 to 2.37 µm\",\"sensitivity\":\"\",\"beam\":\"approximately 0.7 mas in the K band\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"MYSTIC simultaneously recorded K-band fringes from 2.00 to 2.37 µm at R ≃ 278, corresponding to 62 spectral channels\"}}],\"records\":[{\"target\":\"V509 Cas\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone (2.30-2.37 µm)\"],\"region\":\"extended warm CO atmosphere close to the star (not resolved beyond the continuum photosphere)\",\"facility\":\"CHARA MYSTIC\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"1.011\",\"error\":\"0.004\",\"limit\":\"none\",\"unit\":\"CO-to-continuum angular diameter ratio (theta_CO/theta_phot)\",\"method\":\"weighted mean of uniform-disk fits to adjacent channel pairs; below the 3σ detection criterion, conservative threshold 1.05\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The CO firstovertone channels give a weighted mean CO-to-continuum diameter ratio of 1.011 ± 0.004, below the adopted 3σ detection criterion.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The CO firstovertone channels give a weighted mean CO-to-continuum diameter ratio of 1.011 ± 0.004, below the adopted 3σ detection criterion. We find no significant CO-band angular extension.\"}}],\"stellar_parameters\":[{\"target\":\"V509 Cas\",\"param\":\"spectral_type\",\"value\":\"A6 Ia+\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"V509 Cas\",\"param\":\"teff\",\"value\":\"7900 ± 200\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":7900,\"origin\":\"adopted\",\"cited\":\"Israelian et al. 1999\",\"note\":\"\"},{\"target\":\"V509 Cas\",\"param\":\"distance\",\"value\":\"3.368 ± 0.127\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.368,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"V509 Cas\",\"param\":\"radius\",\"value\":\"433 ± 17\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":433,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"V509 Cas\",\"param\":\"luminosity\",\"value\":\"5.83\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.83,\"origin\":\"adopted\",\"cited\":\"Kasikov et al. (2026)\",\"note\":\"+0.05 -0.06\"},{\"target\":\"V509 Cas\",\"param\":\"binarity\",\"value\":\"proposed B1 V companion from UV spectroscopy; not detected by CHARA (ΔH>5.28, ΔK>6.48 mag 3σ median)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Stickland & Harmer (1978)\",\"note\":\"companion limits derived in this paper\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2026ApJ..1010..128A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own CHARA/MYSTIC spectro-interferometry of the CO first-overtone channels to look for an extended circumstellar CO atmosphere around the yellow hypergiant V509 Cas, and reports a non-detection.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The CO firstovertone channels give a weighted mean CO-to-continuum diameter ratio of 1.011 ± 0.004, below the adopted 3σ detection criterion. We find no significant CO-band angular extension."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "V509 Cas"
+  ],
+  "paper_notes": "CHARA MIRC-X (H) and MYSTIC (K) interferometry of the yellow hypergiant V509 Cas measures its photospheric diameter and looks for an angular extension in the CO first-overtone channels. One CO not_detected record was extracted, with the measured CO-to-continuum diameter ratio. Historical CO spectroscopy is only cited, so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "V509 Cas"
+    ],
+    "facility": "CHARA MYSTIC K band",
+    "spectral_coverage": "2.00 to 2.37 µm",
+    "sensitivity": "",
+    "beam": "approximately 0.7 mas in the K band",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "MYSTIC simultaneously recorded K-band fringes from 2.00 to 2.37 µm at R ≃ 278, corresponding to 62 spectral channels"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V509 Cas",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone (2.30-2.37 µm)"
+    ],
+    "region": "extended warm CO atmosphere close to the star (not resolved beyond the continuum photosphere)",
+    "facility": "CHARA MYSTIC",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.011",
+      "error": "0.004",
+      "limit": "none",
+      "unit": "CO-to-continuum angular diameter ratio (theta_CO/theta_phot)",
+      "method": "weighted mean of uniform-disk fits to adjacent channel pairs; below the 3σ detection criterion, conservative threshold 1.05",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "The CO firstovertone channels give a weighted mean CO-to-continuum diameter ratio of 1.011 ± 0.004, below the adopted 3σ detection criterion."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The CO firstovertone channels give a weighted mean CO-to-continuum diameter ratio of 1.011 ± 0.004, below the adopted 3σ detection criterion. We find no significant CO-band angular extension."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.011",
+       "tokens": [
+        "1.011"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V509 Cas",
+    "param": "spectral_type",
+    "value": "A6 Ia+",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "teff",
+    "value": "7900 ± 200",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 7900,
+    "origin": "adopted",
+    "cited": "Israelian et al. 1999",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "7900",
+      "200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "distance",
+    "value": "3.368 ± 0.127",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.368,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "3.368",
+      "0.127"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "radius",
+    "value": "433 ± 17",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 433,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "433",
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "luminosity",
+    "value": "5.83",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.83,
+    "origin": "adopted",
+    "cited": "Kasikov et al. (2026)",
+    "note": "+0.05 -0.06",
+    "audit": {
+     "tokens": [
+      "5.83"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "binarity",
+    "value": "proposed B1 V companion from UV spectroscopy; not detected by CHARA (ΔH>5.28, ΔK>6.48 mag 3σ median)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Stickland & Harmer (1978)",
+    "note": "companion limits derived in this paper",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "luminosity",
+    "value": "6.8e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.83,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Fig. 5 caption; same luminosity as log(L/L_sun) = 5.83 (Kasikov et al. 2026)",
+    "audit": {
+     "tokens": [
+      "6.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V509 Cas",
+    "param": "teff",
+    "value": "5000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 5000,
+    "origin": "adopted",
+    "cited": "Luck 1975; Lambert & Luck 1978; Israelian et al. 1999",
+    "note": "historical mid-1980s temperature, before the heating episode",
+    "audit": {
+     "tokens": [
+      "5000"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2026,
+ "audit_summary": {
+  "exact": 1
+ }
+}

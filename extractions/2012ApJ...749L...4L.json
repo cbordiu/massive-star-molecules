@@ -1,0 +1,1346 @@
+{
+ "bibcode": "2012ApJ...749L...4L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "fda4691de19fa9c5f18b886f95721dca2f2026ae864222eb506335d5a26a6dd2",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 24840,
+    "sha256": "60fdcba05d059d52826f16bbfd0a70b3dc7683fc5d70bb5bb5bfcfd5a778d361"
+   }
+  },
+  "source_sha256": "60fdcba05d059d52826f16bbfd0a70b3dc7683fc5d70bb5bb5bfcfd5a778d361",
+  "started": "2026-11-06T20:32:56+00:00",
+  "finished": "2026-11-06T20:36:02+00:00",
+  "conversation_id": "24d1fdbb-119f-46cc-b1e8-923dff27e25f",
+  "usage": {
+   "input_tokens": 48418,
+   "output_tokens": 15103,
+   "thinking_tokens": 980,
+   "cache_read_tokens": 24605,
+   "cache_write_tokens": 23809,
+   "total_tokens": 63521,
+   "cost_usd": 0.49746900000000005
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:34:36+00:00",
+    "seconds": 100.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "24d1fdbb-119f-46cc-b1e8-923dff27e25f",
+    "usage": {
+     "input_tokens": 48418,
+     "output_tokens": 15103,
+     "thinking_tokens": 980,
+     "cache_read_tokens": 24605,
+     "cache_write_tokens": 23809,
+     "total_tokens": 63521,
+     "cost_usd": 0.49746900000000005
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "FAILED (first answer kept as is)",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "e354edf34808d859882be09eddef5f29f7d59d33c8e975c6d0e97e49660aadee",
+   "notes": "",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:34:38+00:00",
+     "seconds": 1.9,
+     "ok": false,
+     "reason": "status ERROR (success, api_error): You've hit your 5-hour limit · resets 12:20am (Europe/Madrid)",
+     "conversation_id": "d3082fd8-08ed-4ffd-961a-f193ce61afdc",
+     "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 0,
+      "cost_usd": 0
+     },
+     "events": {},
+     "models": []
+    },
+    {
+     "at": "2026-11-06T20:35:00+00:00",
+     "seconds": 1.9,
+     "ok": false,
+     "reason": "status ERROR (success, api_error): You've hit your 5-hour limit · resets 12:20am (Europe/Madrid)",
+     "conversation_id": "ebde267e-061a-421d-a003-af9dc441c5b4",
+     "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 0,
+      "cost_usd": 0
+     },
+     "events": {},
+     "models": []
+    },
+    {
+     "at": "2026-11-06T20:36:02+00:00",
+     "seconds": 2.1,
+     "ok": false,
+     "reason": "status ERROR (success, api_error): You've hit your 5-hour limit · resets 12:20am (Europe/Madrid)",
+     "conversation_id": "b108f662-360f-493f-af88-48ddb0b89c63",
+     "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 0,
+      "cost_usd": 0
+     },
+     "events": {},
+     "models": []
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2012ApJ...749L...4L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new APEX submillimetre detections of CO, 13CO, CN, HCO+, HCN, H13CN, HNC and N2H+ from the Homunculus ejecta of the LBV η Carinae.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+, and of two of their less abundant isotopic counterparts, 13 CO and H 13 CN.\"}},\"targets\":[\"η Carinae\"],\"paper_notes\":\"The paper reports APEX FLASH and CHAMP+ single-dish observations of η Carinae. It detects 8 species, with emission from the central ~1″ of the Homunculus. Column densities, abundances relative to H2 and to CO, a ~70 K excitation temperature and 12C/13C ratios were extracted from Table 2 and the text.\",\"observations\":[{\"targets\":[\"η Carinae\"],\"facility\":\"APEX FLASH 345 GHz band\",\"spectral_coverage\":\"CO(3-2), 13CO(3-2), CN(3-2), HCO+(4-3), HCN(4-3), H13CN(4-3), HNC(4-3), N2H+(4-3) (330.6–372.7 GHz)\",\"sensitivity\":\"\",\"beam\":\"17.5\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"a modified version of the First Light Apex Sub-millimeter Heterodyne receiver (FLASH; Heyminck et al. 2006) for transitions in the 345 and 460 GHz bands\"}},{\"targets\":[\"η Carinae\"],\"facility\":\"APEX FLASH 460 GHz band\",\"spectral_coverage\":\"CO(4-3) 460148.8125 MHz\",\"sensitivity\":\"\",\"beam\":\"13.3\\\"\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"| CO(4-3)      | 460148.8125 | FLASH  |          13.3 |    0.60 | 31.8 ± 4.8        |\"}},{\"targets\":[\"η Carinae\"],\"facility\":\"APEX CHAMP+ 690 GHz band\",\"spectral_coverage\":\"CO(6-5) 691473.0763 MHz, 13CO(6-5) 661067.2766 MHz\",\"sensitivity\":\"\",\"beam\":\"9.0\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"the Carbon Heterodyne Array of the MPIfR (CHAMP+; G¨usten et al. 2008) for transitions in the 690 GHz band\"}}],\"records\":[{\"target\":\"η Carinae\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"3-2\",\"4-3\",\"6-5\"],\"region\":\"central ~1″ of the Homunculus Nebula; four velocity components\",\"facility\":\"APEX FLASH, CHAMP+\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.5e18\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE, 4 velocity components\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| CO        | 6.5 × 10 18 | 2.2 × 10-4  | 1          |\"}},{\"kind\":\"abundance\",\"value\":\"2.2e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| CO        | 6.5 × 10 18 | 2.2 × 10-4  | 1          |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"70\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"CO and 13CO line intensities with a source size of ~1″ (of order)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"we find that all the CO and 13 CO lines can be reproduced for an excitation temperature of order 70 K and a source size of order 1′′\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"[CO]/[13CO]\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"while the [CO]/[ 13 CO] ratio is of order 5\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":9,\"location\":\"Sect. 5\",\"quote\":\"we have reported the detection of six new molecules, including carbon monoxide, and two of their less abundant isotopic forms toward η Carinae\"}},{\"target\":\"η Carinae\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"3-2\",\"6-5\"],\"region\":\"central ~1″ of the Homunculus Nebula\",\"facility\":\"APEX FLASH, CHAMP+\",\"observations\":[0,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.4e18\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| 13 CO     | 1.4 × 10 18 | 4.7 × 10-5  | 2.2 × 10-1 |\"}},{\"kind\":\"abundance\",\"value\":\"4.7e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| 13 CO     | 1.4 × 10 18 | 4.7 × 10-5  | 2.2 × 10-1 |\"}},{\"kind\":\"abundance_ratio\",\"value\":\"2.2e-1\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to CO\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| 13 CO     | 1.4 × 10 18 | 4.7 × 10-5  | 2.2 × 10-1 |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"70\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"CO and 13CO line intensities\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"we find that all the CO and 13 CO lines can be reproduced for an excitation temperature of order 70 K and a source size of order 1′′\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"and of two of their less abundant isotopic counterparts, 13 CO and H 13 CN\"}},{\"target\":\"η Carinae\",\"species\":\"CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"3-2\"],\"region\":\"central ~1″ of the Homunculus Nebula\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"9.0e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| CN        | 9.0 × 10 15 | 3.0 × 10-7  | 1.4 × 10-3 |\"}},{\"kind\":\"abundance\",\"value\":\"3.0e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| CN        | 9.0 × 10 15 | 3.0 × 10-7  | 1.4 × 10-3 |\"}},{\"kind\":\"abundance_ratio\",\"value\":\"1.4e-3\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to CO\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| CN        | 9.0 × 10 15 | 3.0 × 10-7  | 1.4 × 10-3 |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"70\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted for all lines (same emitting material)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"where the gas is at a temperature of order 70 K\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}},{\"target\":\"η Carinae\",\"species\":\"HCO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4-3\"],\"region\":\"central ~1″ of the Homunculus Nebula\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.7e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HCO+      | 1.7 × 10 15 | 5.7 × 10-8  | 2.6 × 10-4 |\"}},{\"kind\":\"abundance\",\"value\":\"5.7e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HCO+      | 1.7 × 10 15 | 5.7 × 10-8  | 2.6 × 10-4 |\"}},{\"kind\":\"abundance_ratio\",\"value\":\"2.6e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to CO\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HCO+      | 1.7 × 10 15 | 5.7 × 10-8  | 2.6 × 10-4 |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"70\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted for all lines (same emitting material)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"where the gas is at a temperature of order 70 K\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}},{\"target\":\"η Carinae\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4-3\"],\"region\":\"central ~1″ of the Homunculus Nebula\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"5.5e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HCN       | 5.5 × 10 15 | 1.8 × 10-7  | 8.5 × 10-4 |\"}},{\"kind\":\"abundance\",\"value\":\"1.8e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HCN       | 5.5 × 10 15 | 1.8 × 10-7  | 8.5 × 10-4 |\"}},{\"kind\":\"abundance_ratio\",\"value\":\"8.5e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to CO\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HCN       | 5.5 × 10 15 | 1.8 × 10-7  | 8.5 × 10-4 |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"2\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"[HCN]/[H13CN]\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"The [HCN]/[H 13 CN] ratio is estimated to be about 2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"70\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted for all lines (same emitting material)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"where the gas is at a temperature of order 70 K\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}},{\"target\":\"η Carinae\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4-3\"],\"region\":\"central ~1″ of the Homunculus Nebula\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.1e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| H 13 CN   | 3.1 × 10 15 | 1.0 × 10-7  | 4.8 × 10-4 |\"}},{\"kind\":\"abundance\",\"value\":\"1.0e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| H 13 CN   | 3.1 × 10 15 | 1.0 × 10-7  | 4.8 × 10-4 |\"}},{\"kind\":\"abundance_ratio\",\"value\":\"4.8e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to CO\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| H 13 CN   | 3.1 × 10 15 | 1.0 × 10-7  | 4.8 × 10-4 |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"70\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted for all lines (same emitting material)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"where the gas is at a temperature of order 70 K\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"and of two of their less abundant isotopic counterparts, 13 CO and H 13 CN\"}},{\"target\":\"η Carinae\",\"species\":\"HNC\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4-3\"],\"region\":\"central ~1″ of the Homunculus Nebula\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.1e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HNC       | 2.1 × 10 15 | 7.0 × 10-8  | 3.2 × 10-4 |\"}},{\"kind\":\"abundance\",\"value\":\"7.0e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HNC       | 2.1 × 10 15 | 7.0 × 10-8  | 3.2 × 10-4 |\"}},{\"kind\":\"abundance_ratio\",\"value\":\"3.2e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to CO\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| HNC       | 2.1 × 10 15 | 7.0 × 10-8  | 3.2 × 10-4 |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"70\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted for all lines (same emitting material)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"where the gas is at a temperature of order 70 K\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}},{\"target\":\"η Carinae\",\"species\":\"N2H+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4-3\"],\"region\":\"central ~1″ of the Homunculus Nebula\",\"facility\":\"APEX FLASH\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.1e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"myXCLASS LTE\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| N2H+      | 6.1 × 10 15 | 2.0 × 10-7  | 9.4 × 10-4 |\"}},{\"kind\":\"abundance\",\"value\":\"2.0e-7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed N(H2) = 3e22 cm-2\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| N2H+      | 6.1 × 10 15 | 2.0 × 10-7  | 9.4 × 10-4 |\"}},{\"kind\":\"abundance_ratio\",\"value\":\"9.4e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to CO\",\"method\":\"\",\"evidence\":{\"page\":8,\"location\":\"Table 2\",\"quote\":\"| N2H+      | 6.1 × 10 15 | 2.0 × 10-7  | 9.4 × 10-4 |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"70\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted for all lines (same emitting material)\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"where the gas is at a temperature of order 70 K\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+\"}}],\"stellar_parameters\":[{\"target\":\"η Carinae\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Walborn 1995, Allen & Hillier 1993\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"current_mass\",\"value\":\"100\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":100,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"systemic_velocity\",\"value\":\"-20\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-20,\"origin\":\"adopted\",\"cited\":\"Davidson et al. 1997; Smith 2004\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"shell_size\",\"value\":\"16 x 10\",\"unit\":\"arcsec\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Walborn 1995, Allen & Hillier 1993\",\"note\":\"Homunculus Nebula; 0.18 × 0.11 pc at 2.3 kpc\"},{\"target\":\"η Carinae\",\"param\":\"shell_mass\",\"value\":\"10\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":10,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"mass expelled during the Great Eruption\"},{\"target\":\"η Carinae\",\"param\":\"expansion_velocity\",\"value\":\"600\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":600,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Homunculus expansion velocity\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2012ApJ...749L...4L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new APEX submillimetre detections of CO, 13CO, CN, HCO+, HCN, H13CN, HNC and N2H+ from the Homunculus ejecta of the LBV η Carinae.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+, and of two of their less abundant isotopic counterparts, 13 CO and H 13 CN."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "η Carinae"
+  ],
+  "paper_notes": "The paper reports APEX FLASH and CHAMP+ single-dish observations of η Carinae. It detects 8 species, with emission from the central ~1″ of the Homunculus. Column densities, abundances relative to H2 and to CO, a ~70 K excitation temperature and 12C/13C ratios were extracted from Table 2 and the text.",
+  "observations": [
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "APEX FLASH 345 GHz band",
+    "spectral_coverage": "CO(3-2), 13CO(3-2), CN(3-2), HCO+(4-3), HCN(4-3), H13CN(4-3), HNC(4-3), N2H+(4-3) (330.6–372.7 GHz)",
+    "sensitivity": "",
+    "beam": "17.5\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "a modified version of the First Light Apex Sub-millimeter Heterodyne receiver (FLASH; Heyminck et al. 2006) for transitions in the 345 and 460 GHz bands"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "APEX FLASH 460 GHz band",
+    "spectral_coverage": "CO(4-3) 460148.8125 MHz",
+    "sensitivity": "",
+    "beam": "13.3\"",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "| CO(4-3)      | 460148.8125 | FLASH  |          13.3 |    0.60 | 31.8 ± 4.8        |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "APEX CHAMP+ 690 GHz band",
+    "spectral_coverage": "CO(6-5) 691473.0763 MHz, 13CO(6-5) 661067.2766 MHz",
+    "sensitivity": "",
+    "beam": "9.0\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "the Carbon Heterodyne Array of the MPIfR (CHAMP+; G¨usten et al. 2008) for transitions in the 690 GHz band"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Carinae",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3-2",
+     "4-3",
+     "6-5"
+    ],
+    "region": "central ~1″ of the Homunculus Nebula; four velocity components",
+    "facility": "APEX FLASH, CHAMP+",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.5e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE, 4 velocity components",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| CO        | 6.5 × 10 18 | 2.2 × 10-4  | 1          |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.2e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| CO        | 6.5 × 10 18 | 2.2 × 10-4  | 1          |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO and 13CO line intensities with a source size of ~1″ (of order)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "we find that all the CO and 13 CO lines can be reproduced for an excitation temperature of order 70 K and a source size of order 1′′"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5",
+      "error": "",
+      "limit": "none",
+      "unit": "[CO]/[13CO]",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4",
+       "quote": "while the [CO]/[ 13 CO] ratio is of order 5"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 5",
+     "quote": "we have reported the detection of six new molecules, including carbon monoxide, and two of their less abundant isotopic forms toward η Carinae"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "6.5e18",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.2e-4",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Carinae",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3-2",
+     "6-5"
+    ],
+    "region": "central ~1″ of the Homunculus Nebula",
+    "facility": "APEX FLASH, CHAMP+",
+    "observations": [
+     0,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.4e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| 13 CO     | 1.4 × 10 18 | 4.7 × 10-5  | 2.2 × 10-1 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4.7e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| 13 CO     | 1.4 × 10 18 | 4.7 × 10-5  | 2.2 × 10-1 |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "2.2e-1",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| 13 CO     | 1.4 × 10 18 | 4.7 × 10-5  | 2.2 × 10-1 |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "CO and 13CO line intensities",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "we find that all the CO and 13 CO lines can be reproduced for an excitation temperature of order 70 K and a source size of order 1′′"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "and of two of their less abundant isotopic counterparts, 13 CO and H 13 CN"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.4e18",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.7e-5",
+       "tokens": [
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.2e-1",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Carinae",
+    "species": "CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "3-2"
+    ],
+    "region": "central ~1″ of the Homunculus Nebula",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "9.0e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| CN        | 9.0 × 10 15 | 3.0 × 10-7  | 1.4 × 10-3 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| CN        | 9.0 × 10 15 | 3.0 × 10-7  | 1.4 × 10-3 |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1.4e-3",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| CN        | 9.0 × 10 15 | 3.0 × 10-7  | 1.4 × 10-3 |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for all lines (same emitting material)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "where the gas is at a temperature of order 70 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "9.0e15",
+       "tokens": [
+        "9.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.0e-7",
+       "tokens": [
+        "3.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.4e-3",
+       "tokens": [
+        "1.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Carinae",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "central ~1″ of the Homunculus Nebula",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.7e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HCO+      | 1.7 × 10 15 | 5.7 × 10-8  | 2.6 × 10-4 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5.7e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HCO+      | 1.7 × 10 15 | 5.7 × 10-8  | 2.6 × 10-4 |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "2.6e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HCO+      | 1.7 × 10 15 | 5.7 × 10-8  | 2.6 × 10-4 |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for all lines (same emitting material)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "where the gas is at a temperature of order 70 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.7e15",
+       "tokens": [
+        "1.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5.7e-8",
+       "tokens": [
+        "5.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.6e-4",
+       "tokens": [
+        "2.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Carinae",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "central ~1″ of the Homunculus Nebula",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "5.5e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HCN       | 5.5 × 10 15 | 1.8 × 10-7  | 8.5 × 10-4 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.8e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HCN       | 5.5 × 10 15 | 1.8 × 10-7  | 8.5 × 10-4 |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "8.5e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HCN       | 5.5 × 10 15 | 1.8 × 10-7  | 8.5 × 10-4 |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "2",
+      "error": "",
+      "limit": "none",
+      "unit": "[HCN]/[H13CN]",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4",
+       "quote": "The [HCN]/[H 13 CN] ratio is estimated to be about 2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for all lines (same emitting material)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "where the gas is at a temperature of order 70 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "5.5e15",
+       "tokens": [
+        "5.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.8e-7",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.5e-4",
+       "tokens": [
+        "8.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Carinae",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "central ~1″ of the Homunculus Nebula",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.1e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| H 13 CN   | 3.1 × 10 15 | 1.0 × 10-7  | 4.8 × 10-4 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| H 13 CN   | 3.1 × 10 15 | 1.0 × 10-7  | 4.8 × 10-4 |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "4.8e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| H 13 CN   | 3.1 × 10 15 | 1.0 × 10-7  | 4.8 × 10-4 |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for all lines (same emitting material)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "where the gas is at a temperature of order 70 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "and of two of their less abundant isotopic counterparts, 13 CO and H 13 CN"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "3.1e15",
+       "tokens": [
+        "3.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0e-7",
+       "tokens": [
+        "10-7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4.8e-4",
+       "tokens": [
+        "4.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Carinae",
+    "species": "HNC",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "central ~1″ of the Homunculus Nebula",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.1e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HNC       | 2.1 × 10 15 | 7.0 × 10-8  | 3.2 × 10-4 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7.0e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HNC       | 2.1 × 10 15 | 7.0 × 10-8  | 3.2 × 10-4 |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "3.2e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| HNC       | 2.1 × 10 15 | 7.0 × 10-8  | 3.2 × 10-4 |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for all lines (same emitting material)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "where the gas is at a temperature of order 70 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "2.1e15",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7.0e-8",
+       "tokens": [
+        "7.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.2e-4",
+       "tokens": [
+        "3.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Carinae",
+    "species": "N2H+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4-3"
+    ],
+    "region": "central ~1″ of the Homunculus Nebula",
+    "facility": "APEX FLASH",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.1e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "myXCLASS LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| N2H+      | 6.1 × 10 15 | 2.0 × 10-7  | 9.4 × 10-4 |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2.0e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed N(H2) = 3e22 cm-2",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| N2H+      | 6.1 × 10 15 | 2.0 × 10-7  | 9.4 × 10-4 |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "9.4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "",
+      "evidence": {
+       "page": 8,
+       "location": "Table 2",
+       "quote": "| N2H+      | 6.1 × 10 15 | 2.0 × 10-7  | 9.4 × 10-4 |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for all lines (same emitting material)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 3",
+       "quote": "where the gas is at a temperature of order 70 K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection toward η Carinae of six new molecules, CO, CN, HCO+, HCN, HNC, and N2H+"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "6.1e15",
+       "tokens": [
+        "6.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.0e-7",
+       "tokens": [
+        "2.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.4e-4",
+       "tokens": [
+        "9.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Carinae",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Walborn 1995, Allen & Hillier 1993",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "current_mass",
+    "value": "100",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "systemic_velocity",
+    "value": "-20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -20,
+    "origin": "adopted",
+    "cited": "Davidson et al. 1997; Smith 2004",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "shell_size",
+    "value": "16 x 10",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Walborn 1995, Allen & Hillier 1993",
+    "note": "Homunculus Nebula; 0.18 × 0.11 pc at 2.3 kpc",
+    "audit": {
+     "tokens": [
+      "16",
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "shell_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "",
+    "note": "mass expelled during the Great Eruption",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "expansion_velocity",
+    "value": "600",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 600,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Homunculus expansion velocity",
+    "audit": {
+     "tokens": [
+      "600"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2012,
+ "audit_summary": {
+  "exact": 8
+ }
+}

@@ -1,0 +1,488 @@
+{
+ "bibcode": "2018MNRAS.474.4988S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "31553e556b9f8c7320a7b4b1632c1249d74aca9b9e9767c727e4d3292a344656",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 51534,
+    "sha256": "ae2ecb9905802aca859ce87da49ec3950007e96cb4d1d0ddaee5a47582cf0149"
+   }
+  },
+  "source_sha256": "ae2ecb9905802aca859ce87da49ec3950007e96cb4d1d0ddaee5a47582cf0149",
+  "started": "2026-11-07T09:32:30+00:00",
+  "finished": "2026-11-07T09:33:19+00:00",
+  "conversation_id": "f9b21e46-0029-4d54-b03a-34f5d98a3ccb",
+  "usage": {
+   "input_tokens": 62369,
+   "output_tokens": 4564,
+   "thinking_tokens": 858,
+   "cache_read_tokens": 34551,
+   "cache_write_tokens": 27814,
+   "total_tokens": 66933,
+   "cost_usd": 0.32071819999999995
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:33:04+00:00",
+    "seconds": 34.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f9b21e46-0029-4d54-b03a-34f5d98a3ccb",
+    "usage": {
+     "input_tokens": 62369,
+     "output_tokens": 4564,
+     "thinking_tokens": 858,
+     "cache_read_tokens": 34551,
+     "cache_write_tokens": 27814,
+     "total_tokens": 66933,
+     "cost_usd": 0.32071819999999995
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "a9fb8fdd80f36ae5196d25c08f19613c739b9d6c1bafc5c53c27772058a6f8c7",
+   "notes": "Added the 140 K gas temperature, which the paper expects to match the dust temperature, and the adopted CO/H2 abundance of 1e-4 to the 12CO record.",
+   "added": [
+    "quantity η Carinae 12CO excitation_temperature=140",
+    "quantity η Carinae 12CO abundance=1e-4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:33:19+00:00",
+     "seconds": 14.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "5e23111b-5887-4cb5-87e7-58a16776f764",
+     "usage": {
+      "input_tokens": 51288,
+      "output_tokens": 1390,
+      "thinking_tokens": 315,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 47979,
+      "total_tokens": 52678,
+      "cost_usd": 0.4123014
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2018MNRAS.474.4988S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ALMA Band 6 observations of 12CO 2-1 emission from the circumstellar torus around the LBV η Carinae.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We present Atacama Large Millimeter Array (ALMA) observations of 12CO 2-1 emission from circumstellar material around the massive star η Carinae."
+   }
+  },
+  "targets": [
+   "η Carinae"
+  ],
+  "paper_notes": "The paper presents ALMA Band 6 12CO 2-1 maps of η Car. They show a clumpy, C-shaped expanding equatorial torus that is missing its NW side, and the CO emission gives a gas-mass estimate. Only 12CO was extracted. The H2, CH, OH and NH3 detections and the far-IR CO lines are cited from other works or overlaid from earlier data, so they were not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "215.7-217.6 GHz, 217.6-219.5 GHz, 229.6-231.5 GHz, and 231.6-233.5 GHz",
+    "sensitivity": "7.2 mJy per 3 km s-1 channel (12CO 2-1)",
+    "beam": "1.3\" x 0.99\" (P.A. = 67 deg)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations covered 4 basebands: 215.7-217.6 GHz, 217.6-219.5 GHz, 229.6-231.5 GHz, and 231.6-233.5 GHz."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Carinae",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-1"
+    ],
+    "region": "clumpy C-shaped expanding equatorial torus (pinched waist of the Homunculus polar lobes), ~4400 AU from the star; gap/blowout on the NW (blueshifted) side",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "5.9e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (CO mass)",
+      "method": "LTE optically thin (approximate value)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "An LTE optically thin analysis leads to a total CO mass of roughly 5.9×10-4 M⊙."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.2 - 5",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun (total H2 mass)",
+      "method": "CO-to-H2 conversion (X-factor or CO/H2 ratio); ~1 M_sun adopted as a rough estimate",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "Clearly the dominant uncertainty here is in the appropriate conversion of CO to H2, with implied total H2 masses ranging from 0.2 to 5 M⊙ depending on the adopted conversion."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Images of the peak 12CO emission and the integrated line flux (Figures 1a and b, respectively), show a clumpy ringlike structure, with an appearance that is very reminiscent of the IR torus structure in the core of the Homunculus"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Carinae",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Smith 2006",
+    "note": ""
+   },
+   {
+    "target": "η Carinae",
+    "param": "binarity",
+    "value": "eccentric binary, e ≃ 0.9, a = 15 au, 5.5 yr cycle",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Madura et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "η Carinae",
+    "param": "expansion_velocity",
+    "value": "123",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 123,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO torus expansion speed corrected for i=41 deg; range 100-200 km/s"
+   },
+   {
+    "target": "η Carinae",
+    "param": "shell_size",
+    "value": "4400",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "projected radius of CO torus ~1.9 arcsec; kinematic age ~170 yr"
+   },
+   {
+    "target": "η Carinae",
+    "param": "shell_mass",
+    "value": "0.2 - 1",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total gas mass of the CO torus (possibly up to 5 M_sun)"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2018MNRAS.474.4988S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new ALMA Band 6 observations of 12CO 2-1 emission from the circumstellar torus around the LBV η Carinae.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We present Atacama Large Millimeter Array (ALMA) observations of 12CO 2-1 emission from circumstellar material around the massive star η Carinae.\"}},\"targets\":[\"η Carinae\"],\"paper_notes\":\"The paper presents ALMA Band 6 12CO 2-1 maps of η Car. They show a clumpy, C-shaped expanding equatorial torus that is missing its NW side, and the CO emission gives a gas-mass estimate. Only 12CO was extracted. The H2, CH, OH and NH3 detections and the far-IR CO lines are cited from other works or overlaid from earlier data, so they were not recorded.\",\"observations\":[{\"targets\":[\"η Carinae\"],\"facility\":\"ALMA Band 6\",\"spectral_coverage\":\"215.7-217.6 GHz, 217.6-219.5 GHz, 229.6-231.5 GHz, and 231.6-233.5 GHz\",\"sensitivity\":\"7.2 mJy per 3 km s-1 channel (12CO 2-1)\",\"beam\":\"1.3\\\" x 0.99\\\" (P.A. = 67 deg)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The observations covered 4 basebands: 215.7-217.6 GHz, 217.6-219.5 GHz, 229.6-231.5 GHz, and 231.6-233.5 GHz.\"}}],\"records\":[{\"target\":\"η Carinae\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2-1\"],\"region\":\"clumpy C-shaped expanding equatorial torus (pinched waist of the Homunculus polar lobes), ~4400 AU from the star; gap/blowout on the NW (blueshifted) side\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"mass\",\"value\":\"5.9e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (CO mass)\",\"method\":\"LTE optically thin (approximate value)\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.4\",\"quote\":\"An LTE optically thin analysis leads to a total CO mass of roughly 5.9×10-4 M⊙.\"}},{\"kind\":\"mass\",\"value\":\"0.2 - 5\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"M_sun (total H2 mass)\",\"method\":\"CO-to-H2 conversion (X-factor or CO/H2 ratio); ~1 M_sun adopted as a rough estimate\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.4\",\"quote\":\"Clearly the dominant uncertainty here is in the appropriate conversion of CO to H2, with implied total H2 masses ranging from 0.2 to 5 M⊙ depending on the adopted conversion.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Images of the peak 12CO emission and the integrated line flux (Figures 1a and b, respectively), show a clumpy ringlike structure, with an appearance that is very reminiscent of the IR torus structure in the core of the Homunculus\"}}],\"stellar_parameters\":[{\"target\":\"η Carinae\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Smith 2006\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"binarity\",\"value\":\"eccentric binary, e ≃ 0.9, a = 15 au, 5.5 yr cycle\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Madura et al. 2012\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"expansion_velocity\",\"value\":\"123\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":123,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO torus expansion speed corrected for i=41 deg; range 100-200 km/s\"},{\"target\":\"η Carinae\",\"param\":\"shell_size\",\"value\":\"4400\",\"unit\":\"AU\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"projected radius of CO torus ~1.9 arcsec; kinematic age ~170 yr\"},{\"target\":\"η Carinae\",\"param\":\"shell_mass\",\"value\":\"0.2 - 1\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"total gas mass of the CO torus (possibly up to 5 M_sun)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2018MNRAS.474.4988S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ALMA Band 6 observations of 12CO 2-1 emission from the circumstellar torus around the LBV η Carinae.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We present Atacama Large Millimeter Array (ALMA) observations of 12CO 2-1 emission from circumstellar material around the massive star η Carinae."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "η Carinae"
+  ],
+  "paper_notes": "The paper presents ALMA Band 6 12CO 2-1 maps of η Car. They show a clumpy, C-shaped expanding equatorial torus that is missing its NW side, and the CO emission gives a gas-mass estimate. Only 12CO was extracted. The H2, CH, OH and NH3 detections and the far-IR CO lines are cited from other works or overlaid from earlier data, so they were not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "ALMA Band 6",
+    "spectral_coverage": "215.7-217.6 GHz, 217.6-219.5 GHz, 229.6-231.5 GHz, and 231.6-233.5 GHz",
+    "sensitivity": "7.2 mJy per 3 km s-1 channel (12CO 2-1)",
+    "beam": "1.3\" x 0.99\" (P.A. = 67 deg)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations covered 4 basebands: 215.7-217.6 GHz, 217.6-219.5 GHz, 229.6-231.5 GHz, and 231.6-233.5 GHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Carinae",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-1"
+    ],
+    "region": "clumpy C-shaped expanding equatorial torus (pinched waist of the Homunculus polar lobes), ~4400 AU from the star; gap/blowout on the NW (blueshifted) side",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "mass",
+      "value": "5.9e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (CO mass)",
+      "method": "LTE optically thin (approximate value)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "An LTE optically thin analysis leads to a total CO mass of roughly 5.9×10-4 M⊙."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.2 - 5",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun (total H2 mass)",
+      "method": "CO-to-H2 conversion (X-factor or CO/H2 ratio); ~1 M_sun adopted as a rough estimate",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "Clearly the dominant uncertainty here is in the appropriate conversion of CO to H2, with implied total H2 masses ranging from 0.2 to 5 M⊙ depending on the adopted conversion."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "140",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed equal to cool dust temperature in polar-lobe walls",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 3.4",
+       "quote": "As noted above, the CO emission coincides with the cooler dust in the very dense walls of the polar lobes, where we expect the gas and dust temperature (140 K) to be similar."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "CO/H2 number ratio",
+      "method": "adopted standard value for converting LTE CO mass to H2 mass (alternative 1.6e-4 from Nota et al. 2002)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.4",
+       "quote": "Converting this to a total molecular H gas mass assuming a standard CO/H2 number ratio of 10-4 gives roughly 0.42 M⊙."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "Images of the peak 12CO emission and the integrated line flux (Figures 1a and b, respectively), show a clumpy ringlike structure, with an appearance that is very reminiscent of the IR torus structure in the core of the Homunculus"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "5.9e-4",
+       "tokens": [
+        "5.9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.2 - 5",
+       "tokens": [
+        "0.2",
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      },
+      {
+       "value": "140",
+       "tokens": [
+        "140"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Carinae",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Smith 2006",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "binarity",
+    "value": "eccentric binary, e ≃ 0.9, a = 15 au, 5.5 yr cycle",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Madura et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "expansion_velocity",
+    "value": "123",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 123,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO torus expansion speed corrected for i=41 deg; range 100-200 km/s",
+    "audit": {
+     "tokens": [
+      "123"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "shell_size",
+    "value": "4400",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "projected radius of CO torus ~1.9 arcsec; kinematic age ~170 yr",
+    "audit": {
+     "tokens": [
+      "4400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "shell_mass",
+    "value": "0.2 - 1",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total gas mass of the CO torus (possibly up to 5 M_sun)",
+    "audit": {
+     "tokens": [
+      "0.2",
+      "1"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2018,
+ "audit_summary": {
+  "exact": 1
+ }
+}

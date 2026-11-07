@@ -1,0 +1,442 @@
+{
+ "bibcode": "2006ApJ...640..982C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "5201bb3df427a91ad932111821769ffdcfac7bbe22f1739a1ec9f736eaceaa0a",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 123995,
+    "sha256": "d9c2975c893a78be19330ac263c4c84ab39f1932d1eb115cc527360a931a3812"
+   }
+  },
+  "source_sha256": "d9c2975c893a78be19330ac263c4c84ab39f1932d1eb115cc527360a931a3812",
+  "started": "2026-11-06T20:17:52+00:00",
+  "finished": "2026-11-06T20:18:23+00:00",
+  "conversation_id": "34888bb2-f4f9-4565-8404-33f3094893e4",
+  "usage": {
+   "input_tokens": 54252,
+   "output_tokens": 2203,
+   "thinking_tokens": 488,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 49463,
+   "total_tokens": 56455,
+   "cost_usd": 0.4407294
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:18:11+00:00",
+    "seconds": 18.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "34888bb2-f4f9-4565-8404-33f3094893e4",
+    "usage": {
+     "input_tokens": 54252,
+     "output_tokens": 2203,
+     "thinking_tokens": 488,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 49463,
+     "total_tokens": 56455,
+     "cost_usd": 0.4407294
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "f275f6f0eb8da808408e7f6cbbaa37d50739037a237bbf855389cf50c2e8c5b5",
+   "notes": "Added the SiO maser shell radius (12.5 mas), the inner dust shell radius (60 mas) and the earlier stellar radius estimate (13 mas, comparison only); no molecular records were missing.",
+   "added": [
+    "parameter VX Sgr shell_size=12.5",
+    "parameter VX Sgr shell_size=60",
+    "parameter VX Sgr radius=13"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:18:23+00:00",
+     "seconds": 11.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "f55e83cd-0e52-498f-8039-27e11d4da8a4",
+     "usage": {
+      "input_tokens": 99952,
+      "output_tokens": 1088,
+      "thinking_tokens": 353,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 96643,
+      "total_tokens": 101040,
+      "cost_usd": 0.7955734000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2006ApJ...640..982C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLBA observations of 43 GHz SiO v=1 J=1-0 maser emission in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 2",
+    "quote": "The 43 GHz v=1, J=1-0 SiO maser emission toward VX Sgr was observed at 3 epochs (1999 April 24, May 23 and May 31) using the Very Long Baseline Array (VLBA) of the NRAO1 ."
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "Three-epoch VLBA imaging of 43 GHz SiO v=1 J=1-0 masers toward the red supergiant VX Sgr reveals a ring of masers at about 3 stellar radii that is contracting at about 4 km/s. Only one maser record (SiO) is extracted, with no quantities, as the protocol requires for maser lines.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBA 43 GHz (Q band)",
+    "spectral_coverage": "SiO v=1, J=1-0 at 43.122027 GHz; 8 MHz band, velocities 22 to -8 km s-1",
+    "sensitivity": "detection limit 150 mJy beam-1 (about 5 times the noise level); 0.22 km s-1 channels",
+    "beam": "0.18 mas × 0.65 mas, PA -9°",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The detection limit was 150 mJy beam-1 , which is about 5 times the noise level in these images."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=1-0"
+    ],
+    "region": "ringlike maser shell with projected radius ≈12.5 mas (~3 R*), within the inner dust shell; strongest emission to the NE",
+    "facility": "VLBA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "A persistent ringlike distribution of SiO masers around VX Sgr with the strongest emission lying to the north-east (NE) of the star can be seen from these images."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "between M4e-Ia and M9.8",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Greenhill et al. (1995)",
+    "note": "adopted for comparison with the previous work"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "from an OH 1612 MHz expanding-envelope model"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "4.35",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2004",
+    "note": "angular stellar radius"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "10 and 20",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Murakawa et al. 2003",
+    "note": "H2O maser shell expansion velocity at inner and outer edges; this paper itself measures an SiO maser shell infall of ~4 km/s"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJ...640..982C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new VLBA observations of 43 GHz SiO v=1 J=1-0 maser emission in the circumstellar envelope of the red supergiant VX Sgr.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The 43 GHz v=1, J=1-0 SiO maser emission toward VX Sgr was observed at 3 epochs (1999 April 24, May 23 and May 31) using the Very Long Baseline Array (VLBA) of the NRAO1 .\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"Three-epoch VLBA imaging of 43 GHz SiO v=1 J=1-0 masers toward the red supergiant VX Sgr reveals a ring of masers at about 3 stellar radii that is contracting at about 4 km/s. Only one maser record (SiO) is extracted, with no quantities, as the protocol requires for maser lines.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"VLBA 43 GHz (Q band)\",\"spectral_coverage\":\"SiO v=1, J=1-0 at 43.122027 GHz; 8 MHz band, velocities 22 to -8 km s-1\",\"sensitivity\":\"detection limit 150 mJy beam-1 (about 5 times the noise level); 0.22 km s-1 channels\",\"beam\":\"0.18 mas × 0.65 mas, PA -9°\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"The detection limit was 150 mJy beam-1 , which is about 5 times the noise level in these images.\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1, J=1-0\"],\"region\":\"ringlike maser shell with projected radius ≈12.5 mas (~3 R*), within the inner dust shell; strongest emission to the NE\",\"facility\":\"VLBA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"A persistent ringlike distribution of SiO masers around VX Sgr with the strongest emission lying to the north-east (NE) of the star can be seen from these images.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"between M4e-Ia and M9.8\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"Greenhill et al. (1995)\",\"note\":\"adopted for comparison with the previous work\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.3\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Chapman & Cohen 1986\",\"note\":\"from an OH 1612 MHz expanding-envelope model\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"4.35\",\"unit\":\"mas\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Monnier et al. 2004\",\"note\":\"angular stellar radius\"},{\"target\":\"VX Sgr\",\"param\":\"current_mass\",\"value\":\"10\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":10,\"origin\":\"adopted\",\"cited\":\"Chapman & Cohen 1986\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"10 and 20\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Murakawa et al. 2003\",\"note\":\"H2O maser shell expansion velocity at inner and outer edges; this paper itself measures an SiO maser shell infall of ~4 km/s\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2006ApJ...640..982C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLBA observations of 43 GHz SiO v=1 J=1-0 maser emission in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 2",
+    "quote": "The 43 GHz v=1, J=1-0 SiO maser emission toward VX Sgr was observed at 3 epochs (1999 April 24, May 23 and May 31) using the Very Long Baseline Array (VLBA) of the NRAO1 ."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "Three-epoch VLBA imaging of 43 GHz SiO v=1 J=1-0 masers toward the red supergiant VX Sgr reveals a ring of masers at about 3 stellar radii that is contracting at about 4 km/s. Only one maser record (SiO) is extracted, with no quantities, as the protocol requires for maser lines.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBA 43 GHz (Q band)",
+    "spectral_coverage": "SiO v=1, J=1-0 at 43.122027 GHz; 8 MHz band, velocities 22 to -8 km s-1",
+    "sensitivity": "detection limit 150 mJy beam-1 (about 5 times the noise level); 0.22 km s-1 channels",
+    "beam": "0.18 mas × 0.65 mas, PA -9°",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The detection limit was 150 mJy beam-1 , which is about 5 times the noise level in these images."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=1-0"
+    ],
+    "region": "ringlike maser shell with projected radius ≈12.5 mas (~3 R*), within the inner dust shell; strongest emission to the NE",
+    "facility": "VLBA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "A persistent ringlike distribution of SiO masers around VX Sgr with the strongest emission lying to the north-east (NE) of the star can be seen from these images."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "between M4e-Ia and M9.8",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Greenhill et al. (1995)",
+    "note": "adopted for comparison with the previous work",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "from an OH 1612 MHz expanding-envelope model",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "4.35",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2004",
+    "note": "angular stellar radius",
+    "audit": {
+     "tokens": [
+      "4.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "10 and 20",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Murakawa et al. 2003",
+    "note": "H2O maser shell expansion velocity at inner and outer edges; this paper itself measures an SiO maser shell infall of ~4 km/s",
+    "audit": {
+     "tokens": [
+      "10",
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "12.5",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "estimated radius of the SiO maser shell (~3 R*)",
+    "audit": {
+     "tokens": [
+      "12.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "60",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2004",
+    "note": "inner radius of the dust shell",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "13",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Greenhill et al. (1995)",
+    "note": "earlier stellar radius estimate, mentioned only for comparison; the paper adopts 4.35 mas",
+    "audit": {
+     "tokens": [
+      "13"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2006,
+ "audit_summary": {
+  "exact": 1
+ }
+}

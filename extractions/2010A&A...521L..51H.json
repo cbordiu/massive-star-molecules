@@ -1,0 +1,491 @@
+{
+ "bibcode": "2010A&A...521L..51H",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "e29777c8d45b9aabb121d5339a8c98dbb8265a928b9c6f8c315ce32adb1eadba",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 30506,
+    "sha256": "ae13fe46ef071490bbc01fca3e8a72b162987b31f8ca90777671d7a5e29870c0"
+   }
+  },
+  "source_sha256": "ae13fe46ef071490bbc01fca3e8a72b162987b31f8ca90777671d7a5e29870c0",
+  "started": "2026-11-06T20:24:01+00:00",
+  "finished": "2026-11-06T20:24:33+00:00",
+  "conversation_id": "681b48b3-ea90-42cb-b203-8d477face328",
+  "usage": {
+   "input_tokens": 21803,
+   "output_tokens": 2311,
+   "thinking_tokens": 541,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 17014,
+   "total_tokens": 24114,
+   "cost_usd": 0.1832974
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:24:21+00:00",
+    "seconds": 19.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "681b48b3-ea90-42cb-b203-8d477face328",
+    "usage": {
+     "input_tokens": 21803,
+     "output_tokens": 2311,
+     "thinking_tokens": 541,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 17014,
+     "total_tokens": 24114,
+     "cost_usd": 0.1832974
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "d51fa1d7c512e8d2b8a62f86440da49d07fe892521cdf147a307baa43de7d020",
+   "notes": "Added two VY CMa stellar parameters: the 9.5-11 mas photospheric radius (Danchi et al. 1994) and the ≳20 km/s pedestal outflow speed; no molecular records or quantities were missing.",
+   "added": [
+    "parameter VY CMa radius=9.5-11",
+    "parameter VY CMa expansion_velocity=20"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:24:33+00:00",
+     "seconds": 11.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "053a4eaf-f5ed-44b2-b216-64220611bb06",
+     "usage": {
+      "input_tokens": 35382,
+      "output_tokens": 1197,
+      "thinking_tokens": 380,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 32073,
+      "total_tokens": 36579,
+      "cost_usd": 0.2811934
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2010A&A...521L..51H",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Herschel/HIFI observations of the 620.701 GHz H2O maser and Effelsberg observations of the 22.235 GHz H2O maser in the outflow of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the first astronomical detection to date of H2O maser emission at 620.701 GHz."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents HIFI Band 1B polarisation observations of the H2O 5(3,2)-4(4,1) 620.701 GHz maser in VY CMa, observed at two epochs, plus simultaneous Effelsberg observations of the 22.235 GHz H2O maser. One H2O record was extracted. It holds maser peaks on top of a broad non-masing pedestal and has no physical quantities. The CO data in Appendix A are for LDN 1157 B1, which is not an evolved star, so they were excluded.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel HIFI Band 1B (HRS)",
+    "spectral_coverage": "H2O 532-441 620.701 GHz (Band 1B 562.6 to 628.4 GHz)",
+    "sensitivity": "RMS 6.1 and 5.3 Jy (H channel), 4.3 and 4.5 Jy (V channel) at 0.125 MHz resolution",
+    "beam": "~34.4\" FWHP",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "respective RMS noise levels for the first and second sets of observations of 6.1 and 5.3 Jy for the H channel, and 4.3 and 4.5 Jy for the V channel at the resolution of 0.125 MHz"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Effelsberg 100-m K-band (1.3 cm)",
+    "spectral_coverage": "22.235 GHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Appendix B",
+     "quote": "we observed the VY CMa 22.235 GHz maser with the Effelsberg 100-meter telescope of the Max-Planck-Institut für Radioastronomie"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "532-441 620.701 GHz",
+     "616-523 22.235 GHz"
+    ],
+    "region": "Outflow: maser peaks from denser clumps, with a broad pedestal from a less dense ambient medium flowing out at ≳20 km/s",
+    "facility": "Herschel HIFI Band 1B; Effelsberg 100-m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "At 620.701 GHz the maser peaks are superposed on what appears to be a broad emission component, jointly ejected from the star."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.1,
+    "origin": "adopted",
+    "cited": "Choi et al., 2008",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Menten et al., 2008",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Monnier et al., 1999",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "10",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Inferred from Teff, distance and luminosity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Neufeld et al., 1999",
+    "note": "H2O outflow velocity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "32",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 32,
+    "origin": "adopted",
+    "cited": "Reid & Muhleman (1978)",
+    "note": "From the OH 1612 MHz maser outflow"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "20±2",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Neufeld et al., 1999",
+    "note": "Mean radial velocity from the ISO H2O lines"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2010A&A...521L..51H\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new Herschel/HIFI observations of the 620.701 GHz H2O maser and Effelsberg observations of the 22.235 GHz H2O maser in the outflow of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the first astronomical detection to date of H2O maser emission at 620.701 GHz.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents HIFI Band 1B polarisation observations of the H2O 5(3,2)-4(4,1) 620.701 GHz maser in VY CMa, observed at two epochs, plus simultaneous Effelsberg observations of the 22.235 GHz H2O maser. One H2O record was extracted. It holds maser peaks on top of a broad non-masing pedestal and has no physical quantities. The CO data in Appendix A are for LDN 1157 B1, which is not an evolved star, so they were excluded.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"Herschel HIFI Band 1B (HRS)\",\"spectral_coverage\":\"H2O 532-441 620.701 GHz (Band 1B 562.6 to 628.4 GHz)\",\"sensitivity\":\"RMS 6.1 and 5.3 Jy (H channel), 4.3 and 4.5 Jy (V channel) at 0.125 MHz resolution\",\"beam\":\"~34.4\\\" FWHP\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"respective RMS noise levels for the first and second sets of observations of 6.1 and 5.3 Jy for the H channel, and 4.3 and 4.5 Jy for the V channel at the resolution of 0.125 MHz\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"Effelsberg 100-m K-band (1.3 cm)\",\"spectral_coverage\":\"22.235 GHz\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":5,\"location\":\"Appendix B\",\"quote\":\"we observed the VY CMa 22.235 GHz maser with the Effelsberg 100-meter telescope of the Max-Planck-Institut für Radioastronomie\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"532-441 620.701 GHz\",\"616-523 22.235 GHz\"],\"region\":\"Outflow: maser peaks from denser clumps, with a broad pedestal from a less dense ambient medium flowing out at ≳20 km/s\",\"facility\":\"Herschel HIFI Band 1B; Effelsberg 100-m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"At 620.701 GHz the maser peaks are superposed on what appears to be a broad emission component, jointly ejected from the star.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.1\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.1,\"origin\":\"adopted\",\"cited\":\"Choi et al., 2008\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"3e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.48,\"origin\":\"adopted\",\"cited\":\"Menten et al., 2008\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"2800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2800,\"origin\":\"adopted\",\"cited\":\"Monnier et al., 1999\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"10\",\"unit\":\"AU\",\"limit\":\"approx\",\"numeric\":10,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Inferred from Teff, distance and luminosity\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"25\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Neufeld et al., 1999\",\"note\":\"H2O outflow velocity\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"32\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":32,\"origin\":\"adopted\",\"cited\":\"Reid & Muhleman (1978)\",\"note\":\"From the OH 1612 MHz maser outflow\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"20±2\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Neufeld et al., 1999\",\"note\":\"Mean radial velocity from the ISO H2O lines\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2010A&A...521L..51H",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Herschel/HIFI observations of the 620.701 GHz H2O maser and Effelsberg observations of the 22.235 GHz H2O maser in the outflow of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the first astronomical detection to date of H2O maser emission at 620.701 GHz."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents HIFI Band 1B polarisation observations of the H2O 5(3,2)-4(4,1) 620.701 GHz maser in VY CMa, observed at two epochs, plus simultaneous Effelsberg observations of the 22.235 GHz H2O maser. One H2O record was extracted. It holds maser peaks on top of a broad non-masing pedestal and has no physical quantities. The CO data in Appendix A are for LDN 1157 B1, which is not an evolved star, so they were excluded.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Herschel HIFI Band 1B (HRS)",
+    "spectral_coverage": "H2O 532-441 620.701 GHz (Band 1B 562.6 to 628.4 GHz)",
+    "sensitivity": "RMS 6.1 and 5.3 Jy (H channel), 4.3 and 4.5 Jy (V channel) at 0.125 MHz resolution",
+    "beam": "~34.4\" FWHP",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "respective RMS noise levels for the first and second sets of observations of 6.1 and 5.3 Jy for the H channel, and 4.3 and 4.5 Jy for the V channel at the resolution of 0.125 MHz"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Effelsberg 100-m K-band (1.3 cm)",
+    "spectral_coverage": "22.235 GHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Appendix B",
+     "quote": "we observed the VY CMa 22.235 GHz maser with the Effelsberg 100-meter telescope of the Max-Planck-Institut für Radioastronomie"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "532-441 620.701 GHz",
+     "616-523 22.235 GHz"
+    ],
+    "region": "Outflow: maser peaks from denser clumps, with a broad pedestal from a less dense ambient medium flowing out at ≳20 km/s",
+    "facility": "Herschel HIFI Band 1B; Effelsberg 100-m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "At 620.701 GHz the maser peaks are superposed on what appears to be a broad emission component, jointly ejected from the star."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.1,
+    "origin": "adopted",
+    "cited": "Choi et al., 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "3e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.48,
+    "origin": "adopted",
+    "cited": "Menten et al., 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "Monnier et al., 1999",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "10",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Inferred from Teff, distance and luminosity",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Neufeld et al., 1999",
+    "note": "H2O outflow velocity",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "32",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 32,
+    "origin": "adopted",
+    "cited": "Reid & Muhleman (1978)",
+    "note": "From the OH 1612 MHz maser outflow",
+    "audit": {
+     "tokens": [
+      "32"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "20±2",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Neufeld et al., 1999",
+    "note": "Mean radial velocity from the ISO H2O lines",
+    "audit": {
+     "tokens": [
+      "20",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "9.5-11",
+    "unit": "mas",
+    "limit": "range",
+    "numeric": 10.25,
+    "origin": "adopted",
+    "cited": "Danchi et al. (1994)",
+    "note": "Variable photospheric radius at 11 µm; 10 mas corresponds to 10 AU",
+    "audit": {
+     "tokens": [
+      "9.5",
+      "11"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "lower",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Outflow speed (≳20 km/s) of gas producing the broad pedestal, close to the terminal velocity in the Decin et al. (2006) model",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2010,
+ "audit_summary": {
+  "exact": 1
+ }
+}

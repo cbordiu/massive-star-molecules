@@ -1,0 +1,666 @@
+{
+ "bibcode": "2008ApJ...681.1574C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "322fba4da97eb9cf6367ee25c7633d2de4abd0d44d7a4226a5f31233c1a82c10",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 80835,
+    "sha256": "7007f514968adb4779ebc98eb86f3df61643d58af3cf28fc9477cfa6e3ee4147"
+   }
+  },
+  "source_sha256": "7007f514968adb4779ebc98eb86f3df61643d58af3cf28fc9477cfa6e3ee4147",
+  "started": "2026-11-06T20:23:09+00:00",
+  "finished": "2026-11-06T20:23:39+00:00",
+  "conversation_id": "28bb0a98-8641-4fbc-ac1b-5c1a70661ee7",
+  "usage": {
+   "input_tokens": 38099,
+   "output_tokens": 2348,
+   "thinking_tokens": 355,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 33310,
+   "total_tokens": 40447,
+   "cost_usd": 0.3144054
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:23:27+00:00",
+    "seconds": 18.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "28bb0a98-8641-4fbc-ac1b-5c1a70661ee7",
+    "usage": {
+     "input_tokens": 38099,
+     "output_tokens": 2348,
+     "thinking_tokens": 355,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 33310,
+     "total_tokens": 40447,
+     "cost_usd": 0.3144054
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "21168dc76da62b0fcda569f226131277a5fbd24b8111290644d189bc40955165",
+   "notes": "I added six missing AH Sco stellar parameters: the maser shell size in AU and the thin-shell radius, two contraction velocities (pairwise proper motions and 3D model), and the cited kinematic distance and systemic-velocity ranges; no molecular records were missing.",
+   "added": [
+    "parameter AH Sco shell_size=42 × 35",
+    "parameter AH Sco shell_size=9.3",
+    "parameter AH Sco expansion_velocity=-12.7",
+    "parameter AH Sco expansion_velocity=-14.1",
+    "parameter AH Sco distance=1.5 ∼ 2.0",
+    "parameter AH Sco systemic_velocity=-5.5 ∼ -7.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:23:39+00:00",
+     "seconds": 12.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "f2095a7a-a4e6-4fba-91ad-8f101a3dbf97",
+     "usage": {
+      "input_tokens": 68297,
+      "output_tokens": 1281,
+      "thinking_tokens": 288,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 64988,
+      "total_tokens": 69578,
+      "cost_usd": 0.5461934
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2008ApJ...681.1574C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VLBA observations of SiO v=1 J=1-0 maser emission in the circumstellar envelope of the red supergiant AH Sco.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the first Very Long Baseline Array (VLBA) observations of 43 GHz v=1, J=1-0 SiO masers in the circumstellar envelope of the M-type semi-regular supergiant variable star AH Sco at 2 epochs separated by 12 days in March 2004."
+   }
+  },
+  "targets": [
+   "AH Sco"
+  ],
+  "paper_notes": "The paper presents two-epoch VLBA imaging of the 43 GHz SiO v=1 J=1-0 maser around the red supergiant AH Sco and analyses the maser ring morphology and kinematics (contraction). There is one maser record without quantities, because maser lines carry none.",
+  "observations": [
+   {
+    "targets": [
+     "AH Sco"
+    ],
+    "facility": "VLBA 43 GHz (Q band)",
+    "spectral_coverage": "SiO v=1, J=1-0 (43.122027 GHz), 8 MHz band",
+    "sensitivity": "20 mJy beam-1 to 50 mJy beam-1 per 0.22 km s-1 channel",
+    "beam": "0.69 mas × 0.20 mas",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Off-source rms noise (σrms) in channel maps ranges from 20 mJy beam-1 in the maps with weak or no maser emission to 50 mJy beam-1 in the maps containing strong maser emission."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "AH Sco",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=1-0"
+    ],
+    "region": "elliptical maser ring (~18.5 x 15.8 mas) in the extended atmosphere; contracting shell",
+    "facility": "VLBA 43 GHz",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "These high resolution VLBI images reveal a persistent elliptical structure of SiO masers around AH Sco druing an interval of 12 days."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "AH Sco",
+    "param": "spectral_type",
+    "value": "M5Ia-Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys 1974",
+    "note": ""
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-6.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -6.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from thin-shell model fit to SiO masers, ±0.5"
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-5.2",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -5.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "v0z from 3D kinematic model"
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-7",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -7,
+    "origin": "adopted",
+    "cited": "Baudry, Le Squeren & Lépine 1977",
+    "note": "from OH maser"
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-3",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -3,
+    "origin": "adopted",
+    "cited": "Lépine, Pase de Barros & Gammon 1976",
+    "note": "from H2O maser"
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2.26",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "3D maser kinematics model, ±0.19"
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "near kinematic distance"
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "4.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.6,
+    "origin": "adopted",
+    "cited": "Humphreys & Ney (1974)",
+    "note": "photometric"
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.6,
+    "origin": "adopted",
+    "cited": "Baudry, Le Squeren & Lépine (1977)",
+    "note": "photometric"
+   },
+   {
+    "target": "AH Sco",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed typical supergiant mass"
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "18.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SiO maser shell expansion/contraction velocity from thin-shell fit, ±2.0; proper motions show contraction at 12.7±0.7 km s-1"
+   },
+   {
+    "target": "AH Sco",
+    "param": "shell_size",
+    "value": "17.2",
+    "unit": "mas",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average diameter of SiO maser ring"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2008ApJ...681.1574C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own VLBA observations of SiO v=1 J=1-0 maser emission in the circumstellar envelope of the red supergiant AH Sco.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the first Very Long Baseline Array (VLBA) observations of 43 GHz v=1, J=1-0 SiO masers in the circumstellar envelope of the M-type semi-regular supergiant variable star AH Sco at 2 epochs separated by 12 days in March 2004.\"}},\"targets\":[\"AH Sco\"],\"paper_notes\":\"The paper presents two-epoch VLBA imaging of the 43 GHz SiO v=1 J=1-0 maser around the red supergiant AH Sco and analyses the maser ring morphology and kinematics (contraction). There is one maser record without quantities, because maser lines carry none.\",\"observations\":[{\"targets\":[\"AH Sco\"],\"facility\":\"VLBA 43 GHz (Q band)\",\"spectral_coverage\":\"SiO v=1, J=1-0 (43.122027 GHz), 8 MHz band\",\"sensitivity\":\"20 mJy beam-1 to 50 mJy beam-1 per 0.22 km s-1 channel\",\"beam\":\"0.69 mas × 0.20 mas\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Off-source rms noise (σrms) in channel maps ranges from 20 mJy beam-1 in the maps with weak or no maser emission to 50 mJy beam-1 in the maps containing strong maser emission.\"}}],\"records\":[{\"target\":\"AH Sco\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1, J=1-0\"],\"region\":\"elliptical maser ring (~18.5 x 15.8 mas) in the extended atmosphere; contracting shell\",\"facility\":\"VLBA 43 GHz\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"These high resolution VLBI images reveal a persistent elliptical structure of SiO masers around AH Sco druing an interval of 12 days.\"}}],\"stellar_parameters\":[{\"target\":\"AH Sco\",\"param\":\"spectral_type\",\"value\":\"M5Ia-Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Humphreys 1974\",\"note\":\"\"},{\"target\":\"AH Sco\",\"param\":\"systemic_velocity\",\"value\":\"-6.8\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-6.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from thin-shell model fit to SiO masers, ±0.5\"},{\"target\":\"AH Sco\",\"param\":\"systemic_velocity\",\"value\":\"-5.2\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-5.2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"v0z from 3D kinematic model\"},{\"target\":\"AH Sco\",\"param\":\"systemic_velocity\",\"value\":\"-7\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":-7,\"origin\":\"adopted\",\"cited\":\"Baudry, Le Squeren & Lépine 1977\",\"note\":\"from OH maser\"},{\"target\":\"AH Sco\",\"param\":\"systemic_velocity\",\"value\":\"-3\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":-3,\"origin\":\"adopted\",\"cited\":\"Lépine, Pase de Barros & Gammon 1976\",\"note\":\"from H2O maser\"},{\"target\":\"AH Sco\",\"param\":\"distance\",\"value\":\"2.26\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.26,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"3D maser kinematics model, ±0.19\"},{\"target\":\"AH Sco\",\"param\":\"distance\",\"value\":\"2.0\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"near kinematic distance\"},{\"target\":\"AH Sco\",\"param\":\"distance\",\"value\":\"4.6\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":4.6,\"origin\":\"adopted\",\"cited\":\"Humphreys & Ney (1974)\",\"note\":\"photometric\"},{\"target\":\"AH Sco\",\"param\":\"distance\",\"value\":\"2.6\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.6,\"origin\":\"adopted\",\"cited\":\"Baudry, Le Squeren & Lépine (1977)\",\"note\":\"photometric\"},{\"target\":\"AH Sco\",\"param\":\"current_mass\",\"value\":\"10\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":10,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed typical supergiant mass\"},{\"target\":\"AH Sco\",\"param\":\"expansion_velocity\",\"value\":\"18.8\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SiO maser shell expansion/contraction velocity from thin-shell fit, ±2.0; proper motions show contraction at 12.7±0.7 km s-1\"},{\"target\":\"AH Sco\",\"param\":\"shell_size\",\"value\":\"17.2\",\"unit\":\"mas\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"average diameter of SiO maser ring\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2008ApJ...681.1574C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VLBA observations of SiO v=1 J=1-0 maser emission in the circumstellar envelope of the red supergiant AH Sco.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the first Very Long Baseline Array (VLBA) observations of 43 GHz v=1, J=1-0 SiO masers in the circumstellar envelope of the M-type semi-regular supergiant variable star AH Sco at 2 epochs separated by 12 days in March 2004."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "AH Sco"
+  ],
+  "paper_notes": "The paper presents two-epoch VLBA imaging of the 43 GHz SiO v=1 J=1-0 maser around the red supergiant AH Sco and analyses the maser ring morphology and kinematics (contraction). There is one maser record without quantities, because maser lines carry none.",
+  "observations": [
+   {
+    "targets": [
+     "AH Sco"
+    ],
+    "facility": "VLBA 43 GHz (Q band)",
+    "spectral_coverage": "SiO v=1, J=1-0 (43.122027 GHz), 8 MHz band",
+    "sensitivity": "20 mJy beam-1 to 50 mJy beam-1 per 0.22 km s-1 channel",
+    "beam": "0.69 mas × 0.20 mas",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Off-source rms noise (σrms) in channel maps ranges from 20 mJy beam-1 in the maps with weak or no maser emission to 50 mJy beam-1 in the maps containing strong maser emission."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "AH Sco",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=1-0"
+    ],
+    "region": "elliptical maser ring (~18.5 x 15.8 mas) in the extended atmosphere; contracting shell",
+    "facility": "VLBA 43 GHz",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "These high resolution VLBI images reveal a persistent elliptical structure of SiO masers around AH Sco druing an interval of 12 days."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "AH Sco",
+    "param": "spectral_type",
+    "value": "M5Ia-Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys 1974",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-6.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -6.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from thin-shell model fit to SiO masers, ±0.5",
+    "audit": {
+     "tokens": [
+      "6.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-5.2",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -5.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "v0z from 3D kinematic model",
+    "audit": {
+     "tokens": [
+      "5.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-7",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -7,
+    "origin": "adopted",
+    "cited": "Baudry, Le Squeren & Lépine 1977",
+    "note": "from OH maser",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-3",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -3,
+    "origin": "adopted",
+    "cited": "Lépine, Pase de Barros & Gammon 1976",
+    "note": "from H2O maser",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2.26",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "3D maser kinematics model, ±0.19",
+    "audit": {
+     "tokens": [
+      "2.26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "near kinematic distance",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "4.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 4.6,
+    "origin": "adopted",
+    "cited": "Humphreys & Ney (1974)",
+    "note": "photometric",
+    "audit": {
+     "tokens": [
+      "4.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "2.6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.6,
+    "origin": "adopted",
+    "cited": "Baudry, Le Squeren & Lépine (1977)",
+    "note": "photometric",
+    "audit": {
+     "tokens": [
+      "2.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed typical supergiant mass",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "18.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SiO maser shell expansion/contraction velocity from thin-shell fit, ±2.0; proper motions show contraction at 12.7±0.7 km s-1",
+    "audit": {
+     "tokens": [
+      "18.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "shell_size",
+    "value": "17.2",
+    "unit": "mas",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average diameter of SiO maser ring",
+    "audit": {
+     "tokens": [
+      "17.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "shell_size",
+    "value": "42 × 35",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "linear size of the SiO maser ellipse at 2.26 kpc",
+    "audit": {
+     "tokens": [
+      "42",
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "shell_size",
+    "value": "9.3",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SiO maser shell radius rs from the thin-shell model fit, ±0.1",
+    "audit": {
+     "tokens": [
+      "9.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "-12.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -12.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SiO maser shell contraction velocity from pairwise proper-motion separations, ±0.7, at 2.26 kpc",
+    "audit": {
+     "tokens": [
+      "12.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "expansion_velocity",
+    "value": "-14.1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -14.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "V1 at r0 = 10 mas from the 3D kinematics model (Table 4), ±1.4; contracting flow",
+    "audit": {
+     "tokens": [
+      "14.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "distance",
+    "value": "1.5 ∼ 2.0",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 1.75,
+    "origin": "adopted",
+    "cited": "Baudry, Le Squeren & Lépine (1977)",
+    "note": "kinematic distance for a systemic velocity of -5.5 to -7.5 km s-1",
+    "audit": {
+     "tokens": [
+      "1.5",
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "systemic_velocity",
+    "value": "-5.5 ∼ -7.5",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": -6.5,
+    "origin": "adopted",
+    "cited": "Baudry, Le Squeren & Lépine (1977)",
+    "note": "range used for the kinematic distance",
+    "audit": {
+     "tokens": [
+      "5.5",
+      "7.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2008,
+ "audit_summary": {
+  "exact": 1
+ }
+}

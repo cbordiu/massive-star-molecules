@@ -1,0 +1,846 @@
+{
+ "bibcode": "2021BAAA...62..104A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b629c369fbda0182345727690f89a2f272d469fa809a1938d86a17a552ea143e",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 13250,
+    "sha256": "caff19392b5d59312d0f2d1743df9c54b1d2071f3e693c64917836e9b91d1b6d"
+   }
+  },
+  "source_sha256": "caff19392b5d59312d0f2d1743df9c54b1d2071f3e693c64917836e9b91d1b6d",
+  "started": "2026-11-07T09:36:13+00:00",
+  "finished": "2026-11-07T09:37:16+00:00",
+  "conversation_id": "af1721da-ae56-483b-bbc0-535b1058f780",
+  "usage": {
+   "input_tokens": 33284,
+   "output_tokens": 6050,
+   "thinking_tokens": 861,
+   "cache_read_tokens": 19606,
+   "cache_write_tokens": 13674,
+   "total_tokens": 39334,
+   "cost_usd": 0.2343292
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:36:56+00:00",
+    "seconds": 42.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "af1721da-ae56-483b-bbc0-535b1058f780",
+    "usage": {
+     "input_tokens": 33284,
+     "output_tokens": 6050,
+     "thinking_tokens": 861,
+     "cache_read_tokens": 19606,
+     "cache_write_tokens": 13674,
+     "total_tokens": 39334,
+     "cost_usd": 0.2343292
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "c387e707d09ed12b111f1149781897c82f5e72f008e2991973a889e1fb2806c3",
+   "notes": "I found a few small gaps in the extraction. I added the shared LTE fit temperatures (TCO) to the 13CO records of both stars. I also added the CO disk rotation velocities as 12CO 'other' quantities; including these is my judgement call, because the paper treats them as headline results but the instructions only allow 'other' for highlighted results. Finally, I added two stellar parameters: the lower limit on CD-57 3107's dust envelope size and the mass of HD 62623's donor companion.",
+   "added": [
+    "quantity CD-57 3107 13CO excitation_temperature=2800",
+    "quantity HD 62623 13CO excitation_temperature=2000",
+    "quantity CD-57 3107 12CO other=124",
+    "quantity HD 62623 12CO other=53",
+    "parameter CD-57 3107 shell_size=11",
+    "parameter HD 62623 current_mass=0.75"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:37:16+00:00",
+     "seconds": 19.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "5c7fbc71-64af-49f4-9918-765037a0aff1",
+     "usage": {
+      "input_tokens": 22400,
+      "output_tokens": 2394,
+      "thinking_tokens": 594,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 19091,
+      "total_tokens": 24794,
+      "cost_usd": 0.2012774
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2021BAAA...62..104A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New Gemini/IGRINS near-IR spectra show circumstellar CO and 13CO band emission from the disks of two B[e] supergiants.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "CO band emission is clearly detected in our high-resolution spectra of both stars (black lines in Fig. 1)."
+   }
+  },
+  "targets": [
+   "CD-57 3107",
+   "HD 62623"
+  ],
+  "paper_notes": "The paper presents Gemini/IGRINS K-band spectra of the B[e] supergiants CD-57 3107 and HD 62623. It models their CO bandhead emission with an LTE rotating-disk model, which gives TCO, NCO and 12CO/13CO ratios. Records were extracted for 12CO and 13CO in each star; the SiO bands in CD-57 3107 are only cited from other work, so they were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "CD-57 3107",
+     "HD 62623"
+    ],
+    "facility": "Gemini South IGRINS",
+    "spectral_coverage": "1.9-2.5 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "This instrument provides a very high resolution (R ≈ 40 000) and covers a wide spectral range (1.9-2.5 µm)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "CD-57 3107",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first four CO bandheads"
+    ],
+    "region": "inner rim of rotating circumstellar molecular disk/ring",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "was achieved for a molecular gas temperature TCO = 2800 K and a column density of NCO = 5 × 1021 cm-2 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5e21",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "was achieved for a molecular gas temperature TCO = 2800 K and a column density of NCO = 5 × 1021 cm-2 ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "~19",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "we obtain a 12CO/13CO ratio of ∼19 indicating 13CO enrichment of the circumstellar material"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "CO band emission is clearly detected in our high-resolution spectra of both stars (black lines in Fig. 1)."
+    }
+   },
+   {
+    "target": "CD-57 3107",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13CO bandheads"
+    ],
+    "region": "rotating circumstellar molecular disk/ring",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "The spectrum displays clear emission from13CO, and we obtain a 12CO/13CO ratio of ∼19"
+    }
+   },
+   {
+    "target": "HD 62623",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first three CO bandheads"
+    ],
+    "region": "circumbinary rotating molecular disk",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "Our best fitting model for the CO molecular emission (Fig. 1, bottom) has the parameters: TCO = 2000 K, NCO = 3 × 1020 cm-2 , Vrot = 53 kms-1 and i = 38◦ ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "Our best fitting model for the CO molecular emission (Fig. 1, bottom) has the parameters: TCO = 2000 K, NCO = 3 × 1020 cm-2 , Vrot = 53 kms-1 and i = 38◦ ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "~19",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "The 12CO/13CO ratio is ∼ 19, giving evidence of a circumstellar enriched medium"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "CO band emission is clearly detected in our high-resolution spectra of both stars (black lines in Fig. 1)."
+    }
+   },
+   {
+    "target": "HD 62623",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13CO bandheads"
+    ],
+    "region": "circumbinary rotating molecular disk",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 5",
+     "quote": "In addition, we detected clear 13CO emission from both stars, confirming their evolved nature."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "CD-57 3107",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "HD 62623",
+    "param": "spectral_type",
+    "value": "A[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chentsov et al., 2010",
+    "note": ""
+   },
+   {
+    "target": "HD 62623",
+    "param": "binarity",
+    "value": "binary, circular orbit, P = 137.4 days, a = 1.11 AU",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2020)",
+    "note": ""
+   },
+   {
+    "target": "HD 62623",
+    "param": "current_mass",
+    "value": "8.8",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 8.8,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2020)",
+    "note": "gainer; donor 0.75 M_sun"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2021BAAA...62..104A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New Gemini/IGRINS near-IR spectra show circumstellar CO and 13CO band emission from the disks of two B[e] supergiants.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"CO band emission is clearly detected in our high-resolution spectra of both stars (black lines in Fig. 1).\"}},\"targets\":[\"CD-57 3107\",\"HD 62623\"],\"paper_notes\":\"The paper presents Gemini/IGRINS K-band spectra of the B[e] supergiants CD-57 3107 and HD 62623. It models their CO bandhead emission with an LTE rotating-disk model, which gives TCO, NCO and 12CO/13CO ratios. Records were extracted for 12CO and 13CO in each star; the SiO bands in CD-57 3107 are only cited from other work, so they were not extracted.\",\"observations\":[{\"targets\":[\"CD-57 3107\",\"HD 62623\"],\"facility\":\"Gemini South IGRINS\",\"spectral_coverage\":\"1.9-2.5 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"This instrument provides a very high resolution (R ≈ 40 000) and covers a wide spectral range (1.9-2.5 µm).\"}}],\"records\":[{\"target\":\"CD-57 3107\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first four CO bandheads\"],\"region\":\"inner rim of rotating circumstellar molecular disk/ring\",\"facility\":\"Gemini South IGRINS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2800\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE rotating-disk CO band model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"was achieved for a molecular gas temperature TCO = 2800 K and a column density of NCO = 5 × 1021 cm-2 .\"}},{\"kind\":\"column_density\",\"value\":\"5e21\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE rotating-disk CO band model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"was achieved for a molecular gas temperature TCO = 2800 K and a column density of NCO = 5 × 1021 cm-2 .\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"~19\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE rotating-disk CO band model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"we obtain a 12CO/13CO ratio of ∼19 indicating 13CO enrichment of the circumstellar material\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"CO band emission is clearly detected in our high-resolution spectra of both stars (black lines in Fig. 1).\"}},{\"target\":\"CD-57 3107\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"13CO bandheads\"],\"region\":\"rotating circumstellar molecular disk/ring\",\"facility\":\"Gemini South IGRINS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"The spectrum displays clear emission from13CO, and we obtain a 12CO/13CO ratio of ∼19\"}},{\"target\":\"HD 62623\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first three CO bandheads\"],\"region\":\"circumbinary rotating molecular disk\",\"facility\":\"Gemini South IGRINS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2000\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE rotating-disk CO band model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"Our best fitting model for the CO molecular emission (Fig. 1, bottom) has the parameters: TCO = 2000 K, NCO = 3 × 1020 cm-2 , Vrot = 53 kms-1 and i = 38◦ .\"}},{\"kind\":\"column_density\",\"value\":\"3e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE rotating-disk CO band model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"Our best fitting model for the CO molecular emission (Fig. 1, bottom) has the parameters: TCO = 2000 K, NCO = 3 × 1020 cm-2 , Vrot = 53 kms-1 and i = 38◦ .\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"~19\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE rotating-disk CO band model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"The 12CO/13CO ratio is ∼ 19, giving evidence of a circumstellar enriched medium\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"CO band emission is clearly detected in our high-resolution spectra of both stars (black lines in Fig. 1).\"}},{\"target\":\"HD 62623\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"13CO bandheads\"],\"region\":\"circumbinary rotating molecular disk\",\"facility\":\"Gemini South IGRINS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 5\",\"quote\":\"In addition, we detected clear 13CO emission from both stars, confirming their evolved nature.\"}}],\"stellar_parameters\":[{\"target\":\"CD-57 3107\",\"param\":\"spectral_type\",\"value\":\"B[e]SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"HD 62623\",\"param\":\"spectral_type\",\"value\":\"A[e] supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Chentsov et al., 2010\",\"note\":\"\"},{\"target\":\"HD 62623\",\"param\":\"binarity\",\"value\":\"binary, circular orbit, P = 137.4 days, a = 1.11 AU\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2020)\",\"note\":\"\"},{\"target\":\"HD 62623\",\"param\":\"current_mass\",\"value\":\"8.8\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":8.8,\"origin\":\"adopted\",\"cited\":\"Miroshnichenko et al. (2020)\",\"note\":\"gainer; donor 0.75 M_sun\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2021BAAA...62..104A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New Gemini/IGRINS near-IR spectra show circumstellar CO and 13CO band emission from the disks of two B[e] supergiants.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "CO band emission is clearly detected in our high-resolution spectra of both stars (black lines in Fig. 1)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "CD-57 3107",
+   "HD 62623"
+  ],
+  "paper_notes": "The paper presents Gemini/IGRINS K-band spectra of the B[e] supergiants CD-57 3107 and HD 62623. It models their CO bandhead emission with an LTE rotating-disk model, which gives TCO, NCO and 12CO/13CO ratios. Records were extracted for 12CO and 13CO in each star; the SiO bands in CD-57 3107 are only cited from other work, so they were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "CD-57 3107",
+     "HD 62623"
+    ],
+    "facility": "Gemini South IGRINS",
+    "spectral_coverage": "1.9-2.5 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "This instrument provides a very high resolution (R ≈ 40 000) and covers a wide spectral range (1.9-2.5 µm)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "CD-57 3107",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first four CO bandheads"
+    ],
+    "region": "inner rim of rotating circumstellar molecular disk/ring",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "was achieved for a molecular gas temperature TCO = 2800 K and a column density of NCO = 5 × 1021 cm-2 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "5e21",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "was achieved for a molecular gas temperature TCO = 2800 K and a column density of NCO = 5 × 1021 cm-2 ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "~19",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "we obtain a 12CO/13CO ratio of ∼19 indicating 13CO enrichment of the circumstellar material"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "124",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (disk rotation velocity of CO-emitting ring)",
+      "method": "LTE rotating-disk CO band model, assumed i = 60 deg",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "we obtained a rotation velocity of Vrot = 124 kms-1 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "CO band emission is clearly detected in our high-resolution spectra of both stars (black lines in Fig. 1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2800",
+       "tokens": [
+        "2800"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e21",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "~19",
+       "tokens": [
+        "19"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "124",
+       "tokens": [
+        "124"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "CD-57 3107",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13CO bandheads"
+    ],
+    "region": "rotating circumstellar molecular disk/ring",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2800",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating-disk CO band model (12CO and 13CO fitted simultaneously, common TCO)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "was achieved for a molecular gas temperature TCO = 2800 K and a column density of NCO = 5 × 1021 cm-2 ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "The spectrum displays clear emission from13CO, and we obtain a 12CO/13CO ratio of ∼19"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2800",
+       "tokens": [
+        "2800"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 62623",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first three CO bandheads"
+    ],
+    "region": "circumbinary rotating molecular disk",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "Our best fitting model for the CO molecular emission (Fig. 1, bottom) has the parameters: TCO = 2000 K, NCO = 3 × 1020 cm-2 , Vrot = 53 kms-1 and i = 38◦ ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "Our best fitting model for the CO molecular emission (Fig. 1, bottom) has the parameters: TCO = 2000 K, NCO = 3 × 1020 cm-2 , Vrot = 53 kms-1 and i = 38◦ ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "~19",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "LTE rotating-disk CO band model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "The 12CO/13CO ratio is ∼ 19, giving evidence of a circumstellar enriched medium"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "53",
+      "error": "",
+      "limit": "none",
+      "unit": "km s-1 (disk rotation velocity of CO-emitting region)",
+      "method": "LTE rotating-disk CO band model, i = 38 deg",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "Our best fitting model for the CO molecular emission (Fig. 1, bottom) has the parameters: TCO = 2000 K, NCO = 3 × 1020 cm-2 , Vrot = 53 kms-1 and i = 38◦ ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "CO band emission is clearly detected in our high-resolution spectra of both stars (black lines in Fig. 1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2000",
+       "tokens": [
+        "2000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e20",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "~19",
+       "tokens": [
+        "19"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "53",
+       "tokens": [
+        "53"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 62623",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13CO bandheads"
+    ],
+    "region": "circumbinary rotating molecular disk",
+    "facility": "Gemini South IGRINS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE rotating-disk CO band model (12CO and 13CO fitted simultaneously, common TCO)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4",
+       "quote": "Our best fitting model for the CO molecular emission (Fig. 1, bottom) has the parameters: TCO = 2000 K, NCO = 3 × 1020 cm-2 , Vrot = 53 kms-1 and i = 38◦ ."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 5",
+     "quote": "In addition, we detected clear 13CO emission from both stars, confirming their evolved nature."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2000",
+       "tokens": [
+        "2000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "CD-57 3107",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 62623",
+    "param": "spectral_type",
+    "value": "A[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chentsov et al., 2010",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 62623",
+    "param": "binarity",
+    "value": "binary, circular orbit, P = 137.4 days, a = 1.11 AU",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2020)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 62623",
+    "param": "current_mass",
+    "value": "8.8",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 8.8,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2020)",
+    "note": "gainer; donor 0.75 M_sun",
+    "audit": {
+     "tokens": [
+      "8.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CD-57 3107",
+    "param": "shell_size",
+    "value": "11",
+    "unit": "AU",
+    "limit": "lower",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Domiciano de Souza et al. (2011)",
+    "note": "dust envelope located further than 11 AU (interferometry)",
+    "audit": {
+     "tokens": [
+      "11"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 62623",
+    "param": "current_mass",
+    "value": "0.75",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 0.75,
+    "origin": "adopted",
+    "cited": "Miroshnichenko et al. (2020)",
+    "note": "donor component of the binary",
+    "audit": {
+     "tokens": [
+      "0.75"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2021,
+ "audit_summary": {
+  "exact": 4
+ }
+}

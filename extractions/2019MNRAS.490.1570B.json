@@ -1,0 +1,2446 @@
+{
+ "bibcode": "2019MNRAS.490.1570B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "eacb52cd18e7875c46a4fc8011b0b84151cf9e0d81c1e884b805bf88da8b6d42",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 61841,
+    "sha256": "1e21f17664e8dd97a0e4ea94403872f8634e997d45ffa2426e11cc71c118bf19"
+   }
+  },
+  "source_sha256": "1e21f17664e8dd97a0e4ea94403872f8634e997d45ffa2426e11cc71c118bf19",
+  "started": "2026-11-07T09:33:19+00:00",
+  "finished": "2026-11-07T09:35:26+00:00",
+  "conversation_id": "a010cb4e-4c21-4640-92fd-ae738a78e584",
+  "usage": {
+   "input_tokens": 33980,
+   "output_tokens": 11623,
+   "thinking_tokens": 2564,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 29191,
+   "total_tokens": 45603,
+   "cost_usd": 0.4669534
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:34:42+00:00",
+    "seconds": 82.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a010cb4e-4c21-4640-92fd-ae738a78e584",
+    "usage": {
+     "input_tokens": 33980,
+     "output_tokens": 11623,
+     "thinking_tokens": 2564,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 29191,
+     "total_tokens": 45603,
+     "cost_usd": 0.4669534
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "d55d0ccb0292e6e1081c2a0eb47d87ef6072dcb5e2ecfc24164b9443c26445a3",
+   "notes": "Added the missing [HCO+]/[HCN] ratios (torus range, Peanut lower limit, bullet upper limit), the CO (1e-4) and HCO+ (1e-8) abundances assumed for the mass estimates, the 500 K Table 1 temperature for the CO, HCN, H13CN and HCO+ non-detection records, and stellar parameters for shell masses and sizes, the companion mass and the bullet velocity.",
+   "added": [
+    "quantity η Car HCO+ abundance_ratio=0.12 - 0.25",
+    "quantity η Car HCO+ abundance_ratio=18",
+    "quantity η Car HCO+ abundance=1e-8",
+    "quantity η Car HCO+ abundance_ratio=0.55",
+    "quantity η Car HCO+ excitation_temperature=500",
+    "quantity η Car CO abundance=1e-4",
+    "quantity η Car CO excitation_temperature=500",
+    "transition η Car HCN J=4-3",
+    "transition η Car H13CN J=4-3",
+    "parameter η Car shell_mass=40",
+    "parameter η Car shell_mass=0.2-1",
+    "parameter η Car shell_mass=0.07",
+    "parameter η Car shell_mass=0.1-1",
+    "parameter η Car shell_size=4700",
+    "parameter η Car shell_size=0.6 x 0.4",
+    "parameter η Car current_mass=30-40",
+    "parameter η Car expansion_velocity=40"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:35:26+00:00",
+     "seconds": 44.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "2d91fdca-e2cb-46fd-92a0-f712f19dbb52",
+     "usage": {
+      "input_tokens": 68576,
+      "output_tokens": 5622,
+      "thinking_tokens": 1274,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 65267,
+      "total_tokens": 74198,
+      "cost_usd": 0.6352454000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2019MNRAS.490.1570B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses ALMA archival observations of CO, HCN, H13CN and HCO+ in the inner ejecta and torus of the LBV Eta Car.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We investigated continuum and molecular line emission of four species (CO, HCN, H13CN, and HCO+ ) at 0.8 mm in the inner region around � Car, using ALMA archival observations at a resolution better than 0.2 arcsec."
+   }
+  },
+  "targets": [
+   "η Car"
+  ],
+  "paper_notes": "The paper reanalyses ALMA Band 7 archival data covering CO 3-2, HCN 4-3, H13CN 4-3 and HCO+ 4-3 toward Eta Car. These lines trace three structures: the Great Eruption torus, the HCO+-only 'Peanut' (1890s ejecta) and an HCN/H13CN absorbing bullet. Records are split by structure because each comes from a different ejection; the CO absorption at -9 km/s is attributed to a foreground cloud and is not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "ALMA Band 7 (project 2016.1.00585.S)",
+    "spectral_coverage": "four 1 GHz windows targeting CO J=3-2 (345.795989 GHz), H13CN J=4-3 (345.339769 GHz), HCN J=4-3 (354.505475 GHz), HCO+ J=4-3 (356.734223 GHz)",
+    "sensitivity": "",
+    "beam": "0.17×0.13 arcsec (P.A. -60°)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The correlator was set to observe four simultaneous spectral windows of 1 GHz each, targeting the rotational lines of CO J = 3 ! 2 (345.795989 GHz), H13CN J = 4 ! 3 (345.339769 GHz), HCN J = 4 ! 3 (354.505475 GHz) and HCO+ J = 4 ! 3 (356.734223 GHz)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "clumpy equatorial torus (Great Eruption ejecta), positions A, B and clump C",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.68e18 - 1.23e18",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE, optically thin",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "170 - 350",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "dust equilibrium temperature assumed for gas",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.07",
+      "error": "0.02",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "assumed [CO]/[H2] = 1e-4",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.4",
+       "quote": "For the torus, a standard [CO]/[H2] abundance of 10�4 yields a mass of 0.07�0.02 M�."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "In CO, HCN and H13CN we distinguish a clumpy C-shaped structure that surrounds the binary at an average radius of � 2 arcsec -about 4700 au-."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "the Peanut (1890s ejecta, NW of star)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.56e18",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "3σ line intensity upper limit, LTE, T=500 K",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 5.3",
+     "quote": "Towards this region, none of the molecules except HCO+ is detected."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "absorbing hot bullet near the star (-60 km/s)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.28e18",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "LTE, Tex=500 K",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4",
+     "quote": "It is finally noteworthy the lack of emission or absorption of the other molecules, which indicates that this hot bullet is likely very N-enriched."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "clumpy equatorial torus, positions A, B and clump C",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.13e15 - 3.54e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE, optically thin",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "170 - 350",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "dust equilibrium temperature assumed for gas",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1.4e-3 - 5.2e-3",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to CO",
+      "method": "LTE",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "0.94 - 1.32",
+      "error": "",
+      "limit": "range",
+      "unit": "[HCN]/[H13CN]",
+      "method": "LTE",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 6",
+     "quote": "We reported the detection of the HCN, H13CN and HCO+ counterparts of the equatorial torus around � Car described by Smith et al. (2018) from CO J = 2 ! 1 observations."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "the Peanut (1890s ejecta)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.81e15",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "3σ line intensity upper limit, LTE, T=500 K",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 5.3",
+     "quote": "Towards this region, none of the molecules except HCO+ is detected."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3 v=0",
+     "J=4-3 v2=1"
+    ],
+    "region": "compact absorbing hot bullet ~0.08 arcsec (180 au) from the star, -60 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.62e15",
+      "error": "0.06e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE transfer equation, v=0 and v2=1 combined",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE transfer equation",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "The continuum and excitation temperatures result to be 3390 and 500 K, respectively."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "2.2e-3",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to CO",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "0.89",
+      "error": "",
+      "limit": "none",
+      "unit": "[HCN]/[H13CN]",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Strikingly, we also detected the v2 = 1 lines of HCN and H13CN, as shown in the figure."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "clumpy equatorial torus, positions A, B and clump C",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.14e15 - 2.68e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE, optically thin",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "170 - 350",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "dust equilibrium temperature assumed for gas",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 6",
+     "quote": "We reported the detection of the HCN, H13CN and HCO+ counterparts of the equatorial torus around � Car described by Smith et al. (2018) from CO J = 2 ! 1 observations."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H13CN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "the Peanut (1890s ejecta)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.87e15",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "3σ line intensity upper limit, LTE, T=500 K",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 5.3",
+     "quote": "Towards this region, none of the molecules except HCO+ is detected."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3 v=0",
+     "J=4-3 v2=1"
+    ],
+    "region": "compact absorbing hot bullet near the star, -60 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.70e15",
+      "error": "0.05e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE transfer equation, v=0 and v2=1 combined",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE transfer equation",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "The continuum and excitation temperatures result to be 3390 and 500 K, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The absorptions of HCN and H13CN are notoriously different: they are point-like, located very close to the star and centred at �60 km s�1 , with widths of � 12 km s�1 ."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "equatorial torus (faint spots), positions A and B; clump C only upper limit",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.48e14 - 4.24e14",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE, optically thin",
+      "components": "torus positions A and B, Table 1; clump C only an upper limit (<4.6e14)",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "170 - 190",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "dust equilibrium temperature assumed for gas",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "We derive temperatures ranging from 170 to 190 K."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5.2",
+       "quote": "The torus presents [HCO+ ]/[CO] ratios of � 10 �4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 6",
+     "quote": "We reported the detection of the HCN, H13CN and HCO+ counterparts of the equatorial torus around � Car described by Smith et al. (2018) from CO J = 2 ! 1 observations."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "the Peanut: asymmetric conical ejecta from the 1890s eruption, 0.1-0.2 arcsec NW of the star",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, optically thin",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 5.3",
+       "quote": "the column density of HCO+ is remarkably enhanced, reaching � 10 16 cm�2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "upper",
+      "unit": "K",
+      "method": "dust equilibrium temperature at projected distance",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "The resulting temperature, of about 500 K, is an upper limit, as we are considering the material that is closest to the star."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "250e-4",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to CO",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The structure is only traced by continuum and HCO+ , and not detected in the other lines."
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "absorbing hot bullet near the star",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.4e14",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "LTE, Tex=500 K",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4",
+     "quote": "It is finally noteworthy the lack of emission or absorption of the other molecules, which indicates that this hot bullet is likely very N-enriched."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Car",
+    "param": "luminosity",
+    "value": "5e6",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 6.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "η Car",
+    "param": "current_mass",
+    "value": "100",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001; Mehner et al. 2010",
+    "note": "η Car A; companion η Car B 30-40 M_sun"
+   },
+   {
+    "target": "η Car",
+    "param": "binarity",
+    "value": "very eccentric binary, LBV + hotter companion of 30-40 M_sun, 5.54-yr orbit",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001; Mehner et al. 2010; Damineli et al. 2000",
+    "note": ""
+   },
+   {
+    "target": "η Car",
+    "param": "distance",
+    "value": "2350",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.35,
+    "origin": "adopted",
+    "cited": "Smith 2006",
+    "note": "±50 pc"
+   },
+   {
+    "target": "η Car",
+    "param": "systemic_velocity",
+    "value": "-19.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -19.7,
+    "origin": "adopted",
+    "cited": "Smith 2004",
+    "note": "LSR"
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "420",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 420,
+    "origin": "adopted",
+    "cited": "Groh et al. 2012",
+    "note": "terminal velocity of the primary wind"
+   },
+   {
+    "target": "η Car",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2019MNRAS.490.1570B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses ALMA archival observations of CO, HCN, H13CN and HCO+ in the inner ejecta and torus of the LBV Eta Car.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We investigated continuum and molecular line emission of four species (CO, HCN, H13CN, and HCO+ ) at 0.8 mm in the inner region around � Car, using ALMA archival observations at a resolution better than 0.2 arcsec.\"}},\"targets\":[\"η Car\"],\"paper_notes\":\"The paper reanalyses ALMA Band 7 archival data covering CO 3-2, HCN 4-3, H13CN 4-3 and HCO+ 4-3 toward Eta Car. These lines trace three structures: the Great Eruption torus, the HCO+-only 'Peanut' (1890s ejecta) and an HCN/H13CN absorbing bullet. Records are split by structure because each comes from a different ejection; the CO absorption at -9 km/s is attributed to a foreground cloud and is not extracted.\",\"observations\":[{\"targets\":[\"η Car\"],\"facility\":\"ALMA Band 7 (project 2016.1.00585.S)\",\"spectral_coverage\":\"four 1 GHz windows targeting CO J=3-2 (345.795989 GHz), H13CN J=4-3 (345.339769 GHz), HCN J=4-3 (354.505475 GHz), HCO+ J=4-3 (356.734223 GHz)\",\"sensitivity\":\"\",\"beam\":\"0.17×0.13 arcsec (P.A. -60°)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The correlator was set to observe four simultaneous spectral windows of 1 GHz each, targeting the rotational lines of CO J = 3 ! 2 (345.795989 GHz), H13CN J = 4 ! 3 (345.339769 GHz), HCN J = 4 ! 3 (354.505475 GHz) and HCO+ J = 4 ! 3 (356.734223 GHz).\"}}],\"records\":[{\"target\":\"η Car\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"clumpy equatorial torus (Great Eruption ejecta), positions A, B and clump C\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.68e18 - 1.23e18\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LTE, optically thin\",\"components\":\"torus positions A, B and clump C, Table 1\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |\"},\"evidence_max\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"170 - 350\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"dust equilibrium temperature assumed for gas\",\"components\":\"torus positions A, B and clump C, Table 1\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |\"},\"evidence_max\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |\"}},{\"kind\":\"mass\",\"value\":\"0.07\",\"error\":\"0.02\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"assumed [CO]/[H2] = 1e-4\",\"evidence\":{\"page\":10,\"location\":\"Sect. 5.4\",\"quote\":\"For the torus, a standard [CO]/[H2] abundance of 10�4 yields a mass of 0.07�0.02 M�.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"In CO, HCN and H13CN we distinguish a clumpy C-shaped structure that surrounds the binary at an average radius of � 2 arcsec -about 4700 au-.\"}},{\"target\":\"η Car\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"the Peanut (1890s ejecta, NW of star)\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.56e18\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"3σ line intensity upper limit, LTE, T=500 K\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 5.3\",\"quote\":\"Towards this region, none of the molecules except HCO+ is detected.\"}},{\"target\":\"η Car\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=3-2\"],\"region\":\"absorbing hot bullet near the star (-60 km/s)\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.28e18\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"LTE, Tex=500 K\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 4\",\"quote\":\"It is finally noteworthy the lack of emission or absorption of the other molecules, which indicates that this hot bullet is likely very N-enriched.\"}},{\"target\":\"η Car\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"clumpy equatorial torus, positions A, B and clump C\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.13e15 - 3.54e15\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LTE, optically thin\",\"components\":\"torus positions A, B and clump C, Table 1\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |\"},\"evidence_max\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"170 - 350\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"dust equilibrium temperature assumed for gas\",\"components\":\"torus positions A, B and clump C, Table 1\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |\"},\"evidence_max\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |\"}},{\"kind\":\"abundance_ratio\",\"value\":\"1.4e-3 - 5.2e-3\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to CO\",\"method\":\"LTE\",\"components\":\"torus positions A, B and clump C, Table 1\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |\"},\"evidence_max\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"0.94 - 1.32\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"[HCN]/[H13CN]\",\"method\":\"LTE\",\"components\":\"torus positions A, B and clump C, Table 1\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |\"},\"evidence_max\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 6\",\"quote\":\"We reported the detection of the HCN, H13CN and HCO+ counterparts of the equatorial torus around � Car described by Smith et al. (2018) from CO J = 2 ! 1 observations.\"}},{\"target\":\"η Car\",\"species\":\"HCN\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"the Peanut (1890s ejecta)\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.81e15\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"3σ line intensity upper limit, LTE, T=500 K\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 5.3\",\"quote\":\"Towards this region, none of the molecules except HCO+ is detected.\"}},{\"target\":\"η Car\",\"species\":\"HCN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3 v=0\",\"J=4-3 v2=1\"],\"region\":\"compact absorbing hot bullet ~0.08 arcsec (180 au) from the star, -60 km/s\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.62e15\",\"error\":\"0.06e15\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE transfer equation, v=0 and v2=1 combined\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE transfer equation\",\"evidence\":{\"page\":7,\"location\":\"Sect. 5.1\",\"quote\":\"The continuum and excitation temperatures result to be 3390 and 500 K, respectively.\"}},{\"kind\":\"abundance_ratio\",\"value\":\"2.2e-3\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"relative to CO\",\"method\":\"LTE\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"0.89\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"[HCN]/[H13CN]\",\"method\":\"LTE\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"Strikingly, we also detected the v2 = 1 lines of HCN and H13CN, as shown in the figure.\"}},{\"target\":\"η Car\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"clumpy equatorial torus, positions A, B and clump C\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.14e15 - 2.68e15\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LTE, optically thin\",\"components\":\"torus positions A, B and clump C, Table 1\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |\"},\"evidence_max\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"170 - 350\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"dust equilibrium temperature assumed for gas\",\"components\":\"torus positions A, B and clump C, Table 1\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |\"},\"evidence_max\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 6\",\"quote\":\"We reported the detection of the HCN, H13CN and HCO+ counterparts of the equatorial torus around � Car described by Smith et al. (2018) from CO J = 2 ! 1 observations.\"}},{\"target\":\"η Car\",\"species\":\"H13CN\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"the Peanut (1890s ejecta)\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.87e15\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"3σ line intensity upper limit, LTE, T=500 K\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 5.3\",\"quote\":\"Towards this region, none of the molecules except HCO+ is detected.\"}},{\"target\":\"η Car\",\"species\":\"H13CN\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3 v=0\",\"J=4-3 v2=1\"],\"region\":\"compact absorbing hot bullet near the star, -60 km/s\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"0.70e15\",\"error\":\"0.05e15\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE transfer equation, v=0 and v2=1 combined\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE transfer equation\",\"evidence\":{\"page\":7,\"location\":\"Sect. 5.1\",\"quote\":\"The continuum and excitation temperatures result to be 3390 and 500 K, respectively.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"The absorptions of HCN and H13CN are notoriously different: they are point-like, located very close to the star and centred at �60 km s�1 , with widths of � 12 km s�1 .\"}},{\"target\":\"η Car\",\"species\":\"HCO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"equatorial torus (faint spots), positions A and B; clump C only upper limit\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.48e14 - 4.24e14\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"cm-2\",\"method\":\"LTE, optically thin\",\"components\":\"torus positions A and B, Table 1; clump C only an upper limit (<4.6e14)\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |\"},\"evidence_max\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |\"}},{\"kind\":\"excitation_temperature\",\"value\":\"170 - 190\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"dust equilibrium temperature assumed for gas\",\"evidence\":{\"page\":7,\"location\":\"Sect. 5.1\",\"quote\":\"We derive temperatures ranging from 170 to 190 K.\"}},{\"kind\":\"abundance_ratio\",\"value\":\"1e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to CO\",\"method\":\"LTE\",\"evidence\":{\"page\":8,\"location\":\"Sect. 5.2\",\"quote\":\"The torus presents [HCO+ ]/[CO] ratios of � 10 �4\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 6\",\"quote\":\"We reported the detection of the HCN, H13CN and HCO+ counterparts of the equatorial torus around � Car described by Smith et al. (2018) from CO J = 2 ! 1 observations.\"}},{\"target\":\"η Car\",\"species\":\"HCO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"the Peanut: asymmetric conical ejecta from the 1890s eruption, 0.1-0.2 arcsec NW of the star\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e16\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE, optically thin\",\"evidence\":{\"page\":9,\"location\":\"Sect. 5.3\",\"quote\":\"the column density of HCO+ is remarkably enhanced, reaching � 10 16 cm�2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"500\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K\",\"method\":\"dust equilibrium temperature at projected distance\",\"evidence\":{\"page\":7,\"location\":\"Sect. 5.1\",\"quote\":\"The resulting temperature, of about 500 K, is an upper limit, as we are considering the material that is closest to the star.\"}},{\"kind\":\"abundance_ratio\",\"value\":\"250e-4\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"relative to CO\",\"method\":\"LTE\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The structure is only traced by continuum and HCO+ , and not detected in the other lines.\"}},{\"target\":\"η Car\",\"species\":\"HCO+\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=4-3\"],\"region\":\"absorbing hot bullet near the star\",\"facility\":\"ALMA Band 7\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3.4e14\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"LTE, Tex=500 K\",\"evidence\":{\"page\":11,\"location\":\"Table 1\",\"quote\":\"| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 4\",\"quote\":\"It is finally noteworthy the lack of emission or absorption of the other molecules, which indicates that this hot bullet is likely very N-enriched.\"}}],\"stellar_parameters\":[{\"target\":\"η Car\",\"param\":\"luminosity\",\"value\":\"5e6\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":6.7,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"η Car\",\"param\":\"current_mass\",\"value\":\"100\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":100,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001; Mehner et al. 2010\",\"note\":\"η Car A; companion η Car B 30-40 M_sun\"},{\"target\":\"η Car\",\"param\":\"binarity\",\"value\":\"very eccentric binary, LBV + hotter companion of 30-40 M_sun, 5.54-yr orbit\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001; Mehner et al. 2010; Damineli et al. 2000\",\"note\":\"\"},{\"target\":\"η Car\",\"param\":\"distance\",\"value\":\"2350\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.35,\"origin\":\"adopted\",\"cited\":\"Smith 2006\",\"note\":\"±50 pc\"},{\"target\":\"η Car\",\"param\":\"systemic_velocity\",\"value\":\"-19.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-19.7,\"origin\":\"adopted\",\"cited\":\"Smith 2004\",\"note\":\"LSR\"},{\"target\":\"η Car\",\"param\":\"expansion_velocity\",\"value\":\"420\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":420,\"origin\":\"adopted\",\"cited\":\"Groh et al. 2012\",\"note\":\"terminal velocity of the primary wind\"},{\"target\":\"η Car\",\"param\":\"spectral_type\",\"value\":\"LBV\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2019MNRAS.490.1570B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses ALMA archival observations of CO, HCN, H13CN and HCO+ in the inner ejecta and torus of the LBV Eta Car.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We investigated continuum and molecular line emission of four species (CO, HCN, H13CN, and HCO+ ) at 0.8 mm in the inner region around � Car, using ALMA archival observations at a resolution better than 0.2 arcsec."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "η Car"
+  ],
+  "paper_notes": "The paper reanalyses ALMA Band 7 archival data covering CO 3-2, HCN 4-3, H13CN 4-3 and HCO+ 4-3 toward Eta Car. These lines trace three structures: the Great Eruption torus, the HCO+-only 'Peanut' (1890s ejecta) and an HCN/H13CN absorbing bullet. Records are split by structure because each comes from a different ejection; the CO absorption at -9 km/s is attributed to a foreground cloud and is not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "ALMA Band 7 (project 2016.1.00585.S)",
+    "spectral_coverage": "four 1 GHz windows targeting CO J=3-2 (345.795989 GHz), H13CN J=4-3 (345.339769 GHz), HCN J=4-3 (354.505475 GHz), HCO+ J=4-3 (356.734223 GHz)",
+    "sensitivity": "",
+    "beam": "0.17×0.13 arcsec (P.A. -60°)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The correlator was set to observe four simultaneous spectral windows of 1 GHz each, targeting the rotational lines of CO J = 3 ! 2 (345.795989 GHz), H13CN J = 4 ! 3 (345.339769 GHz), HCN J = 4 ! 3 (354.505475 GHz) and HCO+ J = 4 ! 3 (356.734223 GHz)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "clumpy equatorial torus (Great Eruption ejecta), positions A, B and clump C",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.68e18 - 1.23e18",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE, optically thin",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "170 - 350",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "dust equilibrium temperature assumed for gas",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "0.07",
+      "error": "0.02",
+      "limit": "none",
+      "unit": "M_sun",
+      "method": "assumed [CO]/[H2] = 1e-4",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.4",
+       "quote": "For the torus, a standard [CO]/[H2] abundance of 10�4 yields a mass of 0.07�0.02 M�."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "In CO, HCN and H13CN we distinguish a clumpy C-shaped structure that surrounds the binary at an average radius of � 2 arcsec -about 4700 au-."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.68e18 - 1.23e18",
+       "tokens": [
+        "0.68",
+        "1.23"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
+      },
+      {
+       "value": "170 - 350",
+       "tokens": [
+        "170",
+        "350"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
+      },
+      {
+       "value": "0.07",
+       "tokens": [
+        "0.07"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "the Peanut (1890s ejecta, NW of star)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.56e18",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "3σ line intensity upper limit, LTE, T=500 K",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 5.3",
+     "quote": "Towards this region, none of the molecules except HCO+ is detected."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "0.56e18",
+       "tokens": [
+        "0.56"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=3-2"
+    ],
+    "region": "absorbing hot bullet near the star (-60 km/s)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.28e18",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "LTE, Tex=500 K",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "standard [CO]/[H2] assumed for the torus mass estimate",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.4",
+       "quote": "For the torus, a standard [CO]/[H2] abundance of 10�4 yields a mass of 0.07�0.02 M�."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "upper",
+      "unit": "K",
+      "method": "dust equilibrium temperature assumed",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4",
+     "quote": "It is finally noteworthy the lack of emission or absorption of the other molecules, which indicates that this hot bullet is likely very N-enriched."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "0.28e18",
+       "tokens": [
+        "0.28"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": false
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "clumpy equatorial torus, positions A, B and clump C",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.13e15 - 3.54e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE, optically thin",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "170 - 350",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "dust equilibrium temperature assumed for gas",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1.4e-3 - 5.2e-3",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to CO",
+      "method": "LTE",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "0.94 - 1.32",
+      "error": "",
+      "limit": "range",
+      "unit": "[HCN]/[H13CN]",
+      "method": "LTE",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 6",
+     "quote": "We reported the detection of the HCN, H13CN and HCO+ counterparts of the equatorial torus around � Car described by Smith et al. (2018) from CO J = 2 ! 1 observations."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "1.13e15 - 3.54e15",
+       "tokens": [
+        "1.13",
+        "3.54"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
+      },
+      {
+       "value": "170 - 350",
+       "tokens": [
+        "170",
+        "350"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
+      },
+      {
+       "value": "1.4e-3 - 5.2e-3",
+       "tokens": [
+        "1.4",
+        "5.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
+      },
+      {
+       "value": "0.94 - 1.32",
+       "tokens": [
+        "0.94",
+        "1.32"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "the Peanut (1890s ejecta)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.81e15",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "3σ line intensity upper limit, LTE, T=500 K",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 5.3",
+     "quote": "Towards this region, none of the molecules except HCO+ is detected."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "0.81e15",
+       "tokens": [
+        "0.81"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3 v=0",
+     "J=4-3 v2=1",
+     "J=4-3"
+    ],
+    "region": "compact absorbing hot bullet ~0.08 arcsec (180 au) from the star, -60 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.62e15",
+      "error": "0.06e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE transfer equation, v=0 and v2=1 combined",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE transfer equation",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "The continuum and excitation temperatures result to be 3390 and 500 K, respectively."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "2.2e-3",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to CO",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "0.89",
+      "error": "",
+      "limit": "none",
+      "unit": "[HCN]/[H13CN]",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "Strikingly, we also detected the v2 = 1 lines of HCN and H13CN, as shown in the figure."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.62e15",
+       "tokens": [
+        "0.62"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.2e-3",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "0.89",
+       "tokens": [
+        "0.89"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "clumpy equatorial torus, positions A, B and clump C",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.14e15 - 2.68e15",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE, optically thin",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "170 - 350",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "dust equilibrium temperature assumed for gas",
+      "components": "torus positions A, B and clump C, Table 1",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 6",
+     "quote": "We reported the detection of the HCN, H13CN and HCO+ counterparts of the equatorial torus around � Car described by Smith et al. (2018) from CO J = 2 ! 1 observations."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "1.14e15 - 2.68e15",
+       "tokens": [
+        "1.14",
+        "2.68"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
+      },
+      {
+       "value": "170 - 350",
+       "tokens": [
+        "170",
+        "350"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H13CN",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "the Peanut (1890s ejecta)",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.87e15",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "3σ line intensity upper limit, LTE, T=500 K",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 5.3",
+     "quote": "Towards this region, none of the molecules except HCO+ is detected."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "0.87e15",
+       "tokens": [
+        "0.87"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "H13CN",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3 v=0",
+     "J=4-3 v2=1",
+     "J=4-3"
+    ],
+    "region": "compact absorbing hot bullet near the star, -60 km/s",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "0.70e15",
+      "error": "0.05e15",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE transfer equation, v=0 and v2=1 combined",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE transfer equation",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "The continuum and excitation temperatures result to be 3390 and 500 K, respectively."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The absorptions of HCN and H13CN are notoriously different: they are point-like, located very close to the star and centred at �60 km s�1 , with widths of � 12 km s�1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.70e15",
+       "tokens": [
+        "0.70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "equatorial torus (faint spots), positions A and B; clump C only upper limit",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.48e14 - 4.24e14",
+      "error": "",
+      "limit": "range",
+      "unit": "cm-2",
+      "method": "LTE, optically thin",
+      "components": "torus positions A and B, Table 1; clump C only an upper limit (<4.6e14)",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "170 - 190",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "dust equilibrium temperature assumed for gas",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "We derive temperatures ranging from 170 to 190 K."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to CO",
+      "method": "LTE",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5.2",
+       "quote": "The torus presents [HCO+ ]/[CO] ratios of � 10 �4"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 6",
+     "quote": "We reported the detection of the HCN, H13CN and HCO+ counterparts of the equatorial torus around � Car described by Smith et al. (2018) from CO J = 2 ! 1 observations."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "1.48e14 - 4.24e14",
+       "tokens": [
+        "1.48",
+        "4.24"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
+      },
+      {
+       "value": "170 - 190",
+       "tokens": [
+        "170",
+        "190"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "the Peanut: asymmetric conical ejecta from the 1890s eruption, 0.1-0.2 arcsec NW of the star",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE, optically thin",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 5.3",
+       "quote": "the column density of HCO+ is remarkably enhanced, reaching � 10 16 cm�2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "upper",
+      "unit": "K",
+      "method": "dust equilibrium temperature at projected distance",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "The resulting temperature, of about 500 K, is an upper limit, as we are considering the material that is closest to the star."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "250e-4",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to CO",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The structure is only traced by continuum and HCO+ , and not detected in the other lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1e16",
+       "tokens": [
+        "1016"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": false
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "250e-4",
+       "tokens": [
+        "250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "η Car",
+    "species": "HCO+",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=4-3"
+    ],
+    "region": "absorbing hot bullet near the star",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.4e14",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "LTE, Tex=500 K",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.12 - 0.25",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to HCN",
+      "method": "LTE",
+      "components": "torus positions A and B and clump C, Table 1; the 0.12 lower end is an upper limit (<0.12) from clump C",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "18",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to HCN",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted reference value for the Peanut mass estimate (Pulliam et al. 2011)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.4",
+       "quote": "by taking a reference value of 10�8 (typically measured in oxygen-rich envelopes, Pulliam et al. 2011)"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.55",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to HCN",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE transfer equation",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4",
+     "quote": "It is finally noteworthy the lack of emission or absorption of the other molecules, which indicates that this hot bullet is likely very N-enriched."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "3.4e14",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "0.12 - 0.25",
+       "tokens": [
+        "0.12",
+        "0.25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
+      },
+      {
+       "value": "18",
+       "tokens": [
+        "18"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-8",
+       "tokens": [
+        "10-8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": false
+      },
+      {
+       "value": "0.55",
+       "tokens": [
+        "0.55"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false
+      },
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Car",
+    "param": "luminosity",
+    "value": "5e6",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 6.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "current_mass",
+    "value": "100",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001; Mehner et al. 2010",
+    "note": "η Car A; companion η Car B 30-40 M_sun",
+    "audit": {
+     "tokens": [
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "binarity",
+    "value": "very eccentric binary, LBV + hotter companion of 30-40 M_sun, 5.54-yr orbit",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001; Mehner et al. 2010; Damineli et al. 2000",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "distance",
+    "value": "2350",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.35,
+    "origin": "adopted",
+    "cited": "Smith 2006",
+    "note": "±50 pc",
+    "audit": {
+     "tokens": [
+      "2350"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "systemic_velocity",
+    "value": "-19.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -19.7,
+    "origin": "adopted",
+    "cited": "Smith 2004",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "19.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "420",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 420,
+    "origin": "adopted",
+    "cited": "Groh et al. 2012",
+    "note": "terminal velocity of the primary wind",
+    "audit": {
+     "tokens": [
+      "420"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "spectral_type",
+    "value": "LBV",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "Gomez et al. 2010; Morris et al. 2017",
+    "note": "material expelled in the 1840s Great Eruption (Homunculus)",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_mass",
+    "value": "0.2-1",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 0.6,
+    "origin": "adopted",
+    "cited": "Smith et al. 2018",
+    "note": "mass of the equatorial CO torus",
+    "audit": {
+     "tokens": [
+      "0.2",
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_mass",
+    "value": "0.07",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "torus mass from CO assuming [CO]/[H2]=1e-4; ±0.02",
+    "audit": {
+     "tokens": [
+      "0.07"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_mass",
+    "value": "0.1-1",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 0.55,
+    "origin": "adopted",
+    "cited": "Ishibashi et al. 2003",
+    "note": "ionized gas ejected in the 1890s eruption",
+    "audit": {
+     "tokens": [
+      "0.1",
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_size",
+    "value": "4700",
+    "unit": "au",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average radius (~2 arcsec) of the clumpy C-shaped torus",
+    "audit": {
+     "tokens": [
+      "4700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "shell_size",
+    "value": "0.6 x 0.4",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "size of the HCO+ Peanut (1890s ejecta)",
+    "audit": {
+     "tokens": [
+      "0.6",
+      "0.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "current_mass",
+    "value": "30-40",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 35,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001; Mehner et al. 2010",
+    "note": "companion η Car B",
+    "audit": {
+     "tokens": [
+      "30",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "expansion_velocity",
+    "value": "40",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "projected velocity of the HCN/H13CN absorbing bullet",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2019,
+ "audit_summary": {
+  "exact": 12
+ }
+}

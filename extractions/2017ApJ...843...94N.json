@@ -1,0 +1,272 @@
+{
+ "bibcode": "2017ApJ...843...94N",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6dcd85c5fc84524929ff1787d9ea4aa7ebf353c30c634d32dae6b0e0b8c8cd64",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 33371,
+    "sha256": "2ac9f1ce8660899c1b820cc7418a80104881a858383cdea8a0bce4a2fe6c98a4"
+   }
+  },
+  "source_sha256": "2ac9f1ce8660899c1b820cc7418a80104881a858383cdea8a0bce4a2fe6c98a4",
+  "started": "2026-11-07T09:31:18+00:00",
+  "finished": "2026-11-07T09:31:40+00:00",
+  "conversation_id": "a6601cb6-7b09-4120-a277-925a78dc735a",
+  "usage": {
+   "input_tokens": 21766,
+   "output_tokens": 2238,
+   "thinking_tokens": 664,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 16977,
+   "total_tokens": 24004,
+   "cost_usd": 0.1815414
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:31:35+00:00",
+    "seconds": 17.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a6601cb6-7b09-4120-a277-925a78dc735a",
+    "usage": {
+     "input_tokens": 21766,
+     "output_tokens": 2238,
+     "thinking_tokens": 664,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 16977,
+     "total_tokens": 24004,
+     "cost_usd": 0.1815414
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "f2051f6eb7d79b85050f0222dcbc5fc723694fce05911cd00242f74717167635",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:31:40+00:00",
+     "seconds": 5.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "ce1de90a-3376-496b-9e4e-e5979b847639",
+     "usage": {
+      "input_tokens": 35066,
+      "output_tokens": 365,
+      "thinking_tokens": 224,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 31757,
+      "total_tokens": 35431,
+      "cost_usd": 0.2620254
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2017ApJ...843...94N\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own SOFIA/GREAT and Effelsberg observations of H2O maser lines toward the red supergiant VY CMa, along with AGB stars that are outside the atlas scope.\",\"evidence\":{\"page\":2,\"location\":\"Abstract\",\"quote\":\"Using the GREAT instrument on SOFIA, we have detected emission in the 1.296411 THz 827 - 734 transition of water toward three oxygen-rich evolved stars: W Hya, U Her, and VY CMa.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports SOFIA/GREAT observations of THz water lines (1.278, 1.296 and 1.885 THz) and Effelsberg observations of the 22 GHz water maser toward four O-rich evolved stars. Only VY CMa (a red supergiant) is an evolved massive star, so it gets a single H2O maser record. W Hya, U Her and R Aql are AGB/Mira stars and are left out; the H2O model abundance belongs to W Hya only.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"SOFIA GREAT L1 (FFT4G)\",\"spectral_coverage\":\"1.278 and 1.296 THz water lines\",\"sensitivity\":\"\",\"beam\":\"~20\\\" (HPBW at 1.296 THz)\",\"evidence\":{\"page\":7,\"location\":\"Sect. 2\",\"quote\":\"The 1.278 and 1.296 THz water lines were observed in the upper sideband of the L1 receiver of GREAT using the FFT4G backend\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"SOFIA GREAT LFA\",\"spectral_coverage\":\"1.885 THz water line\",\"sensitivity\":\"\",\"beam\":\"~14\\\" (HPBW)\",\"evidence\":{\"page\":7,\"location\":\"Sect. 2\",\"quote\":\"The 1.885 THz water line was observed simultaneously in the lower sideband of the LFA receiver.\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"Effelsberg 100-m\",\"spectral_coverage\":\"22.23508 GHz 616 - 523 transition\",\"sensitivity\":\"\",\"beam\":\"41\\\" (HPBW)\",\"evidence\":{\"page\":8,\"location\":\"Sect. 2\",\"quote\":\"We used the Effelsberg 100-m telescope to carry out observations of the 22.23508 GHz 616 - 523 transition toward all four sources.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"616 - 523\",\"743 - 652\",\"827 - 734\",\"845 - 752\"],\"region\":\"circumstellar envelope (unresolved)\",\"facility\":\"SOFIA GREAT; Effelsberg 100-m\",\"observations\":[0,1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3\",\"quote\":\"The 1.885 THz line was clearly detected toward W Hya and VY CMa. A search for the 1.278 THz line was only conducted toward one source, VY CMa, and led to a clear detection.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1200 ±115\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.2,\"origin\":\"adopted\",\"cited\":\"Z12\",\"note\":\"Z12 = Zhang et al. 2012\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"17.6 ± 1.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":17.6,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M5eIbp(C6,3)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"150\",\"unit\":\"10-6 M⊙ yr-1\",\"limit\":\"none\",\"numeric\":0.00015,\"origin\":\"adopted\",\"cited\":\"R10\",\"note\":\"R10 = Royer et al. 2010\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2017ApJ...843...94N",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own SOFIA/GREAT and Effelsberg observations of H2O maser lines toward the red supergiant VY CMa, along with AGB stars that are outside the atlas scope.",
+   "evidence": {
+    "page": 2,
+    "location": "Abstract",
+    "quote": "Using the GREAT instrument on SOFIA, we have detected emission in the 1.296411 THz 827 - 734 transition of water toward three oxygen-rich evolved stars: W Hya, U Her, and VY CMa."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports SOFIA/GREAT observations of THz water lines (1.278, 1.296 and 1.885 THz) and Effelsberg observations of the 22 GHz water maser toward four O-rich evolved stars. Only VY CMa (a red supergiant) is an evolved massive star, so it gets a single H2O maser record. W Hya, U Her and R Aql are AGB/Mira stars and are left out; the H2O model abundance belongs to W Hya only.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "SOFIA GREAT L1 (FFT4G)",
+    "spectral_coverage": "1.278 and 1.296 THz water lines",
+    "sensitivity": "",
+    "beam": "~20\" (HPBW at 1.296 THz)",
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 2",
+     "quote": "The 1.278 and 1.296 THz water lines were observed in the upper sideband of the L1 receiver of GREAT using the FFT4G backend"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 7
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "SOFIA GREAT LFA",
+    "spectral_coverage": "1.885 THz water line",
+    "sensitivity": "",
+    "beam": "~14\" (HPBW)",
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 2",
+     "quote": "The 1.885 THz water line was observed simultaneously in the lower sideband of the LFA receiver."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 7
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Effelsberg 100-m",
+    "spectral_coverage": "22.23508 GHz 616 - 523 transition",
+    "sensitivity": "",
+    "beam": "41\" (HPBW)",
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 2",
+     "quote": "We used the Effelsberg 100-m telescope to carry out observations of the 22.23508 GHz 616 - 523 transition toward all four sources."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 8
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "616 - 523",
+     "743 - 652",
+     "827 - 734",
+     "845 - 752"
+    ],
+    "region": "circumstellar envelope (unresolved)",
+    "facility": "SOFIA GREAT; Effelsberg 100-m",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3",
+     "quote": "The 1.885 THz line was clearly detected toward W Hya and VY CMa. A search for the 1.278 THz line was only conducted toward one source, VY CMa, and led to a clear detection."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1200 ±115",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Z12",
+    "note": "Z12 = Zhang et al. 2012",
+    "audit": {
+     "tokens": [
+      "1200",
+      "115"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "17.6 ± 1.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.6,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "17.6",
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5eIbp(C6,3)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "150",
+    "unit": "10-6 M⊙ yr-1",
+    "limit": "none",
+    "numeric": 0.00015,
+    "origin": "adopted",
+    "cited": "R10",
+    "note": "R10 = Royer et al. 2010",
+    "audit": {
+     "tokens": [
+      "150"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2017,
+ "audit_summary": {
+  "exact": 1
+ }
+}

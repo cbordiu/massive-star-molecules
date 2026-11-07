@@ -1,0 +1,1051 @@
+{
+ "bibcode": "2011A&A...532A.138T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "bd9a702758220c9a207a724628c66768ad51558f1e6f778b46eedb803fb84130",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 80272,
+    "sha256": "599fc2f6b4e974aec27c85181e903a9a5443a28e7b874ea63d2d7316a08367ea"
+   }
+  },
+  "source_sha256": "599fc2f6b4e974aec27c85181e903a9a5443a28e7b874ea63d2d7316a08367ea",
+  "started": "2026-11-06T20:29:43+00:00",
+  "finished": "2026-11-06T20:31:03+00:00",
+  "conversation_id": "80433580-a820-44dd-8dd0-6ed787cf294d",
+  "usage": {
+   "input_tokens": 88583,
+   "output_tokens": 8940,
+   "thinking_tokens": 1192,
+   "cache_read_tokens": 46391,
+   "cache_write_tokens": 42188,
+   "total_tokens": 97523,
+   "cost_usd": 0.5255982
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:30:47+00:00",
+    "seconds": 64.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "80433580-a820-44dd-8dd0-6ed787cf294d",
+    "usage": {
+     "input_tokens": 88583,
+     "output_tokens": 8940,
+     "thinking_tokens": 1192,
+     "cache_read_tokens": 46391,
+     "cache_write_tokens": 42188,
+     "total_tokens": 97523,
+     "cost_usd": 0.5255982
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8ae22f416da41489e72836ee212c97cfab0f7aebe3498b404d237c43bceff57c",
+   "notes": "I added TiO and ScO transitions that appear only in the Fig. 1 line labels. I also added three stellar parameters: the spectral type M6±2 from the comparison spectra, the re-derived 2005 effective temperature of about 3200 K, and the 120–200 km/s range of outflow velocities.",
+   "added": [
+    "transition V838 Mon TiO α (4,2)",
+    "transition V838 Mon TiO α (5,3)",
+    "transition V838 Mon TiO α (2,1)",
+    "transition V838 Mon TiO α (1,3)",
+    "transition V838 Mon TiO γ' (2,0)",
+    "transition V838 Mon TiO γ' (3,0)",
+    "transition V838 Mon TiO γ' (3,1)",
+    "transition V838 Mon TiO γ' (2,2)",
+    "transition V838 Mon TiO γ (3,2)",
+    "transition V838 Mon TiO γ (7,5)",
+    "transition V838 Mon TiO b-X (0,0)",
+    "transition V838 Mon ScO A-X (1,0)",
+    "transition V838 Mon ScO A-X (1,1)",
+    "parameter V838 Mon spectral_type=M6±2",
+    "parameter V838 Mon teff=3200",
+    "parameter V838 Mon expansion_velocity=120-200"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:31:03+00:00",
+     "seconds": 15.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6cfb585f-bc5a-439f-b414-2575f9ef45a6",
+     "usage": {
+      "input_tokens": 77449,
+      "output_tokens": 1645,
+      "thinking_tokens": 693,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 74140,
+      "total_tokens": 79094,
+      "cost_usd": 0.6266894
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2011A&A...532A.138T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own UVES optical absorption bands of TiO, VO, ScO, YO and AlO in V838 Mon, an object that declined as a late M-type supergiant, and attributes the low-excitation, high-outflow-velocity bands to the 2002 ejecta.",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 3.6",
+    "quote": "We identified bands of TiO, VO, ScO, YO, and AlO. Most of the molecular bands are significantly deeper than in standard stars of a similar spectral type to V838 Mon."
+   }
+  },
+  "targets": [
+   "V838 Mon"
+  ],
+  "paper_notes": "The paper presents 2009 UVES/VLT optical spectra of the red-nova remnant V838 Mon, which shows absorption bands of TiO, VO, ScO, YO and AlO. The paper models these bands with an absorbing layer above the photosphere and assigns the high-velocity bands to the 2002 ejecta. Inclusion is borderline: V838 Mon is a merger remnant in a supergiant-like state (M6.3 I, about 1.5e4 L_sun). One record per molecule was extracted, each with its excitation temperature.",
+  "observations": [
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "VLT UVES (red arm 580 setting)",
+    "spectral_coverage": "47706825 Å with an inter-chip gap between 5785 Å and 5820 Å",
+    "sensitivity": "S/N up to 120",
+    "beam": "0.7 arcsec slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "The observations were performed in the UVES standard red arm 580 setting, which gives a spectral coverage of 47706825 Å with an inter-chip gap between 5785 Å and 5820 Å."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V838 Mon",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "α (0,0)",
+     "α (1,0)",
+     "α (2,0)",
+     "α (3,1)",
+     "α (3,2)",
+     "α (2,2)",
+     "α (3,3)",
+     "α (0,1)",
+     "α (1,2)",
+     "α (0,2)",
+     "β (0,0)",
+     "β (1,1)",
+     "β (2,2)",
+     "γ (1,0)",
+     "γ (2,0)",
+     "γ (2,1)",
+     "γ (3,0)",
+     "γ (3,1)",
+     "γ (4,2)",
+     "γ (5,3)",
+     "γ (6,4)",
+     "γ' (0,0)",
+     "γ' (1,0)",
+     "γ' (1,1)",
+     "γ' (2,1)",
+     "γ' (4,2)",
+     "f 1∆-a 1∆ (0,0)"
+    ],
+    "region": "absorbing layer above the photosphere; low-excitation bands at high outflow velocities in the 2002 ejecta, excited bands at +88 km/s (infall)",
+    "facility": "VLT UVES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "simulation of homogeneous absorbing layer, TiO γ (1,0) band (approximate); (2,1) band requires >750 K",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.6.1",
+       "quote": "The shape of the TiO γ (1,0) band can be well reproduced by a layer of gas excited to ∼500 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.6.1",
+     "quote": "From the bands with relatively sharp heads we were able to identify four velocity components, i.e. -125, -88, 8, and 88 km s -1 , which are marked in Fig. 5."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "VO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "C-X (0,0)",
+     "C-X (1,0)",
+     "C-X (2,0)",
+     "C-X (3,1)"
+    ],
+    "region": "absorbing gas above the photosphere / 2002 ejecta (-74 km/s component)",
+    "facility": "VLT UVES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "simulation of the (0,0) band",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.6.4",
+       "quote": "From our simulations of the (0,0) band in 2009, we can infer an excitation temperature of ∼300 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.6.4",
+     "quote": "In the observed spectral range only vibrational bands of the VO C 4 Σ - - X 4 Σ - electronic system are observed."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "ScO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X (0,0)",
+     "A-X (0,1)"
+    ],
+    "region": "absorbing layer above the photosphere; several velocity components",
+    "facility": "VLT UVES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "350",
+      "error": "",
+      "limit": "upper",
+      "unit": "K",
+      "method": "band simulation of the dominant Q and P branch contours",
+      "components": "Dominant Q/P contours; the high-excitation R head needs >750 K",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.6.2",
+       "quote": "indicate velocities as low as -10 km s -1 and an excitation temperature below 350 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.6.2",
+     "quote": "The shape of two components of the ScO A 2 Π-X 2 Σ + (0,0) band is very similar to that observed in 2005."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "YO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X (0,0)",
+     "A-X (1,1)"
+    ],
+    "region": "absorbing gas above the photosphere",
+    "facility": "VLT UVES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "350 - 500",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "band simulation",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.6.3",
+       "quote": "The YO subband of A 2 Π-X 2 Σ + (0,0) at 5975 Å is well reproduced when assuming an excitation temperature in the range of 350 - 500 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.6.3",
+     "quote": "The YO subband of A 2 Π-X 2 Σ + (0,0) at 5975 Å is well reproduced when assuming an excitation temperature in the range of 350 - 500 K."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "B-X (0,0)",
+     "B-X (0,1)",
+     "B-X (1,2)",
+     "B-X (2,2)",
+     "B-X (2,3)",
+     "B-X (2,4)",
+     "B-X (3,3)",
+     "B-X (3,4)"
+    ],
+    "region": "photosphere/wind; possibly a postshock region (sharp heads at 8 km/s)",
+    "facility": "VLT UVES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational contour simulation (approximate)",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.6.5",
+       "quote": "The rotational contours of the AlO bands are relatively well reproduced if the excitation temperature is of ∼1500K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.6.5",
+     "quote": "All AlO B-X bands originating from excited vibrational levels have sharp band-heads at ∼8 km s -1 , with a tendency to shift up to ∼25 km s -1 with the increasing vibrational number of the lower level."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "M6.3 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from photometric SED fit, 2008-2009"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "3270",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3270,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from spectral type via Levesque et al. 2005 calibration"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "6.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.5,
+    "origin": "adopted",
+    "cited": "Afsar & Bond 2007; Kamiński et al. 2007; Sparks et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "V838 Mon",
+    "param": "radius",
+    "value": "380",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 380,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "effective radius"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "luminosity",
+    "value": "1.5e4",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 4.18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "71",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 71,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "heliocentric; VLSR = 54 km/s"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "current_mass",
+    "value": "8",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Tylenda et al. 2005",
+    "note": "used to compute the free-fall velocity"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.04",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 0.04,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expanding 2002 shell, from 2005 column density"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "215",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 215,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum outflow velocity"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "B3 V companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Munari et al. 2002b",
+    "note": "companion engulfed in dusty ejecta by 2009"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2011A&A...532A.138T\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own UVES optical absorption bands of TiO, VO, ScO, YO and AlO in V838 Mon, an object that declined as a late M-type supergiant, and attributes the low-excitation, high-outflow-velocity bands to the 2002 ejecta.\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.6\",\"quote\":\"We identified bands of TiO, VO, ScO, YO, and AlO. Most of the molecular bands are significantly deeper than in standard stars of a similar spectral type to V838 Mon.\"}},\"targets\":[\"V838 Mon\"],\"paper_notes\":\"The paper presents 2009 UVES/VLT optical spectra of the red-nova remnant V838 Mon, which shows absorption bands of TiO, VO, ScO, YO and AlO. The paper models these bands with an absorbing layer above the photosphere and assigns the high-velocity bands to the 2002 ejecta. Inclusion is borderline: V838 Mon is a merger remnant in a supergiant-like state (M6.3 I, about 1.5e4 L_sun). One record per molecule was extracted, each with its excitation temperature.\",\"observations\":[{\"targets\":[\"V838 Mon\"],\"facility\":\"VLT UVES (red arm 580 setting)\",\"spectral_coverage\":\"47706825 Å with an inter-chip gap between 5785 Å and 5820 Å\",\"sensitivity\":\"S/N up to 120\",\"beam\":\"0.7 arcsec slit\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"The observations were performed in the UVES standard red arm 580 setting, which gives a spectral coverage of 47706825 Å with an inter-chip gap between 5785 Å and 5820 Å.\"}}],\"records\":[{\"target\":\"V838 Mon\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"α (0,0)\",\"α (1,0)\",\"α (2,0)\",\"α (3,1)\",\"α (3,2)\",\"α (2,2)\",\"α (3,3)\",\"α (0,1)\",\"α (1,2)\",\"α (0,2)\",\"β (0,0)\",\"β (1,1)\",\"β (2,2)\",\"γ (1,0)\",\"γ (2,0)\",\"γ (2,1)\",\"γ (3,0)\",\"γ (3,1)\",\"γ (4,2)\",\"γ (5,3)\",\"γ (6,4)\",\"γ' (0,0)\",\"γ' (1,0)\",\"γ' (1,1)\",\"γ' (2,1)\",\"γ' (4,2)\",\"f 1∆-a 1∆ (0,0)\"],\"region\":\"absorbing layer above the photosphere; low-excitation bands at high outflow velocities in the 2002 ejecta, excited bands at +88 km/s (infall)\",\"facility\":\"VLT UVES\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"simulation of homogeneous absorbing layer, TiO γ (1,0) band (approximate); (2,1) band requires >750 K\",\"evidence\":{\"page\":8,\"location\":\"Sect. 3.6.1\",\"quote\":\"The shape of the TiO γ (1,0) band can be well reproduced by a layer of gas excited to ∼500 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. 3.6.1\",\"quote\":\"From the bands with relatively sharp heads we were able to identify four velocity components, i.e. -125, -88, 8, and 88 km s -1 , which are marked in Fig. 5.\"}},{\"target\":\"V838 Mon\",\"species\":\"VO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"C-X (0,0)\",\"C-X (1,0)\",\"C-X (2,0)\",\"C-X (3,1)\"],\"region\":\"absorbing gas above the photosphere / 2002 ejecta (-74 km/s component)\",\"facility\":\"VLT UVES\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"300\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"simulation of the (0,0) band\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.6.4\",\"quote\":\"From our simulations of the (0,0) band in 2009, we can infer an excitation temperature of ∼300 K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.6.4\",\"quote\":\"In the observed spectral range only vibrational bands of the VO C 4 Σ - - X 4 Σ - electronic system are observed.\"}},{\"target\":\"V838 Mon\",\"species\":\"ScO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"A-X (0,0)\",\"A-X (0,1)\"],\"region\":\"absorbing layer above the photosphere; several velocity components\",\"facility\":\"VLT UVES\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"350\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K\",\"method\":\"band simulation of the dominant Q and P branch contours\",\"components\":\"Dominant Q/P contours; the high-excitation R head needs >750 K\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.6.2\",\"quote\":\"indicate velocities as low as -10 km s -1 and an excitation temperature below 350 K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.6.2\",\"quote\":\"The shape of two components of the ScO A 2 Π-X 2 Σ + (0,0) band is very similar to that observed in 2005.\"}},{\"target\":\"V838 Mon\",\"species\":\"YO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"A-X (0,0)\",\"A-X (1,1)\"],\"region\":\"absorbing gas above the photosphere\",\"facility\":\"VLT UVES\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"350 - 500\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"band simulation\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.6.3\",\"quote\":\"The YO subband of A 2 Π-X 2 Σ + (0,0) at 5975 Å is well reproduced when assuming an excitation temperature in the range of 350 - 500 K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.6.3\",\"quote\":\"The YO subband of A 2 Π-X 2 Σ + (0,0) at 5975 Å is well reproduced when assuming an excitation temperature in the range of 350 - 500 K.\"}},{\"target\":\"V838 Mon\",\"species\":\"AlO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"B-X (0,0)\",\"B-X (0,1)\",\"B-X (1,2)\",\"B-X (2,2)\",\"B-X (2,3)\",\"B-X (2,4)\",\"B-X (3,3)\",\"B-X (3,4)\"],\"region\":\"photosphere/wind; possibly a postshock region (sharp heads at 8 km/s)\",\"facility\":\"VLT UVES\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational contour simulation (approximate)\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.6.5\",\"quote\":\"The rotational contours of the AlO bands are relatively well reproduced if the excitation temperature is of ∼1500K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 3.6.5\",\"quote\":\"All AlO B-X bands originating from excited vibrational levels have sharp band-heads at ∼8 km s -1 , with a tendency to shift up to ∼25 km s -1 with the increasing vibrational number of the lower level.\"}}],\"stellar_parameters\":[{\"target\":\"V838 Mon\",\"param\":\"spectral_type\",\"value\":\"M6.3 I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from photometric SED fit, 2008-2009\"},{\"target\":\"V838 Mon\",\"param\":\"teff\",\"value\":\"3270\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":3270,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from spectral type via Levesque et al. 2005 calibration\"},{\"target\":\"V838 Mon\",\"param\":\"distance\",\"value\":\"6.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":6.5,\"origin\":\"adopted\",\"cited\":\"Afsar & Bond 2007; Kamiński et al. 2007; Sparks et al. 2008\",\"note\":\"\"},{\"target\":\"V838 Mon\",\"param\":\"radius\",\"value\":\"380\",\"unit\":\"R_sun\",\"limit\":\"approx\",\"numeric\":380,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"effective radius\"},{\"target\":\"V838 Mon\",\"param\":\"luminosity\",\"value\":\"1.5e4\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":4.18,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"V838 Mon\",\"param\":\"systemic_velocity\",\"value\":\"71\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":71,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"heliocentric; VLSR = 54 km/s\"},{\"target\":\"V838 Mon\",\"param\":\"current_mass\",\"value\":\"8\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":8,\"origin\":\"adopted\",\"cited\":\"Tylenda et al. 2005\",\"note\":\"used to compute the free-fall velocity\"},{\"target\":\"V838 Mon\",\"param\":\"shell_mass\",\"value\":\"0.04\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":0.04,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"expanding 2002 shell, from 2005 column density\"},{\"target\":\"V838 Mon\",\"param\":\"expansion_velocity\",\"value\":\"215\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":215,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"maximum outflow velocity\"},{\"target\":\"V838 Mon\",\"param\":\"binarity\",\"value\":\"B3 V companion\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Munari et al. 2002b\",\"note\":\"companion engulfed in dusty ejecta by 2009\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2011A&A...532A.138T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own UVES optical absorption bands of TiO, VO, ScO, YO and AlO in V838 Mon, an object that declined as a late M-type supergiant, and attributes the low-excitation, high-outflow-velocity bands to the 2002 ejecta.",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 3.6",
+    "quote": "We identified bands of TiO, VO, ScO, YO, and AlO. Most of the molecular bands are significantly deeper than in standard stars of a similar spectral type to V838 Mon."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 8
+   }
+  },
+  "targets": [
+   "V838 Mon"
+  ],
+  "paper_notes": "The paper presents 2009 UVES/VLT optical spectra of the red-nova remnant V838 Mon, which shows absorption bands of TiO, VO, ScO, YO and AlO. The paper models these bands with an absorbing layer above the photosphere and assigns the high-velocity bands to the 2002 ejecta. Inclusion is borderline: V838 Mon is a merger remnant in a supergiant-like state (M6.3 I, about 1.5e4 L_sun). One record per molecule was extracted, each with its excitation temperature.",
+  "observations": [
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "VLT UVES (red arm 580 setting)",
+    "spectral_coverage": "47706825 Å with an inter-chip gap between 5785 Å and 5820 Å",
+    "sensitivity": "S/N up to 120",
+    "beam": "0.7 arcsec slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "The observations were performed in the UVES standard red arm 580 setting, which gives a spectral coverage of 47706825 Å with an inter-chip gap between 5785 Å and 5820 Å."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V838 Mon",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "α (0,0)",
+     "α (1,0)",
+     "α (2,0)",
+     "α (3,1)",
+     "α (3,2)",
+     "α (2,2)",
+     "α (3,3)",
+     "α (0,1)",
+     "α (1,2)",
+     "α (0,2)",
+     "β (0,0)",
+     "β (1,1)",
+     "β (2,2)",
+     "γ (1,0)",
+     "γ (2,0)",
+     "γ (2,1)",
+     "γ (3,0)",
+     "γ (3,1)",
+     "γ (4,2)",
+     "γ (5,3)",
+     "γ (6,4)",
+     "γ' (0,0)",
+     "γ' (1,0)",
+     "γ' (1,1)",
+     "γ' (2,1)",
+     "γ' (4,2)",
+     "f 1∆-a 1∆ (0,0)",
+     "α (4,2)",
+     "α (5,3)",
+     "α (2,1)",
+     "α (1,3)",
+     "γ' (2,0)",
+     "γ' (3,0)",
+     "γ' (3,1)",
+     "γ' (2,2)",
+     "γ (3,2)",
+     "γ (7,5)",
+     "b-X (0,0)"
+    ],
+    "region": "absorbing layer above the photosphere; low-excitation bands at high outflow velocities in the 2002 ejecta, excited bands at +88 km/s (infall)",
+    "facility": "VLT UVES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "simulation of homogeneous absorbing layer, TiO γ (1,0) band (approximate); (2,1) band requires >750 K",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 3.6.1",
+       "quote": "The shape of the TiO γ (1,0) band can be well reproduced by a layer of gas excited to ∼500 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. 3.6.1",
+     "quote": "From the bands with relatively sharp heads we were able to identify four velocity components, i.e. -125, -88, 8, and 88 km s -1 , which are marked in Fig. 5."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "VO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "C-X (0,0)",
+     "C-X (1,0)",
+     "C-X (2,0)",
+     "C-X (3,1)"
+    ],
+    "region": "absorbing gas above the photosphere / 2002 ejecta (-74 km/s component)",
+    "facility": "VLT UVES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "simulation of the (0,0) band",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.6.4",
+       "quote": "From our simulations of the (0,0) band in 2009, we can infer an excitation temperature of ∼300 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.6.4",
+     "quote": "In the observed spectral range only vibrational bands of the VO C 4 Σ - - X 4 Σ - electronic system are observed."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "300",
+       "tokens": [
+        "300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "ScO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X (0,0)",
+     "A-X (0,1)",
+     "A-X (1,0)",
+     "A-X (1,1)"
+    ],
+    "region": "absorbing layer above the photosphere; several velocity components",
+    "facility": "VLT UVES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "350",
+      "error": "",
+      "limit": "upper",
+      "unit": "K",
+      "method": "band simulation of the dominant Q and P branch contours",
+      "components": "Dominant Q/P contours; the high-excitation R head needs >750 K",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.6.2",
+       "quote": "indicate velocities as low as -10 km s -1 and an excitation temperature below 350 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.6.2",
+     "quote": "The shape of two components of the ScO A 2 Π-X 2 Σ + (0,0) band is very similar to that observed in 2005."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "350",
+       "tokens": [
+        "350"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "YO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X (0,0)",
+     "A-X (1,1)"
+    ],
+    "region": "absorbing gas above the photosphere",
+    "facility": "VLT UVES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "350 - 500",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "band simulation",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.6.3",
+       "quote": "The YO subband of A 2 Π-X 2 Σ + (0,0) at 5975 Å is well reproduced when assuming an excitation temperature in the range of 350 - 500 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.6.3",
+     "quote": "The YO subband of A 2 Π-X 2 Σ + (0,0) at 5975 Å is well reproduced when assuming an excitation temperature in the range of 350 - 500 K."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "350 - 500",
+       "tokens": [
+        "350",
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "B-X (0,0)",
+     "B-X (0,1)",
+     "B-X (1,2)",
+     "B-X (2,2)",
+     "B-X (2,3)",
+     "B-X (2,4)",
+     "B-X (3,3)",
+     "B-X (3,4)"
+    ],
+    "region": "photosphere/wind; possibly a postshock region (sharp heads at 8 km/s)",
+    "facility": "VLT UVES",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational contour simulation (approximate)",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.6.5",
+       "quote": "The rotational contours of the AlO bands are relatively well reproduced if the excitation temperature is of ∼1500K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.6.5",
+     "quote": "All AlO B-X bands originating from excited vibrational levels have sharp band-heads at ∼8 km s -1 , with a tendency to shift up to ∼25 km s -1 with the increasing vibrational number of the lower level."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": [
+      {
+       "value": "1500",
+       "tokens": [
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "M6.3 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from photometric SED fit, 2008-2009",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "3270",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3270,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from spectral type via Levesque et al. 2005 calibration",
+    "audit": {
+     "tokens": [
+      "3270"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "6.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.5,
+    "origin": "adopted",
+    "cited": "Afsar & Bond 2007; Kamiński et al. 2007; Sparks et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "radius",
+    "value": "380",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 380,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "effective radius",
+    "audit": {
+     "tokens": [
+      "380"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "luminosity",
+    "value": "1.5e4",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 4.18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "systemic_velocity",
+    "value": "71",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 71,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "heliocentric; VLSR = 54 km/s",
+    "audit": {
+     "tokens": [
+      "71"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "current_mass",
+    "value": "8",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 8,
+    "origin": "adopted",
+    "cited": "Tylenda et al. 2005",
+    "note": "used to compute the free-fall velocity",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.04",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 0.04,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expanding 2002 shell, from 2005 column density",
+    "audit": {
+     "tokens": [
+      "0.04"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "215",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 215,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum outflow velocity",
+    "audit": {
+     "tokens": [
+      "215"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "B3 V companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Munari et al. 2002b",
+    "note": "companion engulfed in dusty ejecta by 2009",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "M6±2",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from comparison with Paranal Atlas UVES spectra of red giants, 2009",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "3200",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3200,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "2005 epoch, re-derived with Levesque et al. 2005 calibration",
+    "audit": {
+     "tokens": [
+      "3200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "120-200",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 160,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outflow velocities implied by the high-velocity molecular and atomic absorptions (2002 ejecta)",
+    "audit": {
+     "tokens": [
+      "120",
+      "200"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2011,
+ "audit_summary": {
+  "exact": 5
+ }
+}

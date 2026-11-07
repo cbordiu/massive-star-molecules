@@ -1,0 +1,661 @@
+{
+ "bibcode": "2011ApJ...728..149V",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "e49148c3d5a46326ea307d02f5627e2329916ff7caf427d7f900ae339fff0739",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 43817,
+    "sha256": "feda7c505299b7bd2d08438f8d86b438619246e884e7df567453eeedc924edb4"
+   }
+  },
+  "source_sha256": "feda7c505299b7bd2d08438f8d86b438619246e884e7df567453eeedc924edb4",
+  "started": "2026-11-06T20:28:31+00:00",
+  "finished": "2026-11-06T20:29:08+00:00",
+  "conversation_id": "e1567456-791a-47ba-aab2-a03f3817c5e9",
+  "usage": {
+   "input_tokens": 28039,
+   "output_tokens": 2975,
+   "thinking_tokens": 770,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 23250,
+   "total_tokens": 31014,
+   "cost_usd": 0.2464654
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:28:55+00:00",
+    "seconds": 23.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "e1567456-791a-47ba-aab2-a03f3817c5e9",
+    "usage": {
+     "input_tokens": 28039,
+     "output_tokens": 2975,
+     "thinking_tokens": 770,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 23250,
+     "total_tokens": 31014,
+     "cost_usd": 0.2464654
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "55b4107ea3f0434952a02dad128cdba6aeea120631565a0d4e7e2ea1d65cec4e",
+   "notes": "Added stellar parameters for VX Sgr: Netzer 1989 mass-loss rate, Monnier et al. 2004 angular radius, Murakawa et al. 2003 inner and outer expansion velocities, and the ~1300 AU dust region radius; no molecular records missing.",
+   "added": [
+    "parameter VX Sgr mass_loss_rate=3.2e-5",
+    "parameter VX Sgr radius=4.35",
+    "parameter VX Sgr expansion_velocity=10",
+    "parameter VX Sgr expansion_velocity=20",
+    "parameter VX Sgr shell_size=1300"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:29:08+00:00",
+     "seconds": 13.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "9ae51b47-46a1-45d1-ad02-22878767cbbe",
+     "usage": {
+      "input_tokens": 48417,
+      "output_tokens": 1333,
+      "thinking_tokens": 285,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 45108,
+      "total_tokens": 49750,
+      "cost_usd": 0.3881934
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2011ApJ...728..149V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new SMA observations of SiO masers and thermal SO emission around the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The J = 5-4, v = 1 28 SiO and v = 0 29SiO masers of VX Sgr are shown to be highly linearly polarized with a polarization from ∼ 5 - 60%."
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper uses SMA 1.4 mm observations of J=5-4 28SiO and 29SiO masers and SO 5_5-4_4 emission toward the red supergiant VX Sgr and the AGB star W Hya. Only VX Sgr is an evolved massive star, so records were extracted for VX Sgr only. These are 28SiO (v=1 detected, v=2 not detected), 29SiO v=0 and SO.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "SMA 1.4 mm (214.8 GHz, 2 GHz band)",
+    "spectral_coverage": "2 GHz band centered at 214.8 GHz (28SiO v=1 215.5959 GHz, v=2 214.0885 GHz, 29SiO v=0, SO 5_5-4_4)",
+    "sensitivity": "channel rms ~0.05 Jy beam-1 at 400 kHz (~0.56 km s-1)",
+    "beam": "~1.5 × 1.0 arcseconds",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations were centered at 214.8 GHz (λ = 1.4 mm) to allow simultaneous observation of both the v = 1 and v = 2 28SiO maser lines at 215.5959 and 214.0885 GHz respectively in one 2 GHz band."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=5-4",
+     "v=2 J=5-4"
+    ],
+    "region": "within ~60 mas (~100 AU) of the star; v=1 spots offset ~28 mas NW of dust peak; v=2 not detected",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The J = 5-4, v = 1 28 SiO and v = 0 29SiO masers of VX Sgr are shown to be highly linearly polarized with a polarization from ∼ 5 - 60%."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=0 J=5-4"
+    ],
+    "region": "ring-like distribution around dust peak, inner radius ~18 mas",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The J = 5-4, v = 1 28 SiO and v = 0 29SiO masers of VX Sgr are shown to be highly linearly polarized with a polarization from ∼ 5 - 60%."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "5_5-4_4"
+    ],
+    "region": "compact, peaks at dust position",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.4",
+     "quote": "Emission from the SO 55 - 44 transition at 215.2 GHz was detected for both VX Sgr and W Hya and is shown in Fig. 1."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.57",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "adopted",
+    "cited": "Chen et al. 2007",
+    "note": "± 0.27 kpc"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "",
+    "note": "from 732 d period assuming Mira P-L relation"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "Vlsr"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "3200",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3200,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2004",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "1.0e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2004",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "15",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Murakawa et al. 2003",
+    "note": "average of 10 and 20 km/s"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "5.3e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.3e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "recent rate from 1.4 mm dust continuum, gas-to-dust 100"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_mass",
+    "value": "2.1e-2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.021,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "gas+dust mass within ~1300 AU; dust mass 2.1e-4 M_sun"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2011ApJ...728..149V\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new SMA observations of SiO masers and thermal SO emission around the red supergiant VX Sgr.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The J = 5-4, v = 1 28 SiO and v = 0 29SiO masers of VX Sgr are shown to be highly linearly polarized with a polarization from ∼ 5 - 60%.\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"The paper uses SMA 1.4 mm observations of J=5-4 28SiO and 29SiO masers and SO 5_5-4_4 emission toward the red supergiant VX Sgr and the AGB star W Hya. Only VX Sgr is an evolved massive star, so records were extracted for VX Sgr only. These are 28SiO (v=1 detected, v=2 not detected), 29SiO v=0 and SO.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"SMA 1.4 mm (214.8 GHz, 2 GHz band)\",\"spectral_coverage\":\"2 GHz band centered at 214.8 GHz (28SiO v=1 215.5959 GHz, v=2 214.0885 GHz, 29SiO v=0, SO 5_5-4_4)\",\"sensitivity\":\"channel rms ~0.05 Jy beam-1 at 400 kHz (~0.56 km s-1)\",\"beam\":\"~1.5 × 1.0 arcseconds\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The observations were centered at 214.8 GHz (λ = 1.4 mm) to allow simultaneous observation of both the v = 1 and v = 2 28SiO maser lines at 215.5959 and 214.0885 GHz respectively in one 2 GHz band.\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1 J=5-4\",\"v=2 J=5-4\"],\"region\":\"within ~60 mas (~100 AU) of the star; v=1 spots offset ~28 mas NW of dust peak; v=2 not detected\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The J = 5-4, v = 1 28 SiO and v = 0 29SiO masers of VX Sgr are shown to be highly linearly polarized with a polarization from ∼ 5 - 60%.\"}},{\"target\":\"VX Sgr\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=0 J=5-4\"],\"region\":\"ring-like distribution around dust peak, inner radius ~18 mas\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The J = 5-4, v = 1 28 SiO and v = 0 29SiO masers of VX Sgr are shown to be highly linearly polarized with a polarization from ∼ 5 - 60%.\"}},{\"target\":\"VX Sgr\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"5_5-4_4\"],\"region\":\"compact, peaks at dust position\",\"facility\":\"SMA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.4\",\"quote\":\"Emission from the SO 55 - 44 transition at 215.2 GHz was detected for both VX Sgr and W Hya and is shown in Fig. 1.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.57\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.57,\"origin\":\"adopted\",\"cited\":\"Chen et al. 2007\",\"note\":\"± 0.27 kpc\"},{\"target\":\"VX Sgr\",\"param\":\"current_mass\",\"value\":\"10\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":10,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"from 732 d period assuming Mira P-L relation\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Chapman & Cohen 1986\",\"note\":\"Vlsr\"},{\"target\":\"VX Sgr\",\"param\":\"teff\",\"value\":\"3200\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3200,\"origin\":\"adopted\",\"cited\":\"Monnier et al. 2004\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"1.0e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Monnier et al. 2004\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"15\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Murakawa et al. 2003\",\"note\":\"average of 10 and 20 km/s\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"5.3e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000053,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"recent rate from 1.4 mm dust continuum, gas-to-dust 100\"},{\"target\":\"VX Sgr\",\"param\":\"shell_mass\",\"value\":\"2.1e-2\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":0.021,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"gas+dust mass within ~1300 AU; dust mass 2.1e-4 M_sun\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2011ApJ...728..149V",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new SMA observations of SiO masers and thermal SO emission around the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The J = 5-4, v = 1 28 SiO and v = 0 29SiO masers of VX Sgr are shown to be highly linearly polarized with a polarization from ∼ 5 - 60%."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper uses SMA 1.4 mm observations of J=5-4 28SiO and 29SiO masers and SO 5_5-4_4 emission toward the red supergiant VX Sgr and the AGB star W Hya. Only VX Sgr is an evolved massive star, so records were extracted for VX Sgr only. These are 28SiO (v=1 detected, v=2 not detected), 29SiO v=0 and SO.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "SMA 1.4 mm (214.8 GHz, 2 GHz band)",
+    "spectral_coverage": "2 GHz band centered at 214.8 GHz (28SiO v=1 215.5959 GHz, v=2 214.0885 GHz, 29SiO v=0, SO 5_5-4_4)",
+    "sensitivity": "channel rms ~0.05 Jy beam-1 at 400 kHz (~0.56 km s-1)",
+    "beam": "~1.5 × 1.0 arcseconds",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observations were centered at 214.8 GHz (λ = 1.4 mm) to allow simultaneous observation of both the v = 1 and v = 2 28SiO maser lines at 215.5959 and 214.0885 GHz respectively in one 2 GHz band."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=5-4",
+     "v=2 J=5-4"
+    ],
+    "region": "within ~60 mas (~100 AU) of the star; v=1 spots offset ~28 mas NW of dust peak; v=2 not detected",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The J = 5-4, v = 1 28 SiO and v = 0 29SiO masers of VX Sgr are shown to be highly linearly polarized with a polarization from ∼ 5 - 60%."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=0 J=5-4"
+    ],
+    "region": "ring-like distribution around dust peak, inner radius ~18 mas",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The J = 5-4, v = 1 28 SiO and v = 0 29SiO masers of VX Sgr are shown to be highly linearly polarized with a polarization from ∼ 5 - 60%."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "5_5-4_4"
+    ],
+    "region": "compact, peaks at dust position",
+    "facility": "SMA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.4",
+     "quote": "Emission from the SO 55 - 44 transition at 215.2 GHz was detected for both VX Sgr and W Hya and is shown in Fig. 1."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.57",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "adopted",
+    "cited": "Chen et al. 2007",
+    "note": "± 0.27 kpc",
+    "audit": {
+     "tokens": [
+      "1.57"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "",
+    "note": "from 732 d period assuming Mira P-L relation",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "Vlsr",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "3200",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3200,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2004",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "1.0e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2004",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1014"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "15",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Murakawa et al. 2003",
+    "note": "average of 10 and 20 km/s",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "5.3e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.3e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "recent rate from 1.4 mm dust continuum, gas-to-dust 100",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_mass",
+    "value": "2.1e-2",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.021,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "gas+dust mass within ~1300 AU; dust mass 2.1e-4 M_sun",
+    "audit": {
+     "tokens": [
+      "2.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "3.2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.2e-05,
+    "origin": "adopted",
+    "cited": "Netzer 1989",
+    "note": "comparison value",
+    "audit": {
+     "tokens": [
+      "3.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "4.35",
+    "unit": "mas",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2004",
+    "note": "stellar angular radius shown in Fig. 3",
+    "audit": {
+     "tokens": [
+      "4.35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "10",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Murakawa et al. 2003",
+    "note": "inner edge of water maser zone (~100 AU)",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Murakawa et al. 2003",
+    "note": "outer edge of water maser zone (~300 AU)",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "1300",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of region enclosing the dust mass from 1.4 mm continuum",
+    "audit": {
+     "tokens": [
+      "1300"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2011,
+ "audit_summary": {
+  "exact": 3
+ }
+}

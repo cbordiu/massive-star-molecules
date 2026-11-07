@@ -1,0 +1,350 @@
+{
+ "bibcode": "2018NatCo...9.2534Y",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "95e53f051dcca82be9515902f450ad640616fbb1c41b8ed2af440509c1aa0f40",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 46057,
+    "sha256": "d3917cc349def2ae4356b5a58306a228c0c4ffd6940693643f3b73b8082d4079"
+   }
+  },
+  "source_sha256": "d3917cc349def2ae4356b5a58306a228c0c4ffd6940693643f3b73b8082d4079",
+  "started": "2026-11-07T09:32:35+00:00",
+  "finished": "2026-11-07T09:33:04+00:00",
+  "conversation_id": "a38fe0c6-d21e-4081-86b3-2445f8027761",
+  "usage": {
+   "input_tokens": 27416,
+   "output_tokens": 3047,
+   "thinking_tokens": 595,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 22627,
+   "total_tokens": 30463,
+   "cost_usd": 0.2429214
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:32:58+00:00",
+    "seconds": 23.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a38fe0c6-d21e-4081-86b3-2445f8027761",
+    "usage": {
+     "input_tokens": 27416,
+     "output_tokens": 3047,
+     "thinking_tokens": 595,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 22627,
+     "total_tokens": 30463,
+     "cost_usd": 0.2429214
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "c94d62d6866428c66d9d2fe1ebbcee3ff6471d7bf97211adf9395a630bf63af2",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:33:04+00:00",
+     "seconds": 5.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "5cc22295-8503-4d79-a55c-fa55d883250a",
+     "usage": {
+      "input_tokens": 47383,
+      "output_tokens": 291,
+      "thinking_tokens": 148,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 44074,
+      "total_tokens": 47674,
+      "cost_usd": 0.3590814
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2018NatCo...9.2534Y\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new KVN VLBI maps of H2O and SiO masers in the circumstellar envelope of the red supergiant VX Sgr.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Here we present the astrometrically registered, simultaneous maps of 22.2GHz H2O and 43.1/42.8/86.2/129.3 GHz SiO masers toward VX Sagittarii.\"}},\"targets\":[\"VX Sagittarii\"],\"paper_notes\":\"The paper reports simultaneous KVN VLBI (SFPR) maps of the 22.2 GHz H2O maser and the 43.1/42.8/86.2/129.3 GHz SiO masers toward the red supergiant VX Sgr, with ring fitting of the SiO maser distributions. Records cover the H2O and SiO maser lines only; no quantities were extracted because masers give no column densities or abundances.\",\"observations\":[{\"targets\":[\"VX Sagittarii\"],\"facility\":\"KVN VLBI K band\",\"spectral_coverage\":\"21.3-23.3 GHz (H2O 616-523, 22.235080 GHz)\",\"sensitivity\":\"115.4 Jy beam-1 m s-1 (map rms)\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Introduction\",\"quote\":\"The Korean VLBI Network (KVN) employing a unique quasi-optics for simultaneous observations of K (21.3-23.3), Q (42.1-44.1), W (85-95), and D (125-142 GHz) bands 10\"}},{\"targets\":[\"VX Sagittarii\"],\"facility\":\"KVN VLBI Q band\",\"spectral_coverage\":\"42.1-44.1 GHz (SiO v=1, 2 J=1-0, 43.122080 and 42.820587 GHz)\",\"sensitivity\":\"18.01 (43.1 GHz) and 15.45 (42.8 GHz) Jy beam-1 m s-1 (map rms)\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Introduction\",\"quote\":\"The Korean VLBI Network (KVN) employing a unique quasi-optics for simultaneous observations of K (21.3-23.3), Q (42.1-44.1), W (85-95), and D (125-142 GHz) bands 10\"}},{\"targets\":[\"VX Sagittarii\"],\"facility\":\"KVN VLBI W band\",\"spectral_coverage\":\"85-95 GHz (SiO v=1 J=2-1, 86.243442 GHz)\",\"sensitivity\":\"33.69 Jy beam-1 m s-1 (map rms)\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Introduction\",\"quote\":\"The Korean VLBI Network (KVN) employing a unique quasi-optics for simultaneous observations of K (21.3-23.3), Q (42.1-44.1), W (85-95), and D (125-142 GHz) bands 10\"}},{\"targets\":[\"VX Sagittarii\"],\"facility\":\"KVN VLBI D band\",\"spectral_coverage\":\"125-142 GHz (SiO v=1 J=3-2, 129.363359 GHz)\",\"sensitivity\":\"11.59 Jy beam-1 m s-1 (map rms, March 27, 2016)\",\"beam\":\"1.0 mas\",\"evidence\":{\"page\":2,\"location\":\"Introduction\",\"quote\":\"The Korean VLBI Network (KVN) employing a unique quasi-optics for simultaneous observations of K (21.3-23.3), Q (42.1-44.1), W (85-95), and D (125-142 GHz) bands 10\"}}],\"records\":[{\"target\":\"VX Sagittarii\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6(16)-5(23) (22.2 GHz)\"],\"region\":\"above the dust-forming layers; asymmetric NE-SW biconical distribution (~270-350 mas)\",\"facility\":\"KVN VLBI K band\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The H2O masers detected above the dust-forming layers have an asymmetric distribution.\"}},{\"target\":\"VX Sagittarii\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1, J=1-0 (43.1 GHz)\",\"v=2, J=1-0 (42.8 GHz)\",\"v=1, J=2-1 (86.2 GHz)\",\"v=1, J=3-2 (129.3 GHz)\"],\"region\":\"ring within a few stellar radii, inside the dust-formation layer (ring radii ~13-16 mas)\",\"facility\":\"KVN VLBI Q, W and D bands\",\"observations\":[1,2,3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The multi-transition SiO masers are nearly circular ring, suggesting spherically symmetric wind within a few stellar radii.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sagittarii\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"semiregular variable with a period of 732 days\"},{\"target\":\"VX Sagittarii\",\"param\":\"distance\",\"value\":\"1.57\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.57,\"origin\":\"adopted\",\"cited\":\"Chen, Shen & Xu 2007\",\"note\":\"from SiO maser proper motions\"},{\"target\":\"VX Sagittarii\",\"param\":\"mass_loss_rate\",\"value\":\"2.5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00025,\"origin\":\"adopted\",\"cited\":\"Pijpers 1990\",\"note\":\"\"},{\"target\":\"VX Sagittarii\",\"param\":\"systemic_velocity\",\"value\":\"5.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Chapman & Cohen 1986\",\"note\":\"stellar velocity\"},{\"target\":\"VX Sagittarii\",\"param\":\"radius\",\"value\":\"8.82\",\"unit\":\"mas (photospheric diameter)\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Chiavassa et al. 2010\",\"note\":\"diameter at 2.0 um, corresponding to 13.85 AU\"},{\"target\":\"VX Sagittarii\",\"param\":\"shell_size\",\"value\":\"14.25\",\"unit\":\"mas (SiO maser ring radius)\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"ring fit to all four SiO maser lines, March 27, 2016; 22.37 AU\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2018NatCo...9.2534Y",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new KVN VLBI maps of H2O and SiO masers in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Here we present the astrometrically registered, simultaneous maps of 22.2GHz H2O and 43.1/42.8/86.2/129.3 GHz SiO masers toward VX Sagittarii."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VX Sagittarii"
+  ],
+  "paper_notes": "The paper reports simultaneous KVN VLBI (SFPR) maps of the 22.2 GHz H2O maser and the 43.1/42.8/86.2/129.3 GHz SiO masers toward the red supergiant VX Sgr, with ring fitting of the SiO maser distributions. Records cover the H2O and SiO maser lines only; no quantities were extracted because masers give no column densities or abundances.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sagittarii"
+    ],
+    "facility": "KVN VLBI K band",
+    "spectral_coverage": "21.3-23.3 GHz (H2O 616-523, 22.235080 GHz)",
+    "sensitivity": "115.4 Jy beam-1 m s-1 (map rms)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Introduction",
+     "quote": "The Korean VLBI Network (KVN) employing a unique quasi-optics for simultaneous observations of K (21.3-23.3), Q (42.1-44.1), W (85-95), and D (125-142 GHz) bands 10"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VX Sagittarii"
+    ],
+    "facility": "KVN VLBI Q band",
+    "spectral_coverage": "42.1-44.1 GHz (SiO v=1, 2 J=1-0, 43.122080 and 42.820587 GHz)",
+    "sensitivity": "18.01 (43.1 GHz) and 15.45 (42.8 GHz) Jy beam-1 m s-1 (map rms)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Introduction",
+     "quote": "The Korean VLBI Network (KVN) employing a unique quasi-optics for simultaneous observations of K (21.3-23.3), Q (42.1-44.1), W (85-95), and D (125-142 GHz) bands 10"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VX Sagittarii"
+    ],
+    "facility": "KVN VLBI W band",
+    "spectral_coverage": "85-95 GHz (SiO v=1 J=2-1, 86.243442 GHz)",
+    "sensitivity": "33.69 Jy beam-1 m s-1 (map rms)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Introduction",
+     "quote": "The Korean VLBI Network (KVN) employing a unique quasi-optics for simultaneous observations of K (21.3-23.3), Q (42.1-44.1), W (85-95), and D (125-142 GHz) bands 10"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VX Sagittarii"
+    ],
+    "facility": "KVN VLBI D band",
+    "spectral_coverage": "125-142 GHz (SiO v=1 J=3-2, 129.363359 GHz)",
+    "sensitivity": "11.59 Jy beam-1 m s-1 (map rms, March 27, 2016)",
+    "beam": "1.0 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Introduction",
+     "quote": "The Korean VLBI Network (KVN) employing a unique quasi-optics for simultaneous observations of K (21.3-23.3), Q (42.1-44.1), W (85-95), and D (125-142 GHz) bands 10"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sagittarii",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(16)-5(23) (22.2 GHz)"
+    ],
+    "region": "above the dust-forming layers; asymmetric NE-SW biconical distribution (~270-350 mas)",
+    "facility": "KVN VLBI K band",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The H2O masers detected above the dust-forming layers have an asymmetric distribution."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sagittarii",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=1-0 (43.1 GHz)",
+     "v=2, J=1-0 (42.8 GHz)",
+     "v=1, J=2-1 (86.2 GHz)",
+     "v=1, J=3-2 (129.3 GHz)"
+    ],
+    "region": "ring within a few stellar radii, inside the dust-formation layer (ring radii ~13-16 mas)",
+    "facility": "KVN VLBI Q, W and D bands",
+    "observations": [
+     1,
+     2,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The multi-transition SiO masers are nearly circular ring, suggesting spherically symmetric wind within a few stellar radii."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sagittarii",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "semiregular variable with a period of 732 days",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarii",
+    "param": "distance",
+    "value": "1.57",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "adopted",
+    "cited": "Chen, Shen & Xu 2007",
+    "note": "from SiO maser proper motions",
+    "audit": {
+     "tokens": [
+      "1.57"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarii",
+    "param": "mass_loss_rate",
+    "value": "2.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.00025,
+    "origin": "adopted",
+    "cited": "Pijpers 1990",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarii",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "stellar velocity",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarii",
+    "param": "radius",
+    "value": "8.82",
+    "unit": "mas (photospheric diameter)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chiavassa et al. 2010",
+    "note": "diameter at 2.0 um, corresponding to 13.85 AU",
+    "audit": {
+     "tokens": [
+      "8.82"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarii",
+    "param": "shell_size",
+    "value": "14.25",
+    "unit": "mas (SiO maser ring radius)",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "ring fit to all four SiO maser lines, March 27, 2016; 22.37 AU",
+    "audit": {
+     "tokens": [
+      "14.25"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2018,
+ "audit_summary": {
+  "exact": 2
+ }
+}

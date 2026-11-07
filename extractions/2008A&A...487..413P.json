@@ -1,0 +1,82 @@
+{
+ "bibcode": "2008A&A...487..413P",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "fa60f110d0b58ccccaddf1ecbb5f3e18374f61219d8c5533b68d94c97984671a",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 39151,
+    "sha256": "2d8820f30976a18f3fa40a53c44c5664427f4179d6a1d3820cf9f18fb5c84a64"
+   }
+  },
+  "source_sha256": "2d8820f30976a18f3fa40a53c44c5664427f4179d6a1d3820cf9f18fb5c84a64",
+  "started": "2026-11-06T20:20:06+00:00",
+  "finished": "2026-11-06T20:20:13+00:00",
+  "conversation_id": "70c55f7f-cfca-48a8-94d9-2c499af77141",
+  "usage": {
+   "input_tokens": 24115,
+   "output_tokens": 669,
+   "thinking_tokens": 131,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 19326,
+   "total_tokens": 24784,
+   "cost_usd": 0.1689534
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:20:13+00:00",
+    "seconds": 7.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "70c55f7f-cfca-48a8-94d9-2c499af77141",
+    "usage": {
+     "input_tokens": 24115,
+     "output_tokens": 669,
+     "thinking_tokens": 131,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 19326,
+     "total_tokens": 24784,
+     "cost_usd": 0.1689534
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2008A&A...487..413P\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-NOMOL\",\"reason\":\"The paper reports continuum K- and N-band visibilities and dust fits for the red supergiant IRS 7; a molecular shell is only inferred from the uniform-disc size, and no molecular line or band is detected or given an upper limit.\",\"evidence\":{\"page\":5,\"location\":\"Sect. 4\",\"quote\":\"This size is larger than the expected diameter of the photosphere and suggests the detection of hot circumstellar dust and molecular shells. But more NIR-data at high SNR are needed to confirm this result\"}},\"targets\":[],\"paper_notes\":\"The paper uses low-resolution VLTI AMBER (K-band) and MIDI (N-band) spectro-interferometry of the Galactic center red supergiant GCIRS 7 to measure its continuum visibilities, its dust temperature and its silicate absorption. A molecular gas shell is only suggested from the size, by analogy with Betelgeuse, with no molecular detection or limit, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2008A&A...487..413P",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-NOMOL",
+   "reason": "The paper reports continuum K- and N-band visibilities and dust fits for the red supergiant IRS 7; a molecular shell is only inferred from the uniform-disc size, and no molecular line or band is detected or given an upper limit.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 4",
+    "quote": "This size is larger than the expected diameter of the photosphere and suggests the detection of hot circumstellar dust and molecular shells. But more NIR-data at high SNR are needed to confirm this result"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 5
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper uses low-resolution VLTI AMBER (K-band) and MIDI (N-band) spectro-interferometry of the Galactic center red supergiant GCIRS 7 to measure its continuum visibilities, its dust temperature and its silicate absorption. A molecular gas shell is only suggested from the size, by analogy with Betelgeuse, with no molecular detection or limit, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2008,
+ "audit_summary": {}
+}

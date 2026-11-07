@@ -1,0 +1,229 @@
+{
+ "bibcode": "2004MNRAS.351L..15S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "290f3e5f67e4fd9cf6ce10bee8943175dc51b33cf15d472418af30fcc790c596",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 20839,
+    "sha256": "6410c6c11ea9e20d5bcaa44f8e91a35e2063b3f86d67d6b6e7aaf4aa51a58cba"
+   }
+  },
+  "source_sha256": "6410c6c11ea9e20d5bcaa44f8e91a35e2063b3f86d67d6b6e7aaf4aa51a58cba",
+  "started": "2026-11-06T20:03:20+00:00",
+  "finished": "2026-11-06T20:03:41+00:00",
+  "conversation_id": "79c570af-1155-4c0b-a454-8d599326128b",
+  "usage": {
+   "input_tokens": 17494,
+   "output_tokens": 1708,
+   "thinking_tokens": 471,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 12705,
+   "total_tokens": 19202,
+   "cost_usd": 0.13676539999999998
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:03:34+00:00",
+    "seconds": 14.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "79c570af-1155-4c0b-a454-8d599326128b",
+    "usage": {
+     "input_tokens": 17494,
+     "output_tokens": 1708,
+     "thinking_tokens": 471,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 12705,
+     "total_tokens": 19202,
+     "cost_usd": 0.13676539999999998
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "1625c9d5dba528f2a6fe8c1ff8fc29cbd4bbc27c9e9f30efd21831cdf843dee7",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:03:41+00:00",
+     "seconds": 7.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6f47c954-6d08-46aa-ae64-b4fa3bf3b179",
+     "usage": {
+      "input_tokens": 26092,
+      "output_tokens": 528,
+      "thinking_tokens": 124,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 22783,
+      "total_tokens": 26620,
+      "cost_usd": 0.1934934
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2004MNRAS.351L..15S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new Gemini/Phoenix high-resolution spectra of H2 1-0 S(1) emission from the Homunculus ejecta of the LBV η Car.\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"Emission from H2 in the front side of the NW polar lobe and the far side of the SE polar lobe is apparent (see Smith 2002).\"}},\"targets\":[\"η Car\"],\"paper_notes\":\"The paper uses high-resolution Gemini South/Phoenix long-slit spectra of H2 1-0 S(1) in the Homunculus polar lobes to measure the systemic velocity of η Car. I extracted one H2 detection record with no physical quantities, because the paper reports only line velocities. The [Fe II] line is atomic, so it is not recorded.\",\"observations\":[{\"targets\":[\"η Car\"],\"facility\":\"Gemini South Phoenix (near-IR, R~60,000)\",\"spectral_coverage\":\"H2 v=1-0 S(1) at 21218 Å\",\"sensitivity\":\"\",\"beam\":\"0.34\\\" slit; seeing ~0.5\\\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"A pair of 60-second exposures sampled the v=1-0 S(1) emission line of molecular hydrogen at 21218 ˚A in the Homunculus\"}}],\"records\":[{\"target\":\"η Car\",\"species\":\"H2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0 S(1)\"],\"region\":\"Homunculus polar lobes (near side of NW lobe, far side of SE lobe); absent from the star and the Weigelt knots\",\"facility\":\"Gemini South Phoenix\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"Emission from H2 in the front side of the NW polar lobe and the far side of the SE polar lobe is apparent (see Smith 2002).\"}}],\"stellar_parameters\":[{\"target\":\"η Car\",\"param\":\"systemic_velocity\",\"value\":\"-8.1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-8.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"heliocentric, ±1 km s-1, from H2\"},{\"target\":\"η Car\",\"param\":\"systemic_velocity\",\"value\":\"-19.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-19.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR, ±1 km s-1\"},{\"target\":\"η Car\",\"param\":\"systemic_velocity\",\"value\":\"-7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-7,\"origin\":\"adopted\",\"cited\":\"Davidson et al. (1997)\",\"note\":\"±10 km s-1, previous value inferred from neighbouring O stars; heliocentric\"},{\"target\":\"η Car\",\"param\":\"binarity\",\"value\":\"putative interacting binary, 5.5 yr cycle\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Damineli et al. 2000\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2004MNRAS.351L..15S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Gemini/Phoenix high-resolution spectra of H2 1-0 S(1) emission from the Homunculus ejecta of the LBV η Car.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 2",
+    "quote": "Emission from H2 in the front side of the NW polar lobe and the far side of the SE polar lobe is apparent (see Smith 2002)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "η Car"
+  ],
+  "paper_notes": "The paper uses high-resolution Gemini South/Phoenix long-slit spectra of H2 1-0 S(1) in the Homunculus polar lobes to measure the systemic velocity of η Car. I extracted one H2 detection record with no physical quantities, because the paper reports only line velocities. The [Fe II] line is atomic, so it is not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "η Car"
+    ],
+    "facility": "Gemini South Phoenix (near-IR, R~60,000)",
+    "spectral_coverage": "H2 v=1-0 S(1) at 21218 Å",
+    "sensitivity": "",
+    "beam": "0.34\" slit; seeing ~0.5\"",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "A pair of 60-second exposures sampled the v=1-0 S(1) emission line of molecular hydrogen at 21218 ˚A in the Homunculus"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Car",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 S(1)"
+    ],
+    "region": "Homunculus polar lobes (near side of NW lobe, far side of SE lobe); absent from the star and the Weigelt knots",
+    "facility": "Gemini South Phoenix",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "Emission from H2 in the front side of the NW polar lobe and the far side of the SE polar lobe is apparent (see Smith 2002)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Car",
+    "param": "systemic_velocity",
+    "value": "-8.1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -8.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "heliocentric, ±1 km s-1, from H2",
+    "audit": {
+     "tokens": [
+      "8.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "systemic_velocity",
+    "value": "-19.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -19.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR, ±1 km s-1",
+    "audit": {
+     "tokens": [
+      "19.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "systemic_velocity",
+    "value": "-7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -7,
+    "origin": "adopted",
+    "cited": "Davidson et al. (1997)",
+    "note": "±10 km s-1, previous value inferred from neighbouring O stars; heliocentric",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Car",
+    "param": "binarity",
+    "value": "putative interacting binary, 5.5 yr cycle",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli et al. 2000",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2004,
+ "audit_summary": {
+  "exact": 1
+ }
+}

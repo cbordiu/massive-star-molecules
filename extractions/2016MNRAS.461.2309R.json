@@ -1,0 +1,421 @@
+{
+ "bibcode": "2016MNRAS.461.2309R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "4cf83c11858ededadddb2e2f17bd7bbd3117bf5ad0c585316791e81ce0d16a9e",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 199950,
+    "sha256": "25ece5406f1150b93caeb6c13bb87096cc015b1117ab994a8758b1cafd8503e8"
+   }
+  },
+  "source_sha256": "25ece5406f1150b93caeb6c13bb87096cc015b1117ab994a8758b1cafd8503e8",
+  "started": "2026-11-07T09:30:37+00:00",
+  "finished": "2026-11-07T09:31:10+00:00",
+  "conversation_id": "da5bd661-d9ba-4267-8a23-249b22c68c09",
+  "usage": {
+   "input_tokens": 71819,
+   "output_tokens": 2297,
+   "thinking_tokens": 574,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 67030,
+   "total_tokens": 74116,
+   "cost_usd": 0.5831454
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:30:55+00:00",
+    "seconds": 18.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "da5bd661-d9ba-4267-8a23-249b22c68c09",
+    "usage": {
+     "input_tokens": 71819,
+     "output_tokens": 2297,
+     "thinking_tokens": 574,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 67030,
+     "total_tokens": 74116,
+     "cost_usd": 0.5831454
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "296c42cb8ae59d46b7d55d029dc36467e0e0844ee559bb586b81779f9435c8f3",
+   "notes": "Added the Wittkowski et al. 2012 stellar radius of 9.88e11 m as a separate stellar-parameter entry; no molecular records or quantities were missing.",
+   "added": [
+    "parameter VY CMa radius=9.88e11"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:31:10+00:00",
+     "seconds": 15.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "311ba24d-d908-4a00-803a-6bc375f8f62c",
+     "usage": {
+      "input_tokens": 135314,
+      "output_tokens": 874,
+      "thinking_tokens": 373,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 132005,
+      "total_tokens": 136188,
+      "cost_usd": 1.0741894
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2016MNRAS.461.2309R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "This paper presents a component-level comparison of the polarized v=1 J =1-0, v=2 J=1-0 and v=1 J=2-1 SiO maser emission towards the supergiant star VY CMa at milliarcsecond-scale, as observed using the VLBA at λ = 7mm and λ = 3mm."
+   },
+   "reason": "New VLBA polarimetric observations of circumstellar SiO masers toward the red supergiant VY CMa."
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper analyses full-polarisation VLBA images of 28SiO v=1 J=1-0, v=2 J=1-0 and v=1 J=2-1 masers toward VY CMa at the level of individual maser components. It produces one maser-only SiO record with no quantities. The 29SiO, 30SiO and v=0 lines were also observed but the paper does not report results for them, so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLBA 43 GHz (SiO v=1 J=1-0)",
+    "spectral_coverage": "SiO v=1 J=1-0 at adopted rest frequency 43122.03 (8-MHz spectral window)",
+    "sensitivity": "σI 0.089 Jy/beam (broadened thermal noise), ~0.43 km/s channels",
+    "beam": "460× 150 µas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "| v=1 J=1-0        | 460× 150           | 10a    |              22.15 |          0.089 |"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLBA 43 GHz (SiO v=2 J=1-0)",
+    "spectral_coverage": "SiO v=2 J=1-0 at adopted rest frequency 42820.48 (8-MHz spectral window)",
+    "sensitivity": "σI 0.134 Jy/beam (broadened thermal noise), ~0.43 km/s channels",
+    "beam": "430× 140 µas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "| v=2 J=1-0        | 430× 140           | 9b     |              12.16 |          0.134 |"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLBA 86 GHz (SiO v=1 J=2-1)",
+    "spectral_coverage": "SiO v=1 J=2-1 at adopted rest frequency 86243.37 (16-MHz spectral window)",
+    "sensitivity": "σI 0.200 Jy/beam (broadened thermal noise), ~0.43 km/s channels",
+    "beam": "420 × 90 µas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "| v=1 J=2-1        | 420 × 90           | 8c     |              46.96 |          0.200 |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=1-0",
+     "v=2 J=1-0",
+     "v=1 J=2-1"
+    ],
+    "region": "inner circumstellar envelope, maser shell at ~2.5 R*; features F1-F6",
+    "facility": "VLBA",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 5",
+     "quote": "Full-polarisation VLBA images of v=1 J=1-0, v=2 J=1-0 and v=1 J=2-1 SiO masers toward VY CMa were presented."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "+18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR systemic velocity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.68e12",
+    "unit": "m",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2004",
+    "note": "from stellar diameter 18.7 mas at 1.2 kpc; Wittkowski et al. 2012 give 9.88e11 m"
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2016MNRAS.461.2309R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"This paper presents a component-level comparison of the polarized v=1 J =1-0, v=2 J=1-0 and v=1 J=2-1 SiO maser emission towards the supergiant star VY CMa at milliarcsecond-scale, as observed using the VLBA at λ = 7mm and λ = 3mm.\"},\"reason\":\"New VLBA polarimetric observations of circumstellar SiO masers toward the red supergiant VY CMa.\"},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper analyses full-polarisation VLBA images of 28SiO v=1 J=1-0, v=2 J=1-0 and v=1 J=2-1 masers toward VY CMa at the level of individual maser components. It produces one maser-only SiO record with no quantities. The 29SiO, 30SiO and v=0 lines were also observed but the paper does not report results for them, so they are not extracted.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"VLBA 43 GHz (SiO v=1 J=1-0)\",\"spectral_coverage\":\"SiO v=1 J=1-0 at adopted rest frequency 43122.03 (8-MHz spectral window)\",\"sensitivity\":\"σI 0.089 Jy/beam (broadened thermal noise), ~0.43 km/s channels\",\"beam\":\"460× 150 µas\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"| v=1 J=1-0        | 460× 150           | 10a    |              22.15 |          0.089 |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"VLBA 43 GHz (SiO v=2 J=1-0)\",\"spectral_coverage\":\"SiO v=2 J=1-0 at adopted rest frequency 42820.48 (8-MHz spectral window)\",\"sensitivity\":\"σI 0.134 Jy/beam (broadened thermal noise), ~0.43 km/s channels\",\"beam\":\"430× 140 µas\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"| v=2 J=1-0        | 430× 140           | 9b     |              12.16 |          0.134 |\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"VLBA 86 GHz (SiO v=1 J=2-1)\",\"spectral_coverage\":\"SiO v=1 J=2-1 at adopted rest frequency 86243.37 (16-MHz spectral window)\",\"sensitivity\":\"σI 0.200 Jy/beam (broadened thermal noise), ~0.43 km/s channels\",\"beam\":\"420 × 90 µas\",\"evidence\":{\"page\":4,\"location\":\"Table 1\",\"quote\":\"| v=1 J=2-1        | 420 × 90           | 8c     |              46.96 |          0.200 |\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1 J=1-0\",\"v=2 J=1-0\",\"v=1 J=2-1\"],\"region\":\"inner circumstellar envelope, maser shell at ~2.5 R*; features F1-F6\",\"facility\":\"VLBA\",\"observations\":[0,1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":19,\"location\":\"Sect. 5\",\"quote\":\"Full-polarisation VLBA images of v=1 J=1-0, v=2 J=1-0 and v=1 J=2-1 SiO masers toward VY CMa were presented.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"+18\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR systemic velocity\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.2,\"origin\":\"adopted\",\"cited\":\"Zhang et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1.68e12\",\"unit\":\"m\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Monnier et al. 2004\",\"note\":\"from stellar diameter 18.7 mas at 1.2 kpc; Wittkowski et al. 2012 give 9.88e11 m\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2016MNRAS.461.2309R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "This paper presents a component-level comparison of the polarized v=1 J =1-0, v=2 J=1-0 and v=1 J=2-1 SiO maser emission towards the supergiant star VY CMa at milliarcsecond-scale, as observed using the VLBA at λ = 7mm and λ = 3mm."
+   },
+   "reason": "New VLBA polarimetric observations of circumstellar SiO masers toward the red supergiant VY CMa.",
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper analyses full-polarisation VLBA images of 28SiO v=1 J=1-0, v=2 J=1-0 and v=1 J=2-1 masers toward VY CMa at the level of individual maser components. It produces one maser-only SiO record with no quantities. The 29SiO, 30SiO and v=0 lines were also observed but the paper does not report results for them, so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLBA 43 GHz (SiO v=1 J=1-0)",
+    "spectral_coverage": "SiO v=1 J=1-0 at adopted rest frequency 43122.03 (8-MHz spectral window)",
+    "sensitivity": "σI 0.089 Jy/beam (broadened thermal noise), ~0.43 km/s channels",
+    "beam": "460× 150 µas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "| v=1 J=1-0        | 460× 150           | 10a    |              22.15 |          0.089 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLBA 43 GHz (SiO v=2 J=1-0)",
+    "spectral_coverage": "SiO v=2 J=1-0 at adopted rest frequency 42820.48 (8-MHz spectral window)",
+    "sensitivity": "σI 0.134 Jy/beam (broadened thermal noise), ~0.43 km/s channels",
+    "beam": "430× 140 µas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "| v=2 J=1-0        | 430× 140           | 9b     |              12.16 |          0.134 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLBA 86 GHz (SiO v=1 J=2-1)",
+    "spectral_coverage": "SiO v=1 J=2-1 at adopted rest frequency 86243.37 (16-MHz spectral window)",
+    "sensitivity": "σI 0.200 Jy/beam (broadened thermal noise), ~0.43 km/s channels",
+    "beam": "420 × 90 µas",
+    "evidence": {
+     "page": 4,
+     "location": "Table 1",
+     "quote": "| v=1 J=2-1        | 420 × 90           | 8c     |              46.96 |          0.200 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=1-0",
+     "v=2 J=1-0",
+     "v=1 J=2-1"
+    ],
+    "region": "inner circumstellar envelope, maser shell at ~2.5 R*; features F1-F6",
+    "facility": "VLBA",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 19,
+     "location": "Sect. 5",
+     "quote": "Full-polarisation VLBA images of v=1 J=1-0, v=2 J=1-0 and v=1 J=2-1 SiO masers toward VY CMa were presented."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 19
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "+18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR systemic velocity",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.2,
+    "origin": "adopted",
+    "cited": "Zhang et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.68e12",
+    "unit": "m",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2004",
+    "note": "from stellar diameter 18.7 mas at 1.2 kpc; Wittkowski et al. 2012 give 9.88e11 m",
+    "audit": {
+     "tokens": [
+      "1.68"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "9.88e11",
+    "unit": "m",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "lower end of infrared-optical interferometric R* range; assumes distance 1.2 kpc",
+    "audit": {
+     "tokens": [
+      "9.88"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2016,
+ "audit_summary": {
+  "exact": 1
+ }
+}

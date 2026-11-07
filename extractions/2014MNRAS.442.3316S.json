@@ -1,0 +1,600 @@
+{
+ "bibcode": "2014MNRAS.442.3316S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "e3066c9854a020282ec15b61f41bae76ae5c53ddf7fbc8c9a0d88c1bb7d7bd8c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 74881,
+    "sha256": "0fc33113663e77abe67cea9d739f44a2fee827506d5e41ba71f54793894b5ca4"
+   }
+  },
+  "source_sha256": "0fc33113663e77abe67cea9d739f44a2fee827506d5e41ba71f54793894b5ca4",
+  "started": "2026-11-07T09:29:13+00:00",
+  "finished": "2026-11-07T09:29:48+00:00",
+  "conversation_id": "2f9b5d7a-a27a-4903-b883-41c2dc4d01e7",
+  "usage": {
+   "input_tokens": 37893,
+   "output_tokens": 2470,
+   "thinking_tokens": 544,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 33104,
+   "total_tokens": 40363,
+   "cost_usd": 0.3151974
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-07T09:29:33+00:00",
+    "seconds": 19.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "2f9b5d7a-a27a-4903-b883-41c2dc4d01e7",
+    "usage": {
+     "input_tokens": 37893,
+     "output_tokens": 2470,
+     "thinking_tokens": 544,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 33104,
+     "total_tokens": 40363,
+     "cost_usd": 0.3151974
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "aaa6946b8128a7cb817cc0dfe8c23852ce70c51575f52e49bb22d359abef670e",
+   "notes": "No molecular species or quantities are missing; added the companion star's Teff, luminosity, wind speed and mass-loss rate, the red-lobe model expansion velocity, the ejected Great Eruption mass and the equatorial skirt mass limit.",
+   "added": [
+    "parameter Eta Carinae teff=36000-41000",
+    "parameter Eta Carinae luminosity=1e5-1e6",
+    "parameter Eta Carinae expansion_velocity=3000",
+    "parameter Eta Carinae mass_loss_rate=1.4e-5",
+    "parameter Eta Carinae expansion_velocity=600",
+    "parameter Eta Carinae shell_mass=10",
+    "parameter Eta Carinae shell_mass=0.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-07T09:29:48+00:00",
+     "seconds": 15.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "25bc7ee3-1670-46d7-86cb-a672c17a1d83",
+     "usage": {
+      "input_tokens": 67731,
+      "output_tokens": 1499,
+      "thinking_tokens": 234,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 64422,
+      "total_tokens": 69230,
+      "cost_usd": 0.5460254
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2014MNRAS.442.3316S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLT/X-shooter mapping of H2 v=1-0 S(1) emission from the Homunculus ejecta of the LBV Eta Carinae.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We investigate, using the modeling code SHAPE, the three-dimensional structure of the bipolar Homunculus nebula surrounding Eta Carinae as mapped by new ESO VLT/X-Shooter observations of the H2 λ = 2.12125µm emission line."
+   }
+  },
+  "targets": [
+   "Eta Carinae"
+  ],
+  "paper_notes": "The paper maps near-IR H2 v=1-0 S(1) emission across the Homunculus of Eta Carinae with VLT/X-shooter and models its 3D structure with SHAPE. It yields one H2 record: H2 is detected in the bipolar lobes, with no detectable emission from the equatorial skirt. The paper derives no molecular column densities or temperatures.",
+  "observations": [
+   {
+    "targets": [
+     "Eta Carinae"
+    ],
+    "facility": "VLT X-shooter NIR arm",
+    "spectral_coverage": "9940 Å to 24790 Å",
+    "sensitivity": "",
+    "beam": "0.4\" x 11\" slit, 92 dithered positions, 0.21\" pixels, R = 11300",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "In the spectral direction, each reduced 2D spectrum ranges from 9940 ˚A to 24790 ˚A with a dispersion of 1 ˚A per pixel, whereas in the spatial direction, the final scale for the NIR data is 0.21′′ per pixel."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Eta Carinae",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v = 1 - 0 S(1)"
+    ],
+    "region": "Homunculus bipolar lobes (front and back walls, including polar holes, trenches and the Red/Blue Protrusions); no detectable H2 emission from the thin equatorial skirt",
+    "facility": "VLT X-shooter NIR arm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "As an illustration of the high quality of the final assembled data cube, Fig. 2 shows H2 iso-velocity maps for which the spectra were normalized by the adjacent continuum to highlight the structures in emission (corresponding to material in the Homunculus lobes)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Eta Carinae",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Allen & Hillier 1993; Smith 2006",
+    "note": ""
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "luminosity",
+    "value": "5e6",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 6.7,
+    "origin": "adopted",
+    "cited": "Cox et al. 1995; Davidson & Humphreys 1997",
+    "note": "combined binary luminosity"
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "current_mass",
+    "value": "110",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 110,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001",
+    "note": "combined binary mass"
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "mass_loss_rate",
+    "value": "8.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00085,
+    "origin": "adopted",
+    "cited": "Groh et al. 2012a",
+    "note": "LBV primary"
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "expansion_velocity",
+    "value": "420",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 420,
+    "origin": "adopted",
+    "cited": "Groh et al. 2012a",
+    "note": "wind terminal velocity of LBV primary"
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "teff",
+    "value": "9400",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 9400,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001, 2006; Groh et al. 2012a",
+    "note": "primary, at tau = 2/3"
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "binarity",
+    "value": "highly eccentric (e ~ 0.9) binary, 5.54-yr orbit",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli et al. 1997",
+    "note": ""
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "shell_mass",
+    "value": "15-45",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Smith et al. 2003a; Smith 2006; Gomez et al. 2010",
+    "note": "Homunculus mass"
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "expansion_velocity",
+    "value": "680",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 680,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SHAPE model radial velocity of the blue lobe at r = 3.4e15 m (scales as r^1.2); red lobe 600 km s-1 (linear)"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2014MNRAS.442.3316S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VLT/X-shooter mapping of H2 v=1-0 S(1) emission from the Homunculus ejecta of the LBV Eta Carinae.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We investigate, using the modeling code SHAPE, the three-dimensional structure of the bipolar Homunculus nebula surrounding Eta Carinae as mapped by new ESO VLT/X-Shooter observations of the H2 λ = 2.12125µm emission line.\"}},\"targets\":[\"Eta Carinae\"],\"paper_notes\":\"The paper maps near-IR H2 v=1-0 S(1) emission across the Homunculus of Eta Carinae with VLT/X-shooter and models its 3D structure with SHAPE. It yields one H2 record: H2 is detected in the bipolar lobes, with no detectable emission from the equatorial skirt. The paper derives no molecular column densities or temperatures.\",\"observations\":[{\"targets\":[\"Eta Carinae\"],\"facility\":\"VLT X-shooter NIR arm\",\"spectral_coverage\":\"9940 Å to 24790 Å\",\"sensitivity\":\"\",\"beam\":\"0.4\\\" x 11\\\" slit, 92 dithered positions, 0.21\\\" pixels, R = 11300\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"In the spectral direction, each reduced 2D spectrum ranges from 9940 ˚A to 24790 ˚A with a dispersion of 1 ˚A per pixel, whereas in the spatial direction, the final scale for the NIR data is 0.21′′ per pixel.\"}}],\"records\":[{\"target\":\"Eta Carinae\",\"species\":\"H2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v = 1 - 0 S(1)\"],\"region\":\"Homunculus bipolar lobes (front and back walls, including polar holes, trenches and the Red/Blue Protrusions); no detectable H2 emission from the thin equatorial skirt\",\"facility\":\"VLT X-shooter NIR arm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"As an illustration of the high quality of the final assembled data cube, Fig. 2 shows H2 iso-velocity maps for which the spectra were normalized by the adjacent continuum to highlight the structures in emission (corresponding to material in the Homunculus lobes).\"}}],\"stellar_parameters\":[{\"target\":\"Eta Carinae\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Allen & Hillier 1993; Smith 2006\",\"note\":\"\"},{\"target\":\"Eta Carinae\",\"param\":\"luminosity\",\"value\":\"5e6\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":6.7,\"origin\":\"adopted\",\"cited\":\"Cox et al. 1995; Davidson & Humphreys 1997\",\"note\":\"combined binary luminosity\"},{\"target\":\"Eta Carinae\",\"param\":\"current_mass\",\"value\":\"110\",\"unit\":\"M_sun\",\"limit\":\"lower\",\"numeric\":110,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001\",\"note\":\"combined binary mass\"},{\"target\":\"Eta Carinae\",\"param\":\"mass_loss_rate\",\"value\":\"8.5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00085,\"origin\":\"adopted\",\"cited\":\"Groh et al. 2012a\",\"note\":\"LBV primary\"},{\"target\":\"Eta Carinae\",\"param\":\"expansion_velocity\",\"value\":\"420\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":420,\"origin\":\"adopted\",\"cited\":\"Groh et al. 2012a\",\"note\":\"wind terminal velocity of LBV primary\"},{\"target\":\"Eta Carinae\",\"param\":\"teff\",\"value\":\"9400\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":9400,\"origin\":\"adopted\",\"cited\":\"Hillier et al. 2001, 2006; Groh et al. 2012a\",\"note\":\"primary, at tau = 2/3\"},{\"target\":\"Eta Carinae\",\"param\":\"binarity\",\"value\":\"highly eccentric (e ~ 0.9) binary, 5.54-yr orbit\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Damineli et al. 1997\",\"note\":\"\"},{\"target\":\"Eta Carinae\",\"param\":\"shell_mass\",\"value\":\"15-45\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":30,\"origin\":\"adopted\",\"cited\":\"Smith et al. 2003a; Smith 2006; Gomez et al. 2010\",\"note\":\"Homunculus mass\"},{\"target\":\"Eta Carinae\",\"param\":\"expansion_velocity\",\"value\":\"680\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":680,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SHAPE model radial velocity of the blue lobe at r = 3.4e15 m (scales as r^1.2); red lobe 600 km s-1 (linear)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2014MNRAS.442.3316S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLT/X-shooter mapping of H2 v=1-0 S(1) emission from the Homunculus ejecta of the LBV Eta Carinae.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We investigate, using the modeling code SHAPE, the three-dimensional structure of the bipolar Homunculus nebula surrounding Eta Carinae as mapped by new ESO VLT/X-Shooter observations of the H2 λ = 2.12125µm emission line."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "Eta Carinae"
+  ],
+  "paper_notes": "The paper maps near-IR H2 v=1-0 S(1) emission across the Homunculus of Eta Carinae with VLT/X-shooter and models its 3D structure with SHAPE. It yields one H2 record: H2 is detected in the bipolar lobes, with no detectable emission from the equatorial skirt. The paper derives no molecular column densities or temperatures.",
+  "observations": [
+   {
+    "targets": [
+     "Eta Carinae"
+    ],
+    "facility": "VLT X-shooter NIR arm",
+    "spectral_coverage": "9940 Å to 24790 Å",
+    "sensitivity": "",
+    "beam": "0.4\" x 11\" slit, 92 dithered positions, 0.21\" pixels, R = 11300",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "In the spectral direction, each reduced 2D spectrum ranges from 9940 ˚A to 24790 ˚A with a dispersion of 1 ˚A per pixel, whereas in the spatial direction, the final scale for the NIR data is 0.21′′ per pixel."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Eta Carinae",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v = 1 - 0 S(1)"
+    ],
+    "region": "Homunculus bipolar lobes (front and back walls, including polar holes, trenches and the Red/Blue Protrusions); no detectable H2 emission from the thin equatorial skirt",
+    "facility": "VLT X-shooter NIR arm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "As an illustration of the high quality of the final assembled data cube, Fig. 2 shows H2 iso-velocity maps for which the spectra were normalized by the adjacent continuum to highlight the structures in emission (corresponding to material in the Homunculus lobes)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Eta Carinae",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Allen & Hillier 1993; Smith 2006",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "luminosity",
+    "value": "5e6",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 6.7,
+    "origin": "adopted",
+    "cited": "Cox et al. 1995; Davidson & Humphreys 1997",
+    "note": "combined binary luminosity",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "current_mass",
+    "value": "110",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 110,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001",
+    "note": "combined binary mass",
+    "audit": {
+     "tokens": [
+      "110"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "mass_loss_rate",
+    "value": "8.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00085,
+    "origin": "adopted",
+    "cited": "Groh et al. 2012a",
+    "note": "LBV primary",
+    "audit": {
+     "tokens": [
+      "8.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "expansion_velocity",
+    "value": "420",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 420,
+    "origin": "adopted",
+    "cited": "Groh et al. 2012a",
+    "note": "wind terminal velocity of LBV primary",
+    "audit": {
+     "tokens": [
+      "420"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "teff",
+    "value": "9400",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 9400,
+    "origin": "adopted",
+    "cited": "Hillier et al. 2001, 2006; Groh et al. 2012a",
+    "note": "primary, at tau = 2/3",
+    "audit": {
+     "tokens": [
+      "9400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "binarity",
+    "value": "highly eccentric (e ~ 0.9) binary, 5.54-yr orbit",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Damineli et al. 1997",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "shell_mass",
+    "value": "15-45",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Smith et al. 2003a; Smith 2006; Gomez et al. 2010",
+    "note": "Homunculus mass",
+    "audit": {
+     "tokens": [
+      "15",
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "expansion_velocity",
+    "value": "680",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 680,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SHAPE model radial velocity of the blue lobe at r = 3.4e15 m (scales as r^1.2); red lobe 600 km s-1 (linear)",
+    "audit": {
+     "tokens": [
+      "680"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "teff",
+    "value": "36000-41000",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 38500,
+    "origin": "adopted",
+    "cited": "Mehner et al. 2010",
+    "note": "companion (secondary) star",
+    "audit": {
+     "tokens": [
+      "36000",
+      "41000"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "luminosity",
+    "value": "1e5-1e6",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.5,
+    "origin": "adopted",
+    "cited": "Mehner et al. 2010",
+    "note": "companion (secondary) star",
+    "audit": {
+     "tokens": [
+      "105",
+      "106"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "expansion_velocity",
+    "value": "3000",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 3000,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2002; Parkin et al. 2009",
+    "note": "wind terminal speed of companion star",
+    "audit": {
+     "tokens": [
+      "3000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "mass_loss_rate",
+    "value": "1.4e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 1.4e-05,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2002; Parkin et al. 2009",
+    "note": "companion star",
+    "audit": {
+     "tokens": [
+      "1.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "expansion_velocity",
+    "value": "600",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SHAPE model radial velocity of the red lobe at r = 3.4e15 m (linear, homologous)",
+    "audit": {
+     "tokens": [
+      "600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "shell_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Morris et al. 1999; Smith et al. 2003a; Smith 2006; Gomez et al. 2010",
+    "note": "mass ejected in the Great Eruption; potentially more than 40 M_sun",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "shell_mass",
+    "value": "0.5",
+    "unit": "M_sun",
+    "limit": "upper",
+    "numeric": 0.5,
+    "origin": "adopted",
+    "cited": "Smith 2006",
+    "note": "mass of the thin equatorial skirt",
+    "audit": {
+     "tokens": [
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2014,
+ "audit_summary": {
+  "exact": 1
+ }
+}

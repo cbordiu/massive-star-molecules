@@ -1,0 +1,288 @@
+{
+ "bibcode": "2004ApJ...608..480B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "4d82994aa7ce8507cf550a36d04f047e3433c4280de2774e883d73a5ed10c52e",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 33591,
+    "sha256": "8245ab732e2b7de979070c7a203fe03c3de775ac26141d2b072a9b23c47f470a"
+   }
+  },
+  "source_sha256": "8245ab732e2b7de979070c7a203fe03c3de775ac26141d2b072a9b23c47f470a",
+  "started": "2026-11-06T20:02:38+00:00",
+  "finished": "2026-11-06T20:03:04+00:00",
+  "conversation_id": "aec47f06-48cc-4f24-a80a-ca71bf276df4",
+  "usage": {
+   "input_tokens": 22525,
+   "output_tokens": 1817,
+   "thinking_tokens": 688,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 17736,
+   "total_tokens": 24342,
+   "cost_usd": 0.17919339999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T20:02:53+00:00",
+    "seconds": 15.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "aec47f06-48cc-4f24-a80a-ca71bf276df4",
+    "usage": {
+     "input_tokens": 22525,
+     "output_tokens": 1817,
+     "thinking_tokens": 688,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 17736,
+     "total_tokens": 24342,
+     "cost_usd": 0.17919339999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "50c9d4727af5f3a0cee84cd0cb474ff1fdfa3856dba410804155a55c42a778c2",
+   "notes": "Added two NML Cyg stellar parameters: the inner dust-shell radius (80-100 mas, Danchi et al. 2001) and the assumed photospheric temperature of ~2500 K; no species records or quantities were added.",
+   "added": [
+    "parameter NML Cyg shell_size=80-100",
+    "parameter NML Cyg teff=2500"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T20:03:04+00:00",
+     "seconds": 10.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b921d80f-250c-4ae2-8b89-34da324e5eaa",
+     "usage": {
+      "input_tokens": 35965,
+      "output_tokens": 1035,
+      "thinking_tokens": 361,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 32656,
+      "total_tokens": 37000,
+      "cost_usd": 0.28261739999999996
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2004ApJ...608..480B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLA observations of 28SiO v=0 and v=1 J=1-0 maser emission toward the red supergiant NML Cyg, along with several AGB stars.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 5",
+    "quote": "Interferometric observations using the VLA have allowed us to definitively detect ground-state v = 0, J = 1 - 0 28 SiO masers toward six long-period variable stars, IRS+10011 (WX Psc), o Ceti, W Hya, NML Cyg, R Cas, and χ Cyg."
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "VLA C-configuration observations of 28SiO v=0 and v=1 J=1-0 masers toward seven evolved stars. Only NML Cyg is a massive star (red supergiant); the other stars are AGB/S-type stars and were not extracted. The NML Cyg record holds only maser lines, so it has no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "VLA C-configuration, 43 GHz (Q band)",
+    "spectral_coverage": "two 6.25 MHz bands centered on 43122.808 MHz (SiO v=1 J=1-0) and 43423.858 MHz (SiO v=0 J=1-0)",
+    "sensitivity": "",
+    "beam": "0.56\" x 0.54\" to 1.09\" x 0.43\" (range over sample)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Data were simultaneously in two bandpasses of bandwidth 6.25 MHz centered on line rest frequencies of 43122.808 MHz and 43423.858 MHz for the v = 1, J = 1 - 0 and v = 0, J = 1 - 0 transitions respectively."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=0, J=1-0",
+     "v=1, J=1-0"
+    ],
+    "region": "v=1 masers in a compact shell (~30-90 mas extent); v=0 masers in a ring-like structure with radius ~50 mas, between the v=1 masers and the inner dust shell",
+    "facility": "VLA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "Additionally, the v = 0 ground-state masers appear to be resolved into a definite ring-like structure with a radius of about 50 mas."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "9",
+    "unit": "mas",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Boboltz & Marvel 2000",
+    "note": "angular stellar size"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2004ApJ...608..480B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new VLA observations of 28SiO v=0 and v=1 J=1-0 maser emission toward the red supergiant NML Cyg, along with several AGB stars.\",\"evidence\":{\"page\":4,\"location\":\"Sect. 5\",\"quote\":\"Interferometric observations using the VLA have allowed us to definitively detect ground-state v = 0, J = 1 - 0 28 SiO masers toward six long-period variable stars, IRS+10011 (WX Psc), o Ceti, W Hya, NML Cyg, R Cas, and χ Cyg.\"}},\"targets\":[\"NML Cyg\"],\"paper_notes\":\"VLA C-configuration observations of 28SiO v=0 and v=1 J=1-0 masers toward seven evolved stars. Only NML Cyg is a massive star (red supergiant); the other stars are AGB/S-type stars and were not extracted. The NML Cyg record holds only maser lines, so it has no quantities.\",\"observations\":[{\"targets\":[\"NML Cyg\"],\"facility\":\"VLA C-configuration, 43 GHz (Q band)\",\"spectral_coverage\":\"two 6.25 MHz bands centered on 43122.808 MHz (SiO v=1 J=1-0) and 43423.858 MHz (SiO v=0 J=1-0)\",\"sensitivity\":\"\",\"beam\":\"0.56\\\" x 0.54\\\" to 1.09\\\" x 0.43\\\" (range over sample)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Data were simultaneously in two bandpasses of bandwidth 6.25 MHz centered on line rest frequencies of 43122.808 MHz and 43423.858 MHz for the v = 1, J = 1 - 0 and v = 0, J = 1 - 0 transitions respectively.\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=0, J=1-0\",\"v=1, J=1-0\"],\"region\":\"v=1 masers in a compact shell (~30-90 mas extent); v=0 masers in a ring-like structure with radius ~50 mas, between the v=1 masers and the inner dust shell\",\"facility\":\"VLA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"Additionally, the v = 0 ground-state masers appear to be resolved into a definite ring-like structure with a radius of about 50 mas.\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"radius\",\"value\":\"9\",\"unit\":\"mas\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Boboltz & Marvel 2000\",\"note\":\"angular stellar size\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2004ApJ...608..480B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLA observations of 28SiO v=0 and v=1 J=1-0 maser emission toward the red supergiant NML Cyg, along with several AGB stars.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 5",
+    "quote": "Interferometric observations using the VLA have allowed us to definitively detect ground-state v = 0, J = 1 - 0 28 SiO masers toward six long-period variable stars, IRS+10011 (WX Psc), o Ceti, W Hya, NML Cyg, R Cas, and χ Cyg."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 4
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "VLA C-configuration observations of 28SiO v=0 and v=1 J=1-0 masers toward seven evolved stars. Only NML Cyg is a massive star (red supergiant); the other stars are AGB/S-type stars and were not extracted. The NML Cyg record holds only maser lines, so it has no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "VLA C-configuration, 43 GHz (Q band)",
+    "spectral_coverage": "two 6.25 MHz bands centered on 43122.808 MHz (SiO v=1 J=1-0) and 43423.858 MHz (SiO v=0 J=1-0)",
+    "sensitivity": "",
+    "beam": "0.56\" x 0.54\" to 1.09\" x 0.43\" (range over sample)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Data were simultaneously in two bandpasses of bandwidth 6.25 MHz centered on line rest frequencies of 43122.808 MHz and 43423.858 MHz for the v = 1, J = 1 - 0 and v = 0, J = 1 - 0 transitions respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=0, J=1-0",
+     "v=1, J=1-0"
+    ],
+    "region": "v=1 masers in a compact shell (~30-90 mas extent); v=0 masers in a ring-like structure with radius ~50 mas, between the v=1 masers and the inner dust shell",
+    "facility": "VLA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "Additionally, the v = 0 ground-state masers appear to be resolved into a definite ring-like structure with a radius of about 50 mas."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "9",
+    "unit": "mas",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Boboltz & Marvel 2000",
+    "note": "angular stellar size",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "80-100",
+    "unit": "mas",
+    "limit": "range",
+    "numeric": 90,
+    "origin": "adopted",
+    "cited": "Danchi et al. (2001)",
+    "note": "radius of the inner dust shell (ISI)",
+    "audit": {
+     "tokens": [
+      "80",
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "",
+    "note": "generic stellar photospheric temperature assumed for the sample in the Tk estimate",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2004,
+ "audit_summary": {
+  "exact": 1
+ }
+}
