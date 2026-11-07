@@ -1,0 +1,181 @@
+{
+ "bibcode": "1980AJ.....85....9A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "037488e8259692adec63be12f0b292472154e42ba5d07e7c6fda473dab74bde2",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 16290,
+    "sha256": "d91ce32670114846b03e050b3f4528c5f06a910fe6ec49e7a628526345d90d69"
+   }
+  },
+  "source_sha256": "d91ce32670114846b03e050b3f4528c5f06a910fe6ec49e7a628526345d90d69",
+  "started": "2026-11-06T17:07:14+00:00",
+  "finished": "2026-11-06T17:07:36+00:00",
+  "conversation_id": "f436c55b-b12e-479e-ad21-024ef9cdf866",
+  "usage": {
+   "input_tokens": 16138,
+   "output_tokens": 1758,
+   "thinking_tokens": 764,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 11349,
+   "total_tokens": 17896,
+   "cost_usd": 0.12691739999999999
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T17:07:30+00:00",
+    "seconds": 16.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f436c55b-b12e-479e-ad21-024ef9cdf866",
+    "usage": {
+     "input_tokens": 16138,
+     "output_tokens": 1758,
+     "thinking_tokens": 764,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 11349,
+     "total_tokens": 17896,
+     "cost_usd": 0.12691739999999999
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "45ed80c5c54f108eccdba737542bc4a12827cb1e45727d1fafcaf0e9b3a6b176",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-06T17:07:36+00:00",
+     "seconds": 6.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "f49e8016-be17-417f-9126-8434328791e5",
+     "usage": {
+      "input_tokens": 23064,
+      "output_tokens": 389,
+      "thinking_tokens": 248,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 19755,
+      "total_tokens": 23453,
+      "cost_usd": 0.1664894
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1980AJ.....85....9A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new Effelsberg SiO J=1-0 spectra (v=1, 2, 3) of the red supergiant VX Sgr, plus an upper limit on the v=0 line.\",\"evidence\":{\"page\":3,\"location\":\"Fig. 3 caption\",\"quote\":\"the 100 m telescope. The lines are the J = 1 -► 0, v = 1,2, arid 3 SiO\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"This paper on telescope performance presents Effelsberg 7 mm SiO J=1-0 spectra of the supergiant VX Sgr: the v=1, 2 and 3 maser lines are detected, and the v=0 line is not (3σ upper limit of about 6 Jy). Following the protocol for masers, no quantities are extracted; the v=0 limit is noted but not stored as a quantity, because it sits inside the record of a detected species.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"Effelsberg 100 m, 7 mm (43 GHz) NRL mixer receiver\",\"spectral_coverage\":\"SiO J = 1-0 v = 0, 1, 2, 3 lines (LO ~42.98 GHz)\",\"sensitivity\":\"3-σ upper limit ~6 Jy (v=0, 20 min)\",\"beam\":\"21\\\" X24\\\" (azXel)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Spectra of the J = 1->0 transitions of SiO from the supergiant VX\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J=1-0 v=1\",\"J=1-0 v=2\",\"J=1-0 v=3\",\"J=1-0 v=0 (not detected)\"],\"region\":\"unresolved\",\"facility\":\"Effelsberg 100 m 7 mm\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Fig. 3 caption\",\"quote\":\"the 100 m telescope. The lines are the J = 1 -► 0, v = 1,2, arid 3 SiO\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"late-type supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1980AJ.....85....9A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new Effelsberg SiO J=1-0 spectra (v=1, 2, 3) of the red supergiant VX Sgr, plus an upper limit on the v=0 line.",
+   "evidence": {
+    "page": 3,
+    "location": "Fig. 3 caption",
+    "quote": "the 100 m telescope. The lines are the J = 1 -► 0, v = 1,2, arid 3 SiO"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "This paper on telescope performance presents Effelsberg 7 mm SiO J=1-0 spectra of the supergiant VX Sgr: the v=1, 2 and 3 maser lines are detected, and the v=0 line is not (3σ upper limit of about 6 Jy). Following the protocol for masers, no quantities are extracted; the v=0 limit is noted but not stored as a quantity, because it sits inside the record of a detected species.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "Effelsberg 100 m, 7 mm (43 GHz) NRL mixer receiver",
+    "spectral_coverage": "SiO J = 1-0 v = 0, 1, 2, 3 lines (LO ~42.98 GHz)",
+    "sensitivity": "3-σ upper limit ~6 Jy (v=0, 20 min)",
+    "beam": "21\" X24\" (azXel)",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Spectra of the J = 1->0 transitions of SiO from the supergiant VX"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J=1-0 v=1",
+     "J=1-0 v=2",
+     "J=1-0 v=3",
+     "J=1-0 v=0 (not detected)"
+    ],
+    "region": "unresolved",
+    "facility": "Effelsberg 100 m 7 mm",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 3 caption",
+     "quote": "the 100 m telescope. The lines are the J = 1 -► 0, v = 1,2, arid 3 SiO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "late-type supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1980,
+ "audit_summary": {
+  "exact": 1
+ }
+}

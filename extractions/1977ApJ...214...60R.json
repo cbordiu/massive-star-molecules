@@ -1,0 +1,267 @@
+{
+ "bibcode": "1977ApJ...214...60R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6b4294843351259a519e1907f63ccc905a28a57aef5af1908adcf3d8999e6d6f",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 75784,
+    "sha256": "984f23357bc635199bb2c324b6c301728b568c06f39c3b57f86206ca96719787"
+   }
+  },
+  "source_sha256": "984f23357bc635199bb2c324b6c301728b568c06f39c3b57f86206ca96719787",
+  "started": "2026-11-06T16:57:18+00:00",
+  "finished": "2026-11-06T16:57:53+00:00",
+  "conversation_id": "b4d9ea6d-9be1-43a6-a12f-d21fcb63d167",
+  "usage": {
+   "input_tokens": 37785,
+   "output_tokens": 2075,
+   "thinking_tokens": 857,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 32996,
+   "total_tokens": 39860,
+   "cost_usd": 0.30643339999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T16:57:38+00:00",
+    "seconds": 19.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "b4d9ea6d-9be1-43a6-a12f-d21fcb63d167",
+    "usage": {
+     "input_tokens": 37785,
+     "output_tokens": 2075,
+     "thinking_tokens": 857,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 32996,
+     "total_tokens": 39860,
+     "cost_usd": 0.30643339999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "4ddd782d05b6f4fc3f4f95fbe22f1001e71101cc814c45101db0a33a4649bd01",
+   "notes": "Added the Table 2 distance (1500 pc, from stellar associations) for VX Sgr; no molecular records or quantities were missing.",
+   "added": [
+    "parameter VX Sgr distance=1500"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T16:57:53+00:00",
+     "seconds": 15.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "9319df88-2fd3-4bf1-a0ed-95ccf954a827",
+     "usage": {
+      "input_tokens": 133575,
+      "output_tokens": 1294,
+      "thinking_tokens": 491,
+      "cache_read_tokens": 69570,
+      "cache_write_tokens": 63999,
+      "total_tokens": 134869,
+      "cost_usd": 0.55181
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1977ApJ...214...60R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own VLB interferometric 1612 MHz OH maser observations of the supergiant VX Sgr, an evolved massive star.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. III g",
+    "quote": "VX Sgr is considered a supergiant stellar OH maser"
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "VLB interferometry of 1612 and 1667 MHz OH masers in mostly Mira-type stars; the only evolved massive star observed here is the supergiant VX Sgr, detected in 1612 MHz OH maser emission with apparent sizes 0.07-0.2 arcsec. VY CMa and NML Cyg appear only via cited results, and maser records carry no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBI Green Bank 43 m - Maryland Point 26 m baseline, 1612 MHz",
+    "spectral_coverage": "1612 MHz",
+    "sensitivity": "",
+    "beam": "fringe spacing 0''4",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "Observing frequencies\n\n1612,1667 MHz\n\n1612 MHz"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz (2Π3/2 J=3/2 F=1->2)"
+    ],
+    "region": "circumstellar shell; maser components with apparent sizes 0.07-0.2 arcsec",
+    "facility": "VLBI Green Bank - Maryland Point baseline",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Fig. 14 caption",
+     "quote": "spectra of the 1612 MHz emission of VX Sgr. The inter-"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wilson and Barrett 1972",
+    "note": "classified as supergiant stellar OH maser (SG in Table 2)"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1977ApJ...214...60R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own VLB interferometric 1612 MHz OH maser observations of the supergiant VX Sgr, an evolved massive star.\",\"evidence\":{\"page\":9,\"location\":\"Sect. III g\",\"quote\":\"VX Sgr is considered a supergiant stellar OH maser\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"VLB interferometry of 1612 and 1667 MHz OH masers in mostly Mira-type stars; the only evolved massive star observed here is the supergiant VX Sgr, detected in 1612 MHz OH maser emission with apparent sizes 0.07-0.2 arcsec. VY CMa and NML Cyg appear only via cited results, and maser records carry no quantities.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"VLBI Green Bank 43 m - Maryland Point 26 m baseline, 1612 MHz\",\"spectral_coverage\":\"1612 MHz\",\"sensitivity\":\"\",\"beam\":\"fringe spacing 0''4\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"Observing frequencies\\n\\n1612,1667 MHz\\n\\n1612 MHz\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz (2Π3/2 J=3/2 F=1->2)\"],\"region\":\"circumstellar shell; maser components with apparent sizes 0.07-0.2 arcsec\",\"facility\":\"VLBI Green Bank - Maryland Point baseline\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Fig. 14 caption\",\"quote\":\"spectra of the 1612 MHz emission of VX Sgr. The inter-\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Wilson and Barrett 1972\",\"note\":\"classified as supergiant stellar OH maser (SG in Table 2)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1977ApJ...214...60R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own VLB interferometric 1612 MHz OH maser observations of the supergiant VX Sgr, an evolved massive star.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. III g",
+    "quote": "VX Sgr is considered a supergiant stellar OH maser"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 9
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "VLB interferometry of 1612 and 1667 MHz OH masers in mostly Mira-type stars; the only evolved massive star observed here is the supergiant VX Sgr, detected in 1612 MHz OH maser emission with apparent sizes 0.07-0.2 arcsec. VY CMa and NML Cyg appear only via cited results, and maser records carry no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBI Green Bank 43 m - Maryland Point 26 m baseline, 1612 MHz",
+    "spectral_coverage": "1612 MHz",
+    "sensitivity": "",
+    "beam": "fringe spacing 0''4",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "Observing frequencies\n\n1612,1667 MHz\n\n1612 MHz"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz (2Π3/2 J=3/2 F=1->2)"
+    ],
+    "region": "circumstellar shell; maser components with apparent sizes 0.07-0.2 arcsec",
+    "facility": "VLBI Green Bank - Maryland Point baseline",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Fig. 14 caption",
+     "quote": "spectra of the 1612 MHz emission of VX Sgr. The inter-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 10,
+      "similarity": 0.981,
+      "claimed_page": 9
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wilson and Barrett 1972",
+    "note": "classified as supergiant stellar OH maser (SG in Table 2)",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Herbig 1969; Humphreys 1975",
+    "note": "Table 2 distance column, code A = stellar associations; table layout garbled, value matched by row order",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1977,
+ "audit_summary": {
+  "fuzzy": 1
+ }
+}

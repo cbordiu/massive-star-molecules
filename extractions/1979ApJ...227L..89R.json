@@ -1,0 +1,355 @@
+{
+ "bibcode": "1979ApJ...227L..89R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "597775e3b959ca9fb3faefe5c842f1a387f66ce0d8db878268f2c57f4559f7a0",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 17829,
+    "sha256": "74eb34aedbb19262ccd5a3b69195fc3c41a1d5528f52fe3e81507b37e877c18f"
+   }
+  },
+  "source_sha256": "74eb34aedbb19262ccd5a3b69195fc3c41a1d5528f52fe3e81507b37e877c18f",
+  "started": "2026-11-06T17:03:31+00:00",
+  "finished": "2026-11-06T17:03:59+00:00",
+  "conversation_id": "eaf282c9-9f57-43fb-b862-7cb96522b14d",
+  "usage": {
+   "input_tokens": 16541,
+   "output_tokens": 1977,
+   "thinking_tokens": 722,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 11752,
+   "total_tokens": 18518,
+   "cost_usd": 0.1345214
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T17:03:49+00:00",
+    "seconds": 17.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "eaf282c9-9f57-43fb-b862-7cb96522b14d",
+    "usage": {
+     "input_tokens": 16541,
+     "output_tokens": 1977,
+     "thinking_tokens": 722,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 11752,
+     "total_tokens": 18518,
+     "cost_usd": 0.1345214
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "00393df170041b7e9e5ffe459fbdebce14a7302355ad37bf5c3ea25727438855",
+   "notes": "Added the paper-derived size of the OH masing region of IRC +10420 (~10^16 cm across) as a shell_size stellar parameter; no species or quantities were missing.",
+   "added": [
+    "parameter IRC +10420 shell_size=10^16"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T17:03:59+00:00",
+     "seconds": 10.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "2f18ff36-7cc6-43d0-b032-efc3e9649877",
+     "usage": {
+      "input_tokens": 24214,
+      "output_tokens": 824,
+      "thinking_tokens": 223,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 20905,
+      "total_tokens": 25038,
+      "cost_usd": 0.1843894
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1979ApJ...227L..89R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLBI and single-dish observations of 1612 MHz OH maser emission from the circumstellar shell of the F8 supergiant (yellow hypergiant) IRC +10420.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report VLBI observations of the 1612 MHz OH maser emission toward U Ori and IRC"
+   }
+  },
+  "targets": [
+   "IRC +10420"
+  ],
+  "paper_notes": "The paper presents VLBI and NRAO 43 m total-power polarization observations of 1612 MHz OH masers toward U Ori (a Mira, so not an eligible target) and IRC +10420 (an F8 supergiant). One maser-only OH record is extracted for IRC +10420. The maser region size and magnetic field estimates are not molecular quantities, so they are not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "VLBI (NRAO 43 m, HRAS 26 m, VRO 37 m, NRL 26 m; Mark II) 1612 MHz OH",
+    "spectral_coverage": "1612 MHz OH",
+    "sensitivity": "",
+    "beam": "fringe spacings 0''02 to O''5",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report VLBI observations of the 1612 MHz OH maser emission toward U Ori and IRC"
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "NRAO 43 m total-power dual-polarization 1612 MHz",
+    "spectral_coverage": "1612 MHz OH",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 2 caption",
+     "quote": "IRC+ 10420 1612 MHz"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC +10420",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "masing region ~0.1\" (10^16 cm) across; compact cores <0.02\" and halos >0.3\"",
+    "facility": "VLBI (NRAO, HRAS, VRO, NRL) and NRAO 43 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report VLBI observations of the 1612 MHz OH maser emission toward U Ori and IRC"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "F8 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. (1973)",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "6",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Giguere, Woolf, and Webber 1976; Humphreys et al. 1973",
+    "note": "kinematic and photometric distances"
+   },
+   {
+    "target": "IRC +10420",
+    "param": "radius",
+    "value": "10^14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "estimated from temperature and luminosity"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1979ApJ...227L..89R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new VLBI and single-dish observations of 1612 MHz OH maser emission from the circumstellar shell of the F8 supergiant (yellow hypergiant) IRC +10420.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report VLBI observations of the 1612 MHz OH maser emission toward U Ori and IRC\"}},\"targets\":[\"IRC +10420\"],\"paper_notes\":\"The paper presents VLBI and NRAO 43 m total-power polarization observations of 1612 MHz OH masers toward U Ori (a Mira, so not an eligible target) and IRC +10420 (an F8 supergiant). One maser-only OH record is extracted for IRC +10420. The maser region size and magnetic field estimates are not molecular quantities, so they are not recorded.\",\"observations\":[{\"targets\":[\"IRC +10420\"],\"facility\":\"VLBI (NRAO 43 m, HRAS 26 m, VRO 37 m, NRL 26 m; Mark II) 1612 MHz OH\",\"spectral_coverage\":\"1612 MHz OH\",\"sensitivity\":\"\",\"beam\":\"fringe spacings 0''02 to O''5\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report VLBI observations of the 1612 MHz OH maser emission toward U Ori and IRC\"}},{\"targets\":[\"IRC +10420\"],\"facility\":\"NRAO 43 m total-power dual-polarization 1612 MHz\",\"spectral_coverage\":\"1612 MHz OH\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Fig. 2 caption\",\"quote\":\"IRC+ 10420 1612 MHz\"}}],\"records\":[{\"target\":\"IRC +10420\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"masing region ~0.1\\\" (10^16 cm) across; compact cores <0.02\\\" and halos >0.3\\\"\",\"facility\":\"VLBI (NRAO, HRAS, VRO, NRL) and NRAO 43 m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report VLBI observations of the 1612 MHz OH maser emission toward U Ori and IRC\"}}],\"stellar_parameters\":[{\"target\":\"IRC +10420\",\"param\":\"spectral_type\",\"value\":\"F8 supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. (1973)\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"distance\",\"value\":\"6\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":6,\"origin\":\"adopted\",\"cited\":\"Giguere, Woolf, and Webber 1976; Humphreys et al. 1973\",\"note\":\"kinematic and photometric distances\"},{\"target\":\"IRC +10420\",\"param\":\"radius\",\"value\":\"10^14\",\"unit\":\"cm\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"estimated from temperature and luminosity\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1979ApJ...227L..89R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLBI and single-dish observations of 1612 MHz OH maser emission from the circumstellar shell of the F8 supergiant (yellow hypergiant) IRC +10420.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report VLBI observations of the 1612 MHz OH maser emission toward U Ori and IRC"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRC +10420"
+  ],
+  "paper_notes": "The paper presents VLBI and NRAO 43 m total-power polarization observations of 1612 MHz OH masers toward U Ori (a Mira, so not an eligible target) and IRC +10420 (an F8 supergiant). One maser-only OH record is extracted for IRC +10420. The maser region size and magnetic field estimates are not molecular quantities, so they are not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "VLBI (NRAO 43 m, HRAS 26 m, VRO 37 m, NRL 26 m; Mark II) 1612 MHz OH",
+    "spectral_coverage": "1612 MHz OH",
+    "sensitivity": "",
+    "beam": "fringe spacings 0''02 to O''5",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report VLBI observations of the 1612 MHz OH maser emission toward U Ori and IRC"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "NRAO 43 m total-power dual-polarization 1612 MHz",
+    "spectral_coverage": "1612 MHz OH",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 2 caption",
+     "quote": "IRC+ 10420 1612 MHz"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC +10420",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "masing region ~0.1\" (10^16 cm) across; compact cores <0.02\" and halos >0.3\"",
+    "facility": "VLBI (NRAO, HRAS, VRO, NRL) and NRAO 43 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report VLBI observations of the 1612 MHz OH maser emission toward U Ori and IRC"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "F8 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. (1973)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "6",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "Giguere, Woolf, and Webber 1976; Humphreys et al. 1973",
+    "note": "kinematic and photometric distances",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "radius",
+    "value": "10^14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "estimated from temperature and luminosity",
+    "audit": {
+     "tokens": [
+      "1014"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "shell_size",
+    "value": "10^16",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Size of the 1612 MHz OH masing region (about 0.1 arcsec at about 6 kpc)",
+    "audit": {
+     "tokens": [
+      "1016"
+     ],
+     "in_paper": false
+    }
+   }
+  ]
+ },
+ "year": 1979,
+ "audit_summary": {
+  "exact": 1
+ }
+}

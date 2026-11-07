@@ -1,0 +1,265 @@
+{
+ "bibcode": "1978ApJ...220L.113D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c2f99c91485a1892dcf1b5607ede9a41e683f875bae9636f95c12413bb6a8e4c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 14570,
+    "sha256": "38c5f53ff7fe02ae5e938a5f12b6141213ee7da894213bc82d68519c4c0f8a71"
+   }
+  },
+  "source_sha256": "38c5f53ff7fe02ae5e938a5f12b6141213ee7da894213bc82d68519c4c0f8a71",
+  "started": "2026-11-06T17:11:41+00:00",
+  "finished": "2026-11-06T17:12:13+00:00",
+  "conversation_id": "84d30dc6-8ba9-47f9-bb48-a715ebab5ee1",
+  "usage": {
+   "input_tokens": 15059,
+   "output_tokens": 2639,
+   "thinking_tokens": 1136,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 10270,
+   "total_tokens": 17698,
+   "cost_usd": 0.13590539999999998
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T17:12:03+00:00",
+    "seconds": 22.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "84d30dc6-8ba9-47f9-bb48-a715ebab5ee1",
+    "usage": {
+     "input_tokens": 15059,
+     "output_tokens": 2639,
+     "thinking_tokens": 1136,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 10270,
+     "total_tokens": 17698,
+     "cost_usd": 0.13590539999999998
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "ac3d14307477c9a3a7cdca42de1f7cad643efb453c779bab8b3090758293b3da",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-06T17:12:13+00:00",
+     "seconds": 10.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b9803399-e962-4815-a7ea-23b3317ccc64",
+     "usage": {
+      "input_tokens": 21550,
+      "output_tokens": 814,
+      "thinking_tokens": 418,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 18241,
+      "total_tokens": 22364,
+      "cost_usd": 0.1628774
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1978ApJ...220L.113D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new NRAO 11 m detections of SiO J=2-1 from the circumstellar envelopes of long-period variables, including the red supergiants VX Sgr and NML Cyg.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We have detected emission from the J = 2-1 transition in the ground-vibrational state of SiO in 10 long-period variable stars.\"}},\"targets\":[\"VX Sgr\",\"NML Cyg\"],\"paper_notes\":\"The paper uses the NRAO 11 m telescope to observe SiO v=0 J=2-1 thermal emission from 10 long-period variables. Records were extracted only for the two red supergiants, VX Sgr and NML Cyg. NML Cyg also shows a possible ground-state maser feature. VY CMa's SiO data are cited from Buhl et al. (1975), so it is not included.\",\"observations\":[{\"targets\":[\"VX Sgr\",\"NML Cyg\"],\"facility\":\"NRAO 11m Kitt Peak, 3 mm cooled mixer\",\"spectral_coverage\":\"SiO J = 2-1 (86846.86 MHz)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. I\",\"quote\":\"In an effort to extend this work, we have recently examined a number of long-period variable stars in the J = 2- (rotational transition of SiO (86846.86 MHz).\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1 v=0\"],\"region\":\"expanding circumstellar envelope (unresolved)\",\"facility\":\"NRAO 11m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Fig. 1 caption\",\"quote\":\"Fic. 1.-Thermal SiO spectra for VX Sgr, IRC-+10011, x Cyg, and R Hya.\"}},{\"target\":\"NML Cyg\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"J=2-1 v=0\"],\"region\":\"expanding circumstellar envelope (unresolved); possible ground-state maser feature at ~4 km/s\",\"facility\":\"NRAO 11m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Fig. 3 caption\",\"quote\":\"Fic. 3.-Thermal SiO spectrum for NML Cyg (with residuals). The lower spectrum, taken some six weeks later, fails to show the possible ground-state maser line.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"+7.3+1.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":7.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR, from parabolic fit to SiO J=2-1 (Table 1; OCR garbled ±)\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"22.7+3.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SiO line width (Table 1)\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"- 1.4+1.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-1.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR, from parabolic fit to SiO J=2-1 (Table 1)\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"28.24+2.2\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":28.2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SiO line width (Table 1; OCR likely 28.2±2.2)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1978ApJ...220L.113D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new NRAO 11 m detections of SiO J=2-1 from the circumstellar envelopes of long-period variables, including the red supergiants VX Sgr and NML Cyg.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We have detected emission from the J = 2-1 transition in the ground-vibrational state of SiO in 10 long-period variable stars."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VX Sgr",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper uses the NRAO 11 m telescope to observe SiO v=0 J=2-1 thermal emission from 10 long-period variables. Records were extracted only for the two red supergiants, VX Sgr and NML Cyg. NML Cyg also shows a possible ground-state maser feature. VY CMa's SiO data are cited from Buhl et al. (1975), so it is not included.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr",
+     "NML Cyg"
+    ],
+    "facility": "NRAO 11m Kitt Peak, 3 mm cooled mixer",
+    "spectral_coverage": "SiO J = 2-1 (86846.86 MHz)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. I",
+     "quote": "In an effort to extend this work, we have recently examined a number of long-period variable stars in the J = 2- (rotational transition of SiO (86846.86 MHz)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1 v=0"
+    ],
+    "region": "expanding circumstellar envelope (unresolved)",
+    "facility": "NRAO 11m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption",
+     "quote": "Fic. 1.-Thermal SiO spectra for VX Sgr, IRC-+10011, x Cyg, and R Hya."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=2-1 v=0"
+    ],
+    "region": "expanding circumstellar envelope (unresolved); possible ground-state maser feature at ~4 km/s",
+    "facility": "NRAO 11m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Fig. 3 caption",
+     "quote": "Fic. 3.-Thermal SiO spectrum for NML Cyg (with residuals). The lower spectrum, taken some six weeks later, fails to show the possible ground-state maser line."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "+7.3+1.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 7.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR, from parabolic fit to SiO J=2-1 (Table 1; OCR garbled ±)",
+    "audit": {
+     "tokens": [
+      "7.3",
+      "1.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "22.7+3.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SiO line width (Table 1)",
+    "audit": {
+     "tokens": [
+      "22.7",
+      "3.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "- 1.4+1.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -1.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR, from parabolic fit to SiO J=2-1 (Table 1)",
+    "audit": {
+     "tokens": [
+      "1.4",
+      "1.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "28.24+2.2",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 28.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SiO line width (Table 1; OCR likely 28.2±2.2)",
+    "audit": {
+     "tokens": [
+      "28.24",
+      "2.2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1978,
+ "audit_summary": {
+  "exact": 2
+ }
+}

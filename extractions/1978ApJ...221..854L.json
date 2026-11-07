@@ -1,0 +1,670 @@
+{
+ "bibcode": "1978ApJ...221..854L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c2e55642fdb6c520dd0fbf55e06138a67af6cafbbcff462bfe03bad11f04cf89",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 34620,
+    "sha256": "5cb2742e02716e6a76069a577ca5e09c98e98945fed02edcd039f5c31c9695b7"
+   }
+  },
+  "source_sha256": "5cb2742e02716e6a76069a577ca5e09c98e98945fed02edcd039f5c31c9695b7",
+  "started": "2026-11-06T17:01:25+00:00",
+  "finished": "2026-11-06T17:02:28+00:00",
+  "conversation_id": "c857f756-7e23-4860-b140-ffdf5081d973",
+  "usage": {
+   "input_tokens": 50298,
+   "output_tokens": 5041,
+   "thinking_tokens": 697,
+   "cache_read_tokens": 28436,
+   "cache_write_tokens": 21858,
+   "total_tokens": 55339,
+   "cost_usd": 0.2813872
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T17:02:05+00:00",
+    "seconds": 40.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "c857f756-7e23-4860-b140-ffdf5081d973",
+    "usage": {
+     "input_tokens": 50298,
+     "output_tokens": 5041,
+     "thinking_tokens": 697,
+     "cache_read_tokens": 28436,
+     "cache_write_tokens": 21858,
+     "total_tokens": 55339,
+     "cost_usd": 0.2813872
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "fec5c99b955f00246c6f250c1eb1165ce2caca1830ca41d89c25dd7f72dcd2d2",
+   "notes": "Added CO TA* and optical-depth upper limits, SiO optical-depth limit, TiO/Ti ratio limit, and the shell inner-boundary radius for Betelgeuse.",
+   "added": [
+    "quantity Betelgeuse CO other=0.10",
+    "quantity Betelgeuse CO other=0.005",
+    "quantity Betelgeuse SiO other=0.003",
+    "quantity Betelgeuse TiO abundance_ratio=0.01",
+    "parameter Betelgeuse shell_size=2.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T17:02:28+00:00",
+     "seconds": 23.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "46fd0a8a-cf6e-4713-b389-7096c3ad0c75",
+     "usage": {
+      "input_tokens": 39520,
+      "output_tokens": 2542,
+      "thinking_tokens": 769,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 36211,
+      "total_tokens": 42062,
+      "cost_usd": 0.3411974
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1978ApJ...221..854L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own NRAO 11 m searches for circumstellar SiO and CO emission, and an optical search for circumstellar TiO absorption, toward the red supergiant Betelgeuse; all three were non-detections.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The absence of SiO 86 GHz emission from the Betelgeuse circum-\n\nstellar shell is shown to require that either all Si is associated into silicate dust grains or SiO\n\nmolecule formation is inhibited."
+   }
+  },
+  "targets": [
+   "Betelgeuse"
+  ],
+  "paper_notes": "NRAO 11 m searches for thermal SiO J=2-1 and CO J=1-0 emission, and a McDonald high-resolution optical search for circumstellar TiO γ(0,0) absorption, toward Betelgeuse; none of the three was detected. The long-period variables (R Cas, R Leo, χ Cyg, S Per, o Cet) are not massive stars and are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "NRAO 11m, 80-120 GHz mixer-receiver",
+    "spectral_coverage": "CO (115.2712 GHz) and SiO (86.8469 GHz)",
+    "sensitivity": "",
+    "beam": "78\"",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "A cooled 80-120 GHz mixer-receiver was\n\nused with a single feed at both the CO (115.2712 GHz)\n\nand SiO (86.8469 GHz) frequencies."
+    }
+   },
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "McDonald Observatory high-resolution optical spectrograph",
+    "spectral_coverage": "TiO γ(0,0) band near 7100 Å",
+    "sensitivity": "τ0 ≲ 0.2",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. IIIc",
+     "quote": "A conservative estimate\n\ntq ^ 0.2 corresponds to an upper limit for the TiO\n\ncolumn density about 100 times smaller than the\n\nprediction."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Betelgeuse",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1 (v=0) 86 GHz"
+    ],
+    "region": "expanding circumstellar shell",
+    "facility": "NRAO 11m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.06",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (TA*, peak antenna temperature)",
+      "method": "NRAO 11 m, 86 GHz",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. IIIa",
+       "quote": "The SiO 86 GHz observation (TA* < 0.06 K) is\n\ndiscussed first."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "100",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted estimate (approximate)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. IIIb",
+       "quote": "In summary, an excitation temperature rexc #\n\n100 K appears to be a plausible estimate for SiO\n\nthroughout a major portion of the shell."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The absence of SiO 86 GHz emission from the Betelgeuse circum-\n\nstellar shell is shown to require that either all Si is associated into silicate dust grains or SiO"
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0 115 GHz"
+    ],
+    "region": "expanding circumstellar shell",
+    "facility": "NRAO 11m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The latter explanation is supported by the absence of\n\nemission in the CO 115 GHz line."
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "TiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "γ(0,0) band near 7100 Å"
+    ],
+    "region": "circumstellar shell (blueshifted absorption)",
+    "facility": "McDonald Observatory optical spectrograph",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e13",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "τ0 ≲ 0.2 limit on the γ(0,0) lines",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. IIIc",
+       "quote": "The nondetection of TiO gives A(TiO) < 10 13 cm\" 2 ,"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. IIIc",
+     "quote": "A high-resolution spectrum of Betelgeuse obtained\n\nat the McDonald Observatory fails to show circum-\n\nstellar blueshifted TiO lines."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "spectral_type",
+    "value": "M2 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "expansion_velocity",
+    "value": "10",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Bernat 1977",
+    "note": "shell gas expansion"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_size",
+    "value": "30",
+    "unit": "arcsec",
+    "limit": "lower",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "K I fluorescent emission detected out to 30\" from the star"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1978ApJ...221..854L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own NRAO 11 m searches for circumstellar SiO and CO emission, and an optical search for circumstellar TiO absorption, toward the red supergiant Betelgeuse; all three were non-detections.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The absence of SiO 86 GHz emission from the Betelgeuse circum-\\n\\nstellar shell is shown to require that either all Si is associated into silicate dust grains or SiO\\n\\nmolecule formation is inhibited.\"}},\"targets\":[\"Betelgeuse\"],\"paper_notes\":\"NRAO 11 m searches for thermal SiO J=2-1 and CO J=1-0 emission, and a McDonald high-resolution optical search for circumstellar TiO γ(0,0) absorption, toward Betelgeuse; none of the three was detected. The long-period variables (R Cas, R Leo, χ Cyg, S Per, o Cet) are not massive stars and are not extracted.\",\"observations\":[{\"targets\":[\"Betelgeuse\"],\"facility\":\"NRAO 11m, 80-120 GHz mixer-receiver\",\"spectral_coverage\":\"CO (115.2712 GHz) and SiO (86.8469 GHz)\",\"sensitivity\":\"\",\"beam\":\"78\\\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"A cooled 80-120 GHz mixer-receiver was\\n\\nused with a single feed at both the CO (115.2712 GHz)\\n\\nand SiO (86.8469 GHz) frequencies.\"}},{\"targets\":[\"Betelgeuse\"],\"facility\":\"McDonald Observatory high-resolution optical spectrograph\",\"spectral_coverage\":\"TiO γ(0,0) band near 7100 Å\",\"sensitivity\":\"τ0 ≲ 0.2\",\"beam\":\"\",\"evidence\":{\"page\":5,\"location\":\"Sect. IIIc\",\"quote\":\"A conservative estimate\\n\\ntq ^ 0.2 corresponds to an upper limit for the TiO\\n\\ncolumn density about 100 times smaller than the\\n\\nprediction.\"}}],\"records\":[{\"target\":\"Betelgeuse\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1 (v=0) 86 GHz\"],\"region\":\"expanding circumstellar shell\",\"facility\":\"NRAO 11m\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.06\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K (TA*, peak antenna temperature)\",\"method\":\"NRAO 11 m, 86 GHz\",\"evidence\":{\"page\":3,\"location\":\"Sect. IIIa\",\"quote\":\"The SiO 86 GHz observation (TA* < 0.06 K) is\\n\\ndiscussed first.\"}},{\"kind\":\"excitation_temperature\",\"value\":\"100\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted estimate (approximate)\",\"evidence\":{\"page\":4,\"location\":\"Sect. IIIb\",\"quote\":\"In summary, an excitation temperature rexc #\\n\\n100 K appears to be a plausible estimate for SiO\\n\\nthroughout a major portion of the shell.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The absence of SiO 86 GHz emission from the Betelgeuse circum-\\n\\nstellar shell is shown to require that either all Si is associated into silicate dust grains or SiO\"}},{\"target\":\"Betelgeuse\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0 115 GHz\"],\"region\":\"expanding circumstellar shell\",\"facility\":\"NRAO 11m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The latter explanation is supported by the absence of\\n\\nemission in the CO 115 GHz line.\"}},{\"target\":\"Betelgeuse\",\"species\":\"TiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"γ(0,0) band near 7100 Å\"],\"region\":\"circumstellar shell (blueshifted absorption)\",\"facility\":\"McDonald Observatory optical spectrograph\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e13\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"τ0 ≲ 0.2 limit on the γ(0,0) lines\",\"evidence\":{\"page\":5,\"location\":\"Sect. IIIc\",\"quote\":\"The nondetection of TiO gives A(TiO) < 10 13 cm\\\" 2 ,\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. IIIc\",\"quote\":\"A high-resolution spectrum of Betelgeuse obtained\\n\\nat the McDonald Observatory fails to show circum-\\n\\nstellar blueshifted TiO lines.\"}}],\"stellar_parameters\":[{\"target\":\"Betelgeuse\",\"param\":\"spectral_type\",\"value\":\"M2 supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"expansion_velocity\",\"value\":\"10\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":10,\"origin\":\"adopted\",\"cited\":\"Bernat 1977\",\"note\":\"shell gas expansion\"},{\"target\":\"Betelgeuse\",\"param\":\"shell_size\",\"value\":\"30\",\"unit\":\"arcsec\",\"limit\":\"lower\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"K I fluorescent emission detected out to 30\\\" from the star\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1978ApJ...221..854L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own NRAO 11 m searches for circumstellar SiO and CO emission, and an optical search for circumstellar TiO absorption, toward the red supergiant Betelgeuse; all three were non-detections.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The absence of SiO 86 GHz emission from the Betelgeuse circum-\n\nstellar shell is shown to require that either all Si is associated into silicate dust grains or SiO\n\nmolecule formation is inhibited."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "Betelgeuse"
+  ],
+  "paper_notes": "NRAO 11 m searches for thermal SiO J=2-1 and CO J=1-0 emission, and a McDonald high-resolution optical search for circumstellar TiO γ(0,0) absorption, toward Betelgeuse; none of the three was detected. The long-period variables (R Cas, R Leo, χ Cyg, S Per, o Cet) are not massive stars and are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "NRAO 11m, 80-120 GHz mixer-receiver",
+    "spectral_coverage": "CO (115.2712 GHz) and SiO (86.8469 GHz)",
+    "sensitivity": "",
+    "beam": "78\"",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "A cooled 80-120 GHz mixer-receiver was\n\nused with a single feed at both the CO (115.2712 GHz)\n\nand SiO (86.8469 GHz) frequencies."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "McDonald Observatory high-resolution optical spectrograph",
+    "spectral_coverage": "TiO γ(0,0) band near 7100 Å",
+    "sensitivity": "τ0 ≲ 0.2",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. IIIc",
+     "quote": "A conservative estimate\n\ntq ^ 0.2 corresponds to an upper limit for the TiO\n\ncolumn density about 100 times smaller than the\n\nprediction."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Betelgeuse",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1 (v=0) 86 GHz"
+    ],
+    "region": "expanding circumstellar shell",
+    "facility": "NRAO 11m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.06",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (TA*, peak antenna temperature)",
+      "method": "NRAO 11 m, 86 GHz",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. IIIa",
+       "quote": "The SiO 86 GHz observation (TA* < 0.06 K) is\n\ndiscussed first."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "100",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted estimate (approximate)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. IIIb",
+       "quote": "In summary, an excitation temperature rexc #\n\n100 K appears to be a plausible estimate for SiO\n\nthroughout a major portion of the shell."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.003",
+      "error": "",
+      "limit": "upper",
+      "unit": "radial optical depth tau0 of SiO J=2-1",
+      "method": "large optically thin shell, assumed Texc = 100 K",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. IIIa",
+       "quote": "If Texc # 100 K, then t0 £ 0.003."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The absence of SiO 86 GHz emission from the Betelgeuse circum-\n\nstellar shell is shown to require that either all Si is associated into silicate dust grains or SiO"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.06",
+       "tokens": [
+        "0.06"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "100",
+       "tokens": [
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.003",
+       "tokens": [
+        "0.003"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0 115 GHz"
+    ],
+    "region": "expanding circumstellar shell",
+    "facility": "NRAO 11m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.10",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (TA*, peak antenna temperature)",
+      "method": "NRAO 11 m, 115 GHz; Table 1 (alpha Ori CO entry)",
+      "evidence": {
+       "page": 2,
+       "location": "Table 1",
+       "quote": "<0.06\n\n<0.10\n\n0.12 ± 0.06"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "0.005",
+      "error": "",
+      "limit": "upper",
+      "unit": "radial optical depth tau0 of CO J=1-0",
+      "method": "large optically thin shell limit from TA* limit",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. IIIa",
+       "quote": "T oTexc ^ 10 (small shell), or r0 < 0.005 and r0 < 0.1,"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The latter explanation is supported by the absence of\n\nemission in the CO 115 GHz line."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.10",
+       "tokens": [
+        "0.10"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.005",
+       "tokens": [
+        "0.005"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "species": "TiO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "γ(0,0) band near 7100 Å"
+    ],
+    "region": "circumstellar shell (blueshifted absorption)",
+    "facility": "McDonald Observatory optical spectrograph",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e13",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "τ0 ≲ 0.2 limit on the γ(0,0) lines",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. IIIc",
+       "quote": "The nondetection of TiO gives A(TiO) < 10 13 cm\" 2 ,"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.01",
+      "error": "",
+      "limit": "upper",
+      "unit": "relative to Ti",
+      "method": "preferred limit based on Ti I column density",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. IIIc",
+       "quote": "~0.1 to less than ~0.01, where the latter limit is"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. IIIc",
+     "quote": "A high-resolution spectrum of Betelgeuse obtained\n\nat the McDonald Observatory fails to show circum-\n\nstellar blueshifted TiO lines."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1e13",
+       "tokens": [
+        "1013"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": false
+      },
+      {
+       "value": "0.01",
+       "tokens": [
+        "0.01"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "spectral_type",
+    "value": "M2 supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "expansion_velocity",
+    "value": "10",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Bernat 1977",
+    "note": "shell gas expansion",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_size",
+    "value": "30",
+    "unit": "arcsec",
+    "limit": "lower",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "K I fluorescent emission detected out to 30\" from the star",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "shell_size",
+    "value": "2.5",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bernat 1977",
+    "note": "inner boundary of expanding shell, ri ~ 50 r*",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": false
+    }
+   }
+  ]
+ },
+ "year": 1978,
+ "audit_summary": {
+  "exact": 3
+ }
+}

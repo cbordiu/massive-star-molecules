@@ -1,0 +1,280 @@
+{
+ "bibcode": "1978MNRAS.183..111C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "0b164401c2ce559b7f3f20b60c8f83a294c94ec7c71a7d5022f0dfc2d3e5208c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 21929,
+    "sha256": "2536d46d7f5e9c3ab4132ab6c4b05e833a03ed3f56763119fcbb52ea66593ff9"
+   }
+  },
+  "source_sha256": "2536d46d7f5e9c3ab4132ab6c4b05e833a03ed3f56763119fcbb52ea66593ff9",
+  "started": "2026-11-06T17:02:39+00:00",
+  "finished": "2026-11-06T17:03:02+00:00",
+  "conversation_id": "4f823cdb-b976-4fbe-8e68-286148faa51d",
+  "usage": {
+   "input_tokens": 17908,
+   "output_tokens": 2045,
+   "thinking_tokens": 738,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 13119,
+   "total_tokens": 19953,
+   "cost_usd": 0.1468174
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T17:02:56+00:00",
+    "seconds": 17.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "4f823cdb-b976-4fbe-8e68-286148faa51d",
+    "usage": {
+     "input_tokens": 17908,
+     "output_tokens": 2045,
+     "thinking_tokens": 738,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 13119,
+     "total_tokens": 19953,
+     "cost_usd": 0.1468174
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "867a909673019241398415ec35861f9fa7aabc73b32399eab0523c7fea9ef5b3",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-06T17:03:02+00:00",
+     "seconds": 5.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "bc1e4149-1635-454d-9f5f-a486d493b7c3",
+     "usage": {
+      "input_tokens": 27084,
+      "output_tokens": 273,
+      "thinking_tokens": 131,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 23775,
+      "total_tokens": 27357,
+      "cost_usd": 0.19632940000000002
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1978MNRAS.183..111C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own 1974-1977 monitoring of the 22-GHz H2O maser emission from the M supergiant S Per.\",\"evidence\":{\"page\":1,\"location\":\"Summary\",\"quote\":\"Time variations of the 22-GHz water vapour maser spectrum of the\"}},\"targets\":[\"S Per\"],\"paper_notes\":\"The paper reports monitoring of S Per's 22-GHz H2O maser with the Chilbolton 25-m telescope from 1974 to 1977, alongside optical and infrared photometry. There is one maser record for H2O; the OH spectra are only cited from other work.\",\"observations\":[{\"targets\":[\"S Per\"],\"facility\":\"Chilbolton 25-m\",\"spectral_coverage\":\"22-GHz H2O line (bandwidths 1.88 and 3.75 MHz)\",\"sensitivity\":\"rms ±20 Jy per spectrum after one hour's integration, 0.4 km/s resolution\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"integration was ±20 Jy. The points with smaller error bars were obtained by summing\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22-GHz\"],\"region\":\"circumstellar envelope; five main velocity components between -34.9 and -45 km/s\",\"facility\":\"Chilbolton 25-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"During the period of these observations the water-vapour spectrum was dominated by the\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"spectral_type\",\"value\":\"M supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.2,\"origin\":\"adopted\",\"cited\":\"Humphreys 1970; Gahm & Hultqvist 1976\",\"note\":\"Perseus OB1 association\"},{\"target\":\"S Per\",\"param\":\"systemic_velocity\",\"value\":\"-41\",\"unit\":\"km/s\",\"limit\":\"none\",\"numeric\":-41,\"origin\":\"adopted\",\"cited\":\"Humphreys 1975\",\"note\":\"stellar radial velocity\"},{\"target\":\"S Per\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Gilman 1974\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"luminosity\",\"value\":\"1e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Gilman 1974\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"teff\",\"value\":\"2900\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2900,\"origin\":\"adopted\",\"cited\":\"Gilman 1974; Humphreys 1974\",\"note\":\"photospheric blackbody temperature in the model\"},{\"target\":\"S Per\",\"param\":\"radius\",\"value\":\"1.5e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Gilman 1974; Humphreys 1974\",\"note\":\"photospheric radius in the model\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1978MNRAS.183..111C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own 1974-1977 monitoring of the 22-GHz H2O maser emission from the M supergiant S Per.",
+   "evidence": {
+    "page": 1,
+    "location": "Summary",
+    "quote": "Time variations of the 22-GHz water vapour maser spectrum of the"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "S Per"
+  ],
+  "paper_notes": "The paper reports monitoring of S Per's 22-GHz H2O maser with the Chilbolton 25-m telescope from 1974 to 1977, alongside optical and infrared photometry. There is one maser record for H2O; the OH spectra are only cited from other work.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "Chilbolton 25-m",
+    "spectral_coverage": "22-GHz H2O line (bandwidths 1.88 and 3.75 MHz)",
+    "sensitivity": "rms ±20 Jy per spectrum after one hour's integration, 0.4 km/s resolution",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "integration was ±20 Jy. The points with smaller error bars were obtained by summing"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22-GHz"
+    ],
+    "region": "circumstellar envelope; five main velocity components between -34.9 and -45 km/s",
+    "facility": "Chilbolton 25-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2.1",
+     "quote": "During the period of these observations the water-vapour spectrum was dominated by the"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "M supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.2,
+    "origin": "adopted",
+    "cited": "Humphreys 1970; Gahm & Hultqvist 1976",
+    "note": "Perseus OB1 association",
+    "audit": {
+     "tokens": [
+      "2.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-41",
+    "unit": "km/s",
+    "limit": "none",
+    "numeric": -41,
+    "origin": "adopted",
+    "cited": "Humphreys 1975",
+    "note": "stellar radial velocity",
+    "audit": {
+     "tokens": [
+      "41"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Gilman 1974",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "luminosity",
+    "value": "1e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Gilman 1974",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "105"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "teff",
+    "value": "2900",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2900,
+    "origin": "adopted",
+    "cited": "Gilman 1974; Humphreys 1974",
+    "note": "photospheric blackbody temperature in the model",
+    "audit": {
+     "tokens": [
+      "2900"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "radius",
+    "value": "1.5e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Gilman 1974; Humphreys 1974",
+    "note": "photospheric radius in the model",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1978,
+ "audit_summary": {
+  "exact": 1
+ }
+}

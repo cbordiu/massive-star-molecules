@@ -1,0 +1,82 @@
+{
+ "bibcode": "1978ApJ...223..835V",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d5a99c416da67b31e17c37f0fbe0be3b42618204e8ff64d4a840b76d12fbe5f5",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 20355,
+    "sha256": "88fb5e284499fadc37837690fea1d6cadadf3867bdae703a738ad891fdc66838"
+   }
+  },
+  "source_sha256": "88fb5e284499fadc37837690fea1d6cadadf3867bdae703a738ad891fdc66838",
+  "started": "2026-11-06T17:01:55+00:00",
+  "finished": "2026-11-06T17:02:04+00:00",
+  "conversation_id": "1464054c-5445-4289-9b89-991aa3c8d719",
+  "usage": {
+   "input_tokens": 17038,
+   "output_tokens": 922,
+   "thinking_tokens": 409,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 12249,
+   "total_tokens": 17960,
+   "cost_usd": 0.1173974
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T17:02:04+00:00",
+    "seconds": 9.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "1464054c-5445-4289-9b89-991aa3c8d719",
+    "usage": {
+     "input_tokens": 17038,
+     "output_tokens": 922,
+     "thinking_tokens": 409,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 12249,
+     "total_tokens": 17960,
+     "cost_usd": 0.1173974
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1978ApJ...223..835V\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-THEORY\",\"reason\":\"The paper is a theoretical radiative-transfer model of SiO and H2O maser profiles from a circumstellar ring system; the VY CMa spectra it uses are reproduced from Buhl et al. (1974) and Balister et al. (1977), and it presents no new observations or substantive reanalysis.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"a geometry is computed, and shown to have the observed characteristics.\"}},\"targets\":[],\"paper_notes\":\"This is a theoretical model of maser line profiles from a rotating disk broken into concentric rings. The paper compares the model with SiO v=1 and v=2 J=1-0 spectra of VY CMa that it adapts from published work (Buhl et al. 1974; Balister et al. 1977), and with H2O maser and VLBI results that it only cites. It reports no new molecular observations, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1978ApJ...223..835V",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-THEORY",
+   "reason": "The paper is a theoretical radiative-transfer model of SiO and H2O maser profiles from a circumstellar ring system; the VY CMa spectra it uses are reproduced from Buhl et al. (1974) and Balister et al. (1977), and it presents no new observations or substantive reanalysis.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "a geometry is computed, and shown to have the observed characteristics."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [],
+  "paper_notes": "This is a theoretical model of maser line profiles from a rotating disk broken into concentric rings. The paper compares the model with SiO v=1 and v=2 J=1-0 spectra of VY CMa that it adapts from published work (Buhl et al. 1974; Balister et al. 1977), and with H2O maser and VLBI results that it only cites. It reports no new molecular observations, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1978,
+ "audit_summary": {}
+}

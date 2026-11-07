@@ -1,0 +1,1158 @@
+{
+ "bibcode": "1979ApJ...233L.135B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b2a4e7d8ae26cd901321c1f513eb99aacc816ab40749a3aca37cd82af8ec5a37",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 15984,
+    "sha256": "87e9b3803513ab3f15eb1dfb9e2c1c207b270a992a3d3caa9d86bcaab4afcfab"
+   }
+  },
+  "source_sha256": "87e9b3803513ab3f15eb1dfb9e2c1c207b270a992a3d3caa9d86bcaab4afcfab",
+  "started": "2026-11-06T17:05:23+00:00",
+  "finished": "2026-11-06T17:06:46+00:00",
+  "conversation_id": "1656bf37-ebfc-48a2-8e26-3eff73956962",
+  "usage": {
+   "input_tokens": 38133,
+   "output_tokens": 8971,
+   "thinking_tokens": 1593,
+   "cache_read_tokens": 21098,
+   "cache_write_tokens": 17031,
+   "total_tokens": 47104,
+   "cost_usd": 0.3199036
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T17:06:29+00:00",
+    "seconds": 65.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "1656bf37-ebfc-48a2-8e26-3eff73956962",
+    "usage": {
+     "input_tokens": 38133,
+     "output_tokens": 8971,
+     "thinking_tokens": 1593,
+     "cache_read_tokens": 21098,
+     "cache_write_tokens": 17031,
+     "total_tokens": 47104,
+     "cost_usd": 0.3199036
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "742deb36b9d79408091c47e15f4dc737eda4441aa821b04720a4b3d56f629d3d",
+   "notes": "Added the adopted S1 (10 km/s, Bernat 1977) and derived S2 (17 km/s) expansion velocities, plus the photospheric radial velocities (+17/+18 km/s) from Table 4; no molecular records were missing.",
+   "added": [
+    "parameter Alpha Orionis expansion_velocity=10",
+    "parameter Alpha Orionis expansion_velocity=17",
+    "parameter Alpha Orionis systemic_velocity=+17",
+    "parameter Alpha Orionis systemic_velocity=+18"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T17:06:46+00:00",
+     "seconds": 17.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b4497d54-2941-4641-9c7c-b129afbad77c",
+     "usage": {
+      "input_tokens": 26800,
+      "output_tokens": 1659,
+      "thinking_tokens": 794,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 23491,
+      "total_tokens": 28459,
+      "cost_usd": 0.2217774
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1979ApJ...233L.135B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own detections of circumstellar 12CO and 13CO absorption in the 4.6 µm spectrum of the red supergiant α Ori.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "First observations of circumstellar absorption lines of the 1-0 vibration rotation band of CO in"
+   }
+  },
+  "targets": [
+   "Alpha Orionis"
+  ],
+  "paper_notes": "The paper reports Kitt Peak 4 m FTS observations of CO 1-0 rovibrational circumstellar absorption toward α Ori. It resolves two shells: S1 at 11 km/s and S2 at 18 km/s. For each shell it gives 12CO and 13CO column densities, excitation temperatures, 12C/13C ratios and mass-loss rates. The two shells have separate mass-loss estimates, so each is a separate record.",
+  "observations": [
+   {
+    "targets": [
+     "Alpha Orionis"
+    ],
+    "facility": "Mayall 4 m Fourier transform spectrometer (coude), 1979 Mar 6",
+    "spectral_coverage": "1970-2200 cm-1",
+    "sensitivity": "S/N 86",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Table 1",
+     "quote": "1970-2200"
+    }
+   },
+   {
+    "targets": [
+     "Alpha Orionis"
+    ],
+    "facility": "Mayall 4 m Fourier transform spectrometer (coude), 1979 Apr 14",
+    "spectral_coverage": "2110-2200 cm-1",
+    "sensitivity": "S/N 95",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Table 1",
+     "quote": "2110-2200"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Alpha Orionis",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0"
+    ],
+    "region": "S1 shell (expanding at ~11 km/s, ~150 r*)",
+    "facility": "Mayall 4 m FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.7e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "curve of growth (Bernat 1976 shell model)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "temperatures of 200 (+50, -10) K and 70 (± 10) K and 12 C 16 0 column densities of 4.7 X 10 17 cm -2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "200",
+      "error": "+50, -10",
+      "limit": "none",
+      "unit": "K",
+      "method": "column density vs excitation potential fit; interpreted as kinetic temperature",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "temperatures of 200 (+50, -10) K and 70 (± 10) K and 12 C 16 0 column densities of 4.7 X 10 17 cm -2"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "6",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "approximate (~)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. IV",
+       "quote": "find 12 C/ 13 C ~ 6; for S2 we find 12 C/ 13 C ~ 7. Because"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.6e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "N(CO)/N(H)",
+      "method": "H column 1.3e22 cm-2 from Bernat (1977)",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. IV",
+       "quote": "A(CO)/A(H) = 3.6 X 10\" 5 ."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate, M_sun yr-1",
+      "method": "assumes dust-gas equilibrium shell radius, cosmic abundances, all C in CO",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. IV",
+       "quote": "rates of 5 X 10\" 6 and 3.2 X 10\" 6 M0 yr"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "First observations of circumstellar absorption lines of the 1-0 vibration rotation band of CO in"
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0"
+    ],
+    "region": "S2 shell (expanding at ~18 km/s, ~2000 r*)",
+    "facility": "Mayall 4 m FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.2e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "curve of growth",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "and 1.2 X 10 16 cm -2 for the components expanding at 11 km s -1 and 18 km s -1 , respectively. Weak"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "±10",
+      "limit": "none",
+      "unit": "K",
+      "method": "column density vs excitation potential fit; interpreted as kinetic temperature",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. III",
+       "quote": "The S2 12 CO lines give Texc = 70 (±10) K."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "7",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "approximate (~)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. IV",
+       "quote": "find 12 C/ 13 C ~ 6; for S2 we find 12 C/ 13 C ~ 7. Because"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3.2e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate, M_sun yr-1",
+      "method": "assumes dust-gas equilibrium shell radius, cosmic abundances, all C in CO",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. IV",
+       "quote": "rates of 5 X 10\" 6 and 3.2 X 10\" 6 M0 yr"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "and 1.2 X 10 16 cm -2 for the components expanding at 11 km s -1 and 18 km s -1 , respectively. Weak"
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0"
+    ],
+    "region": "S1 shell (lower-velocity component)",
+    "facility": "Mayall 4 m FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "8.0e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "curve of growth, least-squares fit",
+      "evidence": {
+       "page": 4,
+       "location": "Table 3",
+       "quote": "8.0X10 16"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "column density vs excitation potential fit",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. III",
+       "quote": "the SI 13 CO lines give rexc = 270 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "13 C 16 0 features are positively identified in the lower-velocity component, tentatively in the higher,"
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "species": "13CO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0"
+    ],
+    "region": "S2 shell (higher-velocity component)",
+    "facility": "Mayall 4 m FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.6e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "curve of growth, least-squares fit",
+      "evidence": {
+       "page": 4,
+       "location": "Table 3",
+       "quote": "1.6X10 15"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "13 C 16 0 features are positively identified in the lower-velocity component, tentatively in the higher,"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Alpha Orionis",
+    "param": "spectral_type",
+    "value": "M2 Ia-Ib",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "",
+    "note": "photospheric temperature used for the radiative rate"
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "expansion_velocity",
+    "value": "11",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 11,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S1 shell"
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "expansion_velocity",
+    "value": "18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S2 shell"
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "mass_loss_rate",
+    "value": "5e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S1 shell"
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "mass_loss_rate",
+    "value": "3.2e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.2e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S2 shell"
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "shell_size",
+    "value": "150",
+    "unit": "r*",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S1 mean radius (~4 arcsec), assuming the Tsuji (1979) dust model"
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "shell_size",
+    "value": "2000",
+    "unit": "r*",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S2 mean radius (~55 arcsec)"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1979ApJ...233L.135B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own detections of circumstellar 12CO and 13CO absorption in the 4.6 µm spectrum of the red supergiant α Ori.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"First observations of circumstellar absorption lines of the 1-0 vibration rotation band of CO in\"}},\"targets\":[\"Alpha Orionis\"],\"paper_notes\":\"The paper reports Kitt Peak 4 m FTS observations of CO 1-0 rovibrational circumstellar absorption toward α Ori. It resolves two shells: S1 at 11 km/s and S2 at 18 km/s. For each shell it gives 12CO and 13CO column densities, excitation temperatures, 12C/13C ratios and mass-loss rates. The two shells have separate mass-loss estimates, so each is a separate record.\",\"observations\":[{\"targets\":[\"Alpha Orionis\"],\"facility\":\"Mayall 4 m Fourier transform spectrometer (coude), 1979 Mar 6\",\"spectral_coverage\":\"1970-2200 cm-1\",\"sensitivity\":\"S/N 86\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Table 1\",\"quote\":\"1970-2200\"}},{\"targets\":[\"Alpha Orionis\"],\"facility\":\"Mayall 4 m Fourier transform spectrometer (coude), 1979 Apr 14\",\"spectral_coverage\":\"2110-2200 cm-1\",\"sensitivity\":\"S/N 95\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Table 1\",\"quote\":\"2110-2200\"}}],\"records\":[{\"target\":\"Alpha Orionis\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0\"],\"region\":\"S1 shell (expanding at ~11 km/s, ~150 r*)\",\"facility\":\"Mayall 4 m FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"4.7e17\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"curve of growth (Bernat 1976 shell model)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"temperatures of 200 (+50, -10) K and 70 (± 10) K and 12 C 16 0 column densities of 4.7 X 10 17 cm -2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"200\",\"error\":\"+50, -10\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"column density vs excitation potential fit; interpreted as kinetic temperature\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"temperatures of 200 (+50, -10) K and 70 (± 10) K and 12 C 16 0 column densities of 4.7 X 10 17 cm -2\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"approximate (~)\",\"evidence\":{\"page\":4,\"location\":\"Sect. IV\",\"quote\":\"find 12 C/ 13 C ~ 6; for S2 we find 12 C/ 13 C ~ 7. Because\"}},{\"kind\":\"abundance\",\"value\":\"3.6e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"N(CO)/N(H)\",\"method\":\"H column 1.3e22 cm-2 from Bernat (1977)\",\"evidence\":{\"page\":5,\"location\":\"Sect. IV\",\"quote\":\"A(CO)/A(H) = 3.6 X 10\\\" 5 .\"}},{\"kind\":\"other\",\"value\":\"5e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"mass-loss rate, M_sun yr-1\",\"method\":\"assumes dust-gas equilibrium shell radius, cosmic abundances, all C in CO\",\"evidence\":{\"page\":5,\"location\":\"Sect. IV\",\"quote\":\"rates of 5 X 10\\\" 6 and 3.2 X 10\\\" 6 M0 yr\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"First observations of circumstellar absorption lines of the 1-0 vibration rotation band of CO in\"}},{\"target\":\"Alpha Orionis\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0\"],\"region\":\"S2 shell (expanding at ~18 km/s, ~2000 r*)\",\"facility\":\"Mayall 4 m FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.2e16\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"curve of growth\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"and 1.2 X 10 16 cm -2 for the components expanding at 11 km s -1 and 18 km s -1 , respectively. Weak\"}},{\"kind\":\"excitation_temperature\",\"value\":\"70\",\"error\":\"±10\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"column density vs excitation potential fit; interpreted as kinetic temperature\",\"evidence\":{\"page\":2,\"location\":\"Sect. III\",\"quote\":\"The S2 12 CO lines give Texc = 70 (±10) K.\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"7\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"approximate (~)\",\"evidence\":{\"page\":4,\"location\":\"Sect. IV\",\"quote\":\"find 12 C/ 13 C ~ 6; for S2 we find 12 C/ 13 C ~ 7. Because\"}},{\"kind\":\"other\",\"value\":\"3.2e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"mass-loss rate, M_sun yr-1\",\"method\":\"assumes dust-gas equilibrium shell radius, cosmic abundances, all C in CO\",\"evidence\":{\"page\":5,\"location\":\"Sect. IV\",\"quote\":\"rates of 5 X 10\\\" 6 and 3.2 X 10\\\" 6 M0 yr\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"and 1.2 X 10 16 cm -2 for the components expanding at 11 km s -1 and 18 km s -1 , respectively. Weak\"}},{\"target\":\"Alpha Orionis\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0\"],\"region\":\"S1 shell (lower-velocity component)\",\"facility\":\"Mayall 4 m FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"8.0e16\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"curve of growth, least-squares fit\",\"evidence\":{\"page\":4,\"location\":\"Table 3\",\"quote\":\"8.0X10 16\"}},{\"kind\":\"excitation_temperature\",\"value\":\"270\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"column density vs excitation potential fit\",\"evidence\":{\"page\":2,\"location\":\"Sect. III\",\"quote\":\"the SI 13 CO lines give rexc = 270 K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"13 C 16 0 features are positively identified in the lower-velocity component, tentatively in the higher,\"}},{\"target\":\"Alpha Orionis\",\"species\":\"13CO\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0\"],\"region\":\"S2 shell (higher-velocity component)\",\"facility\":\"Mayall 4 m FTS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.6e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"curve of growth, least-squares fit\",\"evidence\":{\"page\":4,\"location\":\"Table 3\",\"quote\":\"1.6X10 15\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"13 C 16 0 features are positively identified in the lower-velocity component, tentatively in the higher,\"}}],\"stellar_parameters\":[{\"target\":\"Alpha Orionis\",\"param\":\"spectral_type\",\"value\":\"M2 Ia-Ib\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Alpha Orionis\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric temperature used for the radiative rate\"},{\"target\":\"Alpha Orionis\",\"param\":\"expansion_velocity\",\"value\":\"11\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":11,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"S1 shell\"},{\"target\":\"Alpha Orionis\",\"param\":\"expansion_velocity\",\"value\":\"18\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"S2 shell\"},{\"target\":\"Alpha Orionis\",\"param\":\"mass_loss_rate\",\"value\":\"5e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000005,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"S1 shell\"},{\"target\":\"Alpha Orionis\",\"param\":\"mass_loss_rate\",\"value\":\"3.2e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000032,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"S2 shell\"},{\"target\":\"Alpha Orionis\",\"param\":\"shell_size\",\"value\":\"150\",\"unit\":\"r*\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"S1 mean radius (~4 arcsec), assuming the Tsuji (1979) dust model\"},{\"target\":\"Alpha Orionis\",\"param\":\"shell_size\",\"value\":\"2000\",\"unit\":\"r*\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"S2 mean radius (~55 arcsec)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1979ApJ...233L.135B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own detections of circumstellar 12CO and 13CO absorption in the 4.6 µm spectrum of the red supergiant α Ori.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "First observations of circumstellar absorption lines of the 1-0 vibration rotation band of CO in"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "Alpha Orionis"
+  ],
+  "paper_notes": "The paper reports Kitt Peak 4 m FTS observations of CO 1-0 rovibrational circumstellar absorption toward α Ori. It resolves two shells: S1 at 11 km/s and S2 at 18 km/s. For each shell it gives 12CO and 13CO column densities, excitation temperatures, 12C/13C ratios and mass-loss rates. The two shells have separate mass-loss estimates, so each is a separate record.",
+  "observations": [
+   {
+    "targets": [
+     "Alpha Orionis"
+    ],
+    "facility": "Mayall 4 m Fourier transform spectrometer (coude), 1979 Mar 6",
+    "spectral_coverage": "1970-2200 cm-1",
+    "sensitivity": "S/N 86",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Table 1",
+     "quote": "1970-2200"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "Alpha Orionis"
+    ],
+    "facility": "Mayall 4 m Fourier transform spectrometer (coude), 1979 Apr 14",
+    "spectral_coverage": "2110-2200 cm-1",
+    "sensitivity": "S/N 95",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Table 1",
+     "quote": "2110-2200"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Alpha Orionis",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0"
+    ],
+    "region": "S1 shell (expanding at ~11 km/s, ~150 r*)",
+    "facility": "Mayall 4 m FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "4.7e17",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "curve of growth (Bernat 1976 shell model)",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "temperatures of 200 (+50, -10) K and 70 (± 10) K and 12 C 16 0 column densities of 4.7 X 10 17 cm -2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "200",
+      "error": "+50, -10",
+      "limit": "none",
+      "unit": "K",
+      "method": "column density vs excitation potential fit; interpreted as kinetic temperature",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "temperatures of 200 (+50, -10) K and 70 (± 10) K and 12 C 16 0 column densities of 4.7 X 10 17 cm -2"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "6",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "approximate (~)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. IV",
+       "quote": "find 12 C/ 13 C ~ 6; for S2 we find 12 C/ 13 C ~ 7. Because"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.6e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "N(CO)/N(H)",
+      "method": "H column 1.3e22 cm-2 from Bernat (1977)",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. IV",
+       "quote": "A(CO)/A(H) = 3.6 X 10\" 5 ."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate, M_sun yr-1",
+      "method": "assumes dust-gas equilibrium shell radius, cosmic abundances, all C in CO",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. IV",
+       "quote": "rates of 5 X 10\" 6 and 3.2 X 10\" 6 M0 yr"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "First observations of circumstellar absorption lines of the 1-0 vibration rotation band of CO in"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "4.7e17",
+       "tokens": [
+        "4.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "200",
+       "tokens": [
+        "200"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.6e-5",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e-6",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0"
+    ],
+    "region": "S2 shell (expanding at ~18 km/s, ~2000 r*)",
+    "facility": "Mayall 4 m FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.2e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "curve of growth",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "and 1.2 X 10 16 cm -2 for the components expanding at 11 km s -1 and 18 km s -1 , respectively. Weak"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "±10",
+      "limit": "none",
+      "unit": "K",
+      "method": "column density vs excitation potential fit; interpreted as kinetic temperature",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. III",
+       "quote": "The S2 12 CO lines give Texc = 70 (±10) K."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "7",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "approximate (~)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. IV",
+       "quote": "find 12 C/ 13 C ~ 6; for S2 we find 12 C/ 13 C ~ 7. Because"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "3.2e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "mass-loss rate, M_sun yr-1",
+      "method": "assumes dust-gas equilibrium shell radius, cosmic abundances, all C in CO",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. IV",
+       "quote": "rates of 5 X 10\" 6 and 3.2 X 10\" 6 M0 yr"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "and 1.2 X 10 16 cm -2 for the components expanding at 11 km s -1 and 18 km s -1 , respectively. Weak"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.2e16",
+       "tokens": [
+        "1.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.2e-6",
+       "tokens": [
+        "3.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0"
+    ],
+    "region": "S1 shell (lower-velocity component)",
+    "facility": "Mayall 4 m FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "8.0e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "curve of growth, least-squares fit",
+      "evidence": {
+       "page": 4,
+       "location": "Table 3",
+       "quote": "8.0X10 16"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "column density vs excitation potential fit",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. III",
+       "quote": "the SI 13 CO lines give rexc = 270 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "13 C 16 0 features are positively identified in the lower-velocity component, tentatively in the higher,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "8.0e16",
+       "tokens": [
+        "8.0"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "species": "13CO",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0"
+    ],
+    "region": "S2 shell (higher-velocity component)",
+    "facility": "Mayall 4 m FTS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.6e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "curve of growth, least-squares fit",
+      "evidence": {
+       "page": 4,
+       "location": "Table 3",
+       "quote": "1.6X10 15"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "13 C 16 0 features are positively identified in the lower-velocity component, tentatively in the higher,"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "1.6e15",
+       "tokens": [
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Alpha Orionis",
+    "param": "spectral_type",
+    "value": "M2 Ia-Ib",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "teff",
+    "value": "3500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3500,
+    "origin": "adopted",
+    "cited": "",
+    "note": "photospheric temperature used for the radiative rate",
+    "audit": {
+     "tokens": [
+      "3500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "expansion_velocity",
+    "value": "11",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 11,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S1 shell",
+    "audit": {
+     "tokens": [
+      "11"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "expansion_velocity",
+    "value": "18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S2 shell",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "mass_loss_rate",
+    "value": "5e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S1 shell",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "mass_loss_rate",
+    "value": "3.2e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.2e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S2 shell",
+    "audit": {
+     "tokens": [
+      "3.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "shell_size",
+    "value": "150",
+    "unit": "r*",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S1 mean radius (~4 arcsec), assuming the Tsuji (1979) dust model",
+    "audit": {
+     "tokens": [
+      "150"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "shell_size",
+    "value": "2000",
+    "unit": "r*",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S2 mean radius (~55 arcsec)",
+    "audit": {
+     "tokens": [
+      "2000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "expansion_velocity",
+    "value": "10",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Bernat 1977",
+    "note": "S1 component, from analysis in the visual; adopted for curve-of-growth",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "expansion_velocity",
+    "value": "17",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "S2 component, implied by CO line profiles",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "systemic_velocity",
+    "value": "+17",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photospheric CO absorption minimum (lines with no shell contribution), 1979 Mar 6, ±1",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Alpha Orionis",
+    "param": "systemic_velocity",
+    "value": "+18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photospheric CO absorption minimum (lines with no shell contribution), 1979 Apr 14, ±1",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1979,
+ "audit_summary": {
+  "exact": 4
+ }
+}

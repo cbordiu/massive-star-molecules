@@ -1,0 +1,728 @@
+{
+ "bibcode": "1976ApJ...207L.195G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d5dd92c248af12fc7e1434bbf8f5d5f3f961c19ee6b3c6c65464de2683e0ef88",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 13879,
+    "sha256": "eeac328defa2168878831da53165881863b3a9df04c533bc22136bd18e412880"
+   }
+  },
+  "source_sha256": "eeac328defa2168878831da53165881863b3a9df04c533bc22136bd18e412880",
+  "started": "2026-11-06T16:58:48+00:00",
+  "finished": "2026-11-06T16:59:44+00:00",
+  "conversation_id": "a08f48d7-9cea-4463-99d4-b442e47108c5",
+  "usage": {
+   "input_tokens": 15678,
+   "output_tokens": 3919,
+   "thinking_tokens": 1623,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 10889,
+   "total_tokens": 19597,
+   "cost_usd": 0.16645739999999998
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T16:59:21+00:00",
+    "seconds": 33.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a08f48d7-9cea-4463-99d4-b442e47108c5",
+    "usage": {
+     "input_tokens": 15678,
+     "output_tokens": 3919,
+     "thinking_tokens": 1623,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 10889,
+     "total_tokens": 19597,
+     "cost_usd": 0.16645739999999998
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "03d8e9462333207ff77b0db4c6adcb6d13e5ed0acc9ee571d9444254955bb4af",
+   "notes": "I added the Table 1 5σ OH 1612 MHz upper limits for RW Cep and W Cep, the adopted F8-G0 I spectral type and the derived luminosity limit (Mv brighter than -9.4) for IRC +10 420, and W Cep's possible O-type companion.",
+   "added": [
+    "quantity RW Cep OH other=0.12",
+    "quantity W Cep OH other=0.12",
+    "parameter IRC +10 420 spectral_type=F8-G0 I",
+    "parameter IRC +10 420 luminosity=-9.4",
+    "parameter W Cep binarity=K0ep Ia (M2) + O?"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T16:59:44+00:00",
+     "seconds": 22.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "550ad514-d4c8-44b4-9245-c9cdaf397baf",
+     "usage": {
+      "input_tokens": 23846,
+      "output_tokens": 2472,
+      "thinking_tokens": 974,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 20537,
+      "total_tokens": 26318,
+      "cost_usd": 0.2144054
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1976ApJ...207L.195G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new OH maser detections and an H2O maser upper limit toward the yellow hypergiant IRC +10 420, plus OH 1612 MHz non-detections toward other supergiants.",
+   "evidence": {
+    "page": 1,
+    "quote": "IRC +10 420, of spectral type F8 la, is a maser in the OH molecule's ground-state lines at 1612,",
+    "location": "Abstract"
+   }
+  },
+  "targets": [
+   "IRC +10 420",
+   "RW Cep",
+   "W Cep"
+  ],
+  "paper_notes": "The paper reports OH 18 cm maser observations from the NRAO 140 ft and VRO 120 ft telescopes and an H2O 22 GHz maser search from Haystack toward IRC +10 420, which shows OH maser emission at 1612, 1665 and 1667 MHz but no 1720 MHz OH or H2O emission. Table 1 also lists OH 1612 MHz non-detections for intermediate-type supergiants; of these, only the Ia hypergiants/supergiants RW Cep and W Cep were recorded, and the RV Tau stars and Cepheids were left out.",
+  "observations": [
+   {
+    "targets": [
+     "IRC +10 420",
+     "RW Cep",
+     "W Cep"
+    ],
+    "facility": "NRAO 140 foot (43 m), 1610-1720 MHz prime focus front-end",
+    "spectral_coverage": "1610-1720 MHz (OH 1612, 1665, 1667 MHz)",
+    "sensitivity": "5σ limits 0.12-0.42 K (3.8 Jy/K) at 0.73 km/s for 1612 MHz negative results",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "quote": "the 140 foot telescope the NRAO 1610-1720 MHz",
+     "location": "Sect. II"
+    }
+   },
+   {
+    "targets": [
+     "IRC +10 420"
+    ],
+    "facility": "VRO 120 foot (37 m)",
+    "spectral_coverage": "OH 1612, 1667 and 1720 MHz",
+    "sensitivity": "0.25 K, or 1.3 Jy (5σ) at 1.24 km/s (1720 MHz)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "quote": "km s -1 , to a limit of 0.25 K, or 1.3 Jy (5 a limit).",
+     "location": "Sect. II"
+    }
+   },
+   {
+    "targets": [
+     "IRC +10 420"
+    ],
+    "facility": "NEROC Haystack 120 foot (37 m)",
+    "spectral_coverage": "H2O 22,235 MHz (1.35 cm)",
+    "sensitivity": "0.23 K for peak S0/2 (approximately 4 Jy), 2.25 km/s resolution",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "quote": "July 22 data indicate an upper limit equal to 0.23 K",
+     "location": "Sect. III"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC +10 420",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar shell; two 1612 MHz components separated by 58 km/s",
+    "facility": "NRAO 140 foot; VRO 120 foot",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "quote": "IRC +10 420 is a maser in the OH lines at 1612,",
+     "location": "Sect. II"
+    }
+   },
+   {
+    "target": "IRC +10 420",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "22,235 MHz"
+    ],
+    "region": "",
+    "facility": "NEROC Haystack 120 foot",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.23",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (peak S0/2, approximately 4 Jy)",
+      "method": "2.25 km/s resolution",
+      "evidence": {
+       "page": 3,
+       "quote": "July 22 data indicate an upper limit equal to 0.23 K",
+       "location": "Sect. III"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "quote": "No emission\n\nwas detected in right or left circular polarization over",
+     "location": "Sect. III"
+    }
+   },
+   {
+    "target": "RW Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 140 foot",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "The negative results that were obtained with the",
+     "location": "Sect. II, Table 1"
+    }
+   },
+   {
+    "target": "W Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 140 foot",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "The negative results that were obtained with the",
+     "location": "Sect. II, Table 1"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC +10 420",
+    "param": "spectral_type",
+    "value": "F8 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "or perhaps Iab"
+   },
+   {
+    "target": "IRC +10 420",
+    "param": "distance",
+    "value": "6.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance"
+   },
+   {
+    "target": "IRC +10 420",
+    "param": "systemic_velocity",
+    "value": "75",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 75,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "midpoint of 1612 MHz spectrum, LSR"
+   },
+   {
+    "target": "RW Cep",
+    "param": "spectral_type",
+    "value": "G8 Ia (M0: Ia0)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kukarkin et al. 1969; Morgan and Roman 1950; Cowley 1969",
+    "note": ""
+   },
+   {
+    "target": "W Cep",
+    "param": "spectral_type",
+    "value": "K0ep Ia (M2) + O?",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kukarkin et al. 1969; Morgan and Roman 1950; Cowley 1969",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1976ApJ...207L.195G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new OH maser detections and an H2O maser upper limit toward the yellow hypergiant IRC +10 420, plus OH 1612 MHz non-detections toward other supergiants.\",\"evidence\":{\"page\":1,\"quote\":\"IRC +10 420, of spectral type F8 la, is a maser in the OH molecule's ground-state lines at 1612,\",\"location\":\"Abstract\"}},\"targets\":[\"IRC +10 420\",\"RW Cep\",\"W Cep\"],\"paper_notes\":\"The paper reports OH 18 cm maser observations from the NRAO 140 ft and VRO 120 ft telescopes and an H2O 22 GHz maser search from Haystack toward IRC +10 420, which shows OH maser emission at 1612, 1665 and 1667 MHz but no 1720 MHz OH or H2O emission. Table 1 also lists OH 1612 MHz non-detections for intermediate-type supergiants; of these, only the Ia hypergiants/supergiants RW Cep and W Cep were recorded, and the RV Tau stars and Cepheids were left out.\",\"observations\":[{\"targets\":[\"IRC +10 420\",\"RW Cep\",\"W Cep\"],\"facility\":\"NRAO 140 foot (43 m), 1610-1720 MHz prime focus front-end\",\"spectral_coverage\":\"1610-1720 MHz (OH 1612, 1665, 1667 MHz)\",\"sensitivity\":\"5σ limits 0.12-0.42 K (3.8 Jy/K) at 0.73 km/s for 1612 MHz negative results\",\"beam\":\"\",\"evidence\":{\"page\":1,\"quote\":\"the 140 foot telescope the NRAO 1610-1720 MHz\",\"location\":\"Sect. II\"}},{\"targets\":[\"IRC +10 420\"],\"facility\":\"VRO 120 foot (37 m)\",\"spectral_coverage\":\"OH 1612, 1667 and 1720 MHz\",\"sensitivity\":\"0.25 K, or 1.3 Jy (5σ) at 1.24 km/s (1720 MHz)\",\"beam\":\"\",\"evidence\":{\"page\":2,\"quote\":\"km s -1 , to a limit of 0.25 K, or 1.3 Jy (5 a limit).\",\"location\":\"Sect. II\"}},{\"targets\":[\"IRC +10 420\"],\"facility\":\"NEROC Haystack 120 foot (37 m)\",\"spectral_coverage\":\"H2O 22,235 MHz (1.35 cm)\",\"sensitivity\":\"0.23 K for peak S0/2 (approximately 4 Jy), 2.25 km/s resolution\",\"beam\":\"\",\"evidence\":{\"page\":3,\"quote\":\"July 22 data indicate an upper limit equal to 0.23 K\",\"location\":\"Sect. III\"}}],\"records\":[{\"target\":\"IRC +10 420\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\",\"1720 MHz\"],\"region\":\"circumstellar shell; two 1612 MHz components separated by 58 km/s\",\"facility\":\"NRAO 140 foot; VRO 120 foot\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"quote\":\"IRC +10 420 is a maser in the OH lines at 1612,\",\"location\":\"Sect. II\"}},{\"target\":\"IRC +10 420\",\"species\":\"H2O\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"22,235 MHz\"],\"region\":\"\",\"facility\":\"NEROC Haystack 120 foot\",\"observations\":[2],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.23\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K (peak S0/2, approximately 4 Jy)\",\"method\":\"2.25 km/s resolution\",\"evidence\":{\"page\":3,\"quote\":\"July 22 data indicate an upper limit equal to 0.23 K\",\"location\":\"Sect. III\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"quote\":\"No emission\\n\\nwas detected in right or left circular polarization over\",\"location\":\"Sect. III\"}},{\"target\":\"RW Cep\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 140 foot\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"quote\":\"The negative results that were obtained with the\",\"location\":\"Sect. II, Table 1\"}},{\"target\":\"W Cep\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 140 foot\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"quote\":\"The negative results that were obtained with the\",\"location\":\"Sect. II, Table 1\"}}],\"stellar_parameters\":[{\"target\":\"IRC +10 420\",\"param\":\"spectral_type\",\"value\":\"F8 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"or perhaps Iab\"},{\"target\":\"IRC +10 420\",\"param\":\"distance\",\"value\":\"6.8\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":6.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"kinematic distance\"},{\"target\":\"IRC +10 420\",\"param\":\"systemic_velocity\",\"value\":\"75\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":75,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"midpoint of 1612 MHz spectrum, LSR\"},{\"target\":\"RW Cep\",\"param\":\"spectral_type\",\"value\":\"G8 Ia (M0: Ia0)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kukarkin et al. 1969; Morgan and Roman 1950; Cowley 1969\",\"note\":\"\"},{\"target\":\"W Cep\",\"param\":\"spectral_type\",\"value\":\"K0ep Ia (M2) + O?\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kukarkin et al. 1969; Morgan and Roman 1950; Cowley 1969\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1976ApJ...207L.195G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new OH maser detections and an H2O maser upper limit toward the yellow hypergiant IRC +10 420, plus OH 1612 MHz non-detections toward other supergiants.",
+   "evidence": {
+    "page": 1,
+    "quote": "IRC +10 420, of spectral type F8 la, is a maser in the OH molecule's ground-state lines at 1612,",
+    "location": "Abstract"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRC +10 420",
+   "RW Cep",
+   "W Cep"
+  ],
+  "paper_notes": "The paper reports OH 18 cm maser observations from the NRAO 140 ft and VRO 120 ft telescopes and an H2O 22 GHz maser search from Haystack toward IRC +10 420, which shows OH maser emission at 1612, 1665 and 1667 MHz but no 1720 MHz OH or H2O emission. Table 1 also lists OH 1612 MHz non-detections for intermediate-type supergiants; of these, only the Ia hypergiants/supergiants RW Cep and W Cep were recorded, and the RV Tau stars and Cepheids were left out.",
+  "observations": [
+   {
+    "targets": [
+     "IRC +10 420",
+     "RW Cep",
+     "W Cep"
+    ],
+    "facility": "NRAO 140 foot (43 m), 1610-1720 MHz prime focus front-end",
+    "spectral_coverage": "1610-1720 MHz (OH 1612, 1665, 1667 MHz)",
+    "sensitivity": "5σ limits 0.12-0.42 K (3.8 Jy/K) at 0.73 km/s for 1612 MHz negative results",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "quote": "the 140 foot telescope the NRAO 1610-1720 MHz",
+     "location": "Sect. II"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "IRC +10 420"
+    ],
+    "facility": "VRO 120 foot (37 m)",
+    "spectral_coverage": "OH 1612, 1667 and 1720 MHz",
+    "sensitivity": "0.25 K, or 1.3 Jy (5σ) at 1.24 km/s (1720 MHz)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "quote": "km s -1 , to a limit of 0.25 K, or 1.3 Jy (5 a limit).",
+     "location": "Sect. II"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "IRC +10 420"
+    ],
+    "facility": "NEROC Haystack 120 foot (37 m)",
+    "spectral_coverage": "H2O 22,235 MHz (1.35 cm)",
+    "sensitivity": "0.23 K for peak S0/2 (approximately 4 Jy), 2.25 km/s resolution",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "quote": "July 22 data indicate an upper limit equal to 0.23 K",
+     "location": "Sect. III"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC +10 420",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar shell; two 1612 MHz components separated by 58 km/s",
+    "facility": "NRAO 140 foot; VRO 120 foot",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "quote": "IRC +10 420 is a maser in the OH lines at 1612,",
+     "location": "Sect. II"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC +10 420",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "22,235 MHz"
+    ],
+    "region": "",
+    "facility": "NEROC Haystack 120 foot",
+    "observations": [
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.23",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (peak S0/2, approximately 4 Jy)",
+      "method": "2.25 km/s resolution",
+      "evidence": {
+       "page": 3,
+       "quote": "July 22 data indicate an upper limit equal to 0.23 K",
+       "location": "Sect. III"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "quote": "No emission\n\nwas detected in right or left circular polarization over",
+     "location": "Sect. III"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "0.23",
+       "tokens": [
+        "0.23"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "RW Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 140 foot",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.12",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (5σ antenna temperature limit; 3.8 Jy/K)",
+      "method": "Table 1 5σ Trms column; 0.73 km/s resolution; LSR range -99 to 101 km/s",
+      "evidence": {
+       "page": 2,
+       "quote": "0.12",
+       "location": "Table 1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "The negative results that were obtained with the",
+     "location": "Sect. II, Table 1"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.12",
+       "tokens": [
+        "0.12"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 2,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "W Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 140 foot",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.12",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (5σ antenna temperature limit; 3.8 Jy/K)",
+      "method": "Table 1 5σ Trms column; 0.73 km/s resolution; LSR range -110 to 90 km/s",
+      "evidence": {
+       "page": 2,
+       "quote": "0.12",
+       "location": "Table 1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "quote": "The negative results that were obtained with the",
+     "location": "Sect. II, Table 1"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.12",
+       "tokens": [
+        "0.12"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 2,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC +10 420",
+    "param": "spectral_type",
+    "value": "F8 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "or perhaps Iab",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10 420",
+    "param": "distance",
+    "value": "6.8",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic distance",
+    "audit": {
+     "tokens": [
+      "6.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10 420",
+    "param": "systemic_velocity",
+    "value": "75",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 75,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "midpoint of 1612 MHz spectrum, LSR",
+    "audit": {
+     "tokens": [
+      "75"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "RW Cep",
+    "param": "spectral_type",
+    "value": "G8 Ia (M0: Ia0)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kukarkin et al. 1969; Morgan and Roman 1950; Cowley 1969",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W Cep",
+    "param": "spectral_type",
+    "value": "K0ep Ia (M2) + O?",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kukarkin et al. 1969; Morgan and Roman 1950; Cowley 1969",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10 420",
+    "param": "spectral_type",
+    "value": "F8-G0 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. (1973)",
+    "note": "approximate classification from photographic spectra",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10 420",
+    "param": "luminosity",
+    "value": "-9.4",
+    "unit": "Mbol ≈ Mv (mag)",
+    "limit": "lower",
+    "numeric": 5.66,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Mbol ≈ Mv brighter than -9.4 for d = 6.8 kpc, mv = 11.2, Av > 6.45; numeric converted to log L/Lsun assuming Mbol,sun = 4.74",
+    "audit": {
+     "tokens": [
+      "9.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W Cep",
+    "param": "binarity",
+    "value": "K0ep Ia (M2) + O?",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kukarkin et al. 1969; Morgan and Roman 1950; Cowley 1969",
+    "note": "possible O-type companion indicated in spectral type",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1976,
+ "audit_summary": {
+  "exact": 4
+ }
+}

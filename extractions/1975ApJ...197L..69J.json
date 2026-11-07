@@ -1,0 +1,192 @@
+{
+ "bibcode": "1975ApJ...197L..69J",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "649b6b120edd259ea6adf143de2f6a7e8888a7504f290bf1032c3c5f3737c3ca",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 13701,
+    "sha256": "0d32fe5b1c0530b12595cfe93db4c532fc4483eb265fc30955d13f23a52110be"
+   }
+  },
+  "source_sha256": "0d32fe5b1c0530b12595cfe93db4c532fc4483eb265fc30955d13f23a52110be",
+  "started": "2026-11-06T16:55:31+00:00",
+  "finished": "2026-11-06T16:55:50+00:00",
+  "conversation_id": "d23c3b97-6034-4660-8c88-0ba00252d638",
+  "usage": {
+   "input_tokens": 14772,
+   "output_tokens": 1527,
+   "thinking_tokens": 574,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 9983,
+   "total_tokens": 16299,
+   "cost_usd": 0.11136940000000001
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T16:55:45+00:00",
+    "seconds": 13.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d23c3b97-6034-4660-8c88-0ba00252d638",
+    "usage": {
+     "input_tokens": 14772,
+     "output_tokens": 1527,
+     "thinking_tokens": 574,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 9983,
+     "total_tokens": 16299,
+     "cost_usd": 0.11136940000000001
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "7e548ca9df3ba33c9fe677713c56699f749f4b5c7db2b8e85441f2c56fedbcf0",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-06T16:55:50+00:00",
+     "seconds": 5.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "d132daf6-91c1-4a6d-ac9d-141bca23400e",
+     "usage": {
+      "input_tokens": 20304,
+      "output_tokens": 255,
+      "thinking_tokens": 113,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 16995,
+      "total_tokens": 20559,
+      "cost_usd": 0.1417294
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1975ApJ...197L..69J\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own SiO v=1 J=2-1 maser observations of the red supergiant NML Cyg, plus a non-detection toward the red supergiant S Per.\",\"evidence\":{\"page\":3,\"location\":\"Sect. II.c\",\"quote\":\"NML Cygnus was observed to be 1.3 K in both right\"}},\"targets\":[\"NML Cygni\",\"S Per\"],\"paper_notes\":\"This paper reports NRAO 11-m circular-polarization observations of the SiO v=1 J=2-1 maser, mainly toward Orion and several AGB/Mira stars. Two maser records were extracted for red supergiants: a detection in NML Cyg and a non-detection in S Per. The Orion, W Hya, o Ceti and other AGB targets were not extracted, and neither was the HCN check line toward Orion.\",\"observations\":[{\"targets\":[\"NML Cygni\",\"S Per\"],\"facility\":\"NRAO 11-m, 85-95 GHz receiver (circular horn + quarter-wave plate)\",\"spectral_coverage\":\"SiO J = 2-1, v = 1 at 86,243.28 MHz\",\"sensitivity\":\"\",\"beam\":\"~35\\\" x 35\\\"/60\\\" (elongated)\",\"evidence\":{\"page\":1,\"location\":\"Sect. I\",\"quote\":\"v = \\\\ transition of SiO at 86,243.28 MHz have been\"}}],\"records\":[{\"target\":\"NML Cygni\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 2-1, v = 1\"],\"region\":\"unresolved\",\"facility\":\"NRAO 11-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. II.c\",\"quote\":\"NML Cygnus was observed to be 1.3 K in both right\"}},{\"target\":\"S Per\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"J = 2-1, v = 1\"],\"region\":\"\",\"facility\":\"NRAO 11-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"was not detected in RX Boo, x Cyg, S Per, and RR\"}}],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1975ApJ...197L..69J",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own SiO v=1 J=2-1 maser observations of the red supergiant NML Cyg, plus a non-detection toward the red supergiant S Per.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. II.c",
+    "quote": "NML Cygnus was observed to be 1.3 K in both right"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "NML Cygni",
+   "S Per"
+  ],
+  "paper_notes": "This paper reports NRAO 11-m circular-polarization observations of the SiO v=1 J=2-1 maser, mainly toward Orion and several AGB/Mira stars. Two maser records were extracted for red supergiants: a detection in NML Cyg and a non-detection in S Per. The Orion, W Hya, o Ceti and other AGB targets were not extracted, and neither was the HCN check line toward Orion.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cygni",
+     "S Per"
+    ],
+    "facility": "NRAO 11-m, 85-95 GHz receiver (circular horn + quarter-wave plate)",
+    "spectral_coverage": "SiO J = 2-1, v = 1 at 86,243.28 MHz",
+    "sensitivity": "",
+    "beam": "~35\" x 35\"/60\" (elongated)",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. I",
+     "quote": "v = \\ transition of SiO at 86,243.28 MHz have been"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cygni",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 2-1, v = 1"
+    ],
+    "region": "unresolved",
+    "facility": "NRAO 11-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. II.c",
+     "quote": "NML Cygnus was observed to be 1.3 K in both right"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 2-1, v = 1"
+    ],
+    "region": "",
+    "facility": "NRAO 11-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "was not detected in RX Boo, x Cyg, S Per, and RR"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": []
+ },
+ "year": 1975,
+ "audit_summary": {
+  "exact": 2
+ }
+}

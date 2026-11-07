@@ -1,0 +1,277 @@
+{
+ "bibcode": "1978AJ.....83...32D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "8a067e917c50faeaa587aedaecbf30bdda0e12376ac52aac9fcc5d050736216f",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 10886,
+    "sha256": "fe9ec47bff7737c243a64fda37ec1de9c5dc1f6d3f28497564d91ada27210469"
+   }
+  },
+  "source_sha256": "fe9ec47bff7737c243a64fda37ec1de9c5dc1f6d3f28497564d91ada27210469",
+  "started": "2026-11-06T17:00:30+00:00",
+  "finished": "2026-11-06T17:00:59+00:00",
+  "conversation_id": "86eb76d8-c794-46d9-ae4a-6c16155b6493",
+  "usage": {
+   "input_tokens": 14475,
+   "output_tokens": 2521,
+   "thinking_tokens": 1024,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 9686,
+   "total_tokens": 16996,
+   "cost_usd": 0.1288734
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T17:00:52+00:00",
+    "seconds": 21.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "86eb76d8-c794-46d9-ae4a-6c16155b6493",
+    "usage": {
+     "input_tokens": 14475,
+     "output_tokens": 2521,
+     "thinking_tokens": 1024,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 9686,
+     "total_tokens": 16996,
+     "cost_usd": 0.1288734
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b792f573fe55d3666ae5dfe66a0c469617e4adab2fe3f027a018e6ba59e2f4c6",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-06T17:00:59+00:00",
+     "seconds": 7.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "3e7b43fa-cc1e-482e-96a9-bfad135b4e5c",
+     "usage": {
+      "input_tokens": 20411,
+      "output_tokens": 583,
+      "thinking_tokens": 246,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 17102,
+      "total_tokens": 20994,
+      "cost_usd": 0.14914539999999998
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1978AJ.....83...32D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new Haystack H2O maser detections toward stars it identifies as a supergiant (MY Cep) or as possible supergiants (OH 31.1-0.2, OH 32.8-0.3, OH 43.8-0.1).\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Two of the eight have multiple features with substantial velocity spread suggesting they may\"}},\"targets\":[\"MY Cep\",\"OH 31.1 - 0.2\",\"OH 32.8 - 0.3\",\"OH 43.8 - 0.1\"],\"paper_notes\":\"The paper reports a Haystack 37.5-m search for H2O masers that found eight new masers. Records were extracted only for the semiregular supergiant MY Cep and for three sources the paper calls possible supergiants. OH 31.1-0.2 and OH 43.8-0.1 may instead be H II regions. The Mira stars, the other OH/IR stars and HD 11979 (never called a supergiant) were left out, as were the OH and SiO data, which are cited rather than the paper's own.\",\"observations\":[{\"targets\":[\"MY Cep\",\"OH 31.1 - 0.2\",\"OH 32.8 - 0.3\",\"OH 43.8 - 0.1\"],\"facility\":\"Haystack 37.5-m (maser radiometer, 100- and 1000-channel autocorrelators)\",\"spectral_coverage\":\"H2O maser line\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. I\",\"quote\":\"bandwidth with a resolution of 167 kHz (2.2 km s\\\" 1 ).\"}}],\"records\":[{\"target\":\"MY Cep\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"unresolved\",\"facility\":\"Haystack 37.5-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Fig. 1(g) caption\",\"quote\":\"Fig. 1(g). Water spectrum of MY Cep.\"}},{\"target\":\"OH 31.1 - 0.2\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"unresolved; multiple velocity features\",\"facility\":\"Haystack 37.5-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"The water emission has an 11-Jy line\"}},{\"target\":\"OH 32.8 - 0.3\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"unresolved; shell-like velocity structure\",\"facility\":\"Haystack 37.5-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. II\",\"quote\":\"We have found a third feature at 47.8 km s -1 .\"}},{\"target\":\"OH 43.8 - 0.1\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"unresolved\",\"facility\":\"Haystack 37.5-m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. II\",\"quote\":\"feature at 42 km s -1 . It has an extraordinary H20\"}}],\"stellar_parameters\":[{\"target\":\"MY Cep\",\"param\":\"spectral_type\",\"value\":\"M7\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"semiregular supergiant\"},{\"target\":\"OH 32.8 - 0.3\",\"param\":\"systemic_velocity\",\"value\":\"~62\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":62,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"stellar velocity, taken as the centre of the OH maser velocities (45 and 76 km s-1)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1978AJ.....83...32D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Haystack H2O maser detections toward stars it identifies as a supergiant (MY Cep) or as possible supergiants (OH 31.1-0.2, OH 32.8-0.3, OH 43.8-0.1).",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Two of the eight have multiple features with substantial velocity spread suggesting they may"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "MY Cep",
+   "OH 31.1 - 0.2",
+   "OH 32.8 - 0.3",
+   "OH 43.8 - 0.1"
+  ],
+  "paper_notes": "The paper reports a Haystack 37.5-m search for H2O masers that found eight new masers. Records were extracted only for the semiregular supergiant MY Cep and for three sources the paper calls possible supergiants. OH 31.1-0.2 and OH 43.8-0.1 may instead be H II regions. The Mira stars, the other OH/IR stars and HD 11979 (never called a supergiant) were left out, as were the OH and SiO data, which are cited rather than the paper's own.",
+  "observations": [
+   {
+    "targets": [
+     "MY Cep",
+     "OH 31.1 - 0.2",
+     "OH 32.8 - 0.3",
+     "OH 43.8 - 0.1"
+    ],
+    "facility": "Haystack 37.5-m (maser radiometer, 100- and 1000-channel autocorrelators)",
+    "spectral_coverage": "H2O maser line",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. I",
+     "quote": "bandwidth with a resolution of 167 kHz (2.2 km s\" 1 )."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "MY Cep",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "unresolved",
+    "facility": "Haystack 37.5-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1(g) caption",
+     "quote": "Fig. 1(g). Water spectrum of MY Cep."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "OH 31.1 - 0.2",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "unresolved; multiple velocity features",
+    "facility": "Haystack 37.5-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "The water emission has an 11-Jy line"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "OH 32.8 - 0.3",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "unresolved; shell-like velocity structure",
+    "facility": "Haystack 37.5-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. II",
+     "quote": "We have found a third feature at 47.8 km s -1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "OH 43.8 - 0.1",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "unresolved",
+    "facility": "Haystack 37.5-m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. II",
+     "quote": "feature at 42 km s -1 . It has an extraordinary H20"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "MY Cep",
+    "param": "spectral_type",
+    "value": "M7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "semiregular supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "OH 32.8 - 0.3",
+    "param": "systemic_velocity",
+    "value": "~62",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 62,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stellar velocity, taken as the centre of the OH maser velocities (45 and 76 km s-1)",
+    "audit": {
+     "tokens": [
+      "62"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1978,
+ "audit_summary": {
+  "exact": 4
+ }
+}

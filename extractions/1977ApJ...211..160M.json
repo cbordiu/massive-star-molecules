@@ -1,0 +1,844 @@
+{
+ "bibcode": "1977ApJ...211..160M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d9844dd9476fec93bbef06d468678530127b114a981d670e24bab68e6686ad86",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 35924,
+    "sha256": "00ed009132080921d6d9ef3db7cbbf964083637db99754d8456f735d018c85cb"
+   }
+  },
+  "source_sha256": "00ed009132080921d6d9ef3db7cbbf964083637db99754d8456f735d018c85cb",
+  "started": "2026-11-06T16:56:57+00:00",
+  "finished": "2026-11-06T16:57:49+00:00",
+  "conversation_id": "738b04c6-8515-45bd-a248-9f929f550db9",
+  "usage": {
+   "input_tokens": 24569,
+   "output_tokens": 3300,
+   "thinking_tokens": 1106,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 19780,
+   "total_tokens": 27869,
+   "cost_usd": 0.2252054
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T16:57:26+00:00",
+    "seconds": 28.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "738b04c6-8515-45bd-a248-9f929f550db9",
+    "usage": {
+     "input_tokens": 24569,
+     "output_tokens": 3300,
+     "thinking_tokens": 1106,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 19780,
+     "total_tokens": 27869,
+     "cost_usd": 0.2252054
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8f89e8f7f4199c3d6e9a50b2a12e4d76d06aef151dda5c4620150638d9f36dbd",
+   "notes": "Added 13 stellar parameters: NML Cyg shell-model values (systemic and expansion velocity, shell radius, age) from the +18 and −3 km/s fits to this paper's data and from the Jodrell Bank reanalysis; maser cluster sizes from Table 3 for all three targets; and the VY CMa systemic velocity adopted from Reid and Dickinson 1976. No molecular records were missing.",
+   "added": [
+    "parameter NML Cyg systemic_velocity=+18",
+    "parameter NML Cyg shell_size=1.6 ± 0.3",
+    "parameter NML Cyg age=80 ± 25",
+    "parameter NML Cyg systemic_velocity=-3",
+    "parameter NML Cyg expansion_velocity=51 ± 7",
+    "parameter NML Cyg shell_size=1.6 ± 0.5",
+    "parameter NML Cyg age=75 ± 40",
+    "parameter NML Cyg systemic_velocity=+18 ± 3",
+    "parameter NML Cyg expansion_velocity=44 ± 3",
+    "parameter NML Cyg shell_size=1.5 ± 0.3",
+    "parameter VY CMa shell_size=2.5",
+    "parameter VX Sgr shell_size=2.5",
+    "parameter NML Cyg shell_size=3.5",
+    "parameter VY CMa systemic_velocity=17.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T16:57:49+00:00",
+     "seconds": 22.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "88b0b2dd-d4b1-410a-acdd-dba171b3d939",
+     "usage": {
+      "input_tokens": 41147,
+      "output_tokens": 2678,
+      "thinking_tokens": 574,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 37838,
+      "total_tokens": 43825,
+      "cost_usd": 0.35693339999999996
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1977ApJ...211..160M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VLBI observations of OH 1612 MHz masers in the circumstellar shells of the red supergiants VY CMa, VX Sgr and NML Cyg.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. VII",
+    "quote": "The maps of the four OH maser sources NML"
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "VX Sgr",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports VLBI observations of 1612 MHz OH masers from the Algonquin–NRAO baseline toward 12 OH/IR sources. It maps the features in the red supergiants VY CMa, VX Sgr and NML Cyg. OH maser records were extracted for these three supergiants without quantities. W43 A (class unclear) and the long-period variables (no fringes) were left out.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "VX Sgr",
+     "NML Cyg"
+    ],
+    "facility": "Algonquin 46m - NRAO 140ft VLBI, OH 1612 MHz",
+    "spectral_coverage": "1612 MHz",
+    "sensitivity": "",
+    "beam": "minimum fringe spacing 0''045",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Interferometric observations of 12 OH/IR sources at 1612 MHz were made on a baseline having"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "maser spots in expanding circumstellar shell, cluster ~2.5 arcsec",
+    "facility": "Algonquin-NRAO VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. V b",
+     "quote": "The OH spectrum of VY CMa is very complex at"
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "maser spots in circumstellar shell",
+    "facility": "Algonquin-NRAO VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. VII",
+     "quote": "The maps of the four OH maser sources NML"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "maser spots in expanding circumstellar shell",
+    "facility": "Algonquin-NRAO VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. V a",
+     "quote": "The OH spectrum toward NML Cyg exhibits the"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Masheder et al. 1974",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1700",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Masheder et al. 1974",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.5,
+    "origin": "adopted",
+    "cited": "Masheder et al. 1974",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "+21 ± 5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 21,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expanding thin shell model fit, LSR"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "73 ± 5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 73,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expanding thin shell model fit"
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "4.2 ± 0.5",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 4.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell radius from model fit"
+   },
+   {
+    "target": "VY CMa",
+    "param": "age",
+    "value": "420 ± 50",
+    "unit": "years",
+    "limit": "none",
+    "numeric": 420,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of OH shell from model fit"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "49 ± 4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 49,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell model fit with V0 constrained to 18 km/s"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Davies, Masheder, and Booth 1972",
+    "note": "from rotating expanding envelope model (Jodrell Bank)"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1977ApJ...211..160M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own VLBI observations of OH 1612 MHz masers in the circumstellar shells of the red supergiants VY CMa, VX Sgr and NML Cyg.\",\"evidence\":{\"page\":9,\"location\":\"Sect. VII\",\"quote\":\"The maps of the four OH maser sources NML\"}},\"targets\":[\"VY CMa\",\"VX Sgr\",\"NML Cyg\"],\"paper_notes\":\"The paper reports VLBI observations of 1612 MHz OH masers from the Algonquin–NRAO baseline toward 12 OH/IR sources. It maps the features in the red supergiants VY CMa, VX Sgr and NML Cyg. OH maser records were extracted for these three supergiants without quantities. W43 A (class unclear) and the long-period variables (no fringes) were left out.\",\"observations\":[{\"targets\":[\"VY CMa\",\"VX Sgr\",\"NML Cyg\"],\"facility\":\"Algonquin 46m - NRAO 140ft VLBI, OH 1612 MHz\",\"spectral_coverage\":\"1612 MHz\",\"sensitivity\":\"\",\"beam\":\"minimum fringe spacing 0''045\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Interferometric observations of 12 OH/IR sources at 1612 MHz were made on a baseline having\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"maser spots in expanding circumstellar shell, cluster ~2.5 arcsec\",\"facility\":\"Algonquin-NRAO VLBI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. V b\",\"quote\":\"The OH spectrum of VY CMa is very complex at\"}},{\"target\":\"VX Sgr\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"maser spots in circumstellar shell\",\"facility\":\"Algonquin-NRAO VLBI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. VII\",\"quote\":\"The maps of the four OH maser sources NML\"}},{\"target\":\"NML Cyg\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"maser spots in expanding circumstellar shell\",\"facility\":\"Algonquin-NRAO VLBI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. V a\",\"quote\":\"The OH spectrum toward NML Cyg exhibits the\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Masheder et al. 1974\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1700\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"Masheder et al. 1974\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.5,\"origin\":\"adopted\",\"cited\":\"Masheder et al. 1974\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"+21 ± 5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":21,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"expanding thin shell model fit, LSR\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"73 ± 5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":73,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"expanding thin shell model fit\"},{\"target\":\"VY CMa\",\"param\":\"shell_size\",\"value\":\"4.2 ± 0.5\",\"unit\":\"arcsec\",\"limit\":\"none\",\"numeric\":4.2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"shell radius from model fit\"},{\"target\":\"VY CMa\",\"param\":\"age\",\"value\":\"420 ± 50\",\"unit\":\"years\",\"limit\":\"none\",\"numeric\":420,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"age of OH shell from model fit\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"49 ± 4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":49,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"shell model fit with V0 constrained to 18 km/s\"},{\"target\":\"NML Cyg\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Davies, Masheder, and Booth 1972\",\"note\":\"from rotating expanding envelope model (Jodrell Bank)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1977ApJ...211..160M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VLBI observations of OH 1612 MHz masers in the circumstellar shells of the red supergiants VY CMa, VX Sgr and NML Cyg.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. VII",
+    "quote": "The maps of the four OH maser sources NML"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 9
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "VX Sgr",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports VLBI observations of 1612 MHz OH masers from the Algonquin–NRAO baseline toward 12 OH/IR sources. It maps the features in the red supergiants VY CMa, VX Sgr and NML Cyg. OH maser records were extracted for these three supergiants without quantities. W43 A (class unclear) and the long-period variables (no fringes) were left out.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "VX Sgr",
+     "NML Cyg"
+    ],
+    "facility": "Algonquin 46m - NRAO 140ft VLBI, OH 1612 MHz",
+    "spectral_coverage": "1612 MHz",
+    "sensitivity": "",
+    "beam": "minimum fringe spacing 0''045",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Interferometric observations of 12 OH/IR sources at 1612 MHz were made on a baseline having"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "maser spots in expanding circumstellar shell, cluster ~2.5 arcsec",
+    "facility": "Algonquin-NRAO VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. V b",
+     "quote": "The OH spectrum of VY CMa is very complex at"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "maser spots in circumstellar shell",
+    "facility": "Algonquin-NRAO VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. VII",
+     "quote": "The maps of the four OH maser sources NML"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "maser spots in expanding circumstellar shell",
+    "facility": "Algonquin-NRAO VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. V a",
+     "quote": "The OH spectrum toward NML Cyg exhibits the"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Masheder et al. 1974",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1700",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Masheder et al. 1974",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.5,
+    "origin": "adopted",
+    "cited": "Masheder et al. 1974",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "+21 ± 5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 21,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expanding thin shell model fit, LSR",
+    "audit": {
+     "tokens": [
+      "21",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "73 ± 5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 73,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expanding thin shell model fit",
+    "audit": {
+     "tokens": [
+      "73",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "4.2 ± 0.5",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 4.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell radius from model fit",
+    "audit": {
+     "tokens": [
+      "4.2",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "age",
+    "value": "420 ± 50",
+    "unit": "years",
+    "limit": "none",
+    "numeric": 420,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of OH shell from model fit",
+    "audit": {
+     "tokens": [
+      "420",
+      "50"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "49 ± 4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 49,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell model fit with V0 constrained to 18 km/s",
+    "audit": {
+     "tokens": [
+      "49",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "Davies, Masheder, and Booth 1972",
+    "note": "from rotating expanding envelope model (Jodrell Bank)",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "+18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "V0 constrained to 18 km/s in expanding shell model fit to this paper's data (Table 4)",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "1.6 ± 0.3",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH shell radius from expanding shell model, V0 constrained to 18 km/s (Table 4)",
+    "audit": {
+     "tokens": [
+      "1.6",
+      "0.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "age",
+    "value": "80 ± 25",
+    "unit": "years",
+    "limit": "none",
+    "numeric": 80,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "age of OH shell, model with V0=18 km/s, distance 500 pc (Table 4)",
+    "audit": {
+     "tokens": [
+      "80",
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "alternative model with V0 constrained to the mean OH velocity (Table 4)",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "51 ± 7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 51,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell model with V0 constrained to -3 km/s (Table 4)",
+    "audit": {
+     "tokens": [
+      "51",
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "1.6 ± 0.5",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 1.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell radius, model with V0=-3 km/s (Table 4)",
+    "audit": {
+     "tokens": [
+      "1.6",
+      "0.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "age",
+    "value": "75 ± 40",
+    "unit": "years",
+    "limit": "none",
+    "numeric": 75,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell age, model with V0=-3 km/s (Table 4)",
+    "audit": {
+     "tokens": [
+      "75",
+      "40"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "+18 ± 3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell model fit to Jodrell Bank data (Davies, Masheder, and Booth 1972) as selected by Herbig 1974 (Table 4)",
+    "audit": {
+     "tokens": [
+      "18",
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "44 ± 3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 44,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell model fit to Jodrell Bank data (Table 4)",
+    "audit": {
+     "tokens": [
+      "44",
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "1.5 ± 0.3",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell radius, fit to Jodrell Bank data (Table 4)",
+    "audit": {
+     "tokens": [
+      "1.5",
+      "0.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "2.5",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "field size of OH maser spot cluster (6e16 cm), Table 3",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "2.5",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "field size of OH maser spot cluster (7e16 cm), Table 3",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "3.5",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "field size of OH maser spot cluster (3e16 cm), Table 3",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "17.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.5,
+    "origin": "adopted",
+    "cited": "Reid and Dickinson 1976",
+    "note": "from thermal SiO emission, suggested stellar velocity",
+    "audit": {
+     "tokens": [
+      "17.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1977,
+ "audit_summary": {
+  "exact": 3
+ }
+}

@@ -1,0 +1,893 @@
+{
+ "bibcode": "1979ApJ...230L..47G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "a850f31204d8f86f6860860c352948a63364a3dd6a596eb591cb55bbb715db16",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 22756,
+    "sha256": "b4738d56b650e5d968e7676059c441cc47ead4ebac6823921cb20358fad6c0ab"
+   }
+  },
+  "source_sha256": "b4738d56b650e5d968e7676059c441cc47ead4ebac6823921cb20358fad6c0ab",
+  "started": "2026-11-06T17:04:21+00:00",
+  "finished": "2026-11-06T17:05:25+00:00",
+  "conversation_id": "eb224568-4f7c-4354-ae43-488087bbf4a1",
+  "usage": {
+   "input_tokens": 41246,
+   "output_tokens": 6549,
+   "thinking_tokens": 932,
+   "cache_read_tokens": 23463,
+   "cache_write_tokens": 17779,
+   "total_tokens": 47795,
+   "cost_usd": 0.27792059999999996
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T17:05:09+00:00",
+    "seconds": 47.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "eb224568-4f7c-4354-ae43-488087bbf4a1",
+    "usage": {
+     "input_tokens": 41246,
+     "output_tokens": 6549,
+     "thinking_tokens": 932,
+     "cache_read_tokens": 23463,
+     "cache_write_tokens": 17779,
+     "total_tokens": 47795,
+     "cost_usd": 0.27792059999999996
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b5b107486e2b83d362820e59f9068cedc07365ce2a3a03d00267bd55aa8dd996",
+   "notes": "Added four stellar parameters for VY CMa: the SiO formation radius (~0.15 arcsec), two lower limits on the stellar velocity (25 ± 5 and 18 ± 4 km/s), and the 17.6 km/s velocity from Reid and Dickinson (1976) that the paper disputes; no species or quantities were missing.",
+   "added": [
+    "parameter VY CMa shell_size=0.15",
+    "parameter VY CMa systemic_velocity=25 ± 5",
+    "parameter VY CMa systemic_velocity=18 ± 4",
+    "parameter VY CMa systemic_velocity=17.6 ± 1.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T17:05:25+00:00",
+     "seconds": 16.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "f0061042-4799-4822-aab0-6fe383651c85",
+     "usage": {
+      "input_tokens": 30409,
+      "output_tokens": 1482,
+      "thinking_tokens": 613,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 27100,
+      "total_tokens": 31891,
+      "cost_usd": 0.24710939999999998
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1979ApJ...230L..47G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new 8 µm spectroscopy of SiO vibration-rotation lines formed in the circumstellar cloud of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Observations of vibration-rotation transitions of silicon monoxide in VY CMa show that the\n\nlines originate in accelerating, expanding, and cool (~600 K) layers of a circumstellar cloud"
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports Fabry-Perot spectroscopy at 8 µm (1167–1235 cm-1) of the fundamental SiO band toward VY CMa. It detects 28SiO in the 1-0 band (P Cygni profiles) and the 2-1 band, plus 29SiO and 30SiO; 28Si17O and 28Si18O were not detected. Records give the isothermal-shell temperatures, column density, abundance and Si isotopic ratios. The alpha Ori SiO spectra served only to check the velocity calibration, so no record was extracted for it.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Las Campanas 2.5 m du Pont telescope, cooled Fabry-Perot/grating spectrometer (8 µm)",
+    "spectral_coverage": "between 1167 cm-1 and 1235 cm-1 (8.1 µm and 8.6 µm), five intervals",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "observed between 1167 cm\" 1 and 1235 cm\" 1 (8.1/zm\n\nand 8.6 /zm)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 band (J=2 to J=38)",
+     "v=2-1 band"
+    ],
+    "region": "accelerating expanding circumstellar shell at ~0.15\" from the star",
+    "facility": "du Pont 2.5 m Fabry-Perot spectrometer",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "In total, seven lines of the 28 Si 16 0 1-0 band and"
+    },
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "(7 + 3) X10 17",
+      "error": "3e17",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "isothermal shell analysis",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "(7 + 3) X10 17 cm -2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "525",
+      "error": "50",
+      "limit": "none",
+      "unit": "K",
+      "method": "isothermal shell analysis, 28SiO 1-0",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "525 + 50 K"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "600",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature Tvib, isothermal shell analysis",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "600 ± 100 K"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H (approximate, ~)",
+      "method": "column density over 1e15 cm path, H2 density 4e8 cm-3, distance ~1.5 kpc",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. IV",
+       "quote": "10 -6 , roughly 30 times lower than the solar value for"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "20",
+      "error": "5",
+      "limit": "none",
+      "unit": "28Si/29Si",
+      "method": "equivalent-width comparison",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. III",
+       "quote": "A reasonable conclusion from\n\nthe three results is that 28 Si/ 29 Si = 20 ± 5."
+      }
+     }
+    ]
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 band"
+    ],
+    "region": "circumstellar shell",
+    "facility": "du Pont 2.5 m Fabry-Perot spectrometer",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "28 Si 16 0. Weaker lines of 29 Si 16 0, 30 Si 16 O, and the 2-1 band"
+    },
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "600",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "isothermal shell analysis",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "600+100 K"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "1.0",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "29Si/30Si",
+      "method": "isothermal shell analysis",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "1.0 + 0.3"
+      }
+     }
+    ]
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 band"
+    ],
+    "region": "circumstellar shell",
+    "facility": "du Pont 2.5 m Fabry-Perot spectrometer",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "28 Si 16 0. Weaker lines of 29 Si 16 0, 30 Si 16 O, and the 2-1 band"
+    },
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "600",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "isothermal shell analysis",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "600+100 K"
+      }
+     }
+    ]
+   },
+   {
+    "target": "VY CMa",
+    "species": "28Si17O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 band"
+    ],
+    "region": "",
+    "facility": "du Pont 2.5 m Fabry-Perot spectrometer",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "of 28 Si 16 0 are also apparent. Lines of 28 Si 17 0 and"
+    },
+    "quantities": []
+   },
+   {
+    "target": "VY CMa",
+    "species": "28Si18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 band"
+    ],
+    "region": "",
+    "facility": "du Pont 2.5 m Fabry-Perot spectrometer",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "28 Si 18 0 were not detected and indeed are not expected,"
+    },
+    "quantities": []
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "~1.5",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed for abundance estimate"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "32 ± 7",
+    "unit": "km s-1 (LSR)",
+    "limit": "none",
+    "numeric": 32,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SiO P Cygni emission peak"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 37,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "P Cygni model fit in Fig. 2"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1979ApJ...230L..47G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new 8 µm spectroscopy of SiO vibration-rotation lines formed in the circumstellar cloud of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Observations of vibration-rotation transitions of silicon monoxide in VY CMa show that the\\n\\nlines originate in accelerating, expanding, and cool (~600 K) layers of a circumstellar cloud\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports Fabry-Perot spectroscopy at 8 µm (1167–1235 cm-1) of the fundamental SiO band toward VY CMa. It detects 28SiO in the 1-0 band (P Cygni profiles) and the 2-1 band, plus 29SiO and 30SiO; 28Si17O and 28Si18O were not detected. Records give the isothermal-shell temperatures, column density, abundance and Si isotopic ratios. The alpha Ori SiO spectra served only to check the velocity calibration, so no record was extracted for it.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"Las Campanas 2.5 m du Pont telescope, cooled Fabry-Perot/grating spectrometer (8 µm)\",\"spectral_coverage\":\"between 1167 cm-1 and 1235 cm-1 (8.1 µm and 8.6 µm), five intervals\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"observed between 1167 cm\\\" 1 and 1235 cm\\\" 1 (8.1/zm\\n\\nand 8.6 /zm).\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0 band (J=2 to J=38)\",\"v=2-1 band\"],\"region\":\"accelerating expanding circumstellar shell at ~0.15\\\" from the star\",\"facility\":\"du Pont 2.5 m Fabry-Perot spectrometer\",\"observations\":[0],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"In total, seven lines of the 28 Si 16 0 1-0 band and\"},\"quantities\":[{\"kind\":\"column_density\",\"value\":\"(7 + 3) X10 17\",\"error\":\"3e17\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"isothermal shell analysis\",\"evidence\":{\"page\":1,\"location\":\"Table 1\",\"quote\":\"(7 + 3) X10 17 cm -2\"}},{\"kind\":\"rotational_temperature\",\"value\":\"525\",\"error\":\"50\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"isothermal shell analysis, 28SiO 1-0\",\"evidence\":{\"page\":1,\"location\":\"Table 1\",\"quote\":\"525 + 50 K\"}},{\"kind\":\"excitation_temperature\",\"value\":\"600\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibrational temperature Tvib, isothermal shell analysis\",\"evidence\":{\"page\":1,\"location\":\"Table 1\",\"quote\":\"600 ± 100 K\"}},{\"kind\":\"abundance\",\"value\":\"1e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H (approximate, ~)\",\"method\":\"column density over 1e15 cm path, H2 density 4e8 cm-3, distance ~1.5 kpc\",\"evidence\":{\"page\":3,\"location\":\"Sect. IV\",\"quote\":\"10 -6 , roughly 30 times lower than the solar value for\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"20\",\"error\":\"5\",\"limit\":\"none\",\"unit\":\"28Si/29Si\",\"method\":\"equivalent-width comparison\",\"evidence\":{\"page\":2,\"location\":\"Sect. III\",\"quote\":\"A reasonable conclusion from\\n\\nthe three results is that 28 Si/ 29 Si = 20 ± 5.\"}}]},{\"target\":\"VY CMa\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0 band\"],\"region\":\"circumstellar shell\",\"facility\":\"du Pont 2.5 m Fabry-Perot spectrometer\",\"observations\":[0],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"28 Si 16 0. Weaker lines of 29 Si 16 0, 30 Si 16 O, and the 2-1 band\"},\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"600\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"isothermal shell analysis\",\"evidence\":{\"page\":1,\"location\":\"Table 1\",\"quote\":\"600+100 K\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"1.0\",\"error\":\"0.3\",\"limit\":\"none\",\"unit\":\"29Si/30Si\",\"method\":\"isothermal shell analysis\",\"evidence\":{\"page\":1,\"location\":\"Table 1\",\"quote\":\"1.0 + 0.3\"}}]},{\"target\":\"VY CMa\",\"species\":\"30SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0 band\"],\"region\":\"circumstellar shell\",\"facility\":\"du Pont 2.5 m Fabry-Perot spectrometer\",\"observations\":[0],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"28 Si 16 0. Weaker lines of 29 Si 16 0, 30 Si 16 O, and the 2-1 band\"},\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"600\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"isothermal shell analysis\",\"evidence\":{\"page\":1,\"location\":\"Table 1\",\"quote\":\"600+100 K\"}}]},{\"target\":\"VY CMa\",\"species\":\"28Si17O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0 band\"],\"region\":\"\",\"facility\":\"du Pont 2.5 m Fabry-Perot spectrometer\",\"observations\":[0],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"of 28 Si 16 0 are also apparent. Lines of 28 Si 17 0 and\"},\"quantities\":[]},{\"target\":\"VY CMa\",\"species\":\"28Si18O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0 band\"],\"region\":\"\",\"facility\":\"du Pont 2.5 m Fabry-Perot spectrometer\",\"observations\":[0],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"28 Si 18 0 were not detected and indeed are not expected,\"},\"quantities\":[]}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"~1.5\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed for abundance estimate\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"32 ± 7\",\"unit\":\"km s-1 (LSR)\",\"limit\":\"none\",\"numeric\":32,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SiO P Cygni emission peak\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"37\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":37,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"P Cygni model fit in Fig. 2\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1979ApJ...230L..47G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new 8 µm spectroscopy of SiO vibration-rotation lines formed in the circumstellar cloud of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Observations of vibration-rotation transitions of silicon monoxide in VY CMa show that the\n\nlines originate in accelerating, expanding, and cool (~600 K) layers of a circumstellar cloud"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports Fabry-Perot spectroscopy at 8 µm (1167–1235 cm-1) of the fundamental SiO band toward VY CMa. It detects 28SiO in the 1-0 band (P Cygni profiles) and the 2-1 band, plus 29SiO and 30SiO; 28Si17O and 28Si18O were not detected. Records give the isothermal-shell temperatures, column density, abundance and Si isotopic ratios. The alpha Ori SiO spectra served only to check the velocity calibration, so no record was extracted for it.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Las Campanas 2.5 m du Pont telescope, cooled Fabry-Perot/grating spectrometer (8 µm)",
+    "spectral_coverage": "between 1167 cm-1 and 1235 cm-1 (8.1 µm and 8.6 µm), five intervals",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "observed between 1167 cm\" 1 and 1235 cm\" 1 (8.1/zm\n\nand 8.6 /zm)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 band (J=2 to J=38)",
+     "v=2-1 band"
+    ],
+    "region": "accelerating expanding circumstellar shell at ~0.15\" from the star",
+    "facility": "du Pont 2.5 m Fabry-Perot spectrometer",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "In total, seven lines of the 28 Si 16 0 1-0 band and"
+    },
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "(7 + 3) X10 17",
+      "error": "3e17",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "isothermal shell analysis",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "(7 + 3) X10 17 cm -2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "525",
+      "error": "50",
+      "limit": "none",
+      "unit": "K",
+      "method": "isothermal shell analysis, 28SiO 1-0",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "525 + 50 K"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "600",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational temperature Tvib, isothermal shell analysis",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "600 ± 100 K"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-6",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H (approximate, ~)",
+      "method": "column density over 1e15 cm path, H2 density 4e8 cm-3, distance ~1.5 kpc",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. IV",
+       "quote": "10 -6 , roughly 30 times lower than the solar value for"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "20",
+      "error": "5",
+      "limit": "none",
+      "unit": "28Si/29Si",
+      "method": "equivalent-width comparison",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. III",
+       "quote": "A reasonable conclusion from\n\nthe three results is that 28 Si/ 29 Si = 20 ± 5."
+      }
+     }
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "(7 + 3) X10 17",
+       "tokens": [
+        "7",
+        "3",
+        "10",
+        "17"
+       ],
+       "quote": {
+        "verdict": "exact_moved",
+        "page": 2,
+        "claimed_page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "525",
+       "tokens": [
+        "525"
+       ],
+       "quote": {
+        "verdict": "exact_moved",
+        "page": 2,
+        "claimed_page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "600",
+       "tokens": [
+        "600"
+       ],
+       "quote": {
+        "verdict": "exact_moved",
+        "page": 2,
+        "claimed_page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-6",
+       "tokens": [
+        "10-6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": false
+      },
+      {
+       "value": "20",
+       "tokens": [
+        "20"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 band"
+    ],
+    "region": "circumstellar shell",
+    "facility": "du Pont 2.5 m Fabry-Perot spectrometer",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "28 Si 16 0. Weaker lines of 29 Si 16 0, 30 Si 16 O, and the 2-1 band"
+    },
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "600",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "isothermal shell analysis",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "600+100 K"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "1.0",
+      "error": "0.3",
+      "limit": "none",
+      "unit": "29Si/30Si",
+      "method": "isothermal shell analysis",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "1.0 + 0.3"
+      }
+     }
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "600",
+       "tokens": [
+        "600"
+       ],
+       "quote": {
+        "verdict": "exact_moved",
+        "page": 2,
+        "claimed_page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.0",
+       "tokens": [
+        "1.0"
+       ],
+       "quote": {
+        "verdict": "exact_moved",
+        "page": 2,
+        "claimed_page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 band"
+    ],
+    "region": "circumstellar shell",
+    "facility": "du Pont 2.5 m Fabry-Perot spectrometer",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "28 Si 16 0. Weaker lines of 29 Si 16 0, 30 Si 16 O, and the 2-1 band"
+    },
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "600",
+      "error": "100",
+      "limit": "none",
+      "unit": "K",
+      "method": "isothermal shell analysis",
+      "evidence": {
+       "page": 1,
+       "location": "Table 1",
+       "quote": "600+100 K"
+      }
+     }
+    ],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "600",
+       "tokens": [
+        "600"
+       ],
+       "quote": {
+        "verdict": "exact_moved",
+        "page": 2,
+        "claimed_page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "28Si17O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 band"
+    ],
+    "region": "",
+    "facility": "du Pont 2.5 m Fabry-Perot spectrometer",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "of 28 Si 16 0 are also apparent. Lines of 28 Si 17 0 and"
+    },
+    "quantities": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "28Si18O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 band"
+    ],
+    "region": "",
+    "facility": "du Pont 2.5 m Fabry-Perot spectrometer",
+    "observations": [
+     0
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "28 Si 18 0 were not detected and indeed are not expected,"
+    },
+    "quantities": [],
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "~1.5",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed for abundance estimate",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "32 ± 7",
+    "unit": "km s-1 (LSR)",
+    "limit": "none",
+    "numeric": 32,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SiO P Cygni emission peak",
+    "audit": {
+     "tokens": [
+      "32",
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 37,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "P Cygni model fit in Fig. 2",
+    "audit": {
+     "tokens": [
+      "37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "0.15",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": 0.15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of SiO 8 µm line formation (~0.13-0.18 arcsec); numeric in arcsec",
+    "audit": {
+     "tokens": [
+      "0.15"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "25 ± 5",
+    "unit": "km s-1 (LSR)",
+    "limit": "lower",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "lower limit from midpoint of the full 28SiO 1-0 P Cygni profile",
+    "audit": {
+     "tokens": [
+      "25",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "18 ± 4",
+    "unit": "km s-1 (LSR)",
+    "limit": "lower",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "lower limit from 28SiO 2-1 band absorption velocity",
+    "audit": {
+     "tokens": [
+      "18",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "17.6 ± 1.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.6,
+    "origin": "adopted",
+    "cited": "Reid and Dickinson 1976",
+    "note": "stellar velocity proposed by others from SiO v=0 J=2-1; the paper finds it inconsistent with its own value",
+    "audit": {
+     "tokens": [
+      "17.6",
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1979,
+ "audit_summary": {
+  "exact": 5
+ }
+}

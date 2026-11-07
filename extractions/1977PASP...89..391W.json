@@ -1,0 +1,576 @@
+{
+ "bibcode": "1977PASP...89..391W",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b6b5e5abe7e922de156e66c084a1feb43f5d1e23f40aca000d863961a9f4eb87",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 21310,
+    "sha256": "2443640ed4e21c18a215e5d4437d3d83a8bad9a80c55a2c498c6469603426ed4"
+   }
+  },
+  "source_sha256": "2443640ed4e21c18a215e5d4437d3d83a8bad9a80c55a2c498c6469603426ed4",
+  "started": "2026-11-06T16:59:28+00:00",
+  "finished": "2026-11-06T17:00:04+00:00",
+  "conversation_id": "758b776f-eb3a-4c71-a4ce-450dfb2f93bd",
+  "usage": {
+   "input_tokens": 17962,
+   "output_tokens": 2507,
+   "thinking_tokens": 896,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 13173,
+   "total_tokens": 20469,
+   "cost_usd": 0.1564894
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-06T16:59:49+00:00",
+    "seconds": 20.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "758b776f-eb3a-4c71-a4ce-450dfb2f93bd",
+    "usage": {
+     "input_tokens": 17962,
+     "output_tokens": 2507,
+     "thinking_tokens": 896,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 13173,
+     "total_tokens": 20469,
+     "cost_usd": 0.1564894
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "090817bb81179f8fbd05bcc38d440d1be245577a3abf94b476393a3efd5662a8",
+   "notes": "Added the S Per spectral type and the V−K-based Teff values from Table I for VY CMa, PZ Cas and S Per; no molecular records or quantities were missing.",
+   "added": [
+    "parameter S Per spectral_type=MA lab",
+    "parameter VY CMa teff=2,500",
+    "parameter PZ Cas teff=2,550",
+    "parameter S Per teff=2,850"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-06T17:00:04+00:00",
+     "seconds": 14.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "5f9f05de-2b26-482f-8b0e-95a69c68f5fe",
+     "usage": {
+      "input_tokens": 27586,
+      "output_tokens": 1597,
+      "thinking_tokens": 722,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 24277,
+      "total_tokens": 29183,
+      "cost_usd": 0.2268254
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1977PASP...89..391W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own near-IR spectra searching for stellar and circumstellar H2O absorption toward the red supergiants VY CMa, PZ Cas and S Per, and sets upper limits.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We found no lines that could be attributed to a"
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "PZ Cas",
+   "S Per"
+  ],
+  "paper_notes": "The paper uses KPNO coudé image-tube spectra near λ9400 to search seven maser stars for H2O absorption in the Δv=3 band. It sets an upper limit of 3e20 cm-2 on the photospheric and circumstellar H2O column. Records were extracted only for the red supergiants (VY CMa, PZ Cas, S Per). The other targets are Mira variables, and α Leo was only a comparison star.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "PZ Cas",
+     "S Per"
+    ],
+    "facility": "KPNO 2.1-m coudé spectrograph, S-1 image tube",
+    "spectral_coverage": "λ9200 to λ9460",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "that spectral region. Spectra from λ9200 to λ9460"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "Δν = 3 band near λ9400",
+     "λ9301 (v'=201)",
+     "λ9308 (v'=201)"
+    ],
+    "region": "photosphere and circumstellar envelope",
+    "facility": "KPNO 2.1-m coudé",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e20",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "comparison with telluric H2O lines",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "For these stars upper limits of 3 X 10 20 H20 molecules cm -2 were set, by comparison"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "Wavelengths of all lines on spec-"
+    }
+   },
+   {
+    "target": "PZ Cas",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "Δν = 3 band near λ9400"
+    ],
+    "region": "photosphere and circumstellar envelope",
+    "facility": "KPNO 2.1-m coudé",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e20",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "comparison with telluric H2O lines",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "For these stars upper limits of 3 X 10 20 H20 molecules cm -2 were set, by comparison"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "that no systematically Doppler displaced H20 spectrum"
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "Δν = 3 band near λ9400"
+    ],
+    "region": "photosphere and circumstellar envelope",
+    "facility": "KPNO 2.1-m coudé",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e20",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "comparison with telluric H2O lines",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "For these stars upper limits of 3 X 10 20 H20 molecules cm -2 were set, by comparison"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "that no systematically Doppler displaced H20 spectrum"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5Ibpe",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table I"
+   },
+   {
+    "target": "PZ Cas",
+    "param": "spectral_type",
+    "value": "M3Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table I"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1977PASP...89..391W\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own near-IR spectra searching for stellar and circumstellar H2O absorption toward the red supergiants VY CMa, PZ Cas and S Per, and sets upper limits.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We found no lines that could be attributed to a\"}},\"targets\":[\"VY CMa\",\"PZ Cas\",\"S Per\"],\"paper_notes\":\"The paper uses KPNO coudé image-tube spectra near λ9400 to search seven maser stars for H2O absorption in the Δv=3 band. It sets an upper limit of 3e20 cm-2 on the photospheric and circumstellar H2O column. Records were extracted only for the red supergiants (VY CMa, PZ Cas, S Per). The other targets are Mira variables, and α Leo was only a comparison star.\",\"observations\":[{\"targets\":[\"VY CMa\",\"PZ Cas\",\"S Per\"],\"facility\":\"KPNO 2.1-m coudé spectrograph, S-1 image tube\",\"spectral_coverage\":\"λ9200 to λ9460\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"that spectral region. Spectra from λ9200 to λ9460\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"Δν = 3 band near λ9400\",\"λ9301 (v'=201)\",\"λ9308 (v'=201)\"],\"region\":\"photosphere and circumstellar envelope\",\"facility\":\"KPNO 2.1-m coudé\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3e20\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"comparison with telluric H2O lines\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"For these stars upper limits of 3 X 10 20 H20 molecules cm -2 were set, by comparison\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"Wavelengths of all lines on spec-\"}},{\"target\":\"PZ Cas\",\"species\":\"H2O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"Δν = 3 band near λ9400\"],\"region\":\"photosphere and circumstellar envelope\",\"facility\":\"KPNO 2.1-m coudé\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3e20\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"comparison with telluric H2O lines\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"For these stars upper limits of 3 X 10 20 H20 molecules cm -2 were set, by comparison\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"that no systematically Doppler displaced H20 spectrum\"}},{\"target\":\"S Per\",\"species\":\"H2O\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"Δν = 3 band near λ9400\"],\"region\":\"photosphere and circumstellar envelope\",\"facility\":\"KPNO 2.1-m coudé\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"3e20\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"comparison with telluric H2O lines\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"For these stars upper limits of 3 X 10 20 H20 molecules cm -2 were set, by comparison\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"that no systematically Doppler displaced H20 spectrum\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M5Ibpe\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table I\"},{\"target\":\"PZ Cas\",\"param\":\"spectral_type\",\"value\":\"M3Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table I\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1977PASP...89..391W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own near-IR spectra searching for stellar and circumstellar H2O absorption toward the red supergiants VY CMa, PZ Cas and S Per, and sets upper limits.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We found no lines that could be attributed to a"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "PZ Cas",
+   "S Per"
+  ],
+  "paper_notes": "The paper uses KPNO coudé image-tube spectra near λ9400 to search seven maser stars for H2O absorption in the Δv=3 band. It sets an upper limit of 3e20 cm-2 on the photospheric and circumstellar H2O column. Records were extracted only for the red supergiants (VY CMa, PZ Cas, S Per). The other targets are Mira variables, and α Leo was only a comparison star.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "PZ Cas",
+     "S Per"
+    ],
+    "facility": "KPNO 2.1-m coudé spectrograph, S-1 image tube",
+    "spectral_coverage": "λ9200 to λ9460",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "that spectral region. Spectra from λ9200 to λ9460"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "Δν = 3 band near λ9400",
+     "λ9301 (v'=201)",
+     "λ9308 (v'=201)"
+    ],
+    "region": "photosphere and circumstellar envelope",
+    "facility": "KPNO 2.1-m coudé",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e20",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "comparison with telluric H2O lines",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "For these stars upper limits of 3 X 10 20 H20 molecules cm -2 were set, by comparison"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "Wavelengths of all lines on spec-"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 3,
+      "similarity": 1.0,
+      "claimed_page": 2
+     },
+     "values": [
+      {
+       "value": "3e20",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "PZ Cas",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "Δν = 3 band near λ9400"
+    ],
+    "region": "photosphere and circumstellar envelope",
+    "facility": "KPNO 2.1-m coudé",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e20",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "comparison with telluric H2O lines",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "For these stars upper limits of 3 X 10 20 H20 molecules cm -2 were set, by comparison"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "that no systematically Doppler displaced H20 spectrum"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e20",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "Δν = 3 band near λ9400"
+    ],
+    "region": "photosphere and circumstellar envelope",
+    "facility": "KPNO 2.1-m coudé",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3e20",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "comparison with telluric H2O lines",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "For these stars upper limits of 3 X 10 20 H20 molecules cm -2 were set, by comparison"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "that no systematically Doppler displaced H20 spectrum"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e20",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5Ibpe",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table I",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "PZ Cas",
+    "param": "spectral_type",
+    "value": "M3Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table I",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "MA lab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table I; printed text is garbled, probably M4 Iab",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2,500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table I, Teff(V-K); color may be affected by circumstellar/interstellar reddening",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "PZ Cas",
+    "param": "teff",
+    "value": "2,550",
+    "unit": "K",
+    "limit": "lower",
+    "numeric": 2550,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table I, Teff(V-K); footnote ** says color is substantially reddened and the temperature is probably higher than indicated",
+    "audit": {
+     "tokens": [
+      "2550"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "teff",
+    "value": "2,850",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2850,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table I, Teff(V-K)",
+    "audit": {
+     "tokens": [
+      "2850"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1977,
+ "audit_summary": {
+  "fuzzy": 1,
+  "exact": 2
+ }
+}
