@@ -1,0 +1,83 @@
+{
+ "bibcode": "1981ApJ...243..769L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "53b1518e3db3bc4473025687b67562f0bcf84f7b47b5a16c7c78ba8dc990d169",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 35968,
+    "sha256": "30b2ad1c48e77d472ee891b1dbd5b51d40b76c7921c277031b6e91a8dcd794e1"
+   }
+  },
+  "source_sha256": "30b2ad1c48e77d472ee891b1dbd5b51d40b76c7921c277031b6e91a8dcd794e1",
+  "started": "2026-11-09T15:58:04+00:00",
+  "finished": "2026-11-09T15:58:12+00:00",
+  "conversation_id": "f5d621bf-18f3-4788-b14d-746445722b60",
+  "usage": {
+   "input_tokens": 24704,
+   "output_tokens": 659,
+   "thinking_tokens": 137,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 19915,
+   "total_tokens": 25363,
+   "cost_usd": 0.1734654
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T15:58:12+00:00",
+    "seconds": 7.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f5d621bf-18f3-4788-b14d-746445722b60",
+    "usage": {
+     "input_tokens": 24704,
+     "output_tokens": 659,
+     "thinking_tokens": 137,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 19915,
+     "total_tokens": 25363,
+     "cost_usd": 0.1734654
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1981ApJ...243..769L\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-TARGET\",\"reason\":\"The H2O maser targets are star-forming regions or young stellar objects (Cep A, S252A, GL 2789/V645 Cyg, GL 2139, CO 59.79+0.04, W33B) and one low-mass long-period variable (U Ori), so none is an evolved massive star.\",\"evidence\":{\"page\":7,\"location\":\"Sect. V\",\"quote\":\"This\\n\\nsuggests that H20 maser sources locate centers of activity\\n\\nsurrounding individual young stellar objects as suggested\\n\\nby Genzel et al (1978).\"}},\"targets\":[],\"paper_notes\":\"This paper reports VLBI observations of 22 GHz H2O masers toward star-forming regions and the long-period variable U Ori. None of the targets is an evolved massive star: GL 2789/V645 Cyg is treated as a young O-type object, and U Ori is an AGB Mira. For that reason no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1981ApJ...243..769L",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-TARGET",
+   "reason": "The H2O maser targets are star-forming regions or young stellar objects (Cep A, S252A, GL 2789/V645 Cyg, GL 2139, CO 59.79+0.04, W33B) and one low-mass long-period variable (U Ori), so none is an evolved massive star.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. V",
+    "quote": "This\n\nsuggests that H20 maser sources locate centers of activity\n\nsurrounding individual young stellar objects as suggested\n\nby Genzel et al (1978)."
+   },
+   "audit": {
+    "verdict": "exact_moved",
+    "page": 9,
+    "claimed_page": 7
+   }
+  },
+  "targets": [],
+  "paper_notes": "This paper reports VLBI observations of 22 GHz H2O masers toward star-forming regions and the long-period variable U Ori. None of the targets is an evolved massive star: GL 2789/V645 Cyg is treated as a young O-type object, and U Ori is an AGB Mira. For that reason no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1981,
+ "audit_summary": {}
+}

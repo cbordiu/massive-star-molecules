@@ -1,0 +1,551 @@
+{
+ "bibcode": "1984MNRAS.207..611D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "2cf5a3a2e02e2e54ee49baa3641f5cc0158ed39790e04c35b257558ed151ad52",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 21642,
+    "sha256": "5e6d7721c897a9a1d2d8119bb3f2fc5b277c90238ecfb3b98d4fd780ec5e2861"
+   }
+  },
+  "source_sha256": "5e6d7721c897a9a1d2d8119bb3f2fc5b277c90238ecfb3b98d4fd780ec5e2861",
+  "started": "2026-11-09T16:03:41+00:00",
+  "finished": "2026-11-09T16:04:13+00:00",
+  "conversation_id": "0d2bcd6e-cd74-4c31-baab-ea5c06c1d3d7",
+  "usage": {
+   "input_tokens": 18063,
+   "output_tokens": 2292,
+   "thinking_tokens": 457,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 13274,
+   "total_tokens": 20355,
+   "cost_usd": 0.1529974
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:04:00+00:00",
+    "seconds": 18.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "0d2bcd6e-cd74-4c31-baab-ea5c06c1d3d7",
+    "usage": {
+     "input_tokens": 18063,
+     "output_tokens": 2292,
+     "thinking_tokens": 457,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 13274,
+     "total_tokens": 20355,
+     "cost_usd": 0.1529974
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "f0d08f540b90196cddbe03b7ef720dcc8b3d0930a8f21c0180d61c7a2cfa79a6",
+   "notes": "Nothing was missing from the molecular records: SiO and CO are only cited from other works, and H2O is only part of the model for how OH forms. I added 7 stellar parameters: the ~100 R_sun stellar radius, the inner and outer OH shell sizes (1.5 and 2.5 arcsec; 4.4e16 and 7.3e16 cm), the 4 km/s stellar velocity from SiO assumed for the fit, and the earlier 500 pc distance (Johnson 1968), which the paper replaces with 2 kpc.",
+   "added": [
+    "parameter NML Cyg radius=~ 100",
+    "parameter NML Cyg shell_size=1.5",
+    "parameter NML Cyg shell_size=2.5",
+    "parameter NML Cyg shell_size=4.4 x 10^16",
+    "parameter NML Cyg shell_size=7.3x10^16",
+    "parameter NML Cyg systemic_velocity=4",
+    "parameter NML Cyg distance=500"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-09T16:04:13+00:00",
+     "seconds": 12.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "4d616c7d-798b-4a02-b007-cce76728e03c",
+     "usage": {
+      "input_tokens": 27638,
+      "output_tokens": 1338,
+      "thinking_tokens": 365,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 24329,
+      "total_tokens": 28976,
+      "cost_usd": 0.2220614
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1984MNRAS.207..611D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN interferometric maps of the 1612-MHz OH maser in the circumstellar envelope of the M supergiant NML Cyg.",
+   "evidence": {
+    "page": 1,
+    "location": "Summary",
+    "quote": "Observations of the 1612-MHz OH maser emission from the star\n\nNMLCyg have been made with the Jodrell Bank MERLIN."
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "MERLIN mapping (plus a Jodrell Bank MkIA autocorrelation spectrum) of the 1612-MHz OH maser around the red supergiant NML Cyg, revealing an inner (34 km/s, 1.5 arcsec) and outer (20 km/s, 2.5 arcsec) component and a NW asymmetry. Only one maser record (OH) is extracted; SiO and CO are only cited from other works.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "MERLIN (Mk II, Wardle, Knockin, Defford) 1612 MHz",
+    "spectral_coverage": "1612.231 MHz, 625-kHz bandwidth",
+    "sensitivity": "",
+    "beam": "0.25 arcsec restoring beam",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The source was tracked for 16.5 hr at a rest\n\nfrequency of 1612.231 MHz in RHC polarization with a 625-kHz bandwidth."
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "Jodrell Bank MkIA autocorrelation, 1612 MHz",
+    "spectral_coverage": "1612 MHz OH",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption",
+     "quote": "1612-MHz autocorrelation spectrum of NMLCygnus taken in 1981 July."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar envelope: inner component (radius 1.5 arcsec, SE and centre) and outer partial ring (radius 2.5 arcsec, W/NW)",
+    "facility": "MERLIN",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Detectable emission was found in 29 channels across the spectrum."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Abbott, Bieging & Churchwell 1981; Cash et al. 1980",
+    "note": "distance of Cyg OB2 association adopted"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "+2 ± 2",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR, from symmetry of OH maps"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "+4.3 ± 1.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 4.3,
+    "origin": "adopted",
+    "cited": "Morris et al. (1979)",
+    "note": "from thermal SiO v=0 J=2-1"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "34",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 34,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner OH component"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer OH component"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "M supergiant"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1984MNRAS.207..611D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new MERLIN interferometric maps of the 1612-MHz OH maser in the circumstellar envelope of the M supergiant NML Cyg.\",\"evidence\":{\"page\":1,\"location\":\"Summary\",\"quote\":\"Observations of the 1612-MHz OH maser emission from the star\\n\\nNMLCyg have been made with the Jodrell Bank MERLIN.\"}},\"targets\":[\"NML Cyg\"],\"paper_notes\":\"MERLIN mapping (plus a Jodrell Bank MkIA autocorrelation spectrum) of the 1612-MHz OH maser around the red supergiant NML Cyg, revealing an inner (34 km/s, 1.5 arcsec) and outer (20 km/s, 2.5 arcsec) component and a NW asymmetry. Only one maser record (OH) is extracted; SiO and CO are only cited from other works.\",\"observations\":[{\"targets\":[\"NML Cyg\"],\"facility\":\"MERLIN (Mk II, Wardle, Knockin, Defford) 1612 MHz\",\"spectral_coverage\":\"1612.231 MHz, 625-kHz bandwidth\",\"sensitivity\":\"\",\"beam\":\"0.25 arcsec restoring beam\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The source was tracked for 16.5 hr at a rest\\n\\nfrequency of 1612.231 MHz in RHC polarization with a 625-kHz bandwidth.\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"Jodrell Bank MkIA autocorrelation, 1612 MHz\",\"spectral_coverage\":\"1612 MHz OH\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Fig. 1 caption\",\"quote\":\"1612-MHz autocorrelation spectrum of NMLCygnus taken in 1981 July.\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"circumstellar envelope: inner component (radius 1.5 arcsec, SE and centre) and outer partial ring (radius 2.5 arcsec, W/NW)\",\"facility\":\"MERLIN\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Detectable emission was found in 29 channels across the spectrum.\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"adopted\",\"cited\":\"Abbott, Bieging & Churchwell 1981; Cash et al. 1980\",\"note\":\"distance of Cyg OB2 association adopted\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"+2 ± 2\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR, from symmetry of OH maps\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"+4.3 ± 1.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":4.3,\"origin\":\"adopted\",\"cited\":\"Morris et al. (1979)\",\"note\":\"from thermal SiO v=0 J=2-1\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"34\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":34,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"inner OH component\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"20\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outer OH component\"},{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"M6\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"M supergiant\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1984MNRAS.207..611D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN interferometric maps of the 1612-MHz OH maser in the circumstellar envelope of the M supergiant NML Cyg.",
+   "evidence": {
+    "page": 1,
+    "location": "Summary",
+    "quote": "Observations of the 1612-MHz OH maser emission from the star\n\nNMLCyg have been made with the Jodrell Bank MERLIN."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "MERLIN mapping (plus a Jodrell Bank MkIA autocorrelation spectrum) of the 1612-MHz OH maser around the red supergiant NML Cyg, revealing an inner (34 km/s, 1.5 arcsec) and outer (20 km/s, 2.5 arcsec) component and a NW asymmetry. Only one maser record (OH) is extracted; SiO and CO are only cited from other works.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "MERLIN (Mk II, Wardle, Knockin, Defford) 1612 MHz",
+    "spectral_coverage": "1612.231 MHz, 625-kHz bandwidth",
+    "sensitivity": "",
+    "beam": "0.25 arcsec restoring beam",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The source was tracked for 16.5 hr at a rest\n\nfrequency of 1612.231 MHz in RHC polarization with a 625-kHz bandwidth."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "Jodrell Bank MkIA autocorrelation, 1612 MHz",
+    "spectral_coverage": "1612 MHz OH",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption",
+     "quote": "1612-MHz autocorrelation spectrum of NMLCygnus taken in 1981 July."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar envelope: inner component (radius 1.5 arcsec, SE and centre) and outer partial ring (radius 2.5 arcsec, W/NW)",
+    "facility": "MERLIN",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Detectable emission was found in 29 channels across the spectrum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Abbott, Bieging & Churchwell 1981; Cash et al. 1980",
+    "note": "distance of Cyg OB2 association adopted",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "+2 ± 2",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR, from symmetry of OH maps",
+    "audit": {
+     "tokens": [
+      "2",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "+4.3 ± 1.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 4.3,
+    "origin": "adopted",
+    "cited": "Morris et al. (1979)",
+    "note": "from thermal SiO v=0 J=2-1",
+    "audit": {
+     "tokens": [
+      "4.3",
+      "1.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "34",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 34,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner OH component",
+    "audit": {
+     "tokens": [
+      "34"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer OH component",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "M supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "~ 100",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 100,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stellar radius stated in Sect. 4.2.3 (OCR 'Æo' read as R_sun)",
+    "audit": {
+     "tokens": [
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "1.5",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "angular radius of inner OH maser component (SE and centre)",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "2.5",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "angular radius of outer OH maser partial ring (W/NW)",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "4.4 x 10^16",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 44000000000000000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "linear radius of inner component at 2 kpc",
+    "audit": {
+     "tokens": [
+      "4.4",
+      "1016"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "7.3x10^16",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 73000000000000000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "linear radius of outer component at 2 kpc",
+    "audit": {
+     "tokens": [
+      "7.3",
+      "1016"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stellar velocity from SiO data assumed for the two-component fit (Fig. 4)",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.5,
+    "origin": "adopted",
+    "cited": "Johnson 1968",
+    "note": "distance assumed previously; superseded by the 2 kpc adopted in this paper",
+    "audit": {
+     "tokens": [
+      "500"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1984,
+ "audit_summary": {
+  "exact": 1
+ }
+}

@@ -1,0 +1,726 @@
+{
+ "bibcode": "1986MNRAS.220..513C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "3f1886c9c1f07906c5a972394944852c3ef39eea84d6119fb9d0a9126922adaa",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 42591,
+    "sha256": "a53c92b21a532c5b021346c5896fb1f5764fdd2d1d9fefce4975c816e74243ca"
+   }
+  },
+  "source_sha256": "a53c92b21a532c5b021346c5896fb1f5764fdd2d1d9fefce4975c816e74243ca",
+  "started": "2026-11-09T16:07:50+00:00",
+  "finished": "2026-11-09T16:08:31+00:00",
+  "conversation_id": "0b0249c3-5e8a-4079-8baf-453e669e6151",
+  "usage": {
+   "input_tokens": 26407,
+   "output_tokens": 3687,
+   "thinking_tokens": 1168,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 21618,
+   "total_tokens": 30094,
+   "cost_usd": 0.24764939999999996
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:08:18+00:00",
+    "seconds": 28.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "0b0249c3-5e8a-4079-8baf-453e669e6151",
+    "usage": {
+     "input_tokens": 26407,
+     "output_tokens": 3687,
+     "thinking_tokens": 1168,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 21618,
+     "total_tokens": 30094,
+     "cost_usd": 0.24764939999999996
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "ab89c2160f9d16e9f53730550a5d44e54b52f9c65d035f3b24997e014481931f",
+   "notes": "No molecular records or quantities were missing (OH and H2O are maser-only, and SiO is only cited); I added five stellar parameters: the model terminal velocity, the inner-shell expansion velocity range, the inner-shell radii and the stellar velocity printed in the Fig. 1 caption.",
+   "added": [
+    "parameter VX Sagittarius expansion_velocity=24",
+    "parameter VX Sagittarius expansion_velocity=~6 to ~11",
+    "parameter VX Sagittarius shell_size=1.5e15 - 5e15",
+    "parameter VX Sagittarius systemic_velocity=-5.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-09T16:08:31+00:00",
+     "seconds": 12.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "826d683e-b272-4747-83b1-02aa38a6d9a8",
+     "usage": {
+      "input_tokens": 45436,
+      "output_tokens": 1258,
+      "thinking_tokens": 298,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 42127,
+      "total_tokens": 46694,
+      "cost_usd": 0.3628454
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1986MNRAS.220..513C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of OH and H2O maser emission from the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Summary",
+    "quote": "MERLIN maps of the H20 and OH maser emission from the"
+   }
+  },
+  "targets": [
+   "VX Sagittarius"
+  ],
+  "paper_notes": "MERLIN interferometric maps (plus Jodrell Bank single-dish spectra) of the OH 1612/1665/1667 MHz and H2O 22 GHz masers around the supergiant VX Sgr. There is one maser record each for OH and H2O. The SiO maser data are only cited from Lane (1984) and are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sagittarius"
+    ],
+    "facility": "MERLIN OH 1612 MHz (LHC)",
+    "spectral_coverage": "OH 1612 MHz; bandwidth 312.5 kHz (58 km s-1 velocity range)",
+    "sensitivity": "",
+    "beam": "lobe spacing ~0.3 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "at the satellite-line frequency of 1612 MHz in left-hand circular (LHC) polarization and at the"
+    }
+   },
+   {
+    "targets": [
+     "VX Sagittarius"
+    ],
+    "facility": "MERLIN OH 1665/1667 MHz (RHC)",
+    "spectral_coverage": "OH 1665 and 1667 MHz; bandwidth 312.5 kHz (56 km s-1 velocity range)",
+    "sensitivity": "",
+    "beam": "lobe spacing ~0.3 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "mainline frequencies of 1665 and 1667 MHz in right-hand circular (RHC) polarization. On each"
+    }
+   },
+   {
+    "targets": [
+     "VX Sagittarius"
+    ],
+    "facility": "MERLIN H2O 22 GHz (LHC)",
+    "spectral_coverage": "H2O 22 GHz; bandwidth 2.5 MHz (34 km s-1 velocity range)",
+    "sensitivity": "",
+    "beam": "lobe spacing 0.04 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "frequency of 22 GHz gives a lobe spacing of 0.04 arcsec. For these observations the spectral"
+    }
+   },
+   {
+    "targets": [
+     "VX Sagittarius"
+    ],
+    "facility": "Jodrell Bank MKIA single-dish (OH mainlines)",
+    "spectral_coverage": "OH 1665 and 1667 MHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 13,
+     "location": "Fig. 7 caption",
+     "quote": "Mainline OH spectra of VXSgr taken with the Jodrell Bank MKIA radio telescope in 1982 October."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sagittarius",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "1612 MHz masers in thin outer shell at ~2e16 cm; mainline masers in inner thick shell (~1.5-5e15 cm)",
+    "facility": "MERLIN",
+    "observations": [
+     0,
+     1,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "unresolved features were detected at 1665 MHz, and eight unresolved features were detected at"
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(16)-5(23) 22 GHz"
+    ],
+    "region": "inner thick shell, mean radius ~3e15 cm",
+    "facility": "MERLIN",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "The maps of the H20 maser emission show 15 unresolved masers."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sagittarius",
+    "param": "spectral_type",
+    "value": "M4e-Ia - M9.5",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "varies"
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Humphreys, Strecker & Ney 1972",
+    "note": "Sgr OB1 association"
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "luminosity",
+    "value": "4.2e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.62,
+    "origin": "this_paper",
+    "cited": "Humphreys 1974",
+    "note": "from IR flux densities at 1.7 kpc"
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed photospheric temperature"
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "radius",
+    "value": "2.4e14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "for T=2500 K"
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Paczyñski 1970",
+    "note": ""
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "mass_loss_rate",
+    "value": "2.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.00025,
+    "origin": "adopted",
+    "cited": "Engels et al. 1983",
+    "note": ""
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "fit to OH 1612 MHz; error ±0.4"
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "expansion_velocity",
+    "value": "18.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH 1612 MHz shell; error ±0.9"
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "shell_size",
+    "value": "2.1e16",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH 1612 MHz shell radius (0.83 arcsec)"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1986MNRAS.220..513C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new MERLIN maps of OH and H2O maser emission from the circumstellar envelope of the red supergiant VX Sgr.\",\"evidence\":{\"page\":1,\"location\":\"Summary\",\"quote\":\"MERLIN maps of the H20 and OH maser emission from the\"}},\"targets\":[\"VX Sagittarius\"],\"paper_notes\":\"MERLIN interferometric maps (plus Jodrell Bank single-dish spectra) of the OH 1612/1665/1667 MHz and H2O 22 GHz masers around the supergiant VX Sgr. There is one maser record each for OH and H2O. The SiO maser data are only cited from Lane (1984) and are not extracted.\",\"observations\":[{\"targets\":[\"VX Sagittarius\"],\"facility\":\"MERLIN OH 1612 MHz (LHC)\",\"spectral_coverage\":\"OH 1612 MHz; bandwidth 312.5 kHz (58 km s-1 velocity range)\",\"sensitivity\":\"\",\"beam\":\"lobe spacing ~0.3 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"at the satellite-line frequency of 1612 MHz in left-hand circular (LHC) polarization and at the\"}},{\"targets\":[\"VX Sagittarius\"],\"facility\":\"MERLIN OH 1665/1667 MHz (RHC)\",\"spectral_coverage\":\"OH 1665 and 1667 MHz; bandwidth 312.5 kHz (56 km s-1 velocity range)\",\"sensitivity\":\"\",\"beam\":\"lobe spacing ~0.3 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"mainline frequencies of 1665 and 1667 MHz in right-hand circular (RHC) polarization. On each\"}},{\"targets\":[\"VX Sagittarius\"],\"facility\":\"MERLIN H2O 22 GHz (LHC)\",\"spectral_coverage\":\"H2O 22 GHz; bandwidth 2.5 MHz (34 km s-1 velocity range)\",\"sensitivity\":\"\",\"beam\":\"lobe spacing 0.04 arcsec\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"frequency of 22 GHz gives a lobe spacing of 0.04 arcsec. For these observations the spectral\"}},{\"targets\":[\"VX Sagittarius\"],\"facility\":\"Jodrell Bank MKIA single-dish (OH mainlines)\",\"spectral_coverage\":\"OH 1665 and 1667 MHz\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":13,\"location\":\"Fig. 7 caption\",\"quote\":\"Mainline OH spectra of VXSgr taken with the Jodrell Bank MKIA radio telescope in 1982 October.\"}}],\"records\":[{\"target\":\"VX Sagittarius\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\"],\"region\":\"1612 MHz masers in thin outer shell at ~2e16 cm; mainline masers in inner thick shell (~1.5-5e15 cm)\",\"facility\":\"MERLIN\",\"observations\":[0,1,3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"unresolved features were detected at 1665 MHz, and eight unresolved features were detected at\"}},{\"target\":\"VX Sagittarius\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6(16)-5(23) 22 GHz\"],\"region\":\"inner thick shell, mean radius ~3e15 cm\",\"facility\":\"MERLIN\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.2\",\"quote\":\"The maps of the H20 maser emission show 15 unresolved masers.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sagittarius\",\"param\":\"spectral_type\",\"value\":\"M4e-Ia - M9.5\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"varies\"},{\"target\":\"VX Sagittarius\",\"param\":\"distance\",\"value\":\"1.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"Humphreys, Strecker & Ney 1972\",\"note\":\"Sgr OB1 association\"},{\"target\":\"VX Sagittarius\",\"param\":\"luminosity\",\"value\":\"4.2e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.62,\"origin\":\"this_paper\",\"cited\":\"Humphreys 1974\",\"note\":\"from IR flux densities at 1.7 kpc\"},{\"target\":\"VX Sagittarius\",\"param\":\"teff\",\"value\":\"2500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2500,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed photospheric temperature\"},{\"target\":\"VX Sagittarius\",\"param\":\"radius\",\"value\":\"2.4e14\",\"unit\":\"cm\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"for T=2500 K\"},{\"target\":\"VX Sagittarius\",\"param\":\"current_mass\",\"value\":\"10\",\"unit\":\"M_sun\",\"limit\":\"lower\",\"numeric\":10,\"origin\":\"adopted\",\"cited\":\"Paczyñski 1970\",\"note\":\"\"},{\"target\":\"VX Sagittarius\",\"param\":\"mass_loss_rate\",\"value\":\"2.5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00025,\"origin\":\"adopted\",\"cited\":\"Engels et al. 1983\",\"note\":\"\"},{\"target\":\"VX Sagittarius\",\"param\":\"systemic_velocity\",\"value\":\"5.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"fit to OH 1612 MHz; error ±0.4\"},{\"target\":\"VX Sagittarius\",\"param\":\"expansion_velocity\",\"value\":\"18.6\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18.6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"OH 1612 MHz shell; error ±0.9\"},{\"target\":\"VX Sagittarius\",\"param\":\"shell_size\",\"value\":\"2.1e16\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"OH 1612 MHz shell radius (0.83 arcsec)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1986MNRAS.220..513C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of OH and H2O maser emission from the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Summary",
+    "quote": "MERLIN maps of the H20 and OH maser emission from the"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VX Sagittarius"
+  ],
+  "paper_notes": "MERLIN interferometric maps (plus Jodrell Bank single-dish spectra) of the OH 1612/1665/1667 MHz and H2O 22 GHz masers around the supergiant VX Sgr. There is one maser record each for OH and H2O. The SiO maser data are only cited from Lane (1984) and are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sagittarius"
+    ],
+    "facility": "MERLIN OH 1612 MHz (LHC)",
+    "spectral_coverage": "OH 1612 MHz; bandwidth 312.5 kHz (58 km s-1 velocity range)",
+    "sensitivity": "",
+    "beam": "lobe spacing ~0.3 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "at the satellite-line frequency of 1612 MHz in left-hand circular (LHC) polarization and at the"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VX Sagittarius"
+    ],
+    "facility": "MERLIN OH 1665/1667 MHz (RHC)",
+    "spectral_coverage": "OH 1665 and 1667 MHz; bandwidth 312.5 kHz (56 km s-1 velocity range)",
+    "sensitivity": "",
+    "beam": "lobe spacing ~0.3 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "mainline frequencies of 1665 and 1667 MHz in right-hand circular (RHC) polarization. On each"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VX Sagittarius"
+    ],
+    "facility": "MERLIN H2O 22 GHz (LHC)",
+    "spectral_coverage": "H2O 22 GHz; bandwidth 2.5 MHz (34 km s-1 velocity range)",
+    "sensitivity": "",
+    "beam": "lobe spacing 0.04 arcsec",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "frequency of 22 GHz gives a lobe spacing of 0.04 arcsec. For these observations the spectral"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VX Sagittarius"
+    ],
+    "facility": "Jodrell Bank MKIA single-dish (OH mainlines)",
+    "spectral_coverage": "OH 1665 and 1667 MHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 13,
+     "location": "Fig. 7 caption",
+     "quote": "Mainline OH spectra of VXSgr taken with the Jodrell Bank MKIA radio telescope in 1982 October."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 13
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sagittarius",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "1612 MHz masers in thin outer shell at ~2e16 cm; mainline masers in inner thick shell (~1.5-5e15 cm)",
+    "facility": "MERLIN",
+    "observations": [
+     0,
+     1,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "unresolved features were detected at 1665 MHz, and eight unresolved features were detected at"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(16)-5(23) 22 GHz"
+    ],
+    "region": "inner thick shell, mean radius ~3e15 cm",
+    "facility": "MERLIN",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "The maps of the H20 maser emission show 15 unresolved masers."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sagittarius",
+    "param": "spectral_type",
+    "value": "M4e-Ia - M9.5",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "varies",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Humphreys, Strecker & Ney 1972",
+    "note": "Sgr OB1 association",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "luminosity",
+    "value": "4.2e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.62,
+    "origin": "this_paper",
+    "cited": "Humphreys 1974",
+    "note": "from IR flux densities at 1.7 kpc",
+    "audit": {
+     "tokens": [
+      "4.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed photospheric temperature",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "radius",
+    "value": "2.4e14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "for T=2500 K",
+    "audit": {
+     "tokens": [
+      "2.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Paczyñski 1970",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "mass_loss_rate",
+    "value": "2.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.00025,
+    "origin": "adopted",
+    "cited": "Engels et al. 1983",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "fit to OH 1612 MHz; error ±0.4",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "expansion_velocity",
+    "value": "18.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH 1612 MHz shell; error ±0.9",
+    "audit": {
+     "tokens": [
+      "18.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "shell_size",
+    "value": "2.1e16",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH 1612 MHz shell radius (0.83 arcsec)",
+    "audit": {
+     "tokens": [
+      "2.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "expansion_velocity",
+    "value": "24",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal velocity of the variable-opacity radiation-pressure model fitted to the maser velocity field",
+    "audit": {
+     "tokens": [
+      "24"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "expansion_velocity",
+    "value": "~6 to ~11",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 8.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "expansion velocity across the inner thick shell traced by the H2O and OH mainline masers (mean ~9 km s-1)",
+    "audit": {
+     "tokens": [
+      "6",
+      "11"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "shell_size",
+    "value": "1.5e15 - 5e15",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner and outer radius of the H2O/OH mainline thick shell; mean radius ~3e15 cm",
+    "audit": {
+     "tokens": [
+      "1.5",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sagittarius",
+    "param": "systemic_velocity",
+    "value": "-5.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -5.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "as printed in the Fig. 1 caption; inconsistent with the fitted value of 5.3 km s-1 in the text",
+    "audit": {
+     "tokens": [
+      "5.5"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1986,
+ "audit_summary": {
+  "exact": 2
+ }
+}

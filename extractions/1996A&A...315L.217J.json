@@ -1,0 +1,1156 @@
+{
+ "bibcode": "1996A&A...315L.217J",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "58ba09354384d25ab6074b83f03da0c37a3744977c884de6ad353a0c51eebe27",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 22433,
+    "sha256": "0a88c51036b1482e5c0c28ade33e76d6004ec8e59dcd855e7d02a86e377c1cf1"
+   }
+  },
+  "source_sha256": "0a88c51036b1482e5c0c28ade33e76d6004ec8e59dcd855e7d02a86e377c1cf1",
+  "started": "2026-11-09T16:21:04+00:00",
+  "finished": "2026-11-09T16:21:55+00:00",
+  "conversation_id": "dce5d291-1970-4948-89d9-3782ead72552",
+  "usage": {
+   "input_tokens": 19403,
+   "output_tokens": 5152,
+   "thinking_tokens": 1280,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 14614,
+   "total_tokens": 24555,
+   "cost_usd": 0.22091739999999999
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:21:43+00:00",
+    "seconds": 39.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "dce5d291-1970-4948-89d9-3782ead72552",
+    "usage": {
+     "input_tokens": 19403,
+     "output_tokens": 5152,
+     "thinking_tokens": 1280,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 14614,
+     "total_tokens": 24555,
+     "cost_usd": 0.22091739999999999
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "11d0a1bd9ded341c3b46e1eecce0190505c8a198b25c81fb9c7e108e59f03686",
+   "notes": "Added the model dust mass-loss rate and two inner dust shell radius values (adopted 0.05 arcsec and model 9 R*) as stellar parameters; no molecular records or quantities were missing.",
+   "added": [
+    "parameter NML Cyg mass_loss_rate=2e-6",
+    "parameter NML Cyg shell_size=0.05",
+    "parameter NML Cyg shell_size=9"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-09T16:21:55+00:00",
+     "seconds": 12.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "351c24e5-d502-4dc2-87a0-8f4a3e4e3bf2",
+     "usage": {
+      "input_tokens": 33334,
+      "output_tokens": 1222,
+      "thinking_tokens": 351,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 30025,
+      "total_tokens": 34556,
+      "cost_usd": 0.2653094
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1996A&A...315L.217J",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ISO-SWS spectra of the red supergiant NML Cyg showing circumstellar molecular bands of CO, H2O, OH and CO2.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "These include ro-vibrational lines of H2O at 2.7 and 6.2 ✂ m, of OH between 3 and 3.5 ✂ m and a deep absorption band of CO2 at 4.26 ✂ m."
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "This paper presents an ISO-SWS 2.4–45 µm grating spectrum of the cool supergiant NML Cyg. Records were extracted for CO, H2O, OH and CO2 (detected, with LTE column densities and excitation temperatures), 13CO2 (tentative, with an upper limit) and 13CO (not detected, with an isotopic-ratio limit).",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ISO SWS grating (AOT 1, speed 4)",
+    "spectral_coverage": "2.4-45 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The high resolution spectrumofNMLCyg observed with the ISO-SWS in its slow-speed gratingmode (2.4-45 ✂ m) shows a wealth of features never seen before in previous observations."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 P- and R-branch lines up to J=24"
+    ],
+    "region": "circumstellar envelope (farther out than the photosphere)",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e19",
+      "error": "factor of two",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE absorption model, b_D = 3 km/s",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "For b D = 3 km s ✝ 1 , we find a \" best fit\" for N = 10 19 cm ✝ 2 (Fig. 2)."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE absorption model",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "For the best fit of this band we estimate an excitation temperature of 300 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "First we discuss the fundamental ro-vibrational band of CO at 4.6 ✂ m which is resolved into individual lines spanning 4.5 to 4.9 ✂ m (Fig. 2)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0"
+    ],
+    "region": "",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "0.1",
+      "error": "",
+      "limit": "upper",
+      "unit": "13CO/12CO",
+      "method": "",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "We cannot confirm any detection of 13 CO in our spectrum indicating that 13 CO/ 12 CO is less than 0.1."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We cannot confirm any detection of 13 CO in our spectrum indicating that 13 CO/ 12 CO is less than 0.1."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ν2 band (6.2 µm)",
+     "ν1 and ν3 bands (2.7 µm)",
+     "853-826",
+     "744-633",
+     "550-441",
+     "551-440",
+     "643-532",
+     "541-432",
+     "743-716",
+     "542-431",
+     "836-725"
+    ],
+    "region": "6.2 µm band in cooler envelope; 2.7 µm band in hot inner region (acceleration zone); rotational lines close to the star",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2e19",
+      "error": "factor 2",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE absorption model of ν2 band, b_D = 2 km/s",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "we find the best fit for a column density of 2 ☎ 10 19"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "100",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE absorption model of ν2 band",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "We estimate the excitation temperature to be only 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "we are able to report here the first detection of H2O in the spectrum of NML Cyg"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0-1 2Π3/2 fundamental",
+     "v=0-1 2Π1/2 fundamental",
+     "2Π3/2 J=3/2 - 2Π1/2 J=5/2 (34.6 µm)"
+    ],
+    "region": "OH masing shell at 8e16 cm",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e17",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "from FWHM of 34.6 µm line",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "we derive a lower limit to the OH column density of ✄ 10 17 cm ✝ 2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7e-5",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "from column density and mass-loss rate 2e-4 Msun/yr",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "an OH abundance ✖ ✄ 7 ☎ 10 ✝ 5 in a masing shell located at 8 ☎ 10 16 cm"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The spectrum of NML Cyg also shows a series of absorption bands between 3 - 3.5 ✂ m which we attribute to OH absorption."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4.2 µm stretching band",
+     "15.2 µm bending mode (not detected)"
+    ],
+    "region": "warm circumstellar environment",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE absorption model, b_D = 2 km/s",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "Our model fit requiresTex =250K, b D =2kms ✝ 1 and N =2 ☎ 10 18 cm ✝ 2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "250",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE absorption model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "Our model fit requiresTex =250K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "We have also detected for the first time the 4.2 ✂ m CO2 absorption band in NML Cyg (Fig. 5)."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO2",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "4.2 µm band"
+    ],
+    "region": "",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2e16",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "LTE absorption model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "upper limit to the columndensityof 2 ☎ 10 16 cm ✝ 2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The width of the observed spectrum suggests the presence of 13 CO2 with an upper limit to the columndensityof 2 ☎ 10 16 cm ✝ 2 ."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bowers, Johnson & Spencer 1983; Ridgway et al. 1986",
+    "note": "cool supergiant"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Bowers, Johnson & Spencer 1983; Ridgway et al. 1986",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "calculated infrared luminosity from dust model"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Bowers, Johnson & Spencer 1983; Ridgway et al. 1986",
+    "note": "dust mass-loss rate 2e-6 Msun/yr derived in this paper"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.8",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.8,
+    "origin": "adopted",
+    "cited": "Bowers, Johnson & Spencer 1983; Ridgway et al. 1986",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "27.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 27.7,
+    "origin": "adopted",
+    "cited": "Bowers et al. (1983)",
+    "note": "OH expansion velocity"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "3",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bowers et al. (1983)",
+    "note": "OH shell radius, 8e16 cm at 1.8 kpc"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "1.8e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "R* used in dust model; inner shell radius 9 R*"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1996A&A...315L.217J\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new ISO-SWS spectra of the red supergiant NML Cyg showing circumstellar molecular bands of CO, H2O, OH and CO2.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"These include ro-vibrational lines of H2O at 2.7 and 6.2 ✂ m, of OH between 3 and 3.5 ✂ m and a deep absorption band of CO2 at 4.26 ✂ m.\"}},\"targets\":[\"NML Cyg\"],\"paper_notes\":\"This paper presents an ISO-SWS 2.4–45 µm grating spectrum of the cool supergiant NML Cyg. Records were extracted for CO, H2O, OH and CO2 (detected, with LTE column densities and excitation temperatures), 13CO2 (tentative, with an upper limit) and 13CO (not detected, with an isotopic-ratio limit).\",\"observations\":[{\"targets\":[\"NML Cyg\"],\"facility\":\"ISO SWS grating (AOT 1, speed 4)\",\"spectral_coverage\":\"2.4-45 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The high resolution spectrumofNMLCyg observed with the ISO-SWS in its slow-speed gratingmode (2.4-45 ✂ m) shows a wealth of features never seen before in previous observations.\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0 P- and R-branch lines up to J=24\"],\"region\":\"circumstellar envelope (farther out than the photosphere)\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e19\",\"error\":\"factor of two\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE absorption model, b_D = 3 km/s\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"For b D = 3 km s ✝ 1 , we find a \\\" best fit\\\" for N = 10 19 cm ✝ 2 (Fig. 2).\"}},{\"kind\":\"excitation_temperature\",\"value\":\"300\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE absorption model\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"For the best fit of this band we estimate an excitation temperature of 300 K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"First we discuss the fundamental ro-vibrational band of CO at 4.6 ✂ m which is resolved into individual lines spanning 4.5 to 4.9 ✂ m (Fig. 2).\"}},{\"target\":\"NML Cyg\",\"species\":\"13CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=1-0\"],\"region\":\"\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"isotopic_ratio\",\"value\":\"0.1\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"13CO/12CO\",\"method\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We cannot confirm any detection of 13 CO in our spectrum indicating that 13 CO/ 12 CO is less than 0.1.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We cannot confirm any detection of 13 CO in our spectrum indicating that 13 CO/ 12 CO is less than 0.1.\"}},{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"ν2 band (6.2 µm)\",\"ν1 and ν3 bands (2.7 µm)\",\"853-826\",\"744-633\",\"550-441\",\"551-440\",\"643-532\",\"541-432\",\"743-716\",\"542-431\",\"836-725\"],\"region\":\"6.2 µm band in cooler envelope; 2.7 µm band in hot inner region (acceleration zone); rotational lines close to the star\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2e19\",\"error\":\"factor 2\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE absorption model of ν2 band, b_D = 2 km/s\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"we find the best fit for a column density of 2 ☎ 10 19\"}},{\"kind\":\"excitation_temperature\",\"value\":\"100\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE absorption model of ν2 band\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"We estimate the excitation temperature to be only 100 K.\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"we are able to report here the first detection of H2O in the spectrum of NML Cyg\"}},{\"target\":\"NML Cyg\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0-1 2Π3/2 fundamental\",\"v=0-1 2Π1/2 fundamental\",\"2Π3/2 J=3/2 - 2Π1/2 J=5/2 (34.6 µm)\"],\"region\":\"OH masing shell at 8e16 cm\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e17\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"cm-2\",\"method\":\"from FWHM of 34.6 µm line\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"we derive a lower limit to the OH column density of ✄ 10 17 cm ✝ 2\"}},{\"kind\":\"abundance\",\"value\":\"7e-5\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"relative to H2\",\"method\":\"from column density and mass-loss rate 2e-4 Msun/yr\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"an OH abundance ✖ ✄ 7 ☎ 10 ✝ 5 in a masing shell located at 8 ☎ 10 16 cm\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The spectrum of NML Cyg also shows a series of absorption bands between 3 - 3.5 ✂ m which we attribute to OH absorption.\"}},{\"target\":\"NML Cyg\",\"species\":\"CO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4.2 µm stretching band\",\"15.2 µm bending mode (not detected)\"],\"region\":\"warm circumstellar environment\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2e18\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE absorption model, b_D = 2 km/s\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Our model fit requiresTex =250K, b D =2kms ✝ 1 and N =2 ☎ 10 18 cm ✝ 2\"}},{\"kind\":\"excitation_temperature\",\"value\":\"250\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE absorption model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Our model fit requiresTex =250K\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"We have also detected for the first time the 4.2 ✂ m CO2 absorption band in NML Cyg (Fig. 5).\"}},{\"target\":\"NML Cyg\",\"species\":\"13CO2\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"4.2 µm band\"],\"region\":\"\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2e16\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"cm-2\",\"method\":\"LTE absorption model\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"upper limit to the columndensityof 2 ☎ 10 16 cm ✝ 2\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The width of the observed spectrum suggests the presence of 13 CO2 with an upper limit to the columndensityof 2 ☎ 10 16 cm ✝ 2 .\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"M6\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Bowers, Johnson & Spencer 1983; Ridgway et al. 1986\",\"note\":\"cool supergiant\"},{\"target\":\"NML Cyg\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Bowers, Johnson & Spencer 1983; Ridgway et al. 1986\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"calculated infrared luminosity from dust model\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"2e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0002,\"origin\":\"adopted\",\"cited\":\"Bowers, Johnson & Spencer 1983; Ridgway et al. 1986\",\"note\":\"dust mass-loss rate 2e-6 Msun/yr derived in this paper\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1.8\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":1.8,\"origin\":\"adopted\",\"cited\":\"Bowers, Johnson & Spencer 1983; Ridgway et al. 1986\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"27.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":27.7,\"origin\":\"adopted\",\"cited\":\"Bowers et al. (1983)\",\"note\":\"OH expansion velocity\"},{\"target\":\"NML Cyg\",\"param\":\"shell_size\",\"value\":\"3\",\"unit\":\"arcsec\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Bowers et al. (1983)\",\"note\":\"OH shell radius, 8e16 cm at 1.8 kpc\"},{\"target\":\"NML Cyg\",\"param\":\"radius\",\"value\":\"1.8e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"R* used in dust model; inner shell radius 9 R*\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1996A&A...315L.217J",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ISO-SWS spectra of the red supergiant NML Cyg showing circumstellar molecular bands of CO, H2O, OH and CO2.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "These include ro-vibrational lines of H2O at 2.7 and 6.2 ✂ m, of OH between 3 and 3.5 ✂ m and a deep absorption band of CO2 at 4.26 ✂ m."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "This paper presents an ISO-SWS 2.4–45 µm grating spectrum of the cool supergiant NML Cyg. Records were extracted for CO, H2O, OH and CO2 (detected, with LTE column densities and excitation temperatures), 13CO2 (tentative, with an upper limit) and 13CO (not detected, with an isotopic-ratio limit).",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ISO SWS grating (AOT 1, speed 4)",
+    "spectral_coverage": "2.4-45 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The high resolution spectrumofNMLCyg observed with the ISO-SWS in its slow-speed gratingmode (2.4-45 ✂ m) shows a wealth of features never seen before in previous observations."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0 P- and R-branch lines up to J=24"
+    ],
+    "region": "circumstellar envelope (farther out than the photosphere)",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e19",
+      "error": "factor of two",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE absorption model, b_D = 3 km/s",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "For b D = 3 km s ✝ 1 , we find a \" best fit\" for N = 10 19 cm ✝ 2 (Fig. 2)."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE absorption model",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "For the best fit of this band we estimate an excitation temperature of 300 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "First we discuss the fundamental ro-vibrational band of CO at 4.6 ✂ m which is resolved into individual lines spanning 4.5 to 4.9 ✂ m (Fig. 2)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "1e19",
+       "tokens": [
+        "1019"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": false
+      },
+      {
+       "value": "300",
+       "tokens": [
+        "300"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1-0"
+    ],
+    "region": "",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "0.1",
+      "error": "",
+      "limit": "upper",
+      "unit": "13CO/12CO",
+      "method": "",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "We cannot confirm any detection of 13 CO in our spectrum indicating that 13 CO/ 12 CO is less than 0.1."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "We cannot confirm any detection of 13 CO in our spectrum indicating that 13 CO/ 12 CO is less than 0.1."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.1",
+       "tokens": [
+        "0.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "ν2 band (6.2 µm)",
+     "ν1 and ν3 bands (2.7 µm)",
+     "853-826",
+     "744-633",
+     "550-441",
+     "551-440",
+     "643-532",
+     "541-432",
+     "743-716",
+     "542-431",
+     "836-725"
+    ],
+    "region": "6.2 µm band in cooler envelope; 2.7 µm band in hot inner region (acceleration zone); rotational lines close to the star",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2e19",
+      "error": "factor 2",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE absorption model of ν2 band, b_D = 2 km/s",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "we find the best fit for a column density of 2 ☎ 10 19"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "100",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE absorption model of ν2 band",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "We estimate the excitation temperature to be only 100 K."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "we are able to report here the first detection of H2O in the spectrum of NML Cyg"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "2e19",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "100",
+       "tokens": [
+        "100"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0-1 2Π3/2 fundamental",
+     "v=0-1 2Π1/2 fundamental",
+     "2Π3/2 J=3/2 - 2Π1/2 J=5/2 (34.6 µm)"
+    ],
+    "region": "OH masing shell at 8e16 cm",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e17",
+      "error": "",
+      "limit": "lower",
+      "unit": "cm-2",
+      "method": "from FWHM of 34.6 µm line",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "we derive a lower limit to the OH column density of ✄ 10 17 cm ✝ 2"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "7e-5",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to H2",
+      "method": "from column density and mass-loss rate 2e-4 Msun/yr",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "an OH abundance ✖ ✄ 7 ☎ 10 ✝ 5 in a masing shell located at 8 ☎ 10 16 cm"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The spectrum of NML Cyg also shows a series of absorption bands between 3 - 3.5 ✂ m which we attribute to OH absorption."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "1e17",
+       "tokens": [
+        "1017"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": false
+      },
+      {
+       "value": "7e-5",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "4.2 µm stretching band",
+     "15.2 µm bending mode (not detected)"
+    ],
+    "region": "warm circumstellar environment",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE absorption model, b_D = 2 km/s",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "Our model fit requiresTex =250K, b D =2kms ✝ 1 and N =2 ☎ 10 18 cm ✝ 2"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "250",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "LTE absorption model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "Our model fit requiresTex =250K"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "We have also detected for the first time the 4.2 ✂ m CO2 absorption band in NML Cyg (Fig. 5)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2e18",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "250",
+       "tokens": [
+        "250"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "13CO2",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "4.2 µm band"
+    ],
+    "region": "",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2e16",
+      "error": "",
+      "limit": "upper",
+      "unit": "cm-2",
+      "method": "LTE absorption model",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "upper limit to the columndensityof 2 ☎ 10 16 cm ✝ 2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The width of the observed spectrum suggests the presence of 13 CO2 with an upper limit to the columndensityof 2 ☎ 10 16 cm ✝ 2 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2e16",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M6",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bowers, Johnson & Spencer 1983; Ridgway et al. 1986",
+    "note": "cool supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Bowers, Johnson & Spencer 1983; Ridgway et al. 1986",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "calculated infrared luminosity from dust model",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "Bowers, Johnson & Spencer 1983; Ridgway et al. 1986",
+    "note": "dust mass-loss rate 2e-6 Msun/yr derived in this paper",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1.8",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.8,
+    "origin": "adopted",
+    "cited": "Bowers, Johnson & Spencer 1983; Ridgway et al. 1986",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "27.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 27.7,
+    "origin": "adopted",
+    "cited": "Bowers et al. (1983)",
+    "note": "OH expansion velocity",
+    "audit": {
+     "tokens": [
+      "27.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "3",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bowers et al. (1983)",
+    "note": "OH shell radius, 8e16 cm at 1.8 kpc",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "1.8e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "R* used in dust model; inner shell radius 9 R*",
+    "audit": {
+     "tokens": [
+      "1.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "2e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 2e-06,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dust mass-loss rate from radiative transfer model (Justtanont & Tielens 1992 model), d=1.8 kpc, v=27.7 km/s",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "0.05",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Ridgway et al. (1986); Benson, Turner & Dyck (1989)",
+    "note": "radius of inner dust shell, ~1e15 cm at 1.8 kpc",
+    "audit": {
+     "tokens": [
+      "0.05"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "9",
+    "unit": "R*",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner radius of dust shell in model, R* = 1.8e14 cm",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1996,
+ "audit_summary": {
+  "exact": 6
+ }
+}

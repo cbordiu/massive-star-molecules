@@ -1,0 +1,82 @@
+{
+ "bibcode": "1994ApJS...92..189B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "61803106f90f662b66e23c9243549dd21ee947287c9c90fb75eda3ceee9ac9b6",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 125175,
+    "sha256": "d4e72ff99ccb20efeb371d01a1144381e2c6821d5d7e7f34cd4021b4f25e80c9"
+   }
+  },
+  "source_sha256": "d4e72ff99ccb20efeb371d01a1144381e2c6821d5d7e7f34cd4021b4f25e80c9",
+  "started": "2026-11-09T16:20:17+00:00",
+  "finished": "2026-11-09T16:20:27+00:00",
+  "conversation_id": "4f4c9f41-fe31-4a91-b57a-57f5bdce4a99",
+  "usage": {
+   "input_tokens": 60336,
+   "output_tokens": 899,
+   "thinking_tokens": 386,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 55547,
+   "total_tokens": 61235,
+   "cost_usd": 0.4633214
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:20:27+00:00",
+    "seconds": 10.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "4f4c9f41-fe31-4a91-b57a-57f5bdce4a99",
+    "usage": {
+     "input_tokens": 60336,
+     "output_tokens": 899,
+     "thinking_tokens": 386,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 55547,
+     "total_tokens": 61235,
+     "cost_usd": 0.4633214
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1994ApJS...92..189B\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-TARGET\",\"reason\":\"The paper's VLA H2O maser observations cover 12 Mira and 3 semiregular variables, which are low-mass AGB stars; the only massive star, the supergiant VX Sgr, is discussed only through maser and thermal profiles published in other works.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Results of VLA observations of 22 GHz H20 masers associated with 15 Mira and semiregular variables are\\n\\nreported.\"}},\"targets\":[],\"paper_notes\":\"The paper presents VLA 22 GHz H2O maser maps of 15 AGB long-period variables (Miras and semiregulars), none of which is an evolved massive star. The supergiant VX Sgr is re-examined only from profiles published elsewhere (Chapman & Cohen 1986, Bowers et al. 1993, Jewell et al. 1991), so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1994ApJS...92..189B",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-TARGET",
+   "reason": "The paper's VLA H2O maser observations cover 12 Mira and 3 semiregular variables, which are low-mass AGB stars; the only massive star, the supergiant VX Sgr, is discussed only through maser and thermal profiles published in other works.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Results of VLA observations of 22 GHz H20 masers associated with 15 Mira and semiregular variables are\n\nreported."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper presents VLA 22 GHz H2O maser maps of 15 AGB long-period variables (Miras and semiregulars), none of which is an evolved massive star. The supergiant VX Sgr is re-examined only from profiles published elsewhere (Chapman & Cohen 1986, Bowers et al. 1993, Jewell et al. 1991), so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1994,
+ "audit_summary": {}
+}

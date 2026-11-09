@@ -1,0 +1,381 @@
+{
+ "bibcode": "1997A&A...317L..67I",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "541427efd42253e7a501f72bfb68fabe2f936a8e5657dea1ac45c88a20771d5c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 28176,
+    "sha256": "57901e95f07f7809ec30f92779a41283adeeb9de57fa6d1887887fc092492438"
+   }
+  },
+  "source_sha256": "57901e95f07f7809ec30f92779a41283adeeb9de57fa6d1887887fc092492438",
+  "started": "2026-11-09T16:23:28+00:00",
+  "finished": "2026-11-09T16:23:58+00:00",
+  "conversation_id": "a473bc89-d716-440d-b42b-fc5d5c5e0fa6",
+  "usage": {
+   "input_tokens": 18184,
+   "output_tokens": 2961,
+   "thinking_tokens": 535,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 13395,
+   "total_tokens": 21145,
+   "cost_usd": 0.1673454
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:23:52+00:00",
+    "seconds": 23.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a473bc89-d716-440d-b42b-fc5d5c5e0fa6",
+    "usage": {
+     "input_tokens": 18184,
+     "output_tokens": 2961,
+     "thinking_tokens": 535,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 13395,
+     "total_tokens": 21145,
+     "cost_usd": 0.1673454
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "47b185fefc248f04d7415d7f79286e6d247880b21ab203e3516e5708913366f1",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-09T16:23:58+00:00",
+     "seconds": 6.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "51016c9f-4d6e-40e4-b425-2bf82ea73210",
+     "usage": {
+      "input_tokens": 28634,
+      "output_tokens": 507,
+      "thinking_tokens": 136,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 25325,
+      "total_tokens": 29141,
+      "cost_usd": 0.2134094
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1997A&A...317L..67I\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new VLBI and total-power observations of 22 GHz water masers toward supergiants including VY CMa, VX Sgr, S Per and NML Cyg.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"we detected compact water masers around three semiregular variables R Crt, RT Vir and RX Boo and two supergiants VY CMa and VX Sgr\"}},\"targets\":[\"S Per\",\"VY CMa\",\"VX Sgr\",\"NML Cyg\"],\"paper_notes\":\"The paper reports a two-epoch survey of 22 GHz water masers in 21 late-type stars, using the Kagoshima–Mizusawa VLBI baseline. Four supergiants (S Per, VY CMa, VX Sgr, NML Cyg) were detected in total power; VY CMa and VX Sgr were also detected in cross-power. These are maser-only records, so no quantities were extracted.\",\"observations\":[{\"targets\":[\"S Per\",\"VY CMa\",\"VX Sgr\",\"NML Cyg\"],\"facility\":\"Kagoshima 6-m – Mizusawa 10-m VLBI (K-4), 22 GHz H2O\",\"spectral_coverage\":\"22 GHz H2O maser line\",\"sensitivity\":\"5 sigma: 100 Jy (total-power) and 200 Jy (cross-power) at first epoch; 50 Jy and 100 Jy at second epoch\",\"beam\":\"minimum fringe spacing 2.1 milliarcseconds\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The detection limits at 5 σ level in total-power spectra and in cross-power spectra were 100 Jy and 200 Jy at the first epoch and 50 Jy and 100 Jy at the second epoch, respectively.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"compact maser spots in circumstellar envelope\",\"facility\":\"Kagoshima–Mizusawa VLBI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"we detected compact water masers around three semiregular variables R Crt, RT Vir and RX Boo and two supergiants VY CMa and VX Sgr\"}},{\"target\":\"VX Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"compact maser spots in circumstellar envelope\",\"facility\":\"Kagoshima–Mizusawa VLBI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"we detected compact water masers around three semiregular variables R Crt, RT Vir and RX Boo and two supergiants VY CMa and VX Sgr\"}},{\"target\":\"S Per\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"circumstellar envelope (total-power only)\",\"facility\":\"Kagoshima 6-m / Mizusawa 10-m total power\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| S Per         | Supergiant     | 02 19 16.0           | +58 21 18.0          | 2300          | -45.48             | 135              |\"}},{\"target\":\"NML Cyg\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"circumstellar envelope (total-power only)\",\"facility\":\"Kagoshima 6-m / Mizusawa 10-m total power\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| NML Cyg       | Supergiant     | 20 44 33.8           | +39 55 57.2          | 1800          | -19.57             | 357              |\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"spectral_type\",\"value\":\"Supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2300\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"Supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"Supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"Supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1800\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.8,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 1\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1997A&A...317L..67I",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLBI and total-power observations of 22 GHz water masers toward supergiants including VY CMa, VX Sgr, S Per and NML Cyg.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "we detected compact water masers around three semiregular variables R Crt, RT Vir and RX Boo and two supergiants VY CMa and VX Sgr"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "S Per",
+   "VY CMa",
+   "VX Sgr",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports a two-epoch survey of 22 GHz water masers in 21 late-type stars, using the Kagoshima–Mizusawa VLBI baseline. Four supergiants (S Per, VY CMa, VX Sgr, NML Cyg) were detected in total power; VY CMa and VX Sgr were also detected in cross-power. These are maser-only records, so no quantities were extracted.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "VY CMa",
+     "VX Sgr",
+     "NML Cyg"
+    ],
+    "facility": "Kagoshima 6-m – Mizusawa 10-m VLBI (K-4), 22 GHz H2O",
+    "spectral_coverage": "22 GHz H2O maser line",
+    "sensitivity": "5 sigma: 100 Jy (total-power) and 200 Jy (cross-power) at first epoch; 50 Jy and 100 Jy at second epoch",
+    "beam": "minimum fringe spacing 2.1 milliarcseconds",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The detection limits at 5 σ level in total-power spectra and in cross-power spectra were 100 Jy and 200 Jy at the first epoch and 50 Jy and 100 Jy at the second epoch, respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "compact maser spots in circumstellar envelope",
+    "facility": "Kagoshima–Mizusawa VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "we detected compact water masers around three semiregular variables R Crt, RT Vir and RX Boo and two supergiants VY CMa and VX Sgr"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "compact maser spots in circumstellar envelope",
+    "facility": "Kagoshima–Mizusawa VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "we detected compact water masers around three semiregular variables R Crt, RT Vir and RX Boo and two supergiants VY CMa and VX Sgr"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "circumstellar envelope (total-power only)",
+    "facility": "Kagoshima 6-m / Mizusawa 10-m total power",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| S Per         | Supergiant     | 02 19 16.0           | +58 21 18.0          | 2300          | -45.48             | 135              |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "circumstellar envelope (total-power only)",
+    "facility": "Kagoshima 6-m / Mizusawa 10-m total power",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| NML Cyg       | Supergiant     | 20 44 33.8           | +39 55 57.2          | 1800          | -19.57             | 357              |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "Supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2300",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "2300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "Supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "Supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "Supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1800",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.8,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 1",
+    "audit": {
+     "tokens": [
+      "1800"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1997,
+ "audit_summary": {
+  "exact": 4
+ }
+}

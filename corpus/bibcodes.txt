@@ -33,12 +33,41 @@
 1980ApJ...240L.159M  vy-cma,vx-sgr,irc-+10420                 # Infrared observations of circumstellar ammonio in OH/IR supergiants.
 1980ApJ...242L..25K  alf-ori                                  # Detection of CO emission at 1.3 millimeters from the Betelgeuse circum
 1981ApJ...243..184S  hd-56925                                 # The stellar wind bubble NGC 2359. I. CO, VLA, and optical observations
+1981ApJ...248..638L  p-cas,v509-cas                           # Circumstellar shells of luminous supergiants. I. Carbon monoxide in rh
 1981ApJ...251..181J  alf-ori                                  # Model for the circumstellar gas around alpha Orionis.
+1982ApJ...252..616K  alf-ori                                  # Mass loss from evolved stars. I. Observations of 17 stars in the CO(2-
+1982ApJ...253..199B  vy-cma                                   # VLBI observations of the main line OH masers in VY CMa.
+1982ApJ...256L..55S  vy-cma,vx-sgr                            # Nearly simultaneous observations of vibrationally excited J=1-O, J=2-1
+1982ApJ...263..153C  irc-+10420                               # Stokes polarimetry of main-line OH emission from stellar masers.
+1983ApJ...264L..65D  vy-cma,nml-cyg                           # SiO isotopic maser emission from VY Canis Majoris.
 1984A&A...138..194U  v5102-sgr,irc-10414,as-501               # New SiO maser sources : red-supergiants in the vicinity of molecular c
+1984ApJ...279..350B  irc-+10420                               # VLA observations of 1612 and 1667 MHz OH masers associated with IRC +1
+1984MNRAS.207..611D  nml-cyg                                  # MERLIN observations of the asymmetrical OH envelope around NML Cygnus.
+1985ApJ...290..660J  nml-cyg                                  # The circumstellar H2O maser emission associated with four late-type st
+1986AJ.....92..416S  vy-cma,vx-sgr,nml-cyg                    # Monitoring observations of selected SIO maser sources at 7mm wavelengt
+1986ApJ...302L..23L  irc-+10420                               # New OH Observations of the Supergiant IRC +10420
+1986ApJ...304..394Z  vy-cma,a-her,bc-cyg,pz-cas               # Carbon Monoxide Emission from Stars in the IRAS and Revised AFGL Catal
+1986ApJ...306L..81W  woh-g-64                                 # Detection of an OH/IR Star in the Large Magellanic Cloud
+1986ApJ...310..838A  vx-sgr                                   # Physical conditions near red giant and supergiant stars : an interpret
+1986MNRAS.220..513C  vx-sgr                                   # MERLIN observations of the circumstellar envelope of VX Sagittarius.
+1987ApJ...312..290F  irc-+10420                               # Infrared Spectroscopy of IRC +10420
+1987ApJ...313..400H  alf-ori                                  # CO in the Circumstellar Envelope of Alpha Orionis
+1987ApJ...323..749J  vy-cma,vx-sgr,nml-cyg                    # High-Excitation SiO Masers in Evolved Stars
+1987MNRAS.225..491C  vy-cma,vx-sgr,irc-10420,nml-cyg          # Narrow polarized components in the OH 1612-MHz maser emission from sup
+1987PASP...99..839P  vy-cma                                   # TiO molecular emission in the spectrum of VY Canis Majoris.
 1988ApJ...324.1071M  hd-90177,cpd-52-9243,cd-57-3107,hd-94878,hd-327083,bi-cru,ag-car # Atomic and Molecular Line Emission from Early-Type High-Luminosity Sta
+1988ApJ...329..511O  vy-cma                                   # The Laboratory Spectrum of the PS Radical and Related Astronomical Sea
+1988ApJ...330..374N  vy-cma                                   # A Sensitive Line Search in Circumstellar Envelopes
 1988ApJ...334..639M  hd-268835,lha-120-s-12,hd-38489,hd-37836,hd-269953,hd-269723,s-dor,hd-269858,hd-269006,hd-34664,hd-269217,hd-37974,hd-269599s # CO Overtone Emission from Magellanic Cloud Supergiants
 1989ApJ...336..822K  vx-sgr                                   # CO Emission from Evolved Stars and Proto--Planetary Nebulae
+1989ApJ...340..479B  s-per                                    # Envelope Structures and Optical/Radio Positions of Cool Stars
+1989ApJ...341L..91M  vy-cma,nml-cyg                           # Hot Water around Late-Type Stars: Detection of Two Millimeter-Wave Emi
+1990AJ.....99.1299W  vy-cma,vx-sgr                            # Absolute Positions of SiO Masers
+1990ApJ...350L..41M  vy-cma                                   # Submillimeter Water Masers
+1991ApJ...377..647M  vy-cma,nml-cyg                           # 321 GHz Submillimeter Water Masers around Evolved Stars
+1992ApJ...392..249N  irc-+10420                               # VLA Observations of 1612 and 1665 MHz OH Masers Associated with IRC +1
 1992ApJ...394..320S  vy-cma,irc-+10420                        # SO and SO 2 in Mass-Loss Envelopes of Red Giants: Probes of Nonequilib
+1993AJ....105..284B  vy-cma,vx-sgr                            # Position and Distributions of Water Masers Around Late-Type Stars
 1994A&A...285..247B  vy-cma,nml-cyg,alf-ori,vx-sgr,irc-+10420 # Molecular observations of O- and C-rich circumstellar envelopes
 1994AJ....107..747G  alf-ori,omi01-cma,eps-peg,eta-per,lam-vel,sig-cma # Search for CO Absorption Bands in IUE Far-Ultraviolet Spectra of Cool 
 1994ApJ...428..329C  alf-ori                                  # GHRS Observations of Cool, Low-Gravity Stars. I. The Far-Ultraviolet S
@@ -47,13 +76,21 @@
 1995ApJ...448..416M  irc-+10420,vy-cma,nml-cyg                # Detection of Ammonia Emission toward Oxygen-rich Evolved Stars
 1995ApJ...450L..67M  vy-cma,vx-sgr,nml-cyg                    # Discovery of Strong Vibrationally Excited Water Masers at 658 GHz Towa
 1996A&A...306L..29V  woh-g-64                                 # Discovery of the first extragalactic SiO maser.
+1996A&A...315L.217J  nml-cyg                                  # The ISO-SWS spectrum of NML Cyg.
+1996AJ....112..252Z  vx-sgr                                   # The Spatial Distribution of Circularly Polarized 1612 MHz OH Maser Emi
 1996ApJ...470..597M  hd-94878,lha-115-s-18,hd-72754,ag-car,ls-iv-+00-5,wray-15-1656 # Infrared Spectra of Massive Stars in Transition: WNL, Of, Of/WN, Be, B
 1996MNRAS.280.1062O  irc-+10420                               # The spectral energy distribution and mass-loss history of IRC+10420
+1996MNRAS.282..665R  nml-cyg                                  # Proper motions of water vapour masers and bipolar outflow from NML Cyg
+1997A&A...317L..67I  s-per,vy-cma,vx-sgr,nml-cyg              # Detection of compact water maser spots around late-type stars.
 1997Ap&SS.251...55R  s-per,vx-sgr,vy-cma,nml-cyg              # Maser Mapping and Dust Properties of Red Supergiant Winds
 1997MNRAS.287..663H  vy-cma                                   # High-frequency SiO masers in long-period variable stars
+1997MNRAS.288..945S  vx-sgr                                   # Polarization structure of the OH 1612-MHz maser envelope of VXSagittar
+1997MNRAS.291L..42S  irc-+10420                               # Detection by ISO of the far-infrared OH maser pumping lines in IRC+104
 1998A&A...337..141V  woh-g-64                                 # Discovery of H_2O maser emission from the red supergiant IRAS04553-682
 1998AJ....115.2475S  hd-56925                                 # Molecular Hydrogen Emission in the Wolf-Rayet Nebula NGC 2359
 1998Ap&SS.255..293T  v403-per,fz-per,kk-per,su-per,s-per      # Molecules of Non-Photospheric Origin in Red Giants and Supergiants Rev
+1998ApJ...494..400D  vx-sgr                                   # VLBI Imaging of the 86 GHz SiO Maser Emission in the Circumstellar Env
+1998ApJ...507..384Z  vy-cma                                   # Rapid Fluctuations of Water Maser Emission in VY Canis Majoris
 1998IrAJ...25....7R  s-per,vx-sgr,vy-cma,nml-cyg              # Maser Mapping of Dust-Driven Winds from Red Supergiants
 1999ApJ...518..769M  hd-86161                                 # Molecular Gas Associated with the Ejecta Ring Nebula around the Wolf-R
 1999MNRAS.306..954R  s-per                                    # Maser mapping of small-scale structure in the circumstellar envelope o

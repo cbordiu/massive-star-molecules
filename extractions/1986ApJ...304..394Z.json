@@ -1,0 +1,693 @@
+{
+ "bibcode": "1986ApJ...304..394Z",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "09a258baca2546778f54d4ff8b32bc53a24f13de9442de47c53f2291df8f5341",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 36250,
+    "sha256": "37c32edd713910d0de71040da7ece916d759ebbba2d7ada47ee94ed6ba4d3da4"
+   }
+  },
+  "source_sha256": "37c32edd713910d0de71040da7ece916d759ebbba2d7ada47ee94ed6ba4d3da4",
+  "started": "2026-11-09T16:06:05+00:00",
+  "finished": "2026-11-09T16:07:08+00:00",
+  "conversation_id": "7f691636-e607-4328-aa42-03dc6a50a4c9",
+  "usage": {
+   "input_tokens": 54900,
+   "output_tokens": 6440,
+   "thinking_tokens": 1712,
+   "cache_read_tokens": 30022,
+   "cache_write_tokens": 24874,
+   "total_tokens": 61340,
+   "cost_usd": 0.3338124
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:06:56+00:00",
+    "seconds": 50.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "7f691636-e607-4328-aa42-03dc6a50a4c9",
+    "usage": {
+     "input_tokens": 54900,
+     "output_tokens": 6440,
+     "thinking_tokens": 1712,
+     "cache_read_tokens": 30022,
+     "cache_write_tokens": 24874,
+     "total_tokens": 61340,
+     "cost_usd": 0.3338124
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "508a2037587f879b5792647b44845f93b8f24ee4931b232a89bbadb53929f842",
+   "notes": "I added VY CMa's spectral class as \"supergiant\"; nothing else was missing, and Table 1's scrambled columns could not be reliably matched to VY CMa.",
+   "added": [
+    "parameter VY CMa spectral_type=supergiant"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-09T16:07:08+00:00",
+     "seconds": 12.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "8d798ac3-5b19-4135-9aa1-209fd330a775",
+     "usage": {
+      "input_tokens": 42774,
+      "output_tokens": 1026,
+      "thinking_tokens": 536,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 39465,
+      "total_tokens": 43800,
+      "cost_usd": 0.3369094
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1986ApJ...304..394Z",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new NRAO 12 m CO J=2-1 observations, including a detection of the red supergiant VY CMa and upper limits for the supergiants α Her, BC Cyg and PZ Cas.",
+   "evidence": {
+    "page": 5,
+    "location": "Fig. 2 caption",
+    "quote": "Fig. 2.-Spectrum of CO emission in VY CMa."
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "a Her",
+   "BC Cyg",
+   "PZ Cas"
+  ],
+  "paper_notes": "This is a CO J=2-1 survey of infrared-bright evolved stars made with the NRAO 12 m telescope. The supergiant VY CMa was detected, with a mass-loss rate of about 1e-4 M_sun/yr derived from CO. The supergiants α Her, BC Cyg and PZ Cas were not detected in broad CO (peak brightness-temperature limits in Table 2), and these are recorded as non-detections. AGB stars in the survey are outside the scope of the atlas.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "a Her",
+     "BC Cyg",
+     "PZ Cas"
+    ],
+    "facility": "NRAO 12 m (CO J=2-1 receiver)",
+    "spectral_coverage": "CO J=2-1 at 230.538 GHz",
+    "sensitivity": "",
+    "beam": "29\".2",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "At the frequency (230.538 GHz) of the"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "circumstellar envelope (unresolved)",
+    "facility": "NRAO 12 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate, approximate)",
+      "method": "scaled KM CO model for stars at ~1500 pc",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. III",
+       "quote": "~10\" 4 Mq yr -1 . This compares favorably with that derived"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Fig. 2 caption",
+     "quote": "Fig. 2.-Spectrum of CO emission in VY CMa."
+    }
+   },
+   {
+    "target": "a Her",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "NRAO 12 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.26",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (peak brightness temperature TB)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2",
+       "quote": "<0.26"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. III",
+     "quote": "a Her, BC Cyg, and PZ Cas (Table 2), ¡j, Cep (KM;"
+    }
+   },
+   {
+    "target": "BC Cyg",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "no broad circumstellar emission; narrow CO present",
+    "facility": "NRAO 12 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.16",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (peak brightness temperature TB)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2",
+       "quote": "<0.16 a Supergiant"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. III",
+     "quote": "a Her, BC Cyg, and PZ Cas (Table 2), ¡j, Cep (KM;"
+    }
+   },
+   {
+    "target": "PZ Cas",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "no broad circumstellar emission; narrow CO present",
+    "facility": "NRAO 12 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.20",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (peak brightness temperature TB)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2",
+       "quote": "<0.20"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. III",
+     "quote": "a Her, BC Cyg, and PZ Cas (Table 2), ¡j, Cep (KM;"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "~10^-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0001,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from CO J=2-1 scaling of KM models"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "~1500",
+    "unit": "pc",
+    "limit": "approx",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "comparable distance used for scaling"
+   },
+   {
+    "target": "a Her",
+    "param": "spectral_type",
+    "value": "M",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "supergiant"
+   },
+   {
+    "target": "BC Cyg",
+    "param": "spectral_type",
+    "value": "M(LC)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "supergiant"
+   },
+   {
+    "target": "PZ Cas",
+    "param": "spectral_type",
+    "value": "M(SR)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "supergiant"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1986ApJ...304..394Z\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new NRAO 12 m CO J=2-1 observations, including a detection of the red supergiant VY CMa and upper limits for the supergiants α Her, BC Cyg and PZ Cas.\",\"evidence\":{\"page\":5,\"location\":\"Fig. 2 caption\",\"quote\":\"Fig. 2.-Spectrum of CO emission in VY CMa.\"}},\"targets\":[\"VY CMa\",\"a Her\",\"BC Cyg\",\"PZ Cas\"],\"paper_notes\":\"This is a CO J=2-1 survey of infrared-bright evolved stars made with the NRAO 12 m telescope. The supergiant VY CMa was detected, with a mass-loss rate of about 1e-4 M_sun/yr derived from CO. The supergiants α Her, BC Cyg and PZ Cas were not detected in broad CO (peak brightness-temperature limits in Table 2), and these are recorded as non-detections. AGB stars in the survey are outside the scope of the atlas.\",\"observations\":[{\"targets\":[\"VY CMa\",\"a Her\",\"BC Cyg\",\"PZ Cas\"],\"facility\":\"NRAO 12 m (CO J=2-1 receiver)\",\"spectral_coverage\":\"CO J=2-1 at 230.538 GHz\",\"sensitivity\":\"\",\"beam\":\"29\\\".2\",\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"At the frequency (230.538 GHz) of the\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"circumstellar envelope (unresolved)\",\"facility\":\"NRAO 12 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"1e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate, approximate)\",\"method\":\"scaled KM CO model for stars at ~1500 pc\",\"evidence\":{\"page\":5,\"location\":\"Sect. III\",\"quote\":\"~10\\\" 4 Mq yr -1 . This compares favorably with that derived\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Fig. 2 caption\",\"quote\":\"Fig. 2.-Spectrum of CO emission in VY CMa.\"}},{\"target\":\"a Her\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"\",\"facility\":\"NRAO 12 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.26\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K (peak brightness temperature TB)\",\"method\":\"\",\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"<0.26\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. III\",\"quote\":\"a Her, BC Cyg, and PZ Cas (Table 2), ¡j, Cep (KM;\"}},{\"target\":\"BC Cyg\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"no broad circumstellar emission; narrow CO present\",\"facility\":\"NRAO 12 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.16\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K (peak brightness temperature TB)\",\"method\":\"\",\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"<0.16 a Supergiant\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. III\",\"quote\":\"a Her, BC Cyg, and PZ Cas (Table 2), ¡j, Cep (KM;\"}},{\"target\":\"PZ Cas\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"no broad circumstellar emission; narrow CO present\",\"facility\":\"NRAO 12 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.20\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K (peak brightness temperature TB)\",\"method\":\"\",\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"<0.20\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. III\",\"quote\":\"a Her, BC Cyg, and PZ Cas (Table 2), ¡j, Cep (KM;\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"~10^-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO J=2-1 scaling of KM models\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"~1500\",\"unit\":\"pc\",\"limit\":\"approx\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"comparable distance used for scaling\"},{\"target\":\"a Her\",\"param\":\"spectral_type\",\"value\":\"M\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"supergiant\"},{\"target\":\"BC Cyg\",\"param\":\"spectral_type\",\"value\":\"M(LC)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"supergiant\"},{\"target\":\"PZ Cas\",\"param\":\"spectral_type\",\"value\":\"M(SR)\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"supergiant\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1986ApJ...304..394Z",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new NRAO 12 m CO J=2-1 observations, including a detection of the red supergiant VY CMa and upper limits for the supergiants α Her, BC Cyg and PZ Cas.",
+   "evidence": {
+    "page": 5,
+    "location": "Fig. 2 caption",
+    "quote": "Fig. 2.-Spectrum of CO emission in VY CMa."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 5
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "a Her",
+   "BC Cyg",
+   "PZ Cas"
+  ],
+  "paper_notes": "This is a CO J=2-1 survey of infrared-bright evolved stars made with the NRAO 12 m telescope. The supergiant VY CMa was detected, with a mass-loss rate of about 1e-4 M_sun/yr derived from CO. The supergiants α Her, BC Cyg and PZ Cas were not detected in broad CO (peak brightness-temperature limits in Table 2), and these are recorded as non-detections. AGB stars in the survey are outside the scope of the atlas.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "a Her",
+     "BC Cyg",
+     "PZ Cas"
+    ],
+    "facility": "NRAO 12 m (CO J=2-1 receiver)",
+    "spectral_coverage": "CO J=2-1 at 230.538 GHz",
+    "sensitivity": "",
+    "beam": "29\".2",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "At the frequency (230.538 GHz) of the"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "circumstellar envelope (unresolved)",
+    "facility": "NRAO 12 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate, approximate)",
+      "method": "scaled KM CO model for stars at ~1500 pc",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. III",
+       "quote": "~10\" 4 Mq yr -1 . This compares favorably with that derived"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Fig. 2 caption",
+     "quote": "Fig. 2.-Spectrum of CO emission in VY CMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1e-4",
+       "tokens": [
+        "10-4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": false
+      }
+     ]
+    }
+   },
+   {
+    "target": "a Her",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "",
+    "facility": "NRAO 12 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.26",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (peak brightness temperature TB)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2",
+       "quote": "<0.26"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. III",
+     "quote": "a Her, BC Cyg, and PZ Cas (Table 2), ¡j, Cep (KM;"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "0.26",
+       "tokens": [
+        "0.26"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 3,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "BC Cyg",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "no broad circumstellar emission; narrow CO present",
+    "facility": "NRAO 12 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.16",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (peak brightness temperature TB)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2",
+       "quote": "<0.16 a Supergiant"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. III",
+     "quote": "a Her, BC Cyg, and PZ Cas (Table 2), ¡j, Cep (KM;"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "0.16",
+       "tokens": [
+        "0.16"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "PZ Cas",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "no broad circumstellar emission; narrow CO present",
+    "facility": "NRAO 12 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.20",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (peak brightness temperature TB)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2",
+       "quote": "<0.20"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. III",
+     "quote": "a Her, BC Cyg, and PZ Cas (Table 2), ¡j, Cep (KM;"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "0.20",
+       "tokens": [
+        "0.20"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 3,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "~10^-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0001,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from CO J=2-1 scaling of KM models",
+    "audit": {
+     "tokens": [
+      "10",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "~1500",
+    "unit": "pc",
+    "limit": "approx",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "comparable distance used for scaling",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "a Her",
+    "param": "spectral_type",
+    "value": "M",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BC Cyg",
+    "param": "spectral_type",
+    "value": "M(LC)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "PZ Cas",
+    "param": "spectral_type",
+    "value": "M(SR)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "described as 'the unusual supergiant VY CMa'; no subtype given",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1986,
+ "audit_summary": {
+  "exact": 4
+ }
+}

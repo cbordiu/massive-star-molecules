@@ -1,0 +1,422 @@
+{
+ "bibcode": "1989ApJ...340..479B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "8ef976ccf2ba2288145fe20eb45e80ece02a3330653fbd6e4b3000f93974c441",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 94469,
+    "sha256": "1b8a7e1c071acedc5766e0a0bc45fa81c1cc258cb67a816cbefdc83dc0b0dd59"
+   }
+  },
+  "source_sha256": "1b8a7e1c071acedc5766e0a0bc45fa81c1cc258cb67a816cbefdc83dc0b0dd59",
+  "started": "2026-11-09T16:13:19+00:00",
+  "finished": "2026-11-09T16:13:49+00:00",
+  "conversation_id": "c1199012-2458-451e-acd2-d5da2d6e96db",
+  "usage": {
+   "input_tokens": 47428,
+   "output_tokens": 2292,
+   "thinking_tokens": 621,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 42639,
+   "total_tokens": 49720,
+   "cost_usd": 0.3879174
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:13:40+00:00",
+    "seconds": 20.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "c1199012-2458-451e-acd2-d5da2d6e96db",
+    "usage": {
+     "input_tokens": 47428,
+     "output_tokens": 2292,
+     "thinking_tokens": 621,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 42639,
+     "total_tokens": 49720,
+     "cost_usd": 0.3879174
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "5a3284dc795f9022ac7b5a248e57c98bd5d1752b1df2c3c10b2ef59302995b63",
+   "notes": "I added two S Per stellar parameters: the overall size of the OH maser distribution (0.15 x 0.10 arcsec, Table 5) and the statement in Sect. V that the stars are not known to be binaries; no molecular records or quantities were missing, because the H2O, SiO and CO data for S Per are cited from other papers.",
+   "added": [
+    "parameter S Per shell_size=0.15 x 0.10",
+    "parameter S Per binarity=not known to be a binary"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-09T16:13:49+00:00",
+     "seconds": 8.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "fae539f4-6416-42d7-8389-cb014bfec452",
+     "usage": {
+      "input_tokens": 86102,
+      "output_tokens": 732,
+      "thinking_tokens": 265,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 82793,
+      "total_tokens": 86834,
+      "cost_usd": 0.6776534000000001
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1989ApJ...340..479B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own VLA maps of the circumstellar 1667 MHz OH masers of the supergiant S Per; the other targets are Mira variables, not massive stars.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the results of sensitive 18 cm VLA observations of OH masers associated with the Mira variables"
+   }
+  },
+  "targets": [
+   "S Per"
+  ],
+  "paper_notes": "VLA A-configuration observations at 18 cm of OH masers toward five Miras and the red supergiant S Per, plus optical astrometry. Only S Per qualifies as an evolved massive star, so the only record is its 1667 MHz OH maser. The H2O, SiO and CO data shown for S Per in Fig. 18 are cited from other papers and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "VLA 18 cm (OH 1667 MHz)",
+    "spectral_coverage": "OH 1667 MHz; 195 kHz bandwidth",
+    "sensitivity": "~40 mJy per beam per channel (1.53 kHz channels)",
+    "beam": "~1\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II a",
+     "quote": "The rms noise fluctuations ranged from ~40 mJy per"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1667 MHz"
+    ],
+    "region": "main-line OH maser shell, mean radius ~0.05\" (~115 AU); maser features unresolved",
+    "facility": "VLA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Fig. 1 caption",
+     "quote": "Fig. 1.-Spectral-line profile of the 1667 MHz emission from S Per"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "described as OH supergiant"
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-37.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -37.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "least-squares fit of eq. (1) to OH data, Table 4"
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "17.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH, Table 4"
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2300",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Humphreys 1975",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "115",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": 115,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean OH shell radius; angular radius 0.05\""
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "44",
+    "unit": "1e-7 M_sun yr-1",
+    "limit": "none",
+    "numeric": 4.4e-06,
+    "origin": "adopted",
+    "cited": "Rowan-Robinson and Harris 1983",
+    "note": "Table 4 cites Rowan-Robinson and Harris 1983 and this paper"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1989ApJ...340..479B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own VLA maps of the circumstellar 1667 MHz OH masers of the supergiant S Per; the other targets are Mira variables, not massive stars.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the results of sensitive 18 cm VLA observations of OH masers associated with the Mira variables\"}},\"targets\":[\"S Per\"],\"paper_notes\":\"VLA A-configuration observations at 18 cm of OH masers toward five Miras and the red supergiant S Per, plus optical astrometry. Only S Per qualifies as an evolved massive star, so the only record is its 1667 MHz OH maser. The H2O, SiO and CO data shown for S Per in Fig. 18 are cited from other papers and were not extracted.\",\"observations\":[{\"targets\":[\"S Per\"],\"facility\":\"VLA 18 cm (OH 1667 MHz)\",\"spectral_coverage\":\"OH 1667 MHz; 195 kHz bandwidth\",\"sensitivity\":\"~40 mJy per beam per channel (1.53 kHz channels)\",\"beam\":\"~1\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. II a\",\"quote\":\"The rms noise fluctuations ranged from ~40 mJy per\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1667 MHz\"],\"region\":\"main-line OH maser shell, mean radius ~0.05\\\" (~115 AU); maser features unresolved\",\"facility\":\"VLA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Fig. 1 caption\",\"quote\":\"Fig. 1.-Spectral-line profile of the 1667 MHz emission from S Per\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"spectral_type\",\"value\":\"supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"described as OH supergiant\"},{\"target\":\"S Per\",\"param\":\"systemic_velocity\",\"value\":\"-37.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-37.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"least-squares fit of eq. (1) to OH data, Table 4\"},{\"target\":\"S Per\",\"param\":\"expansion_velocity\",\"value\":\"17.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":17.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"OH, Table 4\"},{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2300\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Humphreys 1975\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"shell_size\",\"value\":\"115\",\"unit\":\"AU\",\"limit\":\"none\",\"numeric\":115,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"mean OH shell radius; angular radius 0.05\\\"\"},{\"target\":\"S Per\",\"param\":\"mass_loss_rate\",\"value\":\"44\",\"unit\":\"1e-7 M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000044,\"origin\":\"adopted\",\"cited\":\"Rowan-Robinson and Harris 1983\",\"note\":\"Table 4 cites Rowan-Robinson and Harris 1983 and this paper\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1989ApJ...340..479B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own VLA maps of the circumstellar 1667 MHz OH masers of the supergiant S Per; the other targets are Mira variables, not massive stars.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the results of sensitive 18 cm VLA observations of OH masers associated with the Mira variables"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "S Per"
+  ],
+  "paper_notes": "VLA A-configuration observations at 18 cm of OH masers toward five Miras and the red supergiant S Per, plus optical astrometry. Only S Per qualifies as an evolved massive star, so the only record is its 1667 MHz OH maser. The H2O, SiO and CO data shown for S Per in Fig. 18 are cited from other papers and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "VLA 18 cm (OH 1667 MHz)",
+    "spectral_coverage": "OH 1667 MHz; 195 kHz bandwidth",
+    "sensitivity": "~40 mJy per beam per channel (1.53 kHz channels)",
+    "beam": "~1\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II a",
+     "quote": "The rms noise fluctuations ranged from ~40 mJy per"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1667 MHz"
+    ],
+    "region": "main-line OH maser shell, mean radius ~0.05\" (~115 AU); maser features unresolved",
+    "facility": "VLA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Fig. 1 caption",
+     "quote": "Fig. 1.-Spectral-line profile of the 1667 MHz emission from S Per"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "described as OH supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-37.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -37.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "least-squares fit of eq. (1) to OH data, Table 4",
+    "audit": {
+     "tokens": [
+      "37.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "17.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH, Table 4",
+    "audit": {
+     "tokens": [
+      "17.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2300",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Humphreys 1975",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "115",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": 115,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean OH shell radius; angular radius 0.05\"",
+    "audit": {
+     "tokens": [
+      "115"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "44",
+    "unit": "1e-7 M_sun yr-1",
+    "limit": "none",
+    "numeric": 4.4e-06,
+    "origin": "adopted",
+    "cited": "Rowan-Robinson and Harris 1983",
+    "note": "Table 4 cites Rowan-Robinson and Harris 1983 and this paper",
+    "audit": {
+     "tokens": [
+      "44"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "0.15 x 0.10",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Overall size of the 1667 MHz OH maser distribution, elongated N-S (Table 5)",
+    "audit": {
+     "tokens": [
+      "0.15",
+      "0.10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "binarity",
+    "value": "not known to be a binary",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Sect. V states that the stars discussed are not known to be binaries",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1989,
+ "audit_summary": {
+  "exact": 1
+ }
+}

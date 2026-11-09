@@ -1,0 +1,1440 @@
+{
+ "bibcode": "1981ApJ...248..638L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "4bc11700b2183061a9ffe361dd7a5fbb4e5809ea2bb034e4589a3fab29ef7c0e",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 54134,
+    "sha256": "82192ab6656d480168e1df86b1824cef047a9a9747874a552064085ec651b2c3"
+   }
+  },
+  "source_sha256": "82192ab6656d480168e1df86b1824cef047a9a9747874a552064085ec651b2c3",
+  "started": "2026-11-09T15:58:12+00:00",
+  "finished": "2026-11-09T15:59:50+00:00",
+  "conversation_id": "6cd7d9d1-805e-477d-a2b8-2b10d5f775ce",
+  "usage": {
+   "input_tokens": 67811,
+   "output_tokens": 8784,
+   "thinking_tokens": 1700,
+   "cache_read_tokens": 35949,
+   "cache_write_tokens": 31858,
+   "total_tokens": 76595,
+   "cost_usd": 0.43774979999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T15:59:14+00:00",
+    "seconds": 62.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "6cd7d9d1-805e-477d-a2b8-2b10d5f775ce",
+    "usage": {
+     "input_tokens": 67811,
+     "output_tokens": 8784,
+     "thinking_tokens": 1700,
+     "cache_read_tokens": 35949,
+     "cache_write_tokens": 31858,
+     "total_tokens": 76595,
+     "cost_usd": 0.43774979999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "cf19817b8a0483163e0ddf64e06a509f85ba54128a2ab7bd6a7cde88c917892b",
+   "notes": "Added the missing temperatures (kinetic and adopted excitation temperatures for 12CO in both stars, and excitation temperatures for 13C16O in both stars), the HR 8752 H density, and further stellar parameters (Teff, velocities, shell size, initial masses, spectral type, binarity).",
+   "added": [
+    "quantity p Cas 12C16O kinetic_temperature=1550",
+    "quantity p Cas 12C16O excitation_temperature=1550",
+    "quantity p Cas 13C16O excitation_temperature=1550",
+    "quantity HR 8752 12C16O kinetic_temperature=2000",
+    "quantity HR 8752 12C16O other=5e9",
+    "quantity HR 8752 13C16O excitation_temperature=2200 - 2400",
+    "parameter p Cas teff=6000",
+    "parameter p Cas systemic_velocity=-54",
+    "parameter p Cas expansion_velocity=-68",
+    "parameter p Cas shell_size=2-3",
+    "parameter p Cas initial_mass=50",
+    "parameter p Cas binarity=probably single star (IUE shows no B companion; white dwarf not excluded)",
+    "parameter HR 8752 teff=6000",
+    "parameter HR 8752 spectral_type=G0",
+    "parameter HR 8752 systemic_velocity=-67",
+    "parameter HR 8752 initial_mass=50"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-09T15:59:50+00:00",
+     "seconds": 35.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "754e5f42-59ea-45e1-8a96-2c330c6cf2e9",
+     "usage": {
+      "input_tokens": 56378,
+      "output_tokens": 4244,
+      "thinking_tokens": 953,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 56376,
+      "total_tokens": 60622,
+      "cost_usd": 0.535896
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1981ApJ...248..638L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new high-resolution 2.3 µm spectra showing circumstellar CO first-overtone lines in two yellow hypergiants, rho Cas and HR 8752.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "strong CO At; = 2 lines of purely circumstellar origin at kinetic temperatures near 2000 K."
+   }
+  },
+  "targets": [
+   "p Cas",
+   "HR 8752"
+  ],
+  "paper_notes": "The paper reports KPNO 4 m FTS spectra of the CO Δv=2 bands at 2.3 µm in the yellow hypergiants rho Cas and HR 8752. Both stars show circumstellar 12C16O and 13C16O, and the paper gives temperatures, column densities, 12C/13C ratios, a mass-loss rate for rho Cas and a shell mass for HR 8752. The visible atomic-line data were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "p Cas",
+     "HR 8752"
+    ],
+    "facility": "KPNO Mayall 4 m Fourier transform spectrometer (K band)",
+    "spectral_coverage": "4050 to 4900 cm-1",
+    "sensitivity": "peak S/N approximately 100",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "from 4050 to 4900 cm\" 1 with peak signal near 4100 cm -1 ."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "p Cas",
+    "species": "12C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-0",
+     "3-1",
+     "4-2"
+    ],
+    "region": "circumstellar shell close to the photosphere (Rsh/R* ~ 2.7)",
+    "facility": "KPNO 4 m FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "1550",
+      "error": "± 100",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational temperature from 2-0 band",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. III d",
+       "quote": "temperatures from three bands are TR = 1550 ± 100 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3e21",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "curve of growth, plane-parallel LTE slab at T = 1550 K",
+      "evidence": {
+       "page": 6,
+       "location": "Fig. 6 caption",
+       "quote": "a column density N(CO) = 3 x 10 21 cm -2 at T = 1550 K above the"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "curve of growth and band-head spectrum synthesis (approximate, ~30)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. III d",
+       "quote": "was also attempted. We find that the ratio 12 C/ 13 C ~ 30"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7e-4",
+      "error": "",
+      "limit": "lower",
+      "unit": "mass-loss rate (M_sun yr-1)",
+      "method": "constant-velocity wind model",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. III e",
+       "quote": "rate is dm/dt > 7 x 10 -4 M0 yr"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. III d",
+     "quote": "Sufficient lines of\nthe 2-0, 3-1, and 4-2 CO bands are available for a\ndetermination of the rotational temperature TR."
+    }
+   },
+   {
+    "target": "p Cas",
+    "species": "13C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-0",
+     "3-1"
+    ],
+    "region": "circumstellar shell",
+    "facility": "KPNO 4 m FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. III d",
+     "quote": "13 C 16 0 2-0 and 3-1 R-branch heads are present and"
+    }
+   },
+   {
+    "target": "HR 8752",
+    "species": "12C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-0"
+    ],
+    "region": "circumstellar shell ejected in 1975, now infalling (Rsh ~ 2.6 R*)",
+    "facility": "KPNO 4 m FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1500 - 2400",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "absorption and emission lines",
+      "components": "5 epochs, 1979-1980, emission and absorption, Table 3",
+      "evidence": {
+       "page": 10,
+       "location": "Table 3",
+       "quote": "1500 ± 200"
+      },
+      "evidence_max": {
+       "page": 10,
+       "location": "Table 3",
+       "quote": "2400 ±200"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "19.2 - 20.3",
+      "error": "",
+      "limit": "range",
+      "unit": "log cm-2",
+      "method": "curve of growth",
+      "components": "4 epochs, 1979, Table 3",
+      "evidence": {
+       "page": 10,
+       "location": "Table 3",
+       "quote": "19.2 ± 0.1"
+      },
+      "evidence_max": {
+       "page": 10,
+       "location": "Table 3",
+       "quote": "20.3+0.1"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "15",
+      "error": "± 5",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "13C16O band heads",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. IV b",
+       "quote": "estimate 12 C/ 13 C ~ 15 ± 5."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "8e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (shell mass)",
+      "method": "CO emission measure, assumed n(C)/n(H) ~ 1e-4 and complete association of C into CO",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. IV b",
+       "quote": "mass of the shell is 8 x 10 -5 M0 for an assumed C"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. IV b",
+     "quote": "The CO lines showed inverse P Cygni profiles with a\nstrong absorption line on the 1979 February, May, and\nNovember spectra."
+    }
+   },
+   {
+    "target": "HR 8752",
+    "species": "13C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar shell",
+    "facility": "KPNO 4 m FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. IV b",
+     "quote": "spectrum and revealed the 13 C 16 0 band heads."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "p Cas",
+    "param": "spectral_type",
+    "value": "F8 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "p Cas",
+    "param": "radius",
+    "value": "600",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 600,
+    "origin": "adopted",
+    "cited": "Humphreys (1978)",
+    "note": "from MBOL and Teff"
+   },
+   {
+    "target": "p Cas",
+    "param": "luminosity",
+    "value": "4e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.6,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "p Cas",
+    "param": "current_mass",
+    "value": "30",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed for escape velocity"
+   },
+   {
+    "target": "p Cas",
+    "param": "mass_loss_rate",
+    "value": "7e-4",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 0.0007,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "early 1979"
+   },
+   {
+    "target": "p Cas",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "p Cas",
+    "param": "systemic_velocity",
+    "value": "-48",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -48,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photospheric heliocentric velocity, ±2"
+   },
+   {
+    "target": "p Cas",
+    "param": "shell_size",
+    "value": "2.7",
+    "unit": "R*",
+    "limit": "lower",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Rsh/R*"
+   },
+   {
+    "target": "HR 8752",
+    "param": "binarity",
+    "value": "binary with B1 secondary",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Stickland and Harmer 1978",
+    "note": ""
+   },
+   {
+    "target": "HR 8752",
+    "param": "radius",
+    "value": "1000",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 1000,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "HR 8752",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "HR 8752",
+    "param": "systemic_velocity",
+    "value": "-72",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -72,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from [N II] line"
+   },
+   {
+    "target": "HR 8752",
+    "param": "shell_mass",
+    "value": "8e-5",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 8e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "HR 8752",
+    "param": "shell_size",
+    "value": "2e14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Rsh ~ 2.6 R*"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1981ApJ...248..638L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new high-resolution 2.3 µm spectra showing circumstellar CO first-overtone lines in two yellow hypergiants, rho Cas and HR 8752.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"strong CO At; = 2 lines of purely circumstellar origin at kinetic temperatures near 2000 K.\"}},\"targets\":[\"p Cas\",\"HR 8752\"],\"paper_notes\":\"The paper reports KPNO 4 m FTS spectra of the CO Δv=2 bands at 2.3 µm in the yellow hypergiants rho Cas and HR 8752. Both stars show circumstellar 12C16O and 13C16O, and the paper gives temperatures, column densities, 12C/13C ratios, a mass-loss rate for rho Cas and a shell mass for HR 8752. The visible atomic-line data were not extracted.\",\"observations\":[{\"targets\":[\"p Cas\",\"HR 8752\"],\"facility\":\"KPNO Mayall 4 m Fourier transform spectrometer (K band)\",\"spectral_coverage\":\"4050 to 4900 cm-1\",\"sensitivity\":\"peak S/N approximately 100\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"from 4050 to 4900 cm\\\" 1 with peak signal near 4100 cm -1 .\"}}],\"records\":[{\"target\":\"p Cas\",\"species\":\"12C16O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2-0\",\"3-1\",\"4-2\"],\"region\":\"circumstellar shell close to the photosphere (Rsh/R* ~ 2.7)\",\"facility\":\"KPNO 4 m FTS\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"1550\",\"error\":\"± 100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational temperature from 2-0 band\",\"evidence\":{\"page\":5,\"location\":\"Sect. III d\",\"quote\":\"temperatures from three bands are TR = 1550 ± 100 K\"}},{\"kind\":\"column_density\",\"value\":\"3e21\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"curve of growth, plane-parallel LTE slab at T = 1550 K\",\"evidence\":{\"page\":6,\"location\":\"Fig. 6 caption\",\"quote\":\"a column density N(CO) = 3 x 10 21 cm -2 at T = 1550 K above the\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"30\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"curve of growth and band-head spectrum synthesis (approximate, ~30)\",\"evidence\":{\"page\":6,\"location\":\"Sect. III d\",\"quote\":\"was also attempted. We find that the ratio 12 C/ 13 C ~ 30\"}},{\"kind\":\"other\",\"value\":\"7e-4\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"mass-loss rate (M_sun yr-1)\",\"method\":\"constant-velocity wind model\",\"evidence\":{\"page\":7,\"location\":\"Sect. III e\",\"quote\":\"rate is dm/dt > 7 x 10 -4 M0 yr\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. III d\",\"quote\":\"Sufficient lines of\\nthe 2-0, 3-1, and 4-2 CO bands are available for a\\ndetermination of the rotational temperature TR.\"}},{\"target\":\"p Cas\",\"species\":\"13C16O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2-0\",\"3-1\"],\"region\":\"circumstellar shell\",\"facility\":\"KPNO 4 m FTS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. III d\",\"quote\":\"13 C 16 0 2-0 and 3-1 R-branch heads are present and\"}},{\"target\":\"HR 8752\",\"species\":\"12C16O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2-0\"],\"region\":\"circumstellar shell ejected in 1975, now infalling (Rsh ~ 2.6 R*)\",\"facility\":\"KPNO 4 m FTS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1500 - 2400\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"K\",\"method\":\"absorption and emission lines\",\"components\":\"5 epochs, 1979-1980, emission and absorption, Table 3\",\"evidence\":{\"page\":10,\"location\":\"Table 3\",\"quote\":\"1500 ± 200\"},\"evidence_max\":{\"page\":10,\"location\":\"Table 3\",\"quote\":\"2400 ±200\"}},{\"kind\":\"column_density\",\"value\":\"19.2 - 20.3\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"log cm-2\",\"method\":\"curve of growth\",\"components\":\"4 epochs, 1979, Table 3\",\"evidence\":{\"page\":10,\"location\":\"Table 3\",\"quote\":\"19.2 ± 0.1\"},\"evidence_max\":{\"page\":10,\"location\":\"Table 3\",\"quote\":\"20.3+0.1\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"15\",\"error\":\"± 5\",\"limit\":\"none\",\"unit\":\"12C/13C\",\"method\":\"13C16O band heads\",\"evidence\":{\"page\":10,\"location\":\"Sect. IV b\",\"quote\":\"estimate 12 C/ 13 C ~ 15 ± 5.\"}},{\"kind\":\"mass\",\"value\":\"8e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (shell mass)\",\"method\":\"CO emission measure, assumed n(C)/n(H) ~ 1e-4 and complete association of C into CO\",\"evidence\":{\"page\":9,\"location\":\"Sect. IV b\",\"quote\":\"mass of the shell is 8 x 10 -5 M0 for an assumed C\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Sect. IV b\",\"quote\":\"The CO lines showed inverse P Cygni profiles with a\\nstrong absorption line on the 1979 February, May, and\\nNovember spectra.\"}},{\"target\":\"HR 8752\",\"species\":\"13C16O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"circumstellar shell\",\"facility\":\"KPNO 4 m FTS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. IV b\",\"quote\":\"spectrum and revealed the 13 C 16 0 band heads.\"}}],\"stellar_parameters\":[{\"target\":\"p Cas\",\"param\":\"spectral_type\",\"value\":\"F8 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"p Cas\",\"param\":\"radius\",\"value\":\"600\",\"unit\":\"R_sun\",\"limit\":\"approx\",\"numeric\":600,\"origin\":\"adopted\",\"cited\":\"Humphreys (1978)\",\"note\":\"from MBOL and Teff\"},{\"target\":\"p Cas\",\"param\":\"luminosity\",\"value\":\"4e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.6,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"p Cas\",\"param\":\"current_mass\",\"value\":\"30\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":30,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed for escape velocity\"},{\"target\":\"p Cas\",\"param\":\"mass_loss_rate\",\"value\":\"7e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"lower\",\"numeric\":0.0007,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"early 1979\"},{\"target\":\"p Cas\",\"param\":\"expansion_velocity\",\"value\":\"20\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":20,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"p Cas\",\"param\":\"systemic_velocity\",\"value\":\"-48\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-48,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"photospheric heliocentric velocity, ±2\"},{\"target\":\"p Cas\",\"param\":\"shell_size\",\"value\":\"2.7\",\"unit\":\"R*\",\"limit\":\"lower\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Rsh/R*\"},{\"target\":\"HR 8752\",\"param\":\"binarity\",\"value\":\"binary with B1 secondary\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Stickland and Harmer 1978\",\"note\":\"\"},{\"target\":\"HR 8752\",\"param\":\"radius\",\"value\":\"1000\",\"unit\":\"R_sun\",\"limit\":\"approx\",\"numeric\":1000,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"HR 8752\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"HR 8752\",\"param\":\"systemic_velocity\",\"value\":\"-72\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-72,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from [N II] line\"},{\"target\":\"HR 8752\",\"param\":\"shell_mass\",\"value\":\"8e-5\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":0.00008,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"HR 8752\",\"param\":\"shell_size\",\"value\":\"2e14\",\"unit\":\"cm\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Rsh ~ 2.6 R*\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1981ApJ...248..638L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new high-resolution 2.3 µm spectra showing circumstellar CO first-overtone lines in two yellow hypergiants, rho Cas and HR 8752.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "strong CO At; = 2 lines of purely circumstellar origin at kinetic temperatures near 2000 K."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "p Cas",
+   "HR 8752"
+  ],
+  "paper_notes": "The paper reports KPNO 4 m FTS spectra of the CO Δv=2 bands at 2.3 µm in the yellow hypergiants rho Cas and HR 8752. Both stars show circumstellar 12C16O and 13C16O, and the paper gives temperatures, column densities, 12C/13C ratios, a mass-loss rate for rho Cas and a shell mass for HR 8752. The visible atomic-line data were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "p Cas",
+     "HR 8752"
+    ],
+    "facility": "KPNO Mayall 4 m Fourier transform spectrometer (K band)",
+    "spectral_coverage": "4050 to 4900 cm-1",
+    "sensitivity": "peak S/N approximately 100",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "from 4050 to 4900 cm\" 1 with peak signal near 4100 cm -1 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "p Cas",
+    "species": "12C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-0",
+     "3-1",
+     "4-2"
+    ],
+    "region": "circumstellar shell close to the photosphere (Rsh/R* ~ 2.7)",
+    "facility": "KPNO 4 m FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "1550",
+      "error": "± 100",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational temperature from 2-0 band",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. III d",
+       "quote": "temperatures from three bands are TR = 1550 ± 100 K"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "3e21",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "curve of growth, plane-parallel LTE slab at T = 1550 K",
+      "evidence": {
+       "page": 6,
+       "location": "Fig. 6 caption",
+       "quote": "a column density N(CO) = 3 x 10 21 cm -2 at T = 1550 K above the"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "curve of growth and band-head spectrum synthesis (approximate, ~30)",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. III d",
+       "quote": "was also attempted. We find that the ratio 12 C/ 13 C ~ 30"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "7e-4",
+      "error": "",
+      "limit": "lower",
+      "unit": "mass-loss rate (M_sun yr-1)",
+      "method": "constant-velocity wind model",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. III e",
+       "quote": "rate is dm/dt > 7 x 10 -4 M0 yr"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "1550",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "from agreement of vibrational and rotational temperatures",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "A column density N(CO) < 3 x 10 21 molecules cm -2 and a kinetic temperature T - 1550 K are"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1550",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for curve of growth",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. III d",
+       "quote": "Tex = 1550 K. The equivalent widths do not include the"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. III d",
+     "quote": "Sufficient lines of\nthe 2-0, 3-1, and 4-2 CO bands are available for a\ndetermination of the rotational temperature TR."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "1550",
+       "tokens": [
+        "1550"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3e21",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "7e-4",
+       "tokens": [
+        "7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1550",
+       "tokens": [
+        "1550"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1550",
+       "tokens": [
+        "1550"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "p Cas",
+    "species": "13C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-0",
+     "3-1"
+    ],
+    "region": "circumstellar shell",
+    "facility": "KPNO 4 m FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1550",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "temperature adopted for the curve of growth",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. III d",
+       "quote": "Tex = 1550 K. The equivalent widths do not include the"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. III d",
+     "quote": "13 C 16 0 2-0 and 3-1 R-branch heads are present and"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1550",
+       "tokens": [
+        "1550"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HR 8752",
+    "species": "12C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-0"
+    ],
+    "region": "circumstellar shell ejected in 1975, now infalling (Rsh ~ 2.6 R*)",
+    "facility": "KPNO 4 m FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "1500 - 2400",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "absorption and emission lines",
+      "components": "5 epochs, 1979-1980, emission and absorption, Table 3",
+      "evidence": {
+       "page": 10,
+       "location": "Table 3",
+       "quote": "1500 ± 200"
+      },
+      "evidence_max": {
+       "page": 10,
+       "location": "Table 3",
+       "quote": "2400 ±200"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "19.2 - 20.3",
+      "error": "",
+      "limit": "range",
+      "unit": "log cm-2",
+      "method": "curve of growth",
+      "components": "4 epochs, 1979, Table 3",
+      "evidence": {
+       "page": 10,
+       "location": "Table 3",
+       "quote": "19.2 ± 0.1"
+      },
+      "evidence_max": {
+       "page": 10,
+       "location": "Table 3",
+       "quote": "20.3+0.1"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "15",
+      "error": "± 5",
+      "limit": "none",
+      "unit": "12C/13C",
+      "method": "13C16O band heads",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. IV b",
+       "quote": "estimate 12 C/ 13 C ~ 15 ± 5."
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "8e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (shell mass)",
+      "method": "CO emission measure, assumed n(C)/n(H) ~ 1e-4 and complete association of C into CO",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. IV b",
+       "quote": "mass of the shell is 8 x 10 -5 M0 for an assumed C"
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "2000",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "approximate ('near 2000 K'), abstract statement for both stars",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "strong CO At; = 2 lines of purely circumstellar origin at kinetic temperatures near 2000 K."
+      }
+     },
+     {
+      "kind": "other",
+      "value": "5e9",
+      "error": "",
+      "limit": "none",
+      "unit": "H density n(H) in cm-3",
+      "method": "from CO density n(CO) ~ 5e5 cm-3 assuming n(C)/n(H) ~ 1e-4",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. IV b",
+       "quote": "n(H) ~ 5 x 10 9 cm -3 for an abundance"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Sect. IV b",
+     "quote": "The CO lines showed inverse P Cygni profiles with a\nstrong absorption line on the 1979 February, May, and\nNovember spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": [
+      {
+       "value": "1500 - 2400",
+       "tokens": [
+        "1500",
+        "2400"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 10
+       }
+      },
+      {
+       "value": "19.2 - 20.3",
+       "tokens": [
+        "19.2",
+        "20.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 10
+       }
+      },
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8e-5",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2000",
+       "tokens": [
+        "2000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5e9",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HR 8752",
+    "species": "13C16O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "circumstellar shell",
+    "facility": "KPNO 4 m FTS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "2200 - 2400",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "Table 3 emission excitation temperatures, assumed to apply to the 13CO band-head spectra",
+      "components": "1979 Nov and 1980 Jan emission spectra, when 13CO band heads were detected, Table 3",
+      "evidence": {
+       "page": 10,
+       "location": "Table 3",
+       "quote": "2200 ± 200"
+      },
+      "evidence_max": {
+       "page": 10,
+       "location": "Table 3",
+       "quote": "2400 ±200"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. IV b",
+     "quote": "spectrum and revealed the 13 C 16 0 band heads."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "2200 - 2400",
+       "tokens": [
+        "2200",
+        "2400"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 10
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "p Cas",
+    "param": "spectral_type",
+    "value": "F8 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "radius",
+    "value": "600",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 600,
+    "origin": "adopted",
+    "cited": "Humphreys (1978)",
+    "note": "from MBOL and Teff",
+    "audit": {
+     "tokens": [
+      "600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "luminosity",
+    "value": "4e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.6,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "current_mass",
+    "value": "30",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed for escape velocity",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "mass_loss_rate",
+    "value": "7e-4",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 0.0007,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "early 1979",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "expansion_velocity",
+    "value": "20",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "systemic_velocity",
+    "value": "-48",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -48,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photospheric heliocentric velocity, ±2",
+    "audit": {
+     "tokens": [
+      "48"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "shell_size",
+    "value": "2.7",
+    "unit": "R*",
+    "limit": "lower",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Rsh/R*",
+    "audit": {
+     "tokens": [
+      "2.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "binarity",
+    "value": "binary with B1 secondary",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Stickland and Harmer 1978",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "radius",
+    "value": "1000",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 1000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "systemic_velocity",
+    "value": "-72",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -72,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from [N II] line",
+    "audit": {
+     "tokens": [
+      "72"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "shell_mass",
+    "value": "8e-5",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 8e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "shell_size",
+    "value": "2e14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Rsh ~ 2.6 R*",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "teff",
+    "value": "6000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 6000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "T* used in shell flux ratio",
+    "audit": {
+     "tokens": [
+      "6000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "systemic_velocity",
+    "value": "-54",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -54,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photospheric velocity from Mg I 7691.5 A line, 1979 September",
+    "audit": {
+     "tokens": [
+      "54"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "expansion_velocity",
+    "value": "-68",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -68,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "heliocentric shell velocity from atomic shell lines, 1979 July",
+    "audit": {
+     "tokens": [
+      "68"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "shell_size",
+    "value": "2-3",
+    "unit": "R*",
+    "limit": "range",
+    "numeric": 2.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "shell radius from CO and Ca I lines",
+    "audit": {
+     "tokens": [
+      "2",
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "initial_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Chiosi, Nasi and Sreenivasan 1978",
+    "note": "location in H-R diagram vs evolutionary models",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "p Cas",
+    "param": "binarity",
+    "value": "probably single star (IUE shows no B companion; white dwarf not excluded)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "teff",
+    "value": "6000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 6000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "T* of supergiant",
+    "audit": {
+     "tokens": [
+      "6000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "spectral_type",
+    "value": "G0",
+    "unit": "",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "by 1976; late G or early K in 1973",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "systemic_velocity",
+    "value": "-67",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -67,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mean velocity from N I photospheric lines",
+    "audit": {
+     "tokens": [
+      "67"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HR 8752",
+    "param": "initial_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Chiosi, Nasi and Sreenivasan 1978",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1981,
+ "audit_summary": {
+  "exact": 4
+ }
+}

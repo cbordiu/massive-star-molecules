@@ -1,0 +1,231 @@
+{
+ "bibcode": "1986ApJ...306L..81W",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "7b22b3a6b9eb46189a1ecc4ba5aa55a29589d2026c47a67faee03cced7a6b6e4",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 17821,
+    "sha256": "6e973cc73ee223d5ff061f2565595ec3dcf880068cc601c305d20e305b4476e3"
+   }
+  },
+  "source_sha256": "6e973cc73ee223d5ff061f2565595ec3dcf880068cc601c305d20e305b4476e3",
+  "started": "2026-11-09T16:06:31+00:00",
+  "finished": "2026-11-09T16:06:56+00:00",
+  "conversation_id": "04f46361-c2be-4b29-9b0c-7f87d249f7c6",
+  "usage": {
+   "input_tokens": 17177,
+   "output_tokens": 2053,
+   "thinking_tokens": 644,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 12388,
+   "total_tokens": 19230,
+   "cost_usd": 0.1411294
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:06:50+00:00",
+    "seconds": 18.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "04f46361-c2be-4b29-9b0c-7f87d249f7c6",
+    "usage": {
+     "input_tokens": 17177,
+     "output_tokens": 2053,
+     "thinking_tokens": 644,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 12388,
+     "total_tokens": 19230,
+     "cost_usd": 0.1411294
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "73c6b2b4d677f12d63c944194dad41ac941dcb3e1c33cd2adb3a87f4830a5829",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-09T16:06:56+00:00",
+     "seconds": 6.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "829ef0d3-e014-4342-bd9c-31e96aa4ff72",
+     "usage": {
+      "input_tokens": 25637,
+      "output_tokens": 461,
+      "thinking_tokens": 111,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 22328,
+      "total_tokens": 26098,
+      "cost_usd": 0.1885134
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1986ApJ...306L..81W\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own Parkes detection of 1612 MHz OH maser emission from the circumstellar shell of IRAS 04553-6825. This LMC source has Mbol = -9.7 and the paper discusses it as a possible massive core-helium-burning supergiant.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"One OH source (IRAS 04553 - 6825) was detected, this being the first OH/IR star\\n\\nfound in the Magellanic Clouds.\"}},\"targets\":[\"IRAS 04553-6825\"],\"paper_notes\":\"The authors used Parkes to search 18 Magellanic Cloud infrared sources for 1612 MHz OH maser emission and detected only IRAS 04553-6825, a double-peaked maser with a peak separation of 11 km/s. Only this source is extracted as an evolved massive star. The 17 non-detections are IRAS sources and H II regions whose nature the paper does not establish.\",\"observations\":[{\"targets\":[\"IRAS 04553-6825\"],\"facility\":\"Parkes 64 m, 1612 MHz OH (digital correlator)\",\"spectral_coverage\":\"1612 MHz OH ground-state transition; 2 MHz bandwidth centred at heliocentric velocity 260 km s-1 (LMC)\",\"sensitivity\":\"typical detection limit of 100-140 mJy for an OH peak in the raw data (0.73 km s-1 resolution)\",\"beam\":\"1371 (half-power beamwidth at 1.6 GHz, as printed)\",\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Each object\\n\\nwas observed for a period of at least 60 minutes, yielding a\\n\\ntypical detection limit of 100-140 mJy for an OH peak in the\\n\\nraw data.\"}}],\"records\":[{\"target\":\"IRAS 04553-6825\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"circumstellar shell (stellar wind)\",\"facility\":\"Parkes 64 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. IV\",\"quote\":\"The only OH source\\n\\ndetected was IRAS 04553-6825\"}}],\"stellar_parameters\":[{\"target\":\"IRAS 04553-6825\",\"param\":\"expansion_velocity\",\"value\":\"9\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":9,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Wind expansion velocity at infinity, derived from the ~18 km/s full width at the base of the OH profile.\"},{\"target\":\"IRAS 04553-6825\",\"param\":\"systemic_velocity\",\"value\":\"258\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":258,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Heliocentric velocity at the centre of the two OH peaks.\"},{\"target\":\"IRAS 04553-6825\",\"param\":\"luminosity\",\"value\":\"-9.7\",\"unit\":\"Mbol\",\"limit\":\"none\",\"numeric\":5.78,\"origin\":\"adopted\",\"cited\":\"Elias, Frogel, and Schwering (1986)\",\"note\":\"Printed as a bolometric magnitude. The numeric value is log L/Lsun, converted assuming Mbol,sun = 4.74.\"},{\"target\":\"IRAS 04553-6825\",\"param\":\"distance\",\"value\":\"18.6\",\"unit\":\"distance modulus (mag)\",\"limit\":\"none\",\"numeric\":52.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LMC distance modulus. The numeric value is in kpc, converted from the modulus.\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1986ApJ...306L..81W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own Parkes detection of 1612 MHz OH maser emission from the circumstellar shell of IRAS 04553-6825. This LMC source has Mbol = -9.7 and the paper discusses it as a possible massive core-helium-burning supergiant.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "One OH source (IRAS 04553 - 6825) was detected, this being the first OH/IR star\n\nfound in the Magellanic Clouds."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRAS 04553-6825"
+  ],
+  "paper_notes": "The authors used Parkes to search 18 Magellanic Cloud infrared sources for 1612 MHz OH maser emission and detected only IRAS 04553-6825, a double-peaked maser with a peak separation of 11 km/s. Only this source is extracted as an evolved massive star. The 17 non-detections are IRAS sources and H II regions whose nature the paper does not establish.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 04553-6825"
+    ],
+    "facility": "Parkes 64 m, 1612 MHz OH (digital correlator)",
+    "spectral_coverage": "1612 MHz OH ground-state transition; 2 MHz bandwidth centred at heliocentric velocity 260 km s-1 (LMC)",
+    "sensitivity": "typical detection limit of 100-140 mJy for an OH peak in the raw data (0.73 km s-1 resolution)",
+    "beam": "1371 (half-power beamwidth at 1.6 GHz, as printed)",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Each object\n\nwas observed for a period of at least 60 minutes, yielding a\n\ntypical detection limit of 100-140 mJy for an OH peak in the\n\nraw data."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS 04553-6825",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar shell (stellar wind)",
+    "facility": "Parkes 64 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. IV",
+     "quote": "The only OH source\n\ndetected was IRAS 04553-6825"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 04553-6825",
+    "param": "expansion_velocity",
+    "value": "9",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Wind expansion velocity at infinity, derived from the ~18 km/s full width at the base of the OH profile.",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "systemic_velocity",
+    "value": "258",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 258,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Heliocentric velocity at the centre of the two OH peaks.",
+    "audit": {
+     "tokens": [
+      "258"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "luminosity",
+    "value": "-9.7",
+    "unit": "Mbol",
+    "limit": "none",
+    "numeric": 5.78,
+    "origin": "adopted",
+    "cited": "Elias, Frogel, and Schwering (1986)",
+    "note": "Printed as a bolometric magnitude. The numeric value is log L/Lsun, converted assuming Mbol,sun = 4.74.",
+    "audit": {
+     "tokens": [
+      "9.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "distance",
+    "value": "18.6",
+    "unit": "distance modulus (mag)",
+    "limit": "none",
+    "numeric": 52.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LMC distance modulus. The numeric value is in kpc, converted from the modulus.",
+    "audit": {
+     "tokens": [
+      "18.6"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1986,
+ "audit_summary": {
+  "exact": 1
+ }
+}

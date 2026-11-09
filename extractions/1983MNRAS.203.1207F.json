@@ -1,0 +1,82 @@
+{
+ "bibcode": "1983MNRAS.203.1207F",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "3038e90a90776ddf1e682270fa3cda80bbb669c93a7e96870d47064fe523e73b",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 14247,
+    "sha256": "9bd38186a0d1840dbe1f4a35b6850d85201f7966f26377f1ca1fcfa3e840d91d"
+   }
+  },
+  "source_sha256": "9bd38186a0d1840dbe1f4a35b6850d85201f7966f26377f1ca1fcfa3e840d91d",
+  "started": "2026-11-09T16:02:26+00:00",
+  "finished": "2026-11-09T16:02:34+00:00",
+  "conversation_id": "d8e36c3d-f3c8-4bd0-9801-e230994f43a1",
+  "usage": {
+   "input_tokens": 15743,
+   "output_tokens": 796,
+   "thinking_tokens": 344,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 10954,
+   "total_tokens": 16539,
+   "cost_usd": 0.10451740000000001
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:02:34+00:00",
+    "seconds": 7.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d8e36c3d-f3c8-4bd0-9801-e230994f43a1",
+    "usage": {
+     "input_tokens": 15743,
+     "output_tokens": 796,
+     "thinking_tokens": 344,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 10954,
+     "total_tokens": 16539,
+     "cost_usd": 0.10451740000000001
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1983MNRAS.203.1207F\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-CITED\",\"reason\":\"The paper's own data are JHKL infrared photometry of the dust and star; the only molecular (OH maser) information is cited from Morris & Bowers (1980).\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"Morris & Bowers (1980) suggest that in OH0739-14 the maser is saturated and is\"}},\"targets\":[],\"paper_notes\":\"The paper presents JHKL infrared photometric monitoring of OH 0739-14 (OH231.8+4.2), finding a 648-day period and arguing for a possible supergiant classification. It has no molecular observations of its own; the OH maser data are cited from Morris & Bowers (1980), so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1983MNRAS.203.1207F",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-CITED",
+   "reason": "The paper's own data are JHKL infrared photometry of the dust and star; the only molecular (OH maser) information is cited from Morris & Bowers (1980).",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. 2",
+    "quote": "Morris & Bowers (1980) suggest that in OH0739-14 the maser is saturated and is"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 4
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper presents JHKL infrared photometric monitoring of OH 0739-14 (OH231.8+4.2), finding a 648-day period and arguing for a possible supergiant classification. It has no molecular observations of its own; the OH maser data are cited from Morris & Bowers (1980), so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1983,
+ "audit_summary": {}
+}

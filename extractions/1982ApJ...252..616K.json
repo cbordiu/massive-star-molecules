@@ -1,0 +1,373 @@
+{
+ "bibcode": "1982ApJ...252..616K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "057755ab6e36c61b6ec2c63c9f60f37bd087a5e7e0e52f145f828e759a334259",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 67494,
+    "sha256": "3828fa32ebfeff70a6ecaa6ec0caae62c66d58f469fd3068d35cee268fcdee2e"
+   }
+  },
+  "source_sha256": "3828fa32ebfeff70a6ecaa6ec0caae62c66d58f469fd3068d35cee268fcdee2e",
+  "started": "2026-11-09T16:00:55+00:00",
+  "finished": "2026-11-09T16:01:37+00:00",
+  "conversation_id": "3a0d32a5-44fa-4a7a-aaba-636214f58e9b",
+  "usage": {
+   "input_tokens": 38415,
+   "output_tokens": 2662,
+   "thinking_tokens": 1107,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 33626,
+   "total_tokens": 41077,
+   "cost_usd": 0.32321340000000004
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:01:19+00:00",
+    "seconds": 24.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "3a0d32a5-44fa-4a7a-aaba-636214f58e9b",
+    "usage": {
+     "input_tokens": 38415,
+     "output_tokens": 2662,
+     "thinking_tokens": 1107,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 33626,
+     "total_tokens": 41077,
+     "cost_usd": 0.32321340000000004
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "be76713bb291a96f89170a90505903acf36ea78f0b4e8409ee76af65fb98f350",
+   "notes": "Added the adopted CO excitation temperature (70 K) and CO abundance (3.3e-4 relative to H) to the α Ori CO record, plus the cited envelope radius (~2.7e17 cm).",
+   "added": [
+    "quantity a Ori CO excitation_temperature=70",
+    "quantity a Ori CO abundance=3.3e-4",
+    "parameter a Ori shell_size=2.7e17"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-09T16:01:37+00:00",
+     "seconds": 17.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "f6e91267-7684-4613-a34a-6f3776d953fd",
+     "usage": {
+      "input_tokens": 67737,
+      "output_tokens": 1966,
+      "thinking_tokens": 945,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 64428,
+      "total_tokens": 69703,
+      "cost_usd": 0.5554134
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1982ApJ...252..616K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own OVRO CO(2-1) detection of the circumstellar envelope of the red supergiant α Ori.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. III",
+    "quote": "Of these stars, 17\n\nwere detected, four (R Leo, R LMi, RX Boo, and a Ori)\n\nfor the first time as millimeter-wavelength CO sources."
+   }
+  },
+  "targets": [
+   "a Ori"
+  ],
+  "paper_notes": "The paper reports OVRO 10 m CO(2-1) observations of 29 evolved stars, mostly AGB stars, carbon stars, proto-planetary nebulae and planetary nebulae. Only the red supergiant α Ori qualifies as an evolved massive star; its CO(2-1) detection, the first for this star, is recorded, and the paper treats its envelope as optically thin.",
+  "observations": [
+   {
+    "targets": [
+     "a Ori"
+    ],
+    "facility": "OVRO 10 m heterodyne bolometer",
+    "spectral_coverage": "CO J=2-1 at 230 GHz",
+    "sensitivity": "",
+    "beam": "26\"-30\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "Observations of the CO .7 = 2-1 line at 230 GHz were\n\nmade in two periods, in 1978 November-December and\n\n1979 November-December."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "a Ori",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "circumstellar envelope (optically thin)",
+    "facility": "OVRO 10 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. III",
+     "quote": "Of these stars, 17\n\nwere detected, four (R Leo, R LMi, RX Boo, and a Ori)\n\nfor the first time as millimeter-wavelength CO sources."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "a Ori",
+    "param": "distance",
+    "value": "200",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.2,
+    "origin": "adopted",
+    "cited": "Allen 1973",
+    "note": "Table 5"
+   },
+   {
+    "target": "a Ori",
+    "param": "expansion_velocity",
+    "value": "15",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 5 weighted average of literature values"
+   },
+   {
+    "target": "a Ori",
+    "param": "spectral_type",
+    "value": "M2 Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 5"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1982ApJ...252..616K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own OVRO CO(2-1) detection of the circumstellar envelope of the red supergiant α Ori.\",\"evidence\":{\"page\":2,\"location\":\"Sect. III\",\"quote\":\"Of these stars, 17\\n\\nwere detected, four (R Leo, R LMi, RX Boo, and a Ori)\\n\\nfor the first time as millimeter-wavelength CO sources.\"}},\"targets\":[\"a Ori\"],\"paper_notes\":\"The paper reports OVRO 10 m CO(2-1) observations of 29 evolved stars, mostly AGB stars, carbon stars, proto-planetary nebulae and planetary nebulae. Only the red supergiant α Ori qualifies as an evolved massive star; its CO(2-1) detection, the first for this star, is recorded, and the paper treats its envelope as optically thin.\",\"observations\":[{\"targets\":[\"a Ori\"],\"facility\":\"OVRO 10 m heterodyne bolometer\",\"spectral_coverage\":\"CO J=2-1 at 230 GHz\",\"sensitivity\":\"\",\"beam\":\"26\\\"-30\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"Observations of the CO .7 = 2-1 line at 230 GHz were\\n\\nmade in two periods, in 1978 November-December and\\n\\n1979 November-December.\"}}],\"records\":[{\"target\":\"a Ori\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"circumstellar envelope (optically thin)\",\"facility\":\"OVRO 10 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":2,\"location\":\"Sect. III\",\"quote\":\"Of these stars, 17\\n\\nwere detected, four (R Leo, R LMi, RX Boo, and a Ori)\\n\\nfor the first time as millimeter-wavelength CO sources.\"}}],\"stellar_parameters\":[{\"target\":\"a Ori\",\"param\":\"distance\",\"value\":\"200\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.2,\"origin\":\"adopted\",\"cited\":\"Allen 1973\",\"note\":\"Table 5\"},{\"target\":\"a Ori\",\"param\":\"expansion_velocity\",\"value\":\"15\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 5 weighted average of literature values\"},{\"target\":\"a Ori\",\"param\":\"spectral_type\",\"value\":\"M2 Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 5\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1982ApJ...252..616K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own OVRO CO(2-1) detection of the circumstellar envelope of the red supergiant α Ori.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. III",
+    "quote": "Of these stars, 17\n\nwere detected, four (R Leo, R LMi, RX Boo, and a Ori)\n\nfor the first time as millimeter-wavelength CO sources."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "a Ori"
+  ],
+  "paper_notes": "The paper reports OVRO 10 m CO(2-1) observations of 29 evolved stars, mostly AGB stars, carbon stars, proto-planetary nebulae and planetary nebulae. Only the red supergiant α Ori qualifies as an evolved massive star; its CO(2-1) detection, the first for this star, is recorded, and the paper treats its envelope as optically thin.",
+  "observations": [
+   {
+    "targets": [
+     "a Ori"
+    ],
+    "facility": "OVRO 10 m heterodyne bolometer",
+    "spectral_coverage": "CO J=2-1 at 230 GHz",
+    "sensitivity": "",
+    "beam": "26\"-30\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "Observations of the CO .7 = 2-1 line at 230 GHz were\n\nmade in two periods, in 1978 November-December and\n\n1979 November-December."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "a Ori",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "circumstellar envelope (optically thin)",
+    "facility": "OVRO 10 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "70",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted from α Ori data (Bernat et al. 1979; KPH) at R = 3e16 cm, Tx ~ 1/r for optically thin model",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. IV b",
+       "quote": "Tx =70 K at Ä =3X 10 16 cm, so that T0RQ/R 2 =2.3X"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "3.3e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H",
+      "method": "adopted cosmic [C]/[H] for optically thin mass-loss model",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. IV b",
+       "quote": "We take [CO]/[H] = 3.3X 10~ 4 , the cosmic"
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. III",
+     "quote": "Of these stars, 17\n\nwere detected, four (R Leo, R LMi, RX Boo, and a Ori)\n\nfor the first time as millimeter-wavelength CO sources."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "70",
+       "tokens": [
+        "70"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "3.3e-4",
+       "tokens": [
+        "3.3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "a Ori",
+    "param": "distance",
+    "value": "200",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.2,
+    "origin": "adopted",
+    "cited": "Allen 1973",
+    "note": "Table 5",
+    "audit": {
+     "tokens": [
+      "200"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "a Ori",
+    "param": "expansion_velocity",
+    "value": "15",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 5 weighted average of literature values",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "a Ori",
+    "param": "spectral_type",
+    "value": "M2 Iab",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 5",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "a Ori",
+    "param": "shell_size",
+    "value": "2.7e17",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": 270000000000000000,
+    "origin": "adopted",
+    "cited": "McMillan and Tapia 1978",
+    "note": "radius of circumstellar envelope around Betelgeuse",
+    "audit": {
+     "tokens": [
+      "2.7"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1982,
+ "audit_summary": {
+  "exact": 1
+ }
+}

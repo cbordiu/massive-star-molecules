@@ -1,0 +1,564 @@
+{
+ "bibcode": "1983ApJ...264L..65D",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b380242b6f01684e75f77b1080c9f64820f8aea930ea6d9254ceaded335a1f8c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 14152,
+    "sha256": "4d7c16753888c3a441a40fa95fb2017d805f5b74612748f70ea57b9765ad201d"
+   }
+  },
+  "source_sha256": "4d7c16753888c3a441a40fa95fb2017d805f5b74612748f70ea57b9765ad201d",
+  "started": "2026-11-09T16:02:25+00:00",
+  "finished": "2026-11-09T16:03:04+00:00",
+  "conversation_id": "fb430cb2-cd9c-47ef-bf1b-f2a0061eca1a",
+  "usage": {
+   "input_tokens": 15670,
+   "output_tokens": 3049,
+   "thinking_tokens": 1296,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 10881,
+   "total_tokens": 18719,
+   "cost_usd": 0.1489934
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:02:52+00:00",
+    "seconds": 26.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "fb430cb2-cd9c-47ef-bf1b-f2a0061eca1a",
+    "usage": {
+     "input_tokens": 15670,
+     "output_tokens": 3049,
+     "thinking_tokens": 1296,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 10881,
+     "total_tokens": 18719,
+     "cost_usd": 0.1489934
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "743a804f55bd27fdcf674918c221eec74eeaf8bdaf38eeb2c7637dbc4d66a266",
+   "notes": "Added adopted VY CMa shell radius (10^16-10^17 cm) and Herbig (1970) disk mass (~0.1 M_sun) and radii; no missing species or quantities.",
+   "added": [
+    "parameter VY CMa shell_size=10^16-10^17",
+    "parameter VY CMa shell_mass=0.1",
+    "parameter VY CMa shell_size=10^15 and 2 X 10^16"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-09T16:03:04+00:00",
+     "seconds": 12.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6e4a3023-ed35-44b7-b3d9-4c11494fd039",
+     "usage": {
+      "input_tokens": 23144,
+      "output_tokens": 1333,
+      "thinking_tokens": 419,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 19835,
+      "total_tokens": 24477,
+      "cost_usd": 0.1860094
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1983ApJ...264L..65D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new FCRAO observations of SiO isotopologue maser and thermal emission from the circumstellar envelope of the red supergiant VY CMa, and a 29SiO upper limit for NML Cyg.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We have detected strong maser emission from VY CMa in the 29 SiO / = 2-1, u = 0 transition."
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports FCRAO 14 m observations of SiO J=2-1 v=0 (28SiO, 29SiO, 30SiO) toward VY CMa: 29SiO and 28SiO maser emission was detected and 30SiO was not. It also gives a 29SiO non-detection toward the supergiant NML Cyg. The other sources (Orion, IRC +10216 and the AGB stars) are not evolved massive stars and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "FCRAO 14 m, cooled 3 mm receiver",
+    "spectral_coverage": "SiO J=2-1, v=0 lines of 28SiO, 29SiO (and 30SiO)",
+    "sensitivity": "",
+    "beam": "HPBW about 70\" at 86 GHz",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "The / = 2-1, ü = 0 lines of 28 SiO and 29 SiO were"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J=2-1, v=0"
+    ],
+    "region": "narrow maser emission at stellar velocity; possibly a rotating edge-on disk in the inner envelope",
+    "facility": "FCRAO 14 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We have detected strong maser emission from VY CMa in the 29 SiO / = 2-1, u = 0 transition."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=2-1, v=0"
+    ],
+    "region": "narrow maser component at stellar velocity plus broad, parabolically shaped thermal component from the expanding shell",
+    "facility": "FCRAO 14 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "Figure 2 shows the 28 SiO spectrum taken on 1982"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "J=2-1, v=0"
+    ],
+    "region": "",
+    "facility": "FCRAO 14 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.2",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (antenna temperature Ta, peak line limit)",
+      "method": "noise limit; 70\" beam",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. II",
+       "quote": "(~ 0.2 K)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We also looked for 30 SiO emission, but none was detected. Both the"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "J=2-1, v=0"
+    ],
+    "region": "",
+    "facility": "FCRAO 14 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.06",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (antenna temperature Ta, peak line limit)",
+      "method": "Table 2 upper limit; 70\" beam",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2",
+       "quote": "< 0.06"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "marized in Tables 1 and 2: NML Cyg, a supergiant"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "Reid and Dickinson 1976",
+    "note": "LSR stellar velocity from the 28SiO broad thermal component and the OH 1612 MHz maser"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1983ApJ...264L..65D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new FCRAO observations of SiO isotopologue maser and thermal emission from the circumstellar envelope of the red supergiant VY CMa, and a 29SiO upper limit for NML Cyg.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We have detected strong maser emission from VY CMa in the 29 SiO / = 2-1, u = 0 transition.\"}},\"targets\":[\"VY CMa\",\"NML Cyg\"],\"paper_notes\":\"The paper reports FCRAO 14 m observations of SiO J=2-1 v=0 (28SiO, 29SiO, 30SiO) toward VY CMa: 29SiO and 28SiO maser emission was detected and 30SiO was not. It also gives a 29SiO non-detection toward the supergiant NML Cyg. The other sources (Orion, IRC +10216 and the AGB stars) are not evolved massive stars and were not extracted.\",\"observations\":[{\"targets\":[\"VY CMa\",\"NML Cyg\"],\"facility\":\"FCRAO 14 m, cooled 3 mm receiver\",\"spectral_coverage\":\"SiO J=2-1, v=0 lines of 28SiO, 29SiO (and 30SiO)\",\"sensitivity\":\"\",\"beam\":\"HPBW about 70\\\" at 86 GHz\",\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"The / = 2-1, ü = 0 lines of 28 SiO and 29 SiO were\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"29SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J=2-1, v=0\"],\"region\":\"narrow maser emission at stellar velocity; possibly a rotating edge-on disk in the inner envelope\",\"facility\":\"FCRAO 14 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We have detected strong maser emission from VY CMa in the 29 SiO / = 2-1, u = 0 transition.\"}},{\"target\":\"VY CMa\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"J=2-1, v=0\"],\"region\":\"narrow maser component at stellar velocity plus broad, parabolically shaped thermal component from the expanding shell\",\"facility\":\"FCRAO 14 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"Figure 2 shows the 28 SiO spectrum taken on 1982\"}},{\"target\":\"VY CMa\",\"species\":\"30SiO\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"J=2-1, v=0\"],\"region\":\"\",\"facility\":\"FCRAO 14 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.2\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K (antenna temperature Ta, peak line limit)\",\"method\":\"noise limit; 70\\\" beam\",\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"(~ 0.2 K).\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We also looked for 30 SiO emission, but none was detected. Both the\"}},{\"target\":\"NML Cyg\",\"species\":\"29SiO\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"J=2-1, v=0\"],\"region\":\"\",\"facility\":\"FCRAO 14 m\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.06\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"K (antenna temperature Ta, peak line limit)\",\"method\":\"Table 2 upper limit; 70\\\" beam\",\"evidence\":{\"page\":3,\"location\":\"Table 2\",\"quote\":\"< 0.06\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"marized in Tables 1 and 2: NML Cyg, a supergiant\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"18\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18,\"origin\":\"adopted\",\"cited\":\"Reid and Dickinson 1976\",\"note\":\"LSR stellar velocity from the 28SiO broad thermal component and the OH 1612 MHz maser\"},{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1983ApJ...264L..65D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new FCRAO observations of SiO isotopologue maser and thermal emission from the circumstellar envelope of the red supergiant VY CMa, and a 29SiO upper limit for NML Cyg.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We have detected strong maser emission from VY CMa in the 29 SiO / = 2-1, u = 0 transition."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper reports FCRAO 14 m observations of SiO J=2-1 v=0 (28SiO, 29SiO, 30SiO) toward VY CMa: 29SiO and 28SiO maser emission was detected and 30SiO was not. It also gives a 29SiO non-detection toward the supergiant NML Cyg. The other sources (Orion, IRC +10216 and the AGB stars) are not evolved massive stars and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg"
+    ],
+    "facility": "FCRAO 14 m, cooled 3 mm receiver",
+    "spectral_coverage": "SiO J=2-1, v=0 lines of 28SiO, 29SiO (and 30SiO)",
+    "sensitivity": "",
+    "beam": "HPBW about 70\" at 86 GHz",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "The / = 2-1, ü = 0 lines of 28 SiO and 29 SiO were"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J=2-1, v=0"
+    ],
+    "region": "narrow maser emission at stellar velocity; possibly a rotating edge-on disk in the inner envelope",
+    "facility": "FCRAO 14 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We have detected strong maser emission from VY CMa in the 29 SiO / = 2-1, u = 0 transition."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "J=2-1, v=0"
+    ],
+    "region": "narrow maser component at stellar velocity plus broad, parabolically shaped thermal component from the expanding shell",
+    "facility": "FCRAO 14 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "Figure 2 shows the 28 SiO spectrum taken on 1982"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "J=2-1, v=0"
+    ],
+    "region": "",
+    "facility": "FCRAO 14 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.2",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (antenna temperature Ta, peak line limit)",
+      "method": "noise limit; 70\" beam",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. II",
+       "quote": "(~ 0.2 K)."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We also looked for 30 SiO emission, but none was detected. Both the"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.2",
+       "tokens": [
+        "0.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "29SiO",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "J=2-1, v=0"
+    ],
+    "region": "",
+    "facility": "FCRAO 14 m",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.06",
+      "error": "",
+      "limit": "upper",
+      "unit": "K (antenna temperature Ta, peak line limit)",
+      "method": "Table 2 upper limit; 70\" beam",
+      "evidence": {
+       "page": 3,
+       "location": "Table 2",
+       "quote": "< 0.06"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "marized in Tables 1 and 2: NML Cyg, a supergiant"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "0.06",
+       "tokens": [
+        "0.06"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 3,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "Reid and Dickinson 1976",
+    "note": "LSR stellar velocity from the 28SiO broad thermal component and the OH 1612 MHz maser",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "10^16-10^17",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Reid and Dickinson 1976; Morris et al. 1979",
+    "note": "radius of the spherical expanding shell producing the broad thermal 28SiO emission",
+    "audit": {
+     "tokens": [
+      "1016",
+      "1017"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_mass",
+    "value": "0.1",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 0.1,
+    "origin": "adopted",
+    "cited": "Herbig 1970",
+    "note": "mass of Herbig's model disk (inner/outer radii 10^15 and 2 x 10^16 cm, latitude +/-20 deg)",
+    "audit": {
+     "tokens": [
+      "0.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "10^15 and 2 X 10^16",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Herbig 1970",
+    "note": "inner and outer radii of Herbig's model disk",
+    "audit": {
+     "tokens": [
+      "1015",
+      "2",
+      "1016"
+     ],
+     "in_paper": false
+    }
+   }
+  ]
+ },
+ "year": 1983,
+ "audit_summary": {
+  "exact": 4
+ }
+}

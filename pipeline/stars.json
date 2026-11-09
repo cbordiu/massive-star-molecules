@@ -907,6 +907,24 @@
   }
  },
  {
+  "id": "a-her",
+  "status": "queued",
+  "names_seen": [
+   "a Her"
+  ],
+  "found_in": [
+   "1986ApJ...304..394Z"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "a Her",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "sesame": "vizier.cfa.harvard.edu",
+  "ascii": "a Her"
+ },
+ {
   "id": "ad-per",
   "status": "queued",
   "names_seen": [
@@ -1090,6 +1108,8 @@
    "1979ApJ...233L.135B",
    "1980ApJ...242L..25K",
    "1981ApJ...251..181J",
+   "1982ApJ...252..616K",
+   "1987ApJ...313..400H",
    "1994A&A...285..247B",
    "1994AJ....107..747G",
    "1994ApJ...428..329C",
@@ -1536,6 +1556,46 @@
    "[JPN2003] V223"
   ],
   "ascii": "BASW 19"
+ },
+ {
+  "id": "bc-cyg",
+  "status": "queued",
+  "names_seen": [
+   "BC Cyg"
+  ],
+  "found_in": [
+   "1986ApJ...304..394Z"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* BC Cyg",
+  "resolved_by": "BC Cyg",
+  "name": "BC Cyg",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "20 21 38.54",
+  "dec": "+37 31 58.9",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20BC%20Cyg",
+  "sesame": "vizier.cfa.harvard.edu",
+  "aliases": [
+   "2MASS J20213855+3731589",
+   "AAVSO 2017+37A",
+   "AG+37 1969",
+   "AN 75.1911",
+   "BD+37 3903",
+   "Cl Berkeley 87 78",
+   "DO 18917",
+   "GCRV 12716",
+   "GEN# +0.03703903",
+   "GSC 03152-01032",
+   "Gaia DR2 2060971294293250944",
+   "Gaia DR3 2060971294293250944",
+   "HIC 100404",
+   "HIP 100404",
+   "IRAS 20197+3722"
+  ],
+  "ascii": "BC Cyg"
  },
  {
   "id": "bd+14-3887",
@@ -4990,10 +5050,16 @@
    "1979ApJ...228..771M",
    "1979ApJ...229L..87B",
    "1980ApJ...240L.159M",
+   "1982ApJ...263..153C",
+   "1984ApJ...279..350B",
+   "1986ApJ...302L..23L",
+   "1987ApJ...312..290F",
+   "1992ApJ...392..249N",
    "1992ApJ...394..320S",
    "1994A&A...285..247B",
    "1995ApJ...448..416M",
    "1996MNRAS.280.1062O",
+   "1997MNRAS.291L..42S",
    "2001A&A...377..868B",
    "2003A&A...407..609K",
    "2007A&A...465..457C",
@@ -5087,6 +5153,24 @@
     "reason": "1984A&A...138..194U: 'GL2139 (IRC -10414), (l=17.55, b= -0.13)'; SIMBAD resolves AFGL 2139 and IRC -10414 to the same object (M7 I)."
    }
   }
+ },
+ {
+  "id": "irc-10420",
+  "status": "queued",
+  "names_seen": [
+   "IRC 10420"
+  ],
+  "found_in": [
+   "1987MNRAS.225..491C"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "IRC 10420",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "sesame": "vizier.cfa.harvard.edu",
+  "ascii": "IRC 10420"
  },
  {
   "id": "irc-10447",
@@ -6600,10 +6684,21 @@
    "1978ApJ...220L.113D",
    "1978ApJ...224..512S",
    "1979ApJ...233..119B",
+   "1983ApJ...264L..65D",
+   "1984MNRAS.207..611D",
+   "1985ApJ...290..660J",
+   "1986AJ.....92..416S",
+   "1987ApJ...323..749J",
+   "1987MNRAS.225..491C",
+   "1989ApJ...341L..91M",
+   "1991ApJ...377..647M",
    "1994A&A...285..247B",
    "1994MNRAS.270..958Y",
    "1995ApJ...448..416M",
    "1995ApJ...450L..67M",
+   "1996A&A...315L.217J",
+   "1996MNRAS.282..665R",
+   "1997A&A...317L..67I",
    "1997Ap&SS.251...55R",
    "1998IrAJ...25....7R",
    "2000ApJ...545L.149B",
@@ -6877,6 +6972,24 @@
   "ascii": "αOri"
  },
  {
+  "id": "p-cas",
+  "status": "queued",
+  "names_seen": [
+   "p Cas"
+  ],
+  "found_in": [
+   "1981ApJ...248..638L"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": false,
+  "name": "p Cas",
+  "type": "Evolved massive star",
+  "aliases": [],
+  "sesame": "vizier.cfa.harvard.edu",
+  "ascii": "p Cas"
+ },
+ {
   "id": "pmmr-41",
   "status": "queued",
   "names_seen": [
@@ -6923,6 +7036,7 @@
   ],
   "found_in": [
    "1977PASP...89..391W",
+   "1986ApJ...304..394Z",
    "2013ApJ...774..107K"
   ],
   "summary": "",
@@ -7170,7 +7284,9 @@
    "1977A&A....54..593B",
    "1977PASP...89..391W",
    "1978MNRAS.183..111C",
+   "1989ApJ...340..479B",
    "1994MNRAS.270..958Y",
+   "1997A&A...317L..67I",
    "1997Ap&SS.251...55R",
    "1998Ap&SS.255..293T",
    "1998IrAJ...25....7R",
@@ -8568,6 +8684,7 @@
    "V509 Cas"
   ],
   "found_in": [
+   "1981ApJ...248..638L",
    "2006ApJ...651.1130G",
    "2023Galax..11...76K",
    "2026ApJ..1010..128A"
@@ -8807,6 +8924,7 @@
   "status": "queued",
   "names_seen": [
    "VX Sagittarii",
+   "VX Sagittarius",
    "VX Sgr"
   ],
   "found_in": [
@@ -8818,10 +8936,22 @@
    "1979ApJ...231L..67M",
    "1980AJ.....85....9A",
    "1980ApJ...240L.159M",
+   "1982ApJ...256L..55S",
+   "1986AJ.....92..416S",
+   "1986ApJ...310..838A",
+   "1986MNRAS.220..513C",
+   "1987ApJ...323..749J",
+   "1987MNRAS.225..491C",
    "1989ApJ...336..822K",
+   "1990AJ.....99.1299W",
+   "1993AJ....105..284B",
    "1994A&A...285..247B",
    "1995ApJ...450L..67M",
+   "1996AJ....112..252Z",
+   "1997A&A...317L..67I",
    "1997Ap&SS.251...55R",
+   "1997MNRAS.288..945S",
+   "1998ApJ...494..400D",
    "1998IrAJ...25....7R",
    "2003A&A...407..609K",
    "2003MNRAS.344....1M",
@@ -8903,13 +9033,30 @@
    "1979MNRAS.186..197C",
    "1980AJ.....85..724M",
    "1980ApJ...240L.159M",
+   "1982ApJ...253..199B",
+   "1982ApJ...256L..55S",
+   "1983ApJ...264L..65D",
+   "1986AJ.....92..416S",
+   "1986ApJ...304..394Z",
+   "1987ApJ...323..749J",
+   "1987MNRAS.225..491C",
+   "1987PASP...99..839P",
+   "1988ApJ...329..511O",
+   "1988ApJ...330..374N",
+   "1989ApJ...341L..91M",
+   "1990AJ.....99.1299W",
+   "1990ApJ...350L..41M",
+   "1991ApJ...377..647M",
    "1992ApJ...394..320S",
+   "1993AJ....105..284B",
    "1994A&A...285..247B",
    "1994MNRAS.270..958Y",
    "1995ApJ...448..416M",
    "1995ApJ...450L..67M",
+   "1997A&A...317L..67I",
    "1997Ap&SS.251...55R",
    "1997MNRAS.287..663H",
+   "1998ApJ...507..384Z",
    "1998IrAJ...25....7R",
    "2000ApJ...543..868M",
    "2001ApJ...557..844H",
@@ -9201,11 +9348,13 @@
   "id": "woh-g-64",
   "status": "queued",
   "names_seen": [
+   "IRAS 04553-6825",
    "IRAS04553-6825",
    "WOH G64",
    "WOHG64"
   ],
   "found_in": [
+   "1986ApJ...306L..81W",
    "1996A&A...306L..29V",
    "1998A&A...337..141V",
    "2001A&A...368..950V",

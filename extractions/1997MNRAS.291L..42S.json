@@ -1,0 +1,536 @@
+{
+ "bibcode": "1997MNRAS.291L..42S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d6960609712fd0bd0fb989de0e509017328ffe0a7e1444c663b5a620b1215667",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 24513,
+    "sha256": "1b447fef22da7e31c16d75b2ea1b3d7e5459f97e348eb8fc180a1ea0a73ccad4"
+   }
+  },
+  "source_sha256": "1b447fef22da7e31c16d75b2ea1b3d7e5459f97e348eb8fc180a1ea0a73ccad4",
+  "started": "2026-11-09T16:23:34+00:00",
+  "finished": "2026-11-09T16:24:08+00:00",
+  "conversation_id": "77fdbfa5-405d-4cc2-a8c8-18a24243d69c",
+  "usage": {
+   "input_tokens": 20108,
+   "output_tokens": 2947,
+   "thinking_tokens": 876,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 15319,
+   "total_tokens": 23055,
+   "cost_usd": 0.1824574
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-09T16:23:57+00:00",
+    "seconds": 23.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "77fdbfa5-405d-4cc2-a8c8-18a24243d69c",
+    "usage": {
+     "input_tokens": 20108,
+     "output_tokens": 2947,
+     "thinking_tokens": 876,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 15319,
+     "total_tokens": 23055,
+     "cost_usd": 0.1824574
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "58166280995af698f892aeef987035a82868f85a4a21a1a134334afa07b244ef",
+   "notes": "I added the OH maser pumping efficiency (2.8 per cent, Sect. 4) as an 'other' quantity to the OH record; no species or stellar parameters were missing.",
+   "added": [
+    "quantity IRC+10420 OH other=2.8"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-09T16:24:08+00:00",
+     "seconds": 11.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "e95f3854-c4d2-4f37-ba58-88e7f5b48ab2",
+     "usage": {
+      "input_tokens": 32358,
+      "output_tokens": 1158,
+      "thinking_tokens": 450,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 29049,
+      "total_tokens": 33516,
+      "cost_usd": 0.2562214
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1997MNRAS.291L..42S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ISO SWS/LWS spectra of the far-infrared OH lines, plus a Nançay 1612-MHz maser measurement, in the circumstellar envelope of the F-type hypergiant IRC+10420.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The SWS spectrum clearly shows the 34.6-|xm doublet in absorption, and"
+   }
+  },
+  "targets": [
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper reports ISO SWS and LWS grating spectra of IRC+10420 that detect the OH far-infrared pumping lines: 34.6 µm in absorption and 79.2, 98.7, 119.3 and 163.2 µm in emission, with upper limits for other OH lines. It also reports a Nançay 1612-MHz OH maser flux. Everything is recorded as one OH record; the only values are line fluxes, photon rates and pumping efficiencies, so no quantities were extracted.",
+  "observations": [
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "ISO LWS (LWS01 grating)",
+    "spectral_coverage": "43-197 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "We obtained a 43-197 pm grating scan using the LWS01 AOT."
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "ISO SWS (SWS06 grating)",
+    "spectral_coverage": "29-45 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "SWS06\n\n29-45\n\n900"
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "ISO SWS (SWS02 line scan)",
+    "spectral_coverage": "34.35-34.90 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "SWS02\n\n34.35-34.90\n\n1600"
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "Nançay radio telescope",
+    "spectral_coverage": "OH 1612 MHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4",
+     "quote": "The integrated flux of IRC+10420 in the 1612-MHz maser line as"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10420",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "34.6 µm 2Π1/2(5/2)-2Π3/2(3/2) (absorption)",
+     "48.8 µm 2Π1/2(3/2)-2Π3/2(3/2) (not detected)",
+     "53.3 µm 2Π1/2(5/2)-2Π3/2(5/2) (not detected)",
+     "79.2 µm 2Π1/2(1/2)-2Π3/2(3/2)",
+     "84.5 µm 2Π3/2(7/2)-2Π3/2(5/2) (not detected)",
+     "96.3 µm 2Π1/2(3/2)-2Π3/2(5/2) (not detected)",
+     "98.7 µm 2Π1/2(5/2)-2Π1/2(3/2)",
+     "119.3 µm 2Π3/2(5/2)-2Π3/2(3/2)",
+     "163.2 µm 2Π1/2(3/2)-2Π1/2(1/2)",
+     "1612 MHz 2Π3/2(3/2) F=1-2 (maser)"
+    ],
+    "region": "circumstellar envelope (unresolved)",
+    "facility": "ISO SWS/LWS; Nançay",
+    "observations": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "The 34.6-pm absorption line and the emission lines in the\n\nresulting cascade (98.7,163.2 and 79.2 pm) are all clearly detected"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "F8 Ia+",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. (1973)",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "4-6",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0005,
+    "origin": "adopted",
+    "cited": "Oudmaijer et al. 1996",
+    "note": "derived from CO"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "28-63",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 28,
+    "origin": "adopted",
+    "cited": "Nedoluha & Bowers 1992",
+    "note": "from OH maser model: 28 km/s in the equatorial plane, 63 km/s along the polar axis"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "8700",
+    "unit": "au",
+    "limit": "none",
+    "numeric": 8700,
+    "origin": "adopted",
+    "cited": "Nedoluha & Bowers 1992",
+    "note": "semi-major axis of the oblate-spheroid OH maser shell"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1997MNRAS.291L..42S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new ISO SWS/LWS spectra of the far-infrared OH lines, plus a Nançay 1612-MHz maser measurement, in the circumstellar envelope of the F-type hypergiant IRC+10420.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The SWS spectrum clearly shows the 34.6-|xm doublet in absorption, and\"}},\"targets\":[\"IRC+10420\"],\"paper_notes\":\"The paper reports ISO SWS and LWS grating spectra of IRC+10420 that detect the OH far-infrared pumping lines: 34.6 µm in absorption and 79.2, 98.7, 119.3 and 163.2 µm in emission, with upper limits for other OH lines. It also reports a Nançay 1612-MHz OH maser flux. Everything is recorded as one OH record; the only values are line fluxes, photon rates and pumping efficiencies, so no quantities were extracted.\",\"observations\":[{\"targets\":[\"IRC+10420\"],\"facility\":\"ISO LWS (LWS01 grating)\",\"spectral_coverage\":\"43-197 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"We obtained a 43-197 pm grating scan using the LWS01 AOT.\"}},{\"targets\":[\"IRC+10420\"],\"facility\":\"ISO SWS (SWS06 grating)\",\"spectral_coverage\":\"29-45 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"SWS06\\n\\n29-45\\n\\n900\"}},{\"targets\":[\"IRC+10420\"],\"facility\":\"ISO SWS (SWS02 line scan)\",\"spectral_coverage\":\"34.35-34.90 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"SWS02\\n\\n34.35-34.90\\n\\n1600\"}},{\"targets\":[\"IRC+10420\"],\"facility\":\"Nançay radio telescope\",\"spectral_coverage\":\"OH 1612 MHz\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":5,\"location\":\"Sect. 4\",\"quote\":\"The integrated flux of IRC+10420 in the 1612-MHz maser line as\"}}],\"records\":[{\"target\":\"IRC+10420\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal_and_maser\",\"transitions\":[\"34.6 µm 2Π1/2(5/2)-2Π3/2(3/2) (absorption)\",\"48.8 µm 2Π1/2(3/2)-2Π3/2(3/2) (not detected)\",\"53.3 µm 2Π1/2(5/2)-2Π3/2(5/2) (not detected)\",\"79.2 µm 2Π1/2(1/2)-2Π3/2(3/2)\",\"84.5 µm 2Π3/2(7/2)-2Π3/2(5/2) (not detected)\",\"96.3 µm 2Π1/2(3/2)-2Π3/2(5/2) (not detected)\",\"98.7 µm 2Π1/2(5/2)-2Π1/2(3/2)\",\"119.3 µm 2Π3/2(5/2)-2Π3/2(3/2)\",\"163.2 µm 2Π1/2(3/2)-2Π1/2(1/2)\",\"1612 MHz 2Π3/2(3/2) F=1-2 (maser)\"],\"region\":\"circumstellar envelope (unresolved)\",\"facility\":\"ISO SWS/LWS; Nançay\",\"observations\":[0,1,2,3],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"The 34.6-pm absorption line and the emission lines in the\\n\\nresulting cascade (98.7,163.2 and 79.2 pm) are all clearly detected\"}}],\"stellar_parameters\":[{\"target\":\"IRC+10420\",\"param\":\"spectral_type\",\"value\":\"F8 Ia+\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. (1973)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"distance\",\"value\":\"4-6\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Jones et al. (1993)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Jones et al. (1993)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0005,\"origin\":\"adopted\",\"cited\":\"Oudmaijer et al. 1996\",\"note\":\"derived from CO\"},{\"target\":\"IRC+10420\",\"param\":\"expansion_velocity\",\"value\":\"28-63\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":28,\"origin\":\"adopted\",\"cited\":\"Nedoluha & Bowers 1992\",\"note\":\"from OH maser model: 28 km/s in the equatorial plane, 63 km/s along the polar axis\"},{\"target\":\"IRC+10420\",\"param\":\"shell_size\",\"value\":\"8700\",\"unit\":\"au\",\"limit\":\"none\",\"numeric\":8700,\"origin\":\"adopted\",\"cited\":\"Nedoluha & Bowers 1992\",\"note\":\"semi-major axis of the oblate-spheroid OH maser shell\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1997MNRAS.291L..42S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ISO SWS/LWS spectra of the far-infrared OH lines, plus a Nançay 1612-MHz maser measurement, in the circumstellar envelope of the F-type hypergiant IRC+10420.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The SWS spectrum clearly shows the 34.6-|xm doublet in absorption, and"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper reports ISO SWS and LWS grating spectra of IRC+10420 that detect the OH far-infrared pumping lines: 34.6 µm in absorption and 79.2, 98.7, 119.3 and 163.2 µm in emission, with upper limits for other OH lines. It also reports a Nançay 1612-MHz OH maser flux. Everything is recorded as one OH record; the only values are line fluxes, photon rates and pumping efficiencies, so no quantities were extracted.",
+  "observations": [
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "ISO LWS (LWS01 grating)",
+    "spectral_coverage": "43-197 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.2",
+     "quote": "We obtained a 43-197 pm grating scan using the LWS01 AOT."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "ISO SWS (SWS06 grating)",
+    "spectral_coverage": "29-45 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "SWS06\n\n29-45\n\n900"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "ISO SWS (SWS02 line scan)",
+    "spectral_coverage": "34.35-34.90 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "SWS02\n\n34.35-34.90\n\n1600"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "Nançay radio telescope",
+    "spectral_coverage": "OH 1612 MHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 4",
+     "quote": "The integrated flux of IRC+10420 in the 1612-MHz maser line as"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10420",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal_and_maser",
+    "transitions": [
+     "34.6 µm 2Π1/2(5/2)-2Π3/2(3/2) (absorption)",
+     "48.8 µm 2Π1/2(3/2)-2Π3/2(3/2) (not detected)",
+     "53.3 µm 2Π1/2(5/2)-2Π3/2(5/2) (not detected)",
+     "79.2 µm 2Π1/2(1/2)-2Π3/2(3/2)",
+     "84.5 µm 2Π3/2(7/2)-2Π3/2(5/2) (not detected)",
+     "96.3 µm 2Π1/2(3/2)-2Π3/2(5/2) (not detected)",
+     "98.7 µm 2Π1/2(5/2)-2Π1/2(3/2)",
+     "119.3 µm 2Π3/2(5/2)-2Π3/2(3/2)",
+     "163.2 µm 2Π1/2(3/2)-2Π1/2(1/2)",
+     "1612 MHz 2Π3/2(3/2) F=1-2 (maser)"
+    ],
+    "region": "circumstellar envelope (unresolved)",
+    "facility": "ISO SWS/LWS; Nançay",
+    "observations": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2.8",
+      "error": "",
+      "limit": "none",
+      "unit": "per cent (OH maser pumping efficiency: ratio of 1612-MHz maser photon rate to 79.2-µm pump-line photon rate)",
+      "method": "ratio of observed photon emission rates in the 1612-MHz maser line and the 79.2-µm line",
+      "evidence": {
+       "page": 5,
+       "location": "Sect. 4",
+       "quote": "present observations, this ratio is 2.8 per cent."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "The 34.6-pm absorption line and the emission lines in the\n\nresulting cascade (98.7,163.2 and 79.2 pm) are all clearly detected"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": [
+      {
+       "value": "2.8",
+       "tokens": [
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "F8 Ia+",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. (1973)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "4-6",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4",
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0005,
+    "origin": "adopted",
+    "cited": "Oudmaijer et al. 1996",
+    "note": "derived from CO",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "28-63",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 28,
+    "origin": "adopted",
+    "cited": "Nedoluha & Bowers 1992",
+    "note": "from OH maser model: 28 km/s in the equatorial plane, 63 km/s along the polar axis",
+    "audit": {
+     "tokens": [
+      "28",
+      "63"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "8700",
+    "unit": "au",
+    "limit": "none",
+    "numeric": 8700,
+    "origin": "adopted",
+    "cited": "Nedoluha & Bowers 1992",
+    "note": "semi-major axis of the oblate-spheroid OH maser shell",
+    "audit": {
+     "tokens": [
+      "8700"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1997,
+ "audit_summary": {
+  "exact": 1
+ }
+}

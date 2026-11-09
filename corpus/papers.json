@@ -790,6 +790,30 @@
   "control": false
  },
  {
+  "bibcode": "1981ApJ...248..638L",
+  "title": "Circumstellar shells of luminous supergiants. I. Carbon monoxide in rho CAS and HR 8752.",
+  "year": 1981,
+  "first_author": "Lambert, D. L.",
+  "second_author": "Hinkle, K. H.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "248",
+  "page": "638",
+  "doi": "10.1086/159189",
+  "arxiv": null,
+  "citations": 64,
+  "stars": [
+   "p-cas",
+   "v509-cas"
+  ],
+  "target_ids": {
+   "p Cas": "p-cas",
+   "HR 8752": "v509-cas"
+  },
+  "search_year": 1981,
+  "control": false
+ },
+ {
   "bibcode": "1981ApJ...251..181J",
   "title": "Model for the circumstellar gas around alpha Orionis.",
   "year": 1981,
@@ -809,6 +833,120 @@
    "a Ori": "alf-ori"
   },
   "search_year": 1981,
+  "control": false
+ },
+ {
+  "bibcode": "1982ApJ...252..616K",
+  "title": "Mass loss from evolved stars. I. Observations of 17 stars in the CO(2-1) line.",
+  "year": 1982,
+  "first_author": "Knapp, G. R.",
+  "second_author": "Phillips, T. G.",
+  "n_authors": 7,
+  "journal": "The Astrophysical Journal",
+  "volume": "252",
+  "page": "616",
+  "doi": "10.1086/159589",
+  "arxiv": null,
+  "citations": 289,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "a Ori": "alf-ori"
+  },
+  "search_year": 1982,
+  "control": false
+ },
+ {
+  "bibcode": "1982ApJ...253..199B",
+  "title": "VLBI observations of the main line OH masers in VY CMa.",
+  "year": 1982,
+  "first_author": "Benson, J. M.",
+  "second_author": "Mutel, R. L.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal",
+  "volume": "253",
+  "page": "199",
+  "doi": "10.1086/159624",
+  "arxiv": null,
+  "citations": 19,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 1982,
+  "control": false
+ },
+ {
+  "bibcode": "1982ApJ...256L..55S",
+  "title": "Nearly simultaneous observations of vibrationally excited J=1-O, J=2-1,J=3-2, and J=4-3 SiO masers.",
+  "year": 1982,
+  "first_author": "Schwartz, P. R.",
+  "second_author": "Zuckerman, B.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "256",
+  "page": "L55",
+  "doi": "10.1086/183795",
+  "arxiv": null,
+  "citations": 31,
+  "stars": [
+   "vy-cma",
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 1982,
+  "control": false
+ },
+ {
+  "bibcode": "1982ApJ...263..153C",
+  "title": "Stokes polarimetry of main-line OH emission from stellar masers.",
+  "year": 1982,
+  "first_author": "Claussen, M. J.",
+  "second_author": "Fix, J. D.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal",
+  "volume": "263",
+  "page": "153",
+  "doi": "10.1086/160490",
+  "arxiv": null,
+  "citations": 26,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC +10420": "irc-+10420"
+  },
+  "search_year": 1982,
+  "control": false
+ },
+ {
+  "bibcode": "1983ApJ...264L..65D",
+  "title": "SiO isotopic maser emission from VY Canis Majoris.",
+  "year": 1983,
+  "first_author": "Deguchi, S.",
+  "second_author": "Good, J.",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "264",
+  "page": "L65",
+  "doi": "10.1086/183945",
+  "arxiv": null,
+  "citations": 29,
+  "stars": [
+   "vy-cma",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1983,
   "control": false
  },
  {
@@ -835,6 +973,334 @@
    "GL 2999": "as-501"
   },
   "search_year": 1984,
+  "control": false
+ },
+ {
+  "bibcode": "1984ApJ...279..350B",
+  "title": "VLA observations of 1612 and 1667 MHz OH masers associated with IRC +10420.",
+  "year": 1984,
+  "first_author": "Bowers, P. F.",
+  "second_author": null,
+  "n_authors": 1,
+  "journal": "The Astrophysical Journal",
+  "volume": "279",
+  "page": "350",
+  "doi": "10.1086/161895",
+  "arxiv": null,
+  "citations": 41,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC +10420": "irc-+10420"
+  },
+  "search_year": 1984,
+  "control": false
+ },
+ {
+  "bibcode": "1984MNRAS.207..611D",
+  "title": "MERLIN observations of the asymmetrical OH envelope around NML Cygnus.",
+  "year": 1984,
+  "first_author": "Diamond, P. J.",
+  "second_author": "Norris, R. P.",
+  "n_authors": 3,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "207",
+  "page": "611",
+  "doi": "10.1093/mnras/207.3.611",
+  "arxiv": null,
+  "citations": 34,
+  "stars": [
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1984,
+  "control": false
+ },
+ {
+  "bibcode": "1985ApJ...290..660J",
+  "title": "The circumstellar H2O maser emission associated with four late-type stars.",
+  "year": 1985,
+  "first_author": "Johnston, K. J.",
+  "second_author": "Spencer, J. H.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "290",
+  "page": "660",
+  "doi": "10.1086/163023",
+  "arxiv": null,
+  "citations": 46,
+  "stars": [
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1985,
+  "control": false
+ },
+ {
+  "bibcode": "1986AJ.....92..416S",
+  "title": "Monitoring observations of selected SIO maser sources at 7mm wavelength : 1977-1979.",
+  "year": 1986,
+  "first_author": "Snyder, L. E.",
+  "second_author": "Jewell, P. R.",
+  "n_authors": 5,
+  "journal": "The Astronomical Journal",
+  "volume": "92",
+  "page": "416",
+  "doi": "10.1086/114169",
+  "arxiv": null,
+  "citations": 13,
+  "stars": [
+   "vy-cma",
+   "vx-sgr",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1986,
+  "control": false
+ },
+ {
+  "bibcode": "1986ApJ...302L..23L",
+  "title": "New OH Observations of the Supergiant IRC +10420",
+  "year": 1986,
+  "first_author": "Lewis, B. M.",
+  "second_author": "Terzian, Y.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "302",
+  "page": "L23",
+  "doi": "10.1086/184629",
+  "arxiv": null,
+  "citations": 20,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC +10420": "irc-+10420"
+  },
+  "search_year": 1986,
+  "control": false
+ },
+ {
+  "bibcode": "1986ApJ...304..394Z",
+  "title": "Carbon Monoxide Emission from Stars in the IRAS and Revised AFGL Catalogs. I. Mass Loss Driven by Radiation Pressure on Dust Grains",
+  "year": 1986,
+  "first_author": "Zuckerman, B.",
+  "second_author": "Dyck, H. M.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal",
+  "volume": "304",
+  "page": "394",
+  "doi": "10.1086/164173",
+  "arxiv": null,
+  "citations": 167,
+  "stars": [
+   "vy-cma",
+   "a-her",
+   "bc-cyg",
+   "pz-cas"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "a Her": "a-her",
+   "BC Cyg": "bc-cyg",
+   "PZ Cas": "pz-cas"
+  },
+  "search_year": 1986,
+  "control": false
+ },
+ {
+  "bibcode": "1986ApJ...306L..81W",
+  "title": "Detection of an OH/IR Star in the Large Magellanic Cloud",
+  "year": 1986,
+  "first_author": "Wood, P. R.",
+  "second_author": "Bessell, M. S.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "306",
+  "page": "L81",
+  "doi": "10.1086/184710",
+  "arxiv": null,
+  "citations": 48,
+  "stars": [
+   "woh-g-64"
+  ],
+  "target_ids": {
+   "IRAS 04553-6825": "woh-g-64"
+  },
+  "search_year": 1986,
+  "control": false
+ },
+ {
+  "bibcode": "1986ApJ...310..838A",
+  "title": "Physical conditions near red giant and supergiant stars : an interpretation of SiO VLBI maps.",
+  "year": 1986,
+  "first_author": "Alcock, Charles",
+  "second_author": "Ross, Randy R.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal",
+  "volume": "310",
+  "page": "838",
+  "doi": "10.1086/164737",
+  "arxiv": null,
+  "citations": 44,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 1986,
+  "control": false
+ },
+ {
+  "bibcode": "1986MNRAS.220..513C",
+  "title": "MERLIN observations of the circumstellar envelope of VX Sagittarius.",
+  "year": 1986,
+  "first_author": "Chapman, J. M.",
+  "second_author": "Cohen, R. J.",
+  "n_authors": 2,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "220",
+  "page": "513",
+  "doi": "10.1093/mnras/220.3.513",
+  "arxiv": null,
+  "citations": 172,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sagittarius": "vx-sgr"
+  },
+  "search_year": 1986,
+  "control": false
+ },
+ {
+  "bibcode": "1987ApJ...312..290F",
+  "title": "Infrared Spectroscopy of IRC +10420",
+  "year": 1987,
+  "first_author": "Fix, John D.",
+  "second_author": "Cobb, Michael L.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal",
+  "volume": "312",
+  "page": "290",
+  "doi": "10.1086/164872",
+  "arxiv": null,
+  "citations": 23,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC +10420": "irc-+10420"
+  },
+  "search_year": 1987,
+  "control": false
+ },
+ {
+  "bibcode": "1987ApJ...313..400H",
+  "title": "CO in the Circumstellar Envelope of Alpha Orionis",
+  "year": 1987,
+  "first_author": "Huggins, P. J.",
+  "second_author": null,
+  "n_authors": 1,
+  "journal": "The Astrophysical Journal",
+  "volume": "313",
+  "page": "400",
+  "doi": "10.1086/164977",
+  "arxiv": null,
+  "citations": 40,
+  "stars": [
+   "alf-ori"
+  ],
+  "target_ids": {
+   "Alpha Ori": "alf-ori"
+  },
+  "search_year": 1987,
+  "control": false
+ },
+ {
+  "bibcode": "1987ApJ...323..749J",
+  "title": "High-Excitation SiO Masers in Evolved Stars",
+  "year": 1987,
+  "first_author": "Jewell, Philip R.",
+  "second_author": "Dickinson, Dale F.",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal",
+  "volume": "323",
+  "page": "749",
+  "doi": "10.1086/165868",
+  "arxiv": null,
+  "citations": 40,
+  "stars": [
+   "vy-cma",
+   "vx-sgr",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1987,
+  "control": false
+ },
+ {
+  "bibcode": "1987MNRAS.225..491C",
+  "title": "Narrow polarized components in the OH 1612-MHz maser emission from supergiant OH-IR sources.",
+  "year": 1987,
+  "first_author": "Cohen, R. J.",
+  "second_author": "Downs, G.",
+  "n_authors": 7,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "225",
+  "page": "491",
+  "doi": "10.1093/mnras/225.3.491",
+  "arxiv": null,
+  "citations": 86,
+  "stars": [
+   "vy-cma",
+   "vx-sgr",
+   "irc-10420",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr",
+   "IRC 10420": "irc-10420",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1987,
+  "control": false
+ },
+ {
+  "bibcode": "1987PASP...99..839P",
+  "title": "TiO molecular emission in the spectrum of VY Canis Majoris.",
+  "year": 1987,
+  "first_author": "Phillips, John G.",
+  "second_author": "Davis, Sumner P.",
+  "n_authors": 2,
+  "journal": "Publications of the Astronomical Society of the Pacific",
+  "volume": "99",
+  "page": "839",
+  "doi": "10.1086/132045",
+  "arxiv": null,
+  "citations": 29,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 1987,
   "control": false
  },
  {
@@ -867,6 +1333,50 @@
    "He 3-1359": "hd-327083",
    "BI Cru": "bi-cru",
    "AG Car": "ag-car"
+  },
+  "search_year": 1988,
+  "control": false
+ },
+ {
+  "bibcode": "1988ApJ...329..511O",
+  "title": "The Laboratory Spectrum of the PS Radical and Related Astronomical Search",
+  "year": 1988,
+  "first_author": "Ohishi, Masatoshi",
+  "second_author": "Yamamoto, Satoshi",
+  "n_authors": 10,
+  "journal": "The Astrophysical Journal",
+  "volume": "329",
+  "page": "511",
+  "doi": "10.1086/166396",
+  "arxiv": null,
+  "citations": 29,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 1988,
+  "control": false
+ },
+ {
+  "bibcode": "1988ApJ...330..374N",
+  "title": "A Sensitive Line Search in Circumstellar Envelopes",
+  "year": 1988,
+  "first_author": "Nguyen-Quang-Rieu",
+  "second_author": "Deguchi, S.",
+  "n_authors": 7,
+  "journal": "The Astrophysical Journal",
+  "volume": "330",
+  "page": "374",
+  "doi": "10.1086/166477",
+  "arxiv": null,
+  "citations": 31,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
   },
   "search_year": 1988,
   "control": false
@@ -940,6 +1450,144 @@
   "control": false
  },
  {
+  "bibcode": "1989ApJ...340..479B",
+  "title": "Envelope Structures and Optical/Radio Positions of Cool Stars",
+  "year": 1989,
+  "first_author": "Bowers, P. F.",
+  "second_author": "Johnston, K. J.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "340",
+  "page": "479",
+  "doi": "10.1086/167411",
+  "arxiv": null,
+  "citations": 84,
+  "stars": [
+   "s-per"
+  ],
+  "target_ids": {
+   "S Per": "s-per"
+  },
+  "search_year": 1989,
+  "control": false
+ },
+ {
+  "bibcode": "1989ApJ...341L..91M",
+  "title": "Hot Water around Late-Type Stars: Detection of Two Millimeter-Wave Emission Lines from the nu 2 Vibrationally Excited State",
+  "year": 1989,
+  "first_author": "Menten, Karl M.",
+  "second_author": "Melnick, Gary J.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "341",
+  "page": "L91",
+  "doi": "10.1086/185465",
+  "arxiv": null,
+  "citations": 52,
+  "stars": [
+   "vy-cma",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1989,
+  "control": false
+ },
+ {
+  "bibcode": "1990AJ.....99.1299W",
+  "title": "Absolute Positions of SiO Masers",
+  "year": 1990,
+  "first_author": "Wright, M. C. H.",
+  "second_author": "Carlstrom, J. E.",
+  "n_authors": 4,
+  "journal": "The Astronomical Journal",
+  "volume": "99",
+  "page": "1299",
+  "doi": "10.1086/115418",
+  "arxiv": null,
+  "citations": 44,
+  "stars": [
+   "vy-cma",
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 1990,
+  "control": false
+ },
+ {
+  "bibcode": "1990ApJ...350L..41M",
+  "title": "Submillimeter Water Masers",
+  "year": 1990,
+  "first_author": "Menten, Karl M.",
+  "second_author": "Melnick, Gary J.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal Letters",
+  "volume": "350",
+  "page": "L41",
+  "doi": "10.1086/185663",
+  "arxiv": null,
+  "citations": 89,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 1990,
+  "control": false
+ },
+ {
+  "bibcode": "1991ApJ...377..647M",
+  "title": "321 GHz Submillimeter Water Masers around Evolved Stars",
+  "year": 1991,
+  "first_author": "Menten, Karl M.",
+  "second_author": "Melnick, Gary J.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal",
+  "volume": "377",
+  "page": "647",
+  "doi": "10.1086/170392",
+  "arxiv": null,
+  "citations": 55,
+  "stars": [
+   "vy-cma",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1991,
+  "control": false
+ },
+ {
+  "bibcode": "1992ApJ...392..249N",
+  "title": "VLA Observations of 1612 and 1665 MHz OH Masers Associated with IRC +10420",
+  "year": 1992,
+  "first_author": "Nedoluha, G. E.",
+  "second_author": "Bowers, P. F.",
+  "n_authors": 2,
+  "journal": "The Astrophysical Journal",
+  "volume": "392",
+  "page": "249",
+  "doi": "10.1086/171423",
+  "arxiv": null,
+  "citations": 50,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC +10420": "irc-+10420"
+  },
+  "search_year": 1992,
+  "control": false
+ },
+ {
   "bibcode": "1992ApJ...394..320S",
   "title": "SO and SO 2 in Mass-Loss Envelopes of Red Giants: Probes of Nonequilibrium Circumstellar Chemistry and Mass-Loss Rates",
   "year": 1992,
@@ -961,6 +1609,30 @@
    "IRC +10420": "irc-+10420"
   },
   "search_year": 1992,
+  "control": false
+ },
+ {
+  "bibcode": "1993AJ....105..284B",
+  "title": "Position and Distributions of Water Masers Around Late-Type Stars",
+  "year": 1993,
+  "first_author": "Bowers, P. F.",
+  "second_author": "Claussen, M. J.",
+  "n_authors": 3,
+  "journal": "The Astronomical Journal",
+  "volume": "105",
+  "page": "284",
+  "doi": "10.1086/116426",
+  "arxiv": null,
+  "citations": 65,
+  "stars": [
+   "vy-cma",
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 1993,
   "control": false
  },
  {
@@ -1159,12 +1831,56 @@
   "page": "L29",
   "doi": "10.48550/arXiv.astro-ph/9601041",
   "arxiv": "astro-ph/9601041",
-  "citations": 33,
+  "citations": 34,
   "stars": [
    "woh-g-64"
   ],
   "target_ids": {
    "IRAS04553-6825": "woh-g-64"
+  },
+  "search_year": 1996,
+  "control": false
+ },
+ {
+  "bibcode": "1996A&A...315L.217J",
+  "title": "The ISO-SWS spectrum of NML Cyg.",
+  "year": 1996,
+  "first_author": "Justtanont, K.",
+  "second_author": "de Jong, T.",
+  "n_authors": 12,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "315",
+  "page": "L217",
+  "doi": null,
+  "arxiv": null,
+  "citations": 66,
+  "stars": [
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1996,
+  "control": false
+ },
+ {
+  "bibcode": "1996AJ....112..252Z",
+  "title": "The Spatial Distribution of Circularly Polarized 1612 MHz OH Maser Emission From VX SGR",
+  "year": 1996,
+  "first_author": "Zell, Philip J.",
+  "second_author": "Fix, John D.",
+  "n_authors": 2,
+  "journal": "The Astronomical Journal",
+  "volume": "112",
+  "page": "252",
+  "doi": "10.1086/118007",
+  "arxiv": null,
+  "citations": 12,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
   },
   "search_year": 1996,
   "control": false
@@ -1224,6 +1940,56 @@
   "control": false
  },
  {
+  "bibcode": "1996MNRAS.282..665R",
+  "title": "Proper motions of water vapour masers and bipolar outflow from NML Cygni",
+  "year": 1996,
+  "first_author": "Richards, A. M. S.",
+  "second_author": "Yates, J. A.",
+  "n_authors": 3,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "282",
+  "page": "665",
+  "doi": "10.1093/mnras/282.2.665",
+  "arxiv": null,
+  "citations": 56,
+  "stars": [
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1996,
+  "control": false
+ },
+ {
+  "bibcode": "1997A&A...317L..67I",
+  "title": "Detection of compact water maser spots around late-type stars.",
+  "year": 1997,
+  "first_author": "Imai, H.",
+  "second_author": "Sasao, T.",
+  "n_authors": 18,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "317",
+  "page": "L67",
+  "doi": null,
+  "arxiv": null,
+  "citations": 28,
+  "stars": [
+   "s-per",
+   "vy-cma",
+   "vx-sgr",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "S Per": "s-per",
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1997,
+  "control": false
+ },
+ {
   "bibcode": "1997Ap&SS.251...55R",
   "title": "Maser Mapping and Dust Properties of Red Supergiant Winds",
   "year": 1997,
@@ -1274,6 +2040,50 @@
   "control": false
  },
  {
+  "bibcode": "1997MNRAS.288..945S",
+  "title": "Polarization structure of the OH 1612-MHz maser envelope of VXSagittarii",
+  "year": 1997,
+  "first_author": "Szymczak, M.",
+  "second_author": "Cohen, R. J.",
+  "n_authors": 2,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "288",
+  "page": "945",
+  "doi": "10.1093/mnras/288.4.945",
+  "arxiv": null,
+  "citations": 37,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 1997,
+  "control": false
+ },
+ {
+  "bibcode": "1997MNRAS.291L..42S",
+  "title": "Detection by ISO of the far-infrared OH maser pumping lines in IRC+10420",
+  "year": 1997,
+  "first_author": "Sylvester, R. J.",
+  "second_author": "Barlow, M. J.",
+  "n_authors": 11,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "291",
+  "page": "L42",
+  "doi": "10.1093/mnras/291.3.L42",
+  "arxiv": null,
+  "citations": 32,
+  "stars": [
+   "irc-+10420"
+  ],
+  "target_ids": {
+   "IRC+10420": "irc-+10420"
+  },
+  "search_year": 1997,
+  "control": false
+ },
+ {
   "bibcode": "1998A&A...337..141V",
   "title": "Discovery of H_2O maser emission from the red supergiant IRAS04553-6825 in the Large Magellanic Cloud",
   "year": 1998,
@@ -1285,7 +2095,7 @@
   "page": "141",
   "doi": "10.48550/arXiv.astro-ph/9806203",
   "arxiv": "astro-ph/9806203",
-  "citations": 26,
+  "citations": 27,
   "stars": [
    "woh-g-64"
   ],
@@ -1343,6 +2153,50 @@
    "KK Per": "kk-per",
    "SU Per": "su-per",
    "S Per": "s-per"
+  },
+  "search_year": 1998,
+  "control": false
+ },
+ {
+  "bibcode": "1998ApJ...494..400D",
+  "title": "VLBI Imaging of the 86 GHz SiO Maser Emission in the Circumstellar Envelope of VX Sagittarii",
+  "year": 1998,
+  "first_author": "Doeleman, Sheperd S.",
+  "second_author": "Lonsdale, Colin J.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "494",
+  "page": "400",
+  "doi": "10.1086/305199",
+  "arxiv": null,
+  "citations": 30,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 1998,
+  "control": false
+ },
+ {
+  "bibcode": "1998ApJ...507..384Z",
+  "title": "Rapid Fluctuations of Water Maser Emission in VY Canis Majoris",
+  "year": 1998,
+  "first_author": "Zheng, Xing Wu",
+  "second_author": "Scalise, Eugenio, Jr.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "507",
+  "page": "384",
+  "doi": "10.1086/306292",
+  "arxiv": null,
+  "citations": 6,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
   },
   "search_year": 1998,
   "control": false
@@ -2813,7 +3667,7 @@
   "page": "1055",
   "doi": "10.1051/0004-6361:200810036",
   "arxiv": "0806.3557",
-  "citations": 112,
+  "citations": 111,
   "stars": [
    "pmmr-41",
    "sv-hv-2084",
@@ -3289,7 +4143,7 @@
   "page": "A18",
   "doi": "10.1051/0004-6361/200913771",
   "arxiv": "1008.1083",
-  "citations": 242,
+  "citations": 244,
   "stars": [
    "nml-cyg",
    "alf-ori",
@@ -3347,7 +4201,7 @@
   "page": "L93",
   "doi": "10.1088/2041-8205/712/1/L93",
   "arxiv": null,
-  "citations": 94,
+  "citations": 95,
   "stars": [
    "vy-cma"
   ],
@@ -3601,7 +4455,7 @@
   "page": "A56",
   "doi": "10.1051/0004-6361/201015397",
   "arxiv": "1010.4419",
-  "citations": 36,
+  "citations": 37,
   "stars": [
    "s-per"
   ],
@@ -4425,7 +5279,7 @@
   "page": "A113",
   "doi": "10.1051/0004-6361/201220290",
   "arxiv": "1301.4344",
-  "citations": 79,
+  "citations": 80,
   "stars": [
    "vy-cma"
   ],
@@ -6955,7 +7809,7 @@
   "page": "L88",
   "doi": "10.1093/mnrasl/slad138",
   "arxiv": "2401.12404",
-  "citations": 13,
+  "citations": 14,
   "stars": [
    "alf-ori"
   ],
