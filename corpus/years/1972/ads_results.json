@@ -1,0 +1,49 @@
+{
+ "year": 1972,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-28T18:04:47+00:00",
+ "counts": {
+  "Q1": 2
+ },
+ "hits": [
+  {
+   "bibcode": "1972AcA....22..103Z",
+   "title": "On the Stationary Mass Outflow from Stars. I. The Computational Method and the Results for 1 M<SUB>☉</SUB> Star",
+   "year": 1972,
+   "authors": [
+    "Żytkow, A."
+   ],
+   "n_authors": 1,
+   "pub": "Acta Astronomica",
+   "volume": "22",
+   "page": "103",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1972ApJ...177..473R",
+   "title": "Core Helium Burning in Massive Stars",
+   "year": 1972,
+   "authors": [
+    "Robertson, J. W."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "177",
+   "page": "473",
+   "doi": "10.1086/151724",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

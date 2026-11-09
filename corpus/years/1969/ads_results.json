@@ -1,0 +1,69 @@
+{
+ "year": 1969,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-28T18:05:55+00:00",
+ "counts": {
+  "Q1": 3
+ },
+ "hits": [
+  {
+   "bibcode": "1969AcA....19....1P",
+   "title": "Envelopes of Red Supergiants",
+   "year": 1969,
+   "authors": [
+    "Paczyński, B."
+   ],
+   "n_authors": 1,
+   "pub": "Acta Astronomica",
+   "volume": "19",
+   "page": "1",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1969ApJ...157..673S",
+   "title": "An Explanation for the Blue Sequence of Variable Stars",
+   "year": 1969,
+   "authors": [
+    "Stothers, Richard",
+    "Simon, Norman R."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "157",
+   "page": "673",
+   "doi": "10.1086/150105",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1969ApJ...158..281G",
+   "title": "The Lowell Suspect White Dwarfs",
+   "year": 1969,
+   "authors": [
+    "Greenstein, Jesse L."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "158",
+   "page": "281",
+   "doi": "10.1086/150191",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

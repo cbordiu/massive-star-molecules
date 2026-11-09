@@ -1,0 +1,30 @@
+{
+ "year": 1971,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-28T18:05:09+00:00",
+ "counts": {
+  "Q1": 1
+ },
+ "hits": [
+  {
+   "bibcode": "1971AcA....21....1P",
+   "title": "Evolution of Single Stars. IV. Helium Stars",
+   "year": 1971,
+   "authors": [
+    "Paczyński, B."
+   ],
+   "n_authors": 1,
+   "pub": "Acta Astronomica",
+   "volume": "21",
+   "page": "1",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

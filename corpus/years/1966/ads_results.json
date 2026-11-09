@@ -1,0 +1,30 @@
+{
+ "year": 1966,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-28T18:15:14+00:00",
+ "counts": {
+  "Q1": 1
+ },
+ "hits": [
+  {
+   "bibcode": "1966ApJ...143..828W",
+   "title": "New C^{13} Indicators in Stellar Spectra",
+   "year": 1966,
+   "authors": [
+    "Wyller, Arne A."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "143",
+   "page": "828",
+   "doi": "10.1086/148560",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

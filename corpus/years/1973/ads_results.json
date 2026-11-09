@@ -1,0 +1,30 @@
+{
+ "year": 1973,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-28T18:04:24+00:00",
+ "counts": {
+  "Q1": 1
+ },
+ "hits": [
+  {
+   "bibcode": "1973ApJ...186..149C",
+   "title": "Optical interstellar lines in dark clouds.",
+   "year": 1973,
+   "authors": [
+    "Cohen, J. G."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "186",
+   "page": "149",
+   "doi": "10.1086/152483",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}

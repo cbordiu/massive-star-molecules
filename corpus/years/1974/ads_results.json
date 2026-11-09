@@ -1,0 +1,50 @@
+{
+ "year": 1974,
+ "query_version": 4,
+ "protocol": "docs/protocol.md, version 8 (2026-10-18)",
+ "run": "2026-10-28T18:03:59+00:00",
+ "counts": {
+  "Q1": 2
+ },
+ "hits": [
+  {
+   "bibcode": "1974A&A....33...21B",
+   "title": "Population type and evolutionary state of carbon stars.",
+   "year": 1974,
+   "authors": [
+    "Barbaro, G.",
+    "Dallaporta, N."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "33",
+   "page": "21",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  },
+  {
+   "bibcode": "1974PThPh..52..453N",
+   "title": "Penetration of Convective Envelope into Stellar Core and Existence of Neutrino Loss",
+   "year": 1974,
+   "authors": [
+    "Nomoto, K."
+   ],
+   "n_authors": 1,
+   "pub": "Progress of Theoretical Physics",
+   "volume": "52",
+   "page": "453",
+   "doi": "10.1143/PTP.52.453",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1
+  }
+ ]
+}
