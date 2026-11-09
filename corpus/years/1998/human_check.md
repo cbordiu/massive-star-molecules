@@ -48,3 +48,19 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 28 | 1998MNRAS.298..131B | The 10-μm profile of molecular-cloud and diffuse ISM silicate dust | A exclude EX-ISM; B exclude EX-ISM | towards the heavily reddened supergiant Cyg OB2 no. 12 | agree |  |
 | 29 | 1998MNRAS.299..625O | Red supergiants in the LMC - II. Spectrophotometry and model atmospheres | A exclude EX-PHOT; B exclude EX-PHOT | The molecular bands of the member stars are often rather weak, i.e. many of these are not M- but K-type supergiants. | agree |  |
 | 30 | 1998PASP..110..637D | Gamma-Ray Line Emission from Radioactive Isotopes in Stars and Galaxies | A exclude EX-NOMOL; B exclude EX-TARGET | the absence of gamma-rays from the closest Wolf-Rayet star, WR 11, in the Vela region is puzzling | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (5)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 31 | 1998ApJ...494..400D | VLBI Imaging of the 86 GHz SiO Maser Emission in the Circumstellar Envelope of V | **maser** A exclude EX-MASER; B exclude EX-MASER | VLBI Imaging of the 86 GHz SiO Maser Emission in the Circumstellar Envelope of VX Sagittarii | agree |  |
+| 32 | 1998ApJ...507..384Z | Rapid Fluctuations of Water Maser Emission in VY Canis Majoris | **maser** A exclude EX-MASER; B exclude EX-MASER | short timescale monitoring of the 22 GHz water maser emission in VY CMa | agree |  |
+| 33 | 1998MNRAS.297..497T | The circumstellar magnetic field of VX Sagittarii | **maser** A exclude EX-MASER; B exclude EX-MASER | OH maser emission from the circumstellar envelope of the M-type supergiant VX Sagittarii has been mapped at 1612 MHz | agree |  |
+| 34 | 1998MNRAS.299..319R | MERLIN observations of water maser proper motions in VY Canis Majoris | **maser** A exclude EX-MASER; B exclude EX-MASER | MERLIN observations of the 22-GHz water masers in the circumstellar envelope of the supergiant VY CMa | agree |  |
+| 35 | 1998Sci...279..844J | Water in Betelgeuse and Antares | A maybe MAYBE; B maybe MAYBE | Water in Betelgeuse and Antares | agree |  |

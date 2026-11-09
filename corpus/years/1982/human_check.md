@@ -29,3 +29,31 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 9 | 1982MNRAS.199P..15F | Ultraviolet spectra of planetary nebulae. VIII. The C/O abundance ratio in the r | A exclude EX-TARGET; B exclude EX-TARGET | The Ring nebula (NGC 6720) has been observed with the International Ultraviolet Explorer satellite. | agree |  |
 | 10 | 1982MNRAS.201..451S | The carbon and nitrogen abundances in WN and WC Wolf-rayet stars. | A exclude EX-NOMOL; B exclude EX-NOMOL | New ultraviolet spectroscopy obtained with the IUE satellite of helium, carbon and nitrogen lines in six WN and four WC stars | agree |  |
 | 11 | 1982PASP...94..789T | Berkeley 87, a heavily-obscured young cluster associated with the ON2star-format | A exclude EX-NOMOL; B exclude EX-ISM | UBV photometry is given for 39 photoelectrically observed and 66 photographically observed stars lying in the open cluster Berkeley 87. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (6)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 12 | 1982A&A...115..253B | The angular diameter of Betelgeuse. | **split** A maybe MAYBE; B exclude EX-PHOT | The TiO related diameter variations evidenced are not consistent with the effective temperature of 3900 K | agree | needs full text assessment |
+| 13 | 1982ApJ...252..616K | Mass loss from evolved stars. I. Observations of 17 stars in the CO(2-1) line. | A include IN; B include IN | Four of the stars (R Leo, R LMi, RX Boo, and Alpha Ori) are detected as CO sources for the first time. | agree |  |
+| 14 | 1982ApJ...253..199B | VLBI observations of the main line OH masers in VY CMa. | **maser** A exclude EX-MASER; B exclude EX-MASER | A series of VLBI observations of the VY CMa 1665 MHz and 1667 MHz main line OH masers was conducted | agree |  |
+| 15 | 1982ApJ...256L..55S | Nearly simultaneous observations of vibrationally excited J=1-O, J=2-1,J=3-2, an | **maser** A exclude EX-MASER; B exclude EX-MASER | Nearly simultaneous observations of vibrationally excited J=1-O, J=2-1,J=3-2, and J=4-3 SiO masers. | agree |  |
+| 16 | 1982ApJ...262..201R | Observations of the first-overtone silicon monoxide bands in late-type stars. | **split** A include IN; B exclude EX-PHOT | The highly luminous supergiants S Per and RW Cep may have the SiO bands in emission, while VY CMa, VX Sgr, and NML Cyg have featureless spectra at the resolutio | agree |  |
+| 17 | 1982ApJ...263..153C | Stokes polarimetry of main-line OH emission from stellar masers. | **maser** A exclude EX-MASER; B exclude EX-MASER | Eight stars were observed in all four Stokes parameters at one or both of the main lines of OH maser emission. | agree | needs full text assessment |
+
+### Excluded by both screeners: sample top-up, 4 more for 14 of 14 (seed 1982)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 18 | 1982A&A...108..412H | An HII region near NML Cygnus. | A exclude EX-NOMOL; B exclude EX-NOMOL | an extended continuum radio source near NML Cygnus has been detected at 21 cm | agree |  |
+| 19 | 1982Afz....18..375B | The atmosphere of Canopus. I - Model of the atmosphere and distribution of the m | A exclude EX-NOMOL; B exclude EX-NOMOL | lines of the ions Ti II, Cr II, and Fe II lead to higher values of the microturbulence velocity than the Fe I lines | agree |  |
+| 20 | 1982ApJ...256..189L | Lithium in late-type giants. II. 31 M giants and supergiants. | A exclude EX-PHOT; B exclude EX-PHOT | A spectrum-synthesis technique accounting for TiO line blanketing and extracting Li abundances was developed | agree |  |
+| 21 | 1982MNRAS.198..385L | The light and spectrum variations of VX Sgr, an exctremely cool supergiant. | A exclude EX-PHOT; B exclude EX-PHOT | The spectral type from near-IR bands of TiO and VO ranges from M5.5 at maximum light to M9.8 at minimum | agree |  |

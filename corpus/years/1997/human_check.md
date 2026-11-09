@@ -47,3 +47,22 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 27 | 1997MNRAS.292...86D | The WC10 central stars CPD-56 deg8032 and He 2-113 - I. Distances and nebular pa | A exclude EX-TARGET; B exclude EX-TARGET | We present the results of an analysis of the WC10 central stars CPD-56 deg8032 and He 2-113 and of their surrounding planetary nebulae (PNe). | agree |  |
 | 28 | 1997NuPhA.621..453L | The Evolutionary History of a 25 M<SUB>solar</SUB> Star | A exclude EX-THEORY; B exclude EX-THEORY | We present the first test evolution of a massive star (25 M<SUB>solar</SUB>) having a solar chemical composition | agree |  |
 | 29 | 1997PASP..109.1069V | A Near Infrared Study of Blue Dwarf Galaxies | A exclude EX-TARGET; B exclude EX-TARGET | We have used new imaging and spectroscopy in the near infrared to study both the star formation history and the excitation mechanism of the near infrared lines  | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (8)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 30 | 1997A&A...317L..67I | Detection of compact water maser spots around late-type stars. | **maser** A exclude EX-MASER; B exclude EX-MASER | we detected compact water masers around three semiregular variables R Crt, RT Vir and RX Boo and two supergiants VY CMa and VX Sgr | agree |  |
+| 31 | 1997Ap&SS.251..255M | Carbon-Bearing Molecules in Oxygen-Rich Circumstellar Envelopes | **split** A exclude EX-TARGET; B maybe MAYBE | Carbon-Bearing Molecules in Oxygen-Rich Circumstellar Envelopes | agree | needs full text assessment |
+| 32 | 1997Ap&SS.251..271S | Detection of the Far-IR Pumping Lines for OH Masers | **split** A exclude EX-TARGET; B maybe MAYBE | Detection of the Far-IR Pumping Lines for OH Masers | agree |  |
+| 33 | 1997ApJ...481..420M | Nonuniform Dust Outflow Observed around Infrared Object NML Cygni | **split** A exclude EX-NOMOL; B maybe MAYBE | New observations reported also include multiple 8-13 μm spectra taken from 1994-1995 | overturn | no molecular detections |
+| 34 | 1997IBVS.4499....1M | Near IR TiO Band Photometry of alpha Ori, 1996-1997 | **split** A maybe MAYBE; B exclude EX-PHOT | Near IR TiO Band Photometry of alpha Ori, 1996-1997 | agree | needs full text assessment |
+| 35 | 1997MNRAS.288..945S | Polarization structure of the OH 1612-MHz maser envelope of VXSagittarii | **maser** A exclude EX-MASER; B exclude EX-MASER | OH maser emission from the supergiant star VXSgr has been mapped in both senses of circular polarization at 1612MHz | agree |  |
+| 36 | 1997MNRAS.291L..42S | Detection by ISO of the far-infrared OH maser pumping lines in IRC+10420 | A include IN; B include IN | The SWS spectrum clearly shows the 34.6-μm doublet in absorption, and the ensuing rotational cascade lines at 98.7, 163 and 79 μm are clearly detected in emissi | agree |  |
+| 37 | 1997PASP..109.1286M | The Circumstellar Environment of Evolved Stars as Revealed by Studies of Circums | **maser** A exclude EX-MASER; B exclude EX-MASER | multi-epoch very long baseline interferometric (VLBI) study of water masers located in the extended atmospheres of seven evolved stars | agree |  |

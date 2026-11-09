@@ -44,3 +44,19 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 24 | 1996MNRAS.281..406K | The stability of Wolf-Rayet stars | A exclude EX-THEORY; B exclude EX-THEORY | A comprehensive linear stability analysis of models for Wolf-Rayet stars is presented. | agree |  |
 | 25 | 1996NewA....1..215L | Near-IR spectral evolution of dusty starburst galaxies | A exclude EX-TARGET; B exclude EX-TARGET | Near-IR spectral evolution of dusty starburst galaxies | agree |  |
 | 26 | 1996PASP..108..223B | The Stellar Population at the Galactic Center and the Mass Distribution in the I | A exclude EX-NOMOL; B exclude EX-CITED | K band (2.2 micron) spectra are also presented for the He I emission-line sources at the Galactic center | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (5)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 27 | 1996A&A...315L.217J | The ISO-SWS spectrum of NML Cyg. | A include IN; B include IN | These include ro-vibrational lines of H_2_O at 2.7 and 6.2μm, of OH between 3 and 3.5μm and a deep absorption band of CO_2_ at 4.26μm. | agree |  |
+| 28 | 1996AJ....112..252Z | The Spatial Distribution of Circularly Polarized 1612 MHz OH Maser Emission From | **maser** A exclude EX-MASER; B exclude EX-MASER | We have used the VLA to observe the 1612 MHz OH emission from the M supergiant VX Sgr in both right and left circular polarization. | agree |  |
+| 29 | 1996AJ....112..301L | Circumstellar HCN Emission From Two Unusual Carbon Stars: IRC+10401 and AFGL 223 | **split** A include IN; B exclude EX-TARGET | Interferometric observations of HCN (J=1-0) emission from the circumstellar envelopes of two enshrouded carbon stars have been performed. | agree |  |
+| 30 | 1996ApJ...472..806J | Dust Particle Size Distributions around Oxygen-rich Mass-losing Red Giants | **maser** A exclude EX-MASER; B exclude EX-MASER | by using published data for the spatial extents of the circumstellar OH masers to compare with measures of the near-infrared sizes | overturn | no molecular detections |
+| 31 | 1996MNRAS.282..665R | Proper motions of water vapour masers and bipolar outflow from NML Cygni | **maser** A exclude EX-MASER; B exclude EX-MASER | MERLIN observations of the 22-GHz H_2O masers in the circumstellar envelope of the supergiant NML Cyg | agree |  |

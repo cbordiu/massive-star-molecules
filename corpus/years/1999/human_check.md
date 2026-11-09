@@ -43,3 +43,22 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 23 | 1999ApJ...522..387Y | The Molecular Envelope of the Helix Nebula | A exclude EX-TARGET; B exclude EX-TARGET | The close relationship found between the structure of the envelope and the ionized nebula underscores the important role of neutral gas in determining the morph | agree |  |
 | 24 | 1999OAP....12..175C | Black Hole X-ray Binaries | A exclude EX-NOMOL; B exclude EX-TARGET | Masses of black holes in 13 X-ray binary systems determined by different authors are summarized and compared with those of WR stars in close binary systems | agree |  |
 | 25 | 1999PASP..111.1049G | Massive Stars: Their Environment and Formation | A exclude EX-TARGET; B exclude EX-TARGET | we review the physical characteristics of the environment around recently formed massive stars | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (8)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 26 | 1999A&A...347L..35R | Preliminary results on the circumstellar envelopes of alpha ORI and R Leo from C | A include IN; B include IN | CO 4.6 mu m vibration-rotational lines are detected in fluorescent emission from the inner regions of the Betelgeuse (<ASTROBJ>alpha Orionis</ASTROBJ>) | agree |  |
+| 27 | 1999A&A...348..888C | Near IR spectroscopy of candidate B[e]/X-ray binaries | A include IN; B include IN | emission is seen from Na i and CO, which implies regions of the circumstellar environment with much lower excitation temperatures and higher densities | agree |  |
+| 28 | 1999A&AT...18...77B | H2O maser emission of the M-type supergiant VX Sgr | **maser** A exclude EX-MASER; B exclude EX-MASER | The profiles of the H2O line have a complex structure typical for H2O masers associated with late-type supergiants. | agree |  |
+| 29 | 1999ARep...43..311P | Observations of late-type variable stars in the water-vapor radio line. The supe | **maser** A exclude EX-MASER; B include IN | Observations of late-type variable stars in the water-vapor radio line. The supergiant VX Sagittarii | agree |  |
+| 30 | 1999ApJ...517L.147N | Infrared Space Observatory Observations of Far-Infrared Rotational Emission Line | A include IN; B include IN | We report the detection of numerous far-infrared emission lines of water vapor toward the supergiant star VY Canis Majoris. | agree |  |
+| 31 | 1999ApJ...521..261M | Mid-Infrared Spectra of Late-Type Stars: Long-Term Evolution | **split** A exclude EX-NOMOL; B maybe MAYBE | although there is one case (VY CMa) in which the silicate feature has almost completely disappeared. | overturn | no molecular detections |
+| 32 | 1999NewAR..43..563M | VLBI Observations of OH stars: S Persei | **maser** A exclude EX-MASER; B exclude EX-MASER | The masers in three stars, S Per, OH53.6-0.2 and VXSgr, were observed in the main lines of OH at λ18 cm in March 1997 | agree |  |
+| 33 | 1999PASJ...51..587I | VLBA Observation of SiO Masers in the M Giant IRC -10414 | **split** **maser** A exclude EX-MASER; B exclude EX-TARGET | We have mapped an M giant star, IRC -10414, in the SiO J=1-0 v=1 line at 43.1 GHz with the VLBA | agree |  |

@@ -37,3 +37,27 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 17 | 1990FCPh...14..321H | Formation and Early Evolution of Massive Stars | A exclude EX-TARGET; B exclude EX-TARGET | Observations of very young massive stars 4.1 Massive isothermal protostars 4.2 BN-type objects | agree |  |
 | 18 | 1990Natur.343..238I | Unusually low heavy-element abundance found in the blue compact dwarf galaxy SBS | A exclude EX-TARGET; B exclude EX-TARGET | Unusually low heavy-element abundance found in the blue compact dwarf galaxy SBS0335-052 | agree |  |
 | 19 | 1990RMxAA..20...85K | The IUE spectrum of the Wolf-Rayet system HD 193077. | A exclude EX-ISM; B exclude EX-ISM | The interstellar-line spectrum contains a large variety of atomic and ionic species, ranging from C I to Si IV and C IV, and CO. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 20 | 1990AJ.....99.1299W | Absolute Positions of SiO Masers | **maser** A exclude EX-MASER; B exclude EX-MASER | The Hat Creek millimeter array was used to measure the absolute radio positions of the ν= 1, J = 2 - 1 (ν = 86 GHz) SiO masers toward nine stars | agree |  |
+| 21 | 1990ApJ...350L..41M | Submillimeter Water Masers | **maser** A exclude EX-MASER; B exclude EX-MASER | In all cases, probably, maser action is observed. | agree |  |
+
+### Excluded by both screeners: sample top-up, 4 more for 23 of 23 (seed 1990)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 22 | 1990A&A...238..256P | A model for the wind of the M supergiant VX Sagittarii. | A exclude EX-THEORY; B exclude EX-THEORY | has been modeled using the linearized theory of stellar winds driven by short period sound waves | agree |  |
+| 23 | 1990ApJ...352L...9N | Interpretation of the Newly Discovered Submillimeter Water Maser | A exclude EX-THEORY; B exclude EX-THEORY | Collisional pumping in a circumstellar envelope can account for the observed 321 GHz maser emission in the supergiant star VY CMa. | agree |  |
+| 24 | 1990ApJ...363..554M | Hot and Cold Gas toward Young Stellar Objects | A exclude EX-TARGET; B exclude EX-TARGET | High-resolution M band spectra are presented for the seven embedded IR sources | agree |  |
+| 25 | 1990MNRAS.242...98M | Spectrophotometry of the shell around AG Carinae. | A exclude EX-NOMOL; B exclude EX-NOMOL | Emission-line diagnostics are used to derive extinction, electron temperatures, and densities for various positions in the nebula. | agree |  |

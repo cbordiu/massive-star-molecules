@@ -34,3 +34,29 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 14 | 1992GeCoA..56.1715V | Isotopic, optical, and trace element properties of large single SiC grains from  | A exclude EX-TARGET; B exclude EX-TARGET | AGB stars are the more likely candidates | agree |  |
 | 15 | 1992MNRAS.254..369D | Stokes parameters of radiation propagating through an aligned gaseous-dust mediu | A exclude EX-NOMOL; B exclude EX-THEORY | Interpretation of polarimetric observation of the light scattered by circumstellar dust around the red supergiant Alpha Orionis is presented. | agree |  |
 | 16 | 1992Metic..27Q.197A | Trace Elements in Interstellar SiC: Evidence for an AGB Star Origin | A exclude EX-TARGET; B exclude EX-TARGET | Trace Elements in Interstellar SiC: Evidence for an AGB Star Origin | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (5)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 17 | 1992A&A...262..491L | Interferometric observations of SiO V = 0 thermal emission from evolved stars. | A include IN; B include IN | Interferometric observations of the SiO v = 0 J = 2-1 emission from the O-rich evolved stars RX Boo, VY CMa, R Cas, Omicron Cet, NML Cyg, W Hya, R Leo, IK Tau,  | agree |  |
+| 18 | 1992Ap&SS.192...53Y | The Circumstellar Envelope of Vx-Sagittarii | A maybe MAYBE; B maybe MAYBE | The Circumstellar Envelope of Vx-Sagittarii | agree | needs full text assessment |
+| 19 | 1992ApJ...392..249N | VLA Observations of 1612 and 1665 MHz OH Masers Associated with IRC +10420 | **maser** A exclude EX-MASER; B exclude EX-MASER | VLA observations at 1612 and 1665 MHz in right and left circular polarizations obtained for the OH masers associated with the highly luminous supergiant IRC + 1 | agree |  |
+| 20 | 1992ApJ...401L.109C | High-Excitation 29SiO and 30SiO Maser Emission | **maser** A exclude EX-MASER; B exclude EX-MASER | first detection of strong maser emission from high-J rotational levels of the v = 1, 2 vibrationally excited states of (Si-30)O and (Si-29)O | agree |  |
+| 21 | 1992PASJ...44L.259M | VLBI Observations of the Two SiO Maser Lines from MU Cephei | **maser** A exclude EX-MASER; B exclude EX-MASER | VLBI observations of two SiO maser lines, namely the v=1 and v=2, J=1--0, have been made | agree |  |
+
+### Excluded by both screeners: sample top-up, 3 more for 17 of 17 (seed 1992)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 22 | 1992AJ....103.1346W | CCD observations of additional interstellar lines in stars associated with the V | A exclude EX-ISM; B exclude EX-ISM | Nine stars from the Vela Remnant and seven stars in the Eta Carinae complex are examined with CCD spectrograms with high signal-to-noise ratios for data regardi | agree |  |
+| 23 | 1992ApJ...387..701G | Time Variations in Millimeter-Wave Radio Recombination Lines from the Be Star MW | A exclude EX-NOMOL; B exclude EX-NOMOL | Observations of the 1-mm radio recombination lines (RRLs) MWC 349 from December 1989 through May 1991 are reported. | agree |  |
+| 24 | 1992ApJ...392L..75J | The Nature of Dust around the Post--Asymptotic Giant Branch Objects HD 161796 an | A exclude EX-TARGET; B exclude EX-TARGET | Ground-based 7.4-24-micron spectra of two post-AGB objects, HD 161796 and HD 179821, are reported | agree |  |

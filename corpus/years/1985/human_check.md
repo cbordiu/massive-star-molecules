@@ -25,3 +25,24 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 5 | 1985ApJ...290..449S | Spatial variations in the physical conditions in the giant extragalactic HII reg | A exclude EX-TARGET; B exclude EX-TARGET | The giant extragalactic H II region NGC 5471 in M 101 has been observed with high spatial resolution at both optical and radio wavelengths. | agree |  |
 | 6 | 1985ApJ...292..148T | The young open cluster STOCK 16 : an example of star formation in an elephant tr | A exclude EX-NOMOL; B exclude EX-TARGET | The nearby Cepheid V378 Cen and the W-R stars MR 44 and MR 45 are confirmed as nonmembers of Stock 16 | agree |  |
 | 7 | 1985IrAJ...17..128L | Evolutionary Effects on the Surface Abundances of Early-Type Supergiants | A exclude EX-NOMOL; B exclude EX-NOMOL | LTE analysis of the visible spectrum of two extreme B-type supergiants, HD 148379 (B1.5 Ia) and HD 157038 (B3 Ia) | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 8 | 1985ApJ...290..660J | The circumstellar H2O maser emission associated with four late-type stars. | **maser** A exclude EX-MASER; B exclude EX-MASER | The positions and structure of H2O maser associated with four long-period stars were measured using the VLA | agree |  |
+
+### Excluded by both screeners: sample top-up, 2 more for 9 of 9 (seed 1985)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 9 | 1985ApJ...295L..21R | An image reconstruction of alpha Orionis. | A exclude EX-NOMOL; B exclude EX-NOMOL | The interferometric image reconstruction indicates that dust condensation may well occur close to the stellar disk. | agree |  |
+| 10 | 1985PJAB...61..237F | μ Cep as an Indicator of the Telluric H<SUB>2</SUB>O Lines in the Photographic I | A exclude EX-ISM; B exclude EX-ISM | μ Cep as an Indicator of the Telluric H<SUB>2</SUB>O Lines in the Photographic Infrared Spectral Region | agree |  |

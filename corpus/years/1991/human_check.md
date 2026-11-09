@@ -36,3 +36,25 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 16 | 1991IrAJ...20...60R | The Chemical Composition of the Magellanic Clouds from Stellar Studies | A exclude EX-TARGET; B exclude EX-NOMOL | Results obtained from stellar studies of the chemical composition in the Magellanic Clouds are discussed. | agree |  |
 | 17 | 1991QJRAS..32..217M | Massive stars in galaxies. | A exclude EX-CITED; B exclude EX-CITED | Recent observational evidence regarding the evolution of massive stars is reviewed in terms of its implications on understanding the stellar sequence. | agree |  |
 | 18 | 1991RMxAA..22..197G | The nuclear ring of the barred galaxy NGC 1326. | A exclude EX-TARGET; B exclude EX-TARGET | The nuclear ring of the barred galaxy NGC 1326. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (3)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 19 | 1991A&A...249..465L | S Persei : optical and water maser variability - 1984 to 1990. | **maser** A exclude EX-MASER; B exclude EX-MASER | The dozen H2O maser features show complex variations in intensity with many of the features varying independently of one another. | agree |  |
+| 20 | 1991ApJ...377..647M | 321 GHz Submillimeter Water Masers around Evolved Stars | **maser** A exclude EX-MASER; B exclude EX-MASER | Maser action is almost certainly involved in all the cases | agree |  |
+| 21 | 1991JRASC..85..191F | Detection of a new submillimetre water maser transition toward the supergiant VY | **maser** A exclude EX-MASER; B exclude EX-MASER | Detection of a new submillimetre water maser transition toward the supergiant VY CMa. | agree |  |
+
+### Excluded by both screeners: sample top-up, 1 more for 17 of 17 (seed 1991)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 22 | 1991ApJ...382..606R | The Temperature of the Circumstellar Envelope of Alpha Orionis | A exclude EX-THEORY; B exclude EX-THEORY | The processes that heat and cool the circumstellar envelope of Alpha Ori are analyzed and the temperature calculated as a function of distance from the star. | agree |  |

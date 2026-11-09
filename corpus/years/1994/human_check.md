@@ -35,3 +35,19 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 15 | 1994Icar..112..303A | Kupier Prize Lecture: Sources of Solar-System Carbon | A exclude EX-TARGET; B exclude EX-TARGET | We have tried to deconvolve Solar-System carbon into its sources, on the basis of C <SUP>12</SUP>/C <SUP>13</SUP> ratios | agree |  |
 | 16 | 1994MNRAS.268..821L | Infrared spectroscopy of Wolf-Rayet galaxies. | A exclude EX-TARGET; B exclude EX-TARGET | the molecular hydrogen emission in NGC 5253 is dominated by a low-density photodissociation region | agree |  |
 | 17 | 1994Metic..29Q.512N | Dust from Oxygen-rich Stars | A exclude EX-TARGET; B exclude EX-TARGET | We have previously reported the identification of eight presolar Al- rich oxide grains, out of 2000 measured in an acid residue of the Tieschitz ordinary chondr | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (5)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 18 | 1994A&A...281..451L | A search for SiO, OH, CO and HCN radio emission from silicate-carbon stars. | A include IN; B include IN | only the M supergiant VX Sgr was detected in CO | agree |  |
+| 19 | 1994ApJ...422..626H | High-Resolution 6450--24500 Angstrom Spectra of eta Carinae | A include IN; B include IN | excludes the lower ionization required for Fe I, the CO band heads, and the infrared Ca II triplet, which are not detected | agree |  |
+| 20 | 1994ApJ...428L..29M | Circular and Linear Polarization of the SiO Masers in VY Canis Majoris | **maser** A exclude EX-MASER; B exclude EX-MASER | The circular and linear polarization parameters of the SiO masers in VY CMa have been measured in the v = 1, J = 2 - 1 (86 GHz) and v = 1, J = 1 - 0 (43 GHz) tr | agree |  |
+| 21 | 1994ApJS...92..189B | VLA Positions and Distributions of H 2O Masers Associated with 15 Mira and Semir | **split** **maser** A exclude EX-TARGET; B exclude EX-MASER | Results of VLA observations of 22 GHz H2O masers associated with 15 Mira and semiregular variables are reported. | agree |  |
+| 22 | 1994JKAS...27..133L | Time Variation of SiO(v = 1, J = 2-1) Masers of Long Period Variables | **maser** A exclude EX-MASER; B exclude EX-MASER | We have detected a SiO maser line(v = 1, J = 2-1) for 15 stars out of about 80 long period variables | agree |  |

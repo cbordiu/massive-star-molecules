@@ -30,3 +30,26 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 10 | 1983NInfo..52..107T | On the Nature of the Symbiotic Stars | A exclude EX-THEORY; B exclude EX-TARGET | Conditions necessary for appearance and discovery of the symbiotic star phenomenon within the model of a binary consisting of a red (super) giant of 3 M_sun | agree |  |
 | 11 | 1983PAZh....9..230T | Abundances in the envelopes of massive stars undergoing mass loss | A exclude EX-THEORY; B exclude EX-THEORY | The evolution of the chemical composition of the envelope of a 64 M_sun; star losing mass with the rate of ≡10<SUP>-5</SUP> M_sun;/year has been studied numeric | agree |  |
 | 12 | 1983SSRv...36..173C | Gamma-Rays from Active Regions in the Galaxy - the Possible Contribution of Stel | A exclude EX-THEORY; B exclude EX-THEORY | we first briefly review the current knowledge on the energetics of strong stellar winds from O and Wolf-Rayet stars | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (4)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 13 | 1983A&A...124L...4D | The peculiar circumstellar envelope around IRC+10420. | **maser** A exclude EX-MASER; B exclude EX-MASER | MERLIN observations of the 1612 MHz OH maser emission from the unusual source IRC+10420 | agree |  |
+| 14 | 1983ApJ...264L..65D | SiO isotopic maser emission from VY Canis Majoris. | **maser** A exclude EX-MASER; B exclude EX-MASER | SiO isotopic maser emission from VY Canis Majoris. | agree |  |
+| 15 | 1983MNRAS.203.1207F | The infrared variability of OH 0739-14. | **maser** A exclude EX-MASER; B exclude EX-MASER | There is some evidence that this is a supergiant system resembling VY CMa. | agree | needs full text assessment (uncertain source nature) |
+| 16 | 1983MNRAS.205.1207W | Circumstellar CO emission at 2.3 μm in BI Cru, He 3-1138 and He 3-1359. | **split** A exclude EX-TARGET; B maybe MAYBE | Circumstellar CO emission at 2.3 μm in BI Cru, He 3-1138 and He 3-1359. | overturn | no massive stars |
+
+### Excluded by both screeners: sample top-up, 1 more for 12 of 12 (seed 1983)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 17 | 1983MNRAS.203..125C | Circumstellar silicon chemistry and the SiO maser. | A exclude EX-THEORY; B exclude EX-THEORY | Si-chemistry is studied in the steady-state approximation, and some simple results concerning time-scales, shell optical depths and photoelectric heating rates  | agree |  |

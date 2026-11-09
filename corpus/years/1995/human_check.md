@@ -34,3 +34,21 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 14 | 1995MNRAS.276.1101A | The nebular spectrum of BD+303639, 0.36-1.05 mum | A exclude EX-TARGET; B exclude EX-TARGET | The dusty young low-excitation planetary nebula BD +303639, denoted as `Campbell's hydrogen envelope star' | agree |  |
 | 15 | 1995PASP..107.1130G | On the Relationship between Star Formation and Activity in Galaxies | A exclude EX-TARGET; B exclude EX-TARGET | On the Relationship between Star Formation and Activity in Galaxies | agree |  |
 | 16 | 1995PThPh..94..663H | Supernova Nucleosynthesis in Massive Stars | A exclude EX-THEORY; B exclude EX-TARGET | Presupernova models and nucleosynthesis in massive stars are reviewd in the context of supernovae. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (7)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 17 | 1995A&A...293..594B | Accurate radio positions of SiO masers. | **maser** A exclude EX-MASER; B exclude EX-MASER | Highly accurate radio positions of the v=1, J=2-1 SiO maser sources observed with the IRAM interferometer toward 13 late-type stars | agree |  |
+| 18 | 1995A&A...299..583C | The molecular gas content of the Keyhole nebula. | A include IN; B include IN | We report the detection of molecular gas emission associated with the Keyhole nebula located near Eta Carinae. | overturn | not massive star related |
+| 19 | 1995Ap&SS.224..281H | The Physical and Chemical Properties of Circumstellar Envelopes | **split** A maybe MAYBE; B exclude EX-TARGET | The Physical and Chemical Properties of Circumstellar Envelopes | agree | needs full text assessment |
+| 20 | 1995Ap&SS.224..469G | The SiO Masers and Dust Shell of VX SGR | **maser** A maybe MAYBE; B exclude EX-MASER | The SiO Masers and Dust Shell of VX SGR | agree |  |
+| 21 | 1995Ap&SS.224..521M | Mid-Infrared Imaging Polarimetry and Circumstellar Magnetic Fields | **split** A exclude EX-NOMOL; B maybe MAYBE | Mid-Infrared Imaging Polarimetry and Circumstellar Magnetic Fields | overturn | no molecular detections |
+| 22 | 1995ApJ...449..365G | Interferometric Observations of the SiO Masers and Dust Shell of VX Sagittarii | **maser** A exclude EX-MASER; B exclude EX-MASER | VLBI observations at 7 mm wavelength of the SiO maser emission (J = 1 → 0, υ = 1) in the circumstellar envelope of the late-type variable star VX Sagittarii | agree |  |
+| 23 | 1995MNRAS.277L..67G | Detection of SiO J=7-6 maser emission | **split** **maser** A exclude EX-MASER; B exclude EX-TARGET | The first detections of the v=1 and v=2, J=7-6 SiO maser transitions at 300 GHz are reported. | overturn | not massive star related |

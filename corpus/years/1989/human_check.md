@@ -33,3 +33,30 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 13 | 1989GeCoA..53.3273Z | Interstellar SiC in the Murchison and Murray meteorites: Isotopic composition of | A exclude EX-TARGET; B exclude EX-TARGET | Five SiC fractions were isolated from the Murray and Murchison C2 chondrites, and were examined by noble-gas and ion-probe mass spectrometry as well as by SEM-E | agree |  |
 | 14 | 1989KFNT....5...15M | Space clustering of chemically peculiar stars and its connection with Wolf-Rayet | A exclude EX-NOMOL; B exclude EX-TARGET | Two Wolf-Rayet stars are spatially connected with the "rich" clusters. | agree |  |
 | 15 | 1989KFNT....53..15M | Space clustering of the chemically peculiar stars and its connection with the Wo | A exclude EX-TARGET; B exclude EX-TARGET | Space clustering of the chemically peculiar stars and its connection with the Wolf-Rayet stars. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (6)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 16 | 1989A&A...210..225N | HCN emission and nitrogen-bearing molecules in oxygen-rich circumstellar envelop | A include IN; B include IN | HCN (J = 1-0) emission has been detected in four new O-rich circumstellar envelopes, IRC + 10011, NML Cyg, VY Cma, and VX Sgr. | agree |  |
+| 17 | 1989A&A...215L...9B | A new circumstellar maser : 30SiO. | **maser** A exclude EX-MASER; B exclude EX-MASER | The detection of the Si-30O v = 0 J = 1-0 line in the evolved stars VY CMa, VX Sgr, IK Tau, and W Hya is reported. | agree |  |
+| 18 | 1989A&A...223..237M | Emission-line stars in the Magellanic Clouds : infrared spectroscopy of Be and O | A include IN; B include IN | CO first-overtone bandhead emission is present in R4, but is not detected in either of R50 or Hen S18. | agree |  |
+| 19 | 1989ApJ...340..479B | Envelope Structures and Optical/Radio Positions of Cool Stars | **maser** A exclude EX-MASER; B exclude EX-MASER | Results are presented from 18-cm VLA observations of OH masers associated with the Mira variables IK Tau, U Her, R Aql, RR Aql, and the supergiant S Per. | agree |  |
+| 20 | 1989ApJ...341L..91M | Hot Water around Late-Type Stars: Detection of Two Millimeter-Wave Emission Line | A include IN; B include IN | have been discovered toward the supergiant star VY CMa | agree |  |
+| 21 | 1989ChA&A..13...46Z | Maser emission of SiO isotopes from stars and the pumping mechanism | **maser** A exclude EX-MASER; B exclude EX-MASER | We report the first detection of the <SUP>29</SUP>SiO v = 0, J = 1-0 maser from the stars VY CMa, VX Sgr and U Her | agree |  |
+
+### Excluded by both screeners: sample top-up, 3 more for 15 of 15 (seed 1989)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 22 | 1989A&A...217L..13H | Wave propagation in dusty cool stellar envelopes. | A exclude EX-THEORY; B exclude EX-THEORY | Wave propagation and dissipation in the dust-free and dusty regions in the Alpha Ori outflow are considered | agree |  |
+| 23 | 1989AN....310.....G | Physics and properties of interstellar matter related to the formation and evolu | A exclude EX-TYPE; B exclude EX-TYPE | Various papers on astronomical subjects are presented. | agree |  |
+| 24 | 1989PASP..101.1140L | Ten-Micron Observations of Bright Circumstellar Shells---Spectral Properties and | A exclude EX-NOMOL; B exclude EX-NOMOL | 9-14-micron spectra were obtained using novel instrumentation comprising a mosaic detector array and a prism slit spectrometer | agree |  |

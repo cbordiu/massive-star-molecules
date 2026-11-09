@@ -37,3 +37,31 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 17 | 1988MNRAS.234..583M | An optical spectrophotometric survey of abundances in Magellanic Cloud Planetary | A exclude EX-TARGET; B exclude EX-TARGET | Optical spectroscopic data for 71 Planetary Nebulae (PN) in the Large and small Magellanic Clouds have been analysed. | agree |  |
 | 18 | 1988PAZh...14.1023D | Sodium synthesis and its abundance in yellow supergiants | A exclude EX-THEORY; B exclude EX-THEORY | Calculations using the standard stellar evolution equations show that this reaction leads to a noticeable enhancement of atmospheric Na abundance at the first d | agree |  |
 | 19 | 1988PhR...163...79W | Presupernova models: sensitivity to convective algorithm and Coulomb corrections | A exclude EX-THEORY; B exclude EX-THEORY | The effects of semiconvection, convective overshoot mixing, and Coulomb corrections to the equation of state upon the advanced stages of the evolution of massiv | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (5)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 20 | 1988AZh....65.1187B | The methods of restoration of radial brightness distribution across astellar dis | A include IN; B maybe MAYBE | allows to find the brightness distributions for the TiO absorption band and the neighbouring continuum | overturn | no original observations |
+| 21 | 1988AcASn..29..253Z | The maser emission of SiO's isotopic molecules coming from stars and their pumpi | **maser** A exclude EX-MASER; B exclude EX-MASER | The authors report the first astronomical detections of maser emission coming from VY CMa, VX Sgr and U Her for the transition of <SUP>29</SUP>SiO υ = 0 J = 1-0 | agree |  |
+| 22 | 1988ApJ...329..511O | The Laboratory Spectrum of the PS Radical and Related Astronomical Search | A include IN; B include IN | an astronomical search for the interstellar and circumstellar PS radical was made without success in Orion KL, Sgr B2, L134N,IRC + 10216, VY CMa, and OH 231.8 + | agree |  |
+| 23 | 1988ApJ...330..374N | A Sensitive Line Search in Circumstellar Envelopes | A include IN; B include IN | They have also detected HCN emission in VY CMa, an oxygen-rich star. | agree |  |
+| 24 | 1988PZ.....22..929Y | Usual flare of OH maser emission in VY CMa, life after the flare. | **maser** A exclude EX-MASER; B exclude EX-MASER | Usual flare of OH maser emission in VY CMa, life after the flare. | agree |  |
+
+### Excluded by both screeners: sample top-up, 5 more for 21 of 21 (seed 1988)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 25 | 1988ApJ...331..463W | Photodestruction Rates in the Circumstellar Shell of Alpha Orionis by Chromosphe | A exclude EX-THEORY; B exclude EX-THEORY | Photoionization and photodissociation rates in the circumstellar shell of α Ori are calculated for the UV radiation field of the chromosphere. | agree |  |
+| 26 | 1988ApJ...331..974K | Small-Scale Structure in the Interstellar Medium. I. Discovery of Very Small Mol | A exclude EX-ISM; B exclude EX-ISM | Five very small, discrete molecular clouds, probably associated with the Lambda Ori molecular cloud complex, have been discovered via their CO emission in the d | agree |  |
+| 27 | 1988MNRAS.232..661T | The interstellar extinction in the open clusters TR 14, TR 15, TR 16/Cr 232 and  | A exclude EX-TARGET; B exclude EX-TARGET | Near-infrared JHKL photometry of more than 200 stars, members of the open clusters Tr 14, Tr 15, Tr 16, Cr 228 and Cr 232 in the Carina Nebula are presented. | agree |  |
+| 28 | 1988MNRAS.233...33K | Twisted accretion discs - IV. Alignment in polytropic discs and low alpha limit. | A exclude EX-THEORY; B exclude EX-THEORY | Now the author sees how polytropic discs affect earlier results for discs around compact objects and around close binaries. | agree |  |
+| 29 | 1988RvMA....1..231G | Nonequilibrium chemistry in circumstellar shells. | A exclude EX-THEORY; B exclude EX-THEORY | the detailed chemical structure of the shell of α Ori has been calculated with the physical and chemical parameters taken from Clegg et al. (1983) | agree |  |

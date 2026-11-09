@@ -38,3 +38,21 @@ Nothing of this year is read in full text until every row has a verdict (docs/pr
 | 18 | 2009ApJ...697.1180K | A Young Super Star Cluster in the Nuclear Region of NGC 253 | A exclude EX-TARGET; B exclude EX-TARGET | We present observations of a massive star cluster near the nuclear region of the nearby starburst galaxy NGC 253. | agree |  |
 | 19 | 2009ApJ...698.1852B | Near-IR Integral Field Spectroscopy Study of the Star Formation and AGN of the L | A exclude EX-TARGET; B exclude EX-TARGET | Near-IR Integral Field Spectroscopy Study of the Star Formation and AGN of the LIRG NGC 5135 | agree |  |
 | 20 | 2009ApJ...703..420M | Red Supergiants in the Andromeda Galaxy (M31) | A exclude EX-PHOT; B exclude EX-PHOT | We find that there is a saturation effect in the model TiO band strengths with metallicities higher than solar. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (7)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 21 | 2009A&A...503..899T | An analysis of a spectrum of V838 Monocerotis in October 2005 | **split** A maybe MAYBE; B exclude EX-TARGET | Our analysis of the molecular bands and the P-Cyg profiles of atomic lines shows that the object loses matter with a velocity of up to 215 km s<SUP>-1</SUP> | agree | needs full text assessment |
+| 22 | 2009AJ....137.4744L | The Physical Properties of the Red Supergiant WOH G64: The Largest Star Known? | **split** A exclude EX-PHOT; B maybe MAYBE | Finally, we describe the star's unusual nebula emission spectrum; the gas is nitrogen-rich and shock-heated | overturn | no molecular detections |
+| 23 | 2009ApJ...690..837M | Circumstellar <SUP>12</SUP>C/<SUP>13</SUP>C Isotope Ratios from Millimeter Obser | A include IN; B include IN | Ratios of <SUP>12</SUP>C/<SUP>13</SUP>C ~ 3-14 are found for the supergiant stars, with the exception of VY CMa, where the values lie in the range 25-46. | agree |  |
+| 24 | 2009ApJ...692..154M | Evidence for Stable v = 0, j = 1 → 0 SiO Maser Emission from VY Canis Majoris | **maser** A exclude EX-MASER; B exclude EX-MASER | Observations of the SiO v = 0, J = 1 → 0 spectra from VY CMa from 2003 through 2006 indicate an unusually long-lived, highly linearly polarized maser emission | agree |  |
+| 25 | 2009ApJ...694L..59T | Millimeter Detection of AlO (X <SUP>2</SUP>Σ<SUP>+</SUP>): Metal Oxide Chemistry | A include IN; B include IN | A new circumstellar molecule, the radical AlO (X 2Σ+), has been detected toward the envelope of the oxygen-rich supergiant star VY Canis Majoris (VY CMa) | agree |  |
+| 26 | 2009ApJS..181..473N | Eta Carinae Across the 2003.5 Minimum: Analysis in the Visible and Near-Infrared | A include IN; B include IN | enables equivalent width measurements of atomic and molecular absorption lines for elements with no transitions at the shorter wavelengths | agree |  |
+| 27 | 2009PhST..134a4002N | Eta Carinae: an Astrophysical Laboratory | A include IN; B include IN | multiple narrow absorption lines are observed from environments with densities around 10<SUP>7</SUP> cm<SUP>- 3</SUP> and temperatures ranging from 60 to 7000 K | agree | needs full text asssessment |
