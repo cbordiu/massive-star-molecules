@@ -1,0 +1,519 @@
+{
+ "bibcode": "1989A&A...223..237M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "ca6d0c9f618640954ba2b86020267ae5848d007f4bbfbb761b925baf4e1c4b3f",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 21255,
+    "sha256": "24975dc587d798f0ac7ce3eee32bb06b1ff7381cedb48a45997a8f4e517c14b1"
+   }
+  },
+  "source_sha256": "24975dc587d798f0ac7ce3eee32bb06b1ff7381cedb48a45997a8f4e517c14b1",
+  "started": "2026-11-11T20:28:29+00:00",
+  "finished": "2026-11-11T20:28:59+00:00",
+  "conversation_id": "e82f81aa-a584-4a14-9385-3383c266ab3a",
+  "usage": {
+   "input_tokens": 17986,
+   "output_tokens": 2572,
+   "thinking_tokens": 804,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 13197,
+   "total_tokens": 20558,
+   "cost_usd": 0.1579814
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:28:50+00:00",
+    "seconds": 20.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "e82f81aa-a584-4a14-9385-3383c266ab3a",
+    "usage": {
+     "input_tokens": 17986,
+     "output_tokens": 2572,
+     "thinking_tokens": 804,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 13197,
+     "total_tokens": 20558,
+     "cost_usd": 0.1579814
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "99b305516b61734e250e04a67b95e092458b27d8cef5e6f384cb8534df98baa1",
+   "notes": "Added the cited (garbled) mass-loss rate of Hen S18 from Shore, Sanduleak, and Allen (1987); no molecular records were missing.",
+   "added": [
+    "parameter Hen S18 mass_loss_rate=~ 107°"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:28:59+00:00",
+     "seconds": 9.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "e711bcec-0795-4823-8450-23927f9b1a5d",
+     "usage": {
+      "input_tokens": 27848,
+      "output_tokens": 744,
+      "thinking_tokens": 240,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 24539,
+      "total_tokens": 28592,
+      "cost_usd": 0.21186139999999998
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1989A&A...223..237M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new 2 µm spectra showing circumstellar CO first-overtone bandhead emission in the SMC B[e] supergiant R4, with non-detections in R50 and Hen S18.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "The detection of CO emission in the SMC star R4 therefore brings to seven the number of Magellanic Cloud emission-line supergiants known to possess this emission."
+   }
+  },
+  "targets": [
+   "R4",
+   "R50",
+   "Hen S18"
+  ],
+  "paper_notes": "The paper presents AAT FIGS 2.0–2.4 µm spectra of three SMC B[e] supergiants and two LMC Ofpe/WN9 stars. CO first-overtone emission, attributed to circumstellar disks, is detected in R4 and not detected in R50 or Hen S18. No molecular search is discussed for the Ofpe/WN9 stars, so they get no records.",
+  "observations": [
+   {
+    "targets": [
+     "R4",
+     "R50",
+     "Hen S18"
+    ],
+    "facility": "3.9m Anglo-Australian Telescope F.I.G.S.",
+    "spectral_coverage": "2.0-2.4 um",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Spectra in the 2.0-2.4 um wavelength region were obtained on the 3.9m Anglo-Australian Telescope using F.I.G.S. (Bailey et al., 1988) on the nights 1987, Dec. 5 and 1989, Jan. 21-24."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "R4",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "dense circumstellar disk",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Within the considerable errors, the CO (2-0), (3-1), and (4-2) bandheads in R4 have comparable strengths which are at least consistent with collisional excitation"
+    }
+   },
+   {
+    "target": "R50",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bandheads"
+    ],
+    "region": "circumstellar disk",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "CO overtone emission is not detected in our spectra of R50 or HenS18"
+    }
+   },
+   {
+    "target": "Hen S18",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)"
+    ],
+    "region": "circumstellar disk",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3e-21",
+      "error": "",
+      "limit": "upper",
+      "unit": "W cm-2",
+      "method": "3 sigma upper limit on (2-0) bandhead flux",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "No CO first-overtone emission was detected in Hen S18 above a 3a upper limit for the (2-0) bandhead of ~3 107?! Wcm ~?."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "No CO first-overtone emission was detected in Hen S18 above a 3a upper limit for the (2-0) bandhead of ~3 107?! Wcm ~?."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "R4",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Stahl et al. (1984)",
+    "note": ""
+   },
+   {
+    "target": "R4",
+    "param": "binarity",
+    "value": "possibly part of a binary system",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf and Wolf, 1987",
+    "note": ""
+   },
+   {
+    "target": "R50",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Hen S18",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "Hen S18",
+    "param": "binarity",
+    "value": "possible accreting helium star or neutron star companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Shore, Sanduleak, and Allen (1987)",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1989A&A...223..237M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new 2 µm spectra showing circumstellar CO first-overtone bandhead emission in the SMC B[e] supergiant R4, with non-detections in R50 and Hen S18.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"The detection of CO emission in the SMC star R4 therefore brings to seven the number of Magellanic Cloud emission-line supergiants known to possess this emission.\"}},\"targets\":[\"R4\",\"R50\",\"Hen S18\"],\"paper_notes\":\"The paper presents AAT FIGS 2.0–2.4 µm spectra of three SMC B[e] supergiants and two LMC Ofpe/WN9 stars. CO first-overtone emission, attributed to circumstellar disks, is detected in R4 and not detected in R50 or Hen S18. No molecular search is discussed for the Ofpe/WN9 stars, so they get no records.\",\"observations\":[{\"targets\":[\"R4\",\"R50\",\"Hen S18\"],\"facility\":\"3.9m Anglo-Australian Telescope F.I.G.S.\",\"spectral_coverage\":\"2.0-2.4 um\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Spectra in the 2.0-2.4 um wavelength region were obtained on the 3.9m Anglo-Australian Telescope using F.I.G.S. (Bailey et al., 1988) on the nights 1987, Dec. 5 and 1989, Jan. 21-24.\"}}],\"records\":[{\"target\":\"R4\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\",\"(3-1)\",\"(4-2)\"],\"region\":\"dense circumstellar disk\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Within the considerable errors, the CO (2-0), (3-1), and (4-2) bandheads in R4 have comparable strengths which are at least consistent with collisional excitation\"}},{\"target\":\"R50\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone bandheads\"],\"region\":\"circumstellar disk\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 4\",\"quote\":\"CO overtone emission is not detected in our spectra of R50 or HenS18\"}},{\"target\":\"Hen S18\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"(2-0)\"],\"region\":\"circumstellar disk\",\"facility\":\"AAT F.I.G.S.\",\"observations\":[0],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"3e-21\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"W cm-2\",\"method\":\"3 sigma upper limit on (2-0) bandhead flux\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"No CO first-overtone emission was detected in Hen S18 above a 3a upper limit for the (2-0) bandhead of ~3 107?! Wcm ~?.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"No CO first-overtone emission was detected in Hen S18 above a 3a upper limit for the (2-0) bandhead of ~3 107?! Wcm ~?.\"}}],\"stellar_parameters\":[{\"target\":\"R4\",\"param\":\"spectral_type\",\"value\":\"B[e] supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Stahl et al. (1984)\",\"note\":\"\"},{\"target\":\"R4\",\"param\":\"binarity\",\"value\":\"possibly part of a binary system\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Zickgraf and Wolf, 1987\",\"note\":\"\"},{\"target\":\"R50\",\"param\":\"spectral_type\",\"value\":\"B[e] supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Hen S18\",\"param\":\"spectral_type\",\"value\":\"B[e] supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"Hen S18\",\"param\":\"binarity\",\"value\":\"possible accreting helium star or neutron star companion\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Shore, Sanduleak, and Allen (1987)\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1989A&A...223..237M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new 2 µm spectra showing circumstellar CO first-overtone bandhead emission in the SMC B[e] supergiant R4, with non-detections in R50 and Hen S18.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "The detection of CO emission in the SMC star R4 therefore brings to seven the number of Magellanic Cloud emission-line supergiants known to possess this emission."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "R4",
+   "R50",
+   "Hen S18"
+  ],
+  "paper_notes": "The paper presents AAT FIGS 2.0–2.4 µm spectra of three SMC B[e] supergiants and two LMC Ofpe/WN9 stars. CO first-overtone emission, attributed to circumstellar disks, is detected in R4 and not detected in R50 or Hen S18. No molecular search is discussed for the Ofpe/WN9 stars, so they get no records.",
+  "observations": [
+   {
+    "targets": [
+     "R4",
+     "R50",
+     "Hen S18"
+    ],
+    "facility": "3.9m Anglo-Australian Telescope F.I.G.S.",
+    "spectral_coverage": "2.0-2.4 um",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Spectra in the 2.0-2.4 um wavelength region were obtained on the 3.9m Anglo-Australian Telescope using F.I.G.S. (Bailey et al., 1988) on the nights 1987, Dec. 5 and 1989, Jan. 21-24."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "R4",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)",
+     "(3-1)",
+     "(4-2)"
+    ],
+    "region": "dense circumstellar disk",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Within the considerable errors, the CO (2-0), (3-1), and (4-2) bandheads in R4 have comparable strengths which are at least consistent with collisional excitation"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "R50",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone bandheads"
+    ],
+    "region": "circumstellar disk",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4",
+     "quote": "CO overtone emission is not detected in our spectra of R50 or HenS18"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Hen S18",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "(2-0)"
+    ],
+    "region": "circumstellar disk",
+    "facility": "AAT F.I.G.S.",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3e-21",
+      "error": "",
+      "limit": "upper",
+      "unit": "W cm-2",
+      "method": "3 sigma upper limit on (2-0) bandhead flux",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3",
+       "quote": "No CO first-overtone emission was detected in Hen S18 above a 3a upper limit for the (2-0) bandhead of ~3 107?! Wcm ~?."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "No CO first-overtone emission was detected in Hen S18 above a 3a upper limit for the (2-0) bandhead of ~3 107?! Wcm ~?."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3e-21",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "R4",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Stahl et al. (1984)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "R4",
+    "param": "binarity",
+    "value": "possibly part of a binary system",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Zickgraf and Wolf, 1987",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "R50",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen S18",
+    "param": "spectral_type",
+    "value": "B[e] supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen S18",
+    "param": "binarity",
+    "value": "possible accreting helium star or neutron star companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Shore, Sanduleak, and Allen (1987)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Hen S18",
+    "param": "mass_loss_rate",
+    "value": "~ 107°",
+    "unit": "Mo yr-1",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Shore, Sanduleak, and Allen (1987)",
+    "note": "Exponent garbled in the text; described as a high mass loss rate",
+    "audit": {
+     "tokens": [
+      "107"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1989,
+ "audit_summary": {
+  "exact": 3
+ }
+}

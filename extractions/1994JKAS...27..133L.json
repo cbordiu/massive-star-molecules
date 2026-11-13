@@ -1,0 +1,178 @@
+{
+ "bibcode": "1994JKAS...27..133L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "5c1686b6e15f67b3dd7eb3cf820a12c84d928f99106dfef44740b9ce618b0e35",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 50810,
+    "sha256": "247ce1f5842f70378c26a7c2132d9c1d04f3d7cfa618967d5a50d046d6e4b033"
+   }
+  },
+  "source_sha256": "247ce1f5842f70378c26a7c2132d9c1d04f3d7cfa618967d5a50d046d6e4b033",
+  "started": "2026-11-11T20:37:56+00:00",
+  "finished": "2026-11-11T20:38:23+00:00",
+  "conversation_id": "0407e986-05f4-49d9-815c-ab0a21f87d9f",
+  "usage": {
+   "input_tokens": 31559,
+   "output_tokens": 2296,
+   "thinking_tokens": 997,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 26770,
+   "total_tokens": 33855,
+   "cost_usd": 0.2610454
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:38:16+00:00",
+    "seconds": 20.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "0407e986-05f4-49d9-815c-ab0a21f87d9f",
+    "usage": {
+     "input_tokens": 31559,
+     "output_tokens": 2296,
+     "thinking_tokens": 997,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 26770,
+     "total_tokens": 33855,
+     "cost_usd": 0.2610454
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "06887ddb2693395ec11b4bdaf6b95a07e51652e7705b4de4db6b495773e2cb86",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:38:23+00:00",
+     "seconds": 6.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "4d32355d-50d3-4554-98b7-122f197b4e11",
+     "usage": {
+      "input_tokens": 53954,
+      "output_tokens": 498,
+      "thinking_tokens": 124,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 50645,
+      "total_tokens": 54452,
+      "cost_usd": 0.41578940000000003
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1994JKAS...27..133L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own monitoring detections of the SiO v=1 J=2-1 maser toward the red supergiant mu Cep, among other long-period variables.\",\"evidence\":{\"page\":4,\"location\":\"Sect. III(b)\",\"quote\":\"For px Cep unlike others which is a supergiant with period of ~ 730 days, we have found that the variation of the maser line is quite different from the optical light curve.\"}},\"targets\":[\"uCep\"],\"paper_notes\":\"The paper monitors the SiO v=1 J=2-1 maser in about 80 long-period variables with the DRAO 14m telescope and detects 15, mostly Mira variables. The only evolved massive star among the detections is the supergiant mu Cep, so only its maser record is extracted, without quantities. Supergiants in the observed sample that are absent from the detection table (CE Tau, CO UMa) are not recorded because the paper does not state their non-detections explicitly.\",\"observations\":[{\"targets\":[\"uCep\"],\"facility\":\"DRAO 14m, 85-115 GHz Schottky receiver, 256-channel filter bank\",\"spectral_coverage\":\"SiO v = 1, J = 2-1 (86 GHz)\",\"sensitivity\":\"~ 0.054' (typical noise temperature); 0.026-0.159 K per epoch for mu Cep (Table 4)\",\"beam\":\"69\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. II\",\"quote\":\"At the frequency 86 GHz the beam size, aperture efficiency and beam efficiency of the DRAO 14m telescope were 69\\\", 0.38 and 0.50 respectively.\"}}],\"records\":[{\"target\":\"uCep\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v = 1, J = 2-1\"],\"region\":\"SiO maser region close to the star (extended atmosphere)\",\"facility\":\"DRAO 14m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. III(b)\",\"quote\":\"For px Cep unlike others which is a supergiant with period of ~ 730 days, we have found that the variation of the maser line is quite different from the optical light curve.\"}}],\"stellar_parameters\":[{\"target\":\"uCep\",\"param\":\"spectral_type\",\"value\":\"M2ela\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"GCVS\",\"note\":\"Table 1, as printed (M2eIa)\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1994JKAS...27..133L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own monitoring detections of the SiO v=1 J=2-1 maser toward the red supergiant mu Cep, among other long-period variables.",
+   "evidence": {
+    "page": 4,
+    "location": "Sect. III(b)",
+    "quote": "For px Cep unlike others which is a supergiant with period of ~ 730 days, we have found that the variation of the maser line is quite different from the optical light curve."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 4
+   }
+  },
+  "targets": [
+   "uCep"
+  ],
+  "paper_notes": "The paper monitors the SiO v=1 J=2-1 maser in about 80 long-period variables with the DRAO 14m telescope and detects 15, mostly Mira variables. The only evolved massive star among the detections is the supergiant mu Cep, so only its maser record is extracted, without quantities. Supergiants in the observed sample that are absent from the detection table (CE Tau, CO UMa) are not recorded because the paper does not state their non-detections explicitly.",
+  "observations": [
+   {
+    "targets": [
+     "uCep"
+    ],
+    "facility": "DRAO 14m, 85-115 GHz Schottky receiver, 256-channel filter bank",
+    "spectral_coverage": "SiO v = 1, J = 2-1 (86 GHz)",
+    "sensitivity": "~ 0.054' (typical noise temperature); 0.026-0.159 K per epoch for mu Cep (Table 4)",
+    "beam": "69\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. II",
+     "quote": "At the frequency 86 GHz the beam size, aperture efficiency and beam efficiency of the DRAO 14m telescope were 69\", 0.38 and 0.50 respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "uCep",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 2-1"
+    ],
+    "region": "SiO maser region close to the star (extended atmosphere)",
+    "facility": "DRAO 14m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. III(b)",
+     "quote": "For px Cep unlike others which is a supergiant with period of ~ 730 days, we have found that the variation of the maser line is quite different from the optical light curve."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "uCep",
+    "param": "spectral_type",
+    "value": "M2ela",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "GCVS",
+    "note": "Table 1, as printed (M2eIa)",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1994,
+ "audit_summary": {
+  "exact": 1
+ }
+}

@@ -1,0 +1,321 @@
+{
+ "bibcode": "2001A&A...371.1012S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6e1dd47ba30cd2a2425ca49ed43b9e9f391a4933eb555e27f767b2203440297a",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 28745,
+    "sha256": "53f7df61320fa319a5a296f28f90d264c063a401d0ec7aed6539f91eec02b34a"
+   }
+  },
+  "source_sha256": "53f7df61320fa319a5a296f28f90d264c063a401d0ec7aed6539f91eec02b34a",
+  "started": "2026-11-11T20:47:36+00:00",
+  "finished": "2026-11-11T20:48:00+00:00",
+  "conversation_id": "8dcc5740-5d4e-433b-a95c-fb59e1c21bfe",
+  "usage": {
+   "input_tokens": 20409,
+   "output_tokens": 1833,
+   "thinking_tokens": 466,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 15620,
+   "total_tokens": 22242,
+   "cost_usd": 0.1625854
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:47:52+00:00",
+    "seconds": 15.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "8dcc5740-5d4e-433b-a95c-fb59e1c21bfe",
+    "usage": {
+     "input_tokens": 20409,
+     "output_tokens": 1833,
+     "thinking_tokens": 466,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 15620,
+     "total_tokens": 22242,
+     "cost_usd": 0.1625854
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "44d688290979822358fb336c6a2a6999b37f3b2d07a5721cd71af705c68769ed",
+   "notes": "Added the OH 1612 MHz maser shell size (~1400 au average distance from the star) as a stellar parameter; no species or quantities were missing.",
+   "added": [
+    "parameter VXSgr shell_size=1400"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:48:00+00:00",
+     "seconds": 8.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "c6075c77-ea69-43ac-8e21-3c66789c3889",
+     "usage": {
+      "input_tokens": 31821,
+      "output_tokens": 715,
+      "thinking_tokens": 242,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 28512,
+      "total_tokens": 32536,
+      "cost_usd": 0.2430654
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2001A&A...371.1012S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN full-polarisation observations of the OH 1612 MHz maser in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The OH 1612MHz maser transition from the supergiant star VXSgr has been imaged in all Stokes parameters using MERLIN."
+   }
+  },
+  "targets": [
+   "VXSgr"
+  ],
+  "paper_notes": "The paper presents MERLIN full-Stokes imaging of the OH 1612 MHz maser envelope of the supergiant VX Sgr, used to infer the magnetic field geometry. There is one OH maser record and no quantities, because maser intensities give no physical abundances. The other masers mentioned (OH mainlines, H2O, SiO) are only cited from other works.",
+  "observations": [
+   {
+    "targets": [
+     "VXSgr"
+    ],
+    "facility": "MERLIN (OH 1612 MHz, full polarisation)",
+    "spectral_coverage": "OH 1612MHz; two 250 kHz bands centred on VLSR -10 and +20 km s-1 (46 km s-1 each)",
+    "sensitivity": "~15 mJy beam-1 in a line-free channel of Stokes I (0.18 km s-1 channels)",
+    "beam": "0.4 arcsec circular restoring beam",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The rms noise level in a line-free channel of I Stokes was ∼15mJybeam-1 , corresponding to a brightness temperature of 4104 K."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VXSgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612MHz"
+    ],
+    "region": "outer OH maser envelope, roughly symmetric ring at ~1400 au from the star",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The OH 1612MHz maser transition from the supergiant star VXSgr has been imaged in all Stokes parameters using MERLIN."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VXSgr",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VXSgr",
+    "param": "systemic_velocity",
+    "value": "5.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stellar LSR velocity"
+   },
+   {
+    "target": "VXSgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2001A&A...371.1012S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new MERLIN full-polarisation observations of the OH 1612 MHz maser in the circumstellar envelope of the red supergiant VX Sgr.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The OH 1612MHz maser transition from the supergiant star VXSgr has been imaged in all Stokes parameters using MERLIN.\"}},\"targets\":[\"VXSgr\"],\"paper_notes\":\"The paper presents MERLIN full-Stokes imaging of the OH 1612 MHz maser envelope of the supergiant VX Sgr, used to infer the magnetic field geometry. There is one OH maser record and no quantities, because maser intensities give no physical abundances. The other masers mentioned (OH mainlines, H2O, SiO) are only cited from other works.\",\"observations\":[{\"targets\":[\"VXSgr\"],\"facility\":\"MERLIN (OH 1612 MHz, full polarisation)\",\"spectral_coverage\":\"OH 1612MHz; two 250 kHz bands centred on VLSR -10 and +20 km s-1 (46 km s-1 each)\",\"sensitivity\":\"~15 mJy beam-1 in a line-free channel of Stokes I (0.18 km s-1 channels)\",\"beam\":\"0.4 arcsec circular restoring beam\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The rms noise level in a line-free channel of I Stokes was ∼15mJybeam-1 , corresponding to a brightness temperature of 4104 K.\"}}],\"records\":[{\"target\":\"VXSgr\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612MHz\"],\"region\":\"outer OH maser envelope, roughly symmetric ring at ~1400 au from the star\",\"facility\":\"MERLIN\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The OH 1612MHz maser transition from the supergiant star VXSgr has been imaged in all Stokes parameters using MERLIN.\"}}],\"stellar_parameters\":[{\"target\":\"VXSgr\",\"param\":\"spectral_type\",\"value\":\"supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VXSgr\",\"param\":\"systemic_velocity\",\"value\":\"5.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"stellar LSR velocity\"},{\"target\":\"VXSgr\",\"param\":\"distance\",\"value\":\"1.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2001A&A...371.1012S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN full-polarisation observations of the OH 1612 MHz maser in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The OH 1612MHz maser transition from the supergiant star VXSgr has been imaged in all Stokes parameters using MERLIN."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VXSgr"
+  ],
+  "paper_notes": "The paper presents MERLIN full-Stokes imaging of the OH 1612 MHz maser envelope of the supergiant VX Sgr, used to infer the magnetic field geometry. There is one OH maser record and no quantities, because maser intensities give no physical abundances. The other masers mentioned (OH mainlines, H2O, SiO) are only cited from other works.",
+  "observations": [
+   {
+    "targets": [
+     "VXSgr"
+    ],
+    "facility": "MERLIN (OH 1612 MHz, full polarisation)",
+    "spectral_coverage": "OH 1612MHz; two 250 kHz bands centred on VLSR -10 and +20 km s-1 (46 km s-1 each)",
+    "sensitivity": "~15 mJy beam-1 in a line-free channel of Stokes I (0.18 km s-1 channels)",
+    "beam": "0.4 arcsec circular restoring beam",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The rms noise level in a line-free channel of I Stokes was ∼15mJybeam-1 , corresponding to a brightness temperature of 4104 K."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VXSgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612MHz"
+    ],
+    "region": "outer OH maser envelope, roughly symmetric ring at ~1400 au from the star",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The OH 1612MHz maser transition from the supergiant star VXSgr has been imaged in all Stokes parameters using MERLIN."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VXSgr",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VXSgr",
+    "param": "systemic_velocity",
+    "value": "5.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stellar LSR velocity",
+    "audit": {
+     "tokens": [
+      "5.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VXSgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VXSgr",
+    "param": "shell_size",
+    "value": "1400",
+    "unit": "au",
+    "limit": "approx",
+    "numeric": 1400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average distance of the OH 1612 MHz masers from the star",
+    "audit": {
+     "tokens": [
+      "1400"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2001,
+ "audit_summary": {
+  "exact": 1
+ }
+}

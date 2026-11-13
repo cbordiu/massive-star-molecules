@@ -1,0 +1,601 @@
+{
+ "bibcode": "1998MNRAS.299..319R",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "196b051522703070c89fff406376b9fef32353766bbef0c54742a420c9ac2652",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 102086,
+    "sha256": "0329c7c1e685bab61f024a9f186c1d320b7e4689880e38008928fb85e815d6ec"
+   }
+  },
+  "source_sha256": "0329c7c1e685bab61f024a9f186c1d320b7e4689880e38008928fb85e815d6ec",
+  "started": "2026-11-11T20:44:24+00:00",
+  "finished": "2026-11-11T20:44:55+00:00",
+  "conversation_id": "2671d01d-cd80-49a3-a09f-b8bc18b87ab3",
+  "usage": {
+   "input_tokens": 40487,
+   "output_tokens": 2826,
+   "thinking_tokens": 704,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 35698,
+   "total_tokens": 43313,
+   "cost_usd": 0.3430694
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:44:46+00:00",
+    "seconds": 22.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "2671d01d-cd80-49a3-a09f-b8bc18b87ab3",
+    "usage": {
+     "input_tokens": 40487,
+     "output_tokens": 2826,
+     "thinking_tokens": 704,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 35698,
+     "total_tokens": 43313,
+     "cost_usd": 0.3430694
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "88caaafb3c7f42fe2c7a05dcdd1d22a62cb106436c0aaf0ba4f6d84f098094b0",
+   "notes": "Added two stellar parameters for VY CMa: the H2O maser proper-motion expansion velocity range (8–32 km/s) and the maximum extent of the maser region (700 × 400 mas); no new molecular records, since all other species are only cited from other work.",
+   "added": [
+    "parameter VY CMa expansion_velocity=8-32",
+    "parameter VY CMa shell_size=700 x 400"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:44:55+00:00",
+     "seconds": 9.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "50c7a63e-27b8-46cb-a954-fcb8d00115ad",
+     "usage": {
+      "input_tokens": 73254,
+      "output_tokens": 929,
+      "thinking_tokens": 236,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 69945,
+      "total_tokens": 74183,
+      "cost_usd": 0.5788093999999999
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1998MNRAS.299..319R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN observations of 22-GHz H2O masers in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "22-GHz H2O maser emission was detected over a range of 50kms¹1 , between ¹6.9 and 43.2kms¹1 ."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents 1994 MERLIN maps of the 22-GHz H2O masers in VY CMa. It compares them with a reanalysis of 1985 VLA data (Bowers et al. 1993) to measure proper motions. One maser-only H2O record was extracted; following the rules, maser lines carry no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "MERLIN 22 GHz",
+    "spectral_coverage": "22-GHz H2O 616-523 maser line (4 MHz bandwidth)",
+    "sensitivity": "3σrms 100 mJy beam-1 in channels with emission < 10 Jy beam-1",
+    "beam": "200 × 40 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The 3jrms noise level in the maps is 100 mJy beam¹1 in channels where the brightest emission is < 10 Jy beam¹1 , which is close to the predicted thermal noise from the telescope and from ground radiation."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLA 22 GHz (1985 data of Bowers et al. 1993, reanalysed)",
+    "spectral_coverage": "22-GHz H2O maser line",
+    "sensitivity": "3σrms ~0.5 Jy beam-1",
+    "beam": "70 × 166 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "The VLA beam was 70 × 166 mas 2 and the 3jrms noise level was ∼0:5 Jy beam¹1 ."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(1,6)-5(2,3) (22 GHz)"
+    ],
+    "region": "partially filled, thick, accelerating ellipsoidal shell, 75–440 mas from the star",
+    "facility": "MERLIN",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "22-GHz H2O maser emission was detected over a range of 50kms¹1 , between ¹6.9 and 43.2kms¹1 ."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Herbig 1970; Lada & Reid 1978",
+    "note": "association with NGC 2362"
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5.5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.74,
+    "origin": "adopted",
+    "cited": "",
+    "note": "for d = 1.5 kpc"
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "at least 15 M_sun"
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "upper",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Knapp, Sandell & Robson 1993",
+    "note": "may be as high as 50 M_sun; 50 M_sun assumed for the escape-velocity calculation"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1.9e-4 - 3.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00027,
+    "origin": "adopted",
+    "cited": "Netzer & Knapp 1987; Stanek et al. 1995",
+    "note": "from CO"
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "9.5e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0095,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±1.8e-3; from the H2O maser quenching density at the inner shell radius (dense clumps)"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Richards 1997",
+    "note": "±1, from OH 1612-MHz and SiO masers; 22.0 km/s adopted"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer edge of the H2O maser shell, at 440 mas"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "45",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 45,
+    "origin": "adopted",
+    "cited": "Masheder, Booth & Davies 1974; Richards 1997",
+    "note": "maximum expansion velocity of the OH shell"
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "75-440",
+    "unit": "mas",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner and outer radii of the H2O maser shell"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1998MNRAS.299..319R\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new MERLIN observations of 22-GHz H2O masers in the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"22-GHz H2O maser emission was detected over a range of 50kms¹1 , between ¹6.9 and 43.2kms¹1 .\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents 1994 MERLIN maps of the 22-GHz H2O masers in VY CMa. It compares them with a reanalysis of 1985 VLA data (Bowers et al. 1993) to measure proper motions. One maser-only H2O record was extracted; following the rules, maser lines carry no quantities.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"MERLIN 22 GHz\",\"spectral_coverage\":\"22-GHz H2O 616-523 maser line (4 MHz bandwidth)\",\"sensitivity\":\"3σrms 100 mJy beam-1 in channels with emission < 10 Jy beam-1\",\"beam\":\"200 × 40 mas\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The 3jrms noise level in the maps is 100 mJy beam¹1 in channels where the brightest emission is < 10 Jy beam¹1 , which is close to the predicted thermal noise from the telescope and from ground radiation.\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"VLA 22 GHz (1985 data of Bowers et al. 1993, reanalysed)\",\"spectral_coverage\":\"22-GHz H2O maser line\",\"sensitivity\":\"3σrms ~0.5 Jy beam-1\",\"beam\":\"70 × 166 mas\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"The VLA beam was 70 × 166 mas 2 and the 3jrms noise level was ∼0:5 Jy beam¹1 .\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6(1,6)-5(2,3) (22 GHz)\"],\"region\":\"partially filled, thick, accelerating ellipsoidal shell, 75–440 mas from the star\",\"facility\":\"MERLIN\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"22-GHz H2O maser emission was detected over a range of 50kms¹1 , between ¹6.9 and 43.2kms¹1 .\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Herbig 1970; Lada & Reid 1978\",\"note\":\"association with NGC 2362\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"5.5e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.74,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"for d = 1.5 kpc\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"lower\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"at least 15 M_sun\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"50\",\"unit\":\"M_sun\",\"limit\":\"upper\",\"numeric\":50,\"origin\":\"adopted\",\"cited\":\"Knapp, Sandell & Robson 1993\",\"note\":\"may be as high as 50 M_sun; 50 M_sun assumed for the escape-velocity calculation\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"1.9e-4 - 3.5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.00027,\"origin\":\"adopted\",\"cited\":\"Netzer & Knapp 1987; Stanek et al. 1995\",\"note\":\"from CO\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"9.5e-3\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0095,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"±1.8e-3; from the H2O maser quenching density at the inner shell radius (dense clumps)\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"adopted\",\"cited\":\"Richards 1997\",\"note\":\"±1, from OH 1612-MHz and SiO masers; 22.0 km/s adopted\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"35.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":35.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outer edge of the H2O maser shell, at 440 mas\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"45\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":45,\"origin\":\"adopted\",\"cited\":\"Masheder, Booth & Davies 1974; Richards 1997\",\"note\":\"maximum expansion velocity of the OH shell\"},{\"target\":\"VY CMa\",\"param\":\"shell_size\",\"value\":\"75-440\",\"unit\":\"mas\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"inner and outer radii of the H2O maser shell\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1998MNRAS.299..319R",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN observations of 22-GHz H2O masers in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3.1",
+    "quote": "22-GHz H2O maser emission was detected over a range of 50kms¹1 , between ¹6.9 and 43.2kms¹1 ."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents 1994 MERLIN maps of the 22-GHz H2O masers in VY CMa. It compares them with a reanalysis of 1985 VLA data (Bowers et al. 1993) to measure proper motions. One maser-only H2O record was extracted; following the rules, maser lines carry no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "MERLIN 22 GHz",
+    "spectral_coverage": "22-GHz H2O 616-523 maser line (4 MHz bandwidth)",
+    "sensitivity": "3σrms 100 mJy beam-1 in channels with emission < 10 Jy beam-1",
+    "beam": "200 × 40 mas",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The 3jrms noise level in the maps is 100 mJy beam¹1 in channels where the brightest emission is < 10 Jy beam¹1 , which is close to the predicted thermal noise from the telescope and from ground radiation."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "VLA 22 GHz (1985 data of Bowers et al. 1993, reanalysed)",
+    "spectral_coverage": "22-GHz H2O maser line",
+    "sensitivity": "3σrms ~0.5 Jy beam-1",
+    "beam": "70 × 166 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4",
+     "quote": "The VLA beam was 70 × 166 mas 2 and the 3jrms noise level was ∼0:5 Jy beam¹1 ."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(1,6)-5(2,3) (22 GHz)"
+    ],
+    "region": "partially filled, thick, accelerating ellipsoidal shell, 75–440 mas from the star",
+    "facility": "MERLIN",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "22-GHz H2O maser emission was detected over a range of 50kms¹1 , between ¹6.9 and 43.2kms¹1 ."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Herbig 1970; Lada & Reid 1978",
+    "note": "association with NGC 2362",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5.5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.74,
+    "origin": "adopted",
+    "cited": "",
+    "note": "for d = 1.5 kpc",
+    "audit": {
+     "tokens": [
+      "5.5"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "15",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 15,
+    "origin": "adopted",
+    "cited": "",
+    "note": "at least 15 M_sun",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "50",
+    "unit": "M_sun",
+    "limit": "upper",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Knapp, Sandell & Robson 1993",
+    "note": "may be as high as 50 M_sun; 50 M_sun assumed for the escape-velocity calculation",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1.9e-4 - 3.5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00027,
+    "origin": "adopted",
+    "cited": "Netzer & Knapp 1987; Stanek et al. 1995",
+    "note": "from CO",
+    "audit": {
+     "tokens": [
+      "1.9",
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "9.5e-3",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0095,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "±1.8e-3; from the H2O maser quenching density at the inner shell radius (dense clumps)",
+    "audit": {
+     "tokens": [
+      "9.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "22",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 22,
+    "origin": "adopted",
+    "cited": "Richards 1997",
+    "note": "±1, from OH 1612-MHz and SiO masers; 22.0 km/s adopted",
+    "audit": {
+     "tokens": [
+      "22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "35.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 35.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer edge of the H2O maser shell, at 440 mas",
+    "audit": {
+     "tokens": [
+      "35.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "45",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 45,
+    "origin": "adopted",
+    "cited": "Masheder, Booth & Davies 1974; Richards 1997",
+    "note": "maximum expansion velocity of the OH shell",
+    "audit": {
+     "tokens": [
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "75-440",
+    "unit": "mas",
+    "limit": "range",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner and outer radii of the H2O maser shell",
+    "audit": {
+     "tokens": [
+      "75",
+      "440"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "8-32",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "H2O maser proper-motion expansion velocities from 75 mas to 360 mas from the assumed stellar position, at d = 1.5 kpc",
+    "audit": {
+     "tokens": [
+      "8",
+      "32"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "700 x 400",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "maximum extent of the H2O maser distribution, east-west by north-south",
+    "audit": {
+     "tokens": [
+      "700",
+      "400"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1998,
+ "audit_summary": {
+  "exact": 1
+ }
+}

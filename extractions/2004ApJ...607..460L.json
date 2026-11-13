@@ -1,0 +1,2111 @@
+{
+ "bibcode": "2004ApJ...607..460L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "2b4a355e759ea609bf5279fed1c1b04c18cc9f9b3378fcbab4fd10517d173ca0",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 100929,
+    "sha256": "8e9b2709c9731aa59bf330652b6c57eb73ed2c02aef80e8c345b500ba4627444"
+   }
+  },
+  "source_sha256": "8e9b2709c9731aa59bf330652b6c57eb73ed2c02aef80e8c345b500ba4627444",
+  "started": "2026-11-13T20:31:48+00:00",
+  "finished": "2026-11-13T20:33:41+00:00",
+  "conversation_id": "eb6c5e07-f157-490f-84c7-39d11cf19c70",
+  "usage": {
+   "input_tokens": 45700,
+   "output_tokens": 8991,
+   "thinking_tokens": 2757,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 40911,
+   "total_tokens": 54691,
+   "cost_usd": 0.5080734
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-13T20:32:55+00:00",
+    "seconds": 67.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "eb6c5e07-f157-490f-84c7-39d11cf19c70",
+    "usage": {
+     "input_tokens": 45700,
+     "output_tokens": 8991,
+     "thinking_tokens": 2757,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 40911,
+     "total_tokens": 54691,
+     "cost_usd": 0.5080734
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "14d4d58fc405e36febfc9948fc414b5db430cfc8f6f14369b19f8b3952eec780",
+   "notes": "Added the H2S model column and S/O-scaling ratio; ratio quantities for OH, SH, SiO and SO2; the 750 K cloud emission temperature for NO and SO2; and the missing alternative shell masses, outer-photosphere mass, velocities, radii, temperatures and the cited spectral type.",
+   "added": [
+    "quantity V838 Mon H2S column_density=3.5e20",
+    "quantity V838 Mon H2S abundance_ratio=0.022",
+    "quantity V838 Mon OH abundance_ratio=6",
+    "quantity V838 Mon SH abundance_ratio=0.022",
+    "quantity V838 Mon SiO abundance_ratio=0.042",
+    "quantity V838 Mon SO2 abundance_ratio=5%",
+    "quantity V838 Mon SO2 excitation_temperature=750",
+    "quantity V838 Mon NO excitation_temperature=750",
+    "parameter V838 Mon shell_mass=0.13",
+    "parameter V838 Mon shell_mass=0.76",
+    "parameter V838 Mon shell_mass=0.046",
+    "parameter V838 Mon shell_mass=0.031",
+    "parameter V838 Mon current_mass=0.008-0.03",
+    "parameter V838 Mon expansion_velocity=160",
+    "parameter V838 Mon expansion_velocity=100-400",
+    "parameter V838 Mon radius=5.6",
+    "parameter V838 Mon shell_size=28",
+    "parameter V838 Mon teff=2700",
+    "parameter V838 Mon teff=2000",
+    "parameter V838 Mon spectral_type=later than . . . M10 III"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-13T20:33:41+00:00",
+     "seconds": 45.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "ca437d1a-dd81-4f9f-b578-0e678c69e01d",
+     "usage": {
+      "input_tokens": 88398,
+      "output_tokens": 5706,
+      "thinking_tokens": 1685,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 85089,
+      "total_tokens": 94104,
+      "cost_usd": 0.7955014
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2004ApJ...607..460L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own near- and mid-IR spectra of V838 Mon showing molecular bands from an expanding circumstellar shell, which it models to derive column densities.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The later spectra showed absorption by gaseous H2O, CO, AlO, TiO, SiO, SO2, OH, VO, and SH, as well as a complex of emission near 10 m reminiscent of silicate emission"
+   }
+  },
+  "targets": [
+   "V838 Mon"
+  ],
+  "paper_notes": "The paper reports 0.8–14 µm IR spectra of V838 Mon taken with NIRIS, BASS and SpeX from 2002 to 2003. In the late spectra, molecular bands (H2O, CO, AlO, VO, TiO, OH, SH, SiO, SO2, NO) are fitted with a two-layer shell model; column densities come from Table 4. H2S was included in the model but produced no visible features, so it is recorded as not detected. The paper suggests the object is an AGB star; it was included here as a red-transient evolved star.",
+  "observations": [
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "Lick 3 m NIRIS",
+    "spectral_coverage": "0.8-2.5 µm",
+    "sensitivity": "",
+    "beam": "2\" wide slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the Near Infrared Imaging Spectrograph (NIRIS; 0.82.5 m)"
+    }
+   },
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "IRTF BASS",
+    "spectral_coverage": "3-14 µm",
+    "sensitivity": "",
+    "beam": "3.3\" aperture",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the Broadband Array Spectrograph (BASS; 3-14 m)"
+    }
+   },
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "IRTF SpeX",
+    "spectral_coverage": "2.1-4.6 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report on the results of a number of infrared spectra (0.8-2.5, 2.1-4.6, and 3-14 m) of V838 Monocerotis"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V838 Mon",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "expanding circumstellar cloud (hot and cold layers)",
+    "facility": "Lick NIRIS, IRTF BASS, IRTF SpeX",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.6e22",
+      "error": "25%",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "band model spectral fit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| H2O ...............................  | 1.6  10 22"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "650",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "VIS-NIR spectral fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "750",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibration/emission temperature from IR fit",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 8",
+       "quote": "A vibrational/emission temperature of 790 K is found for SiO, as opposed to the 750 K that appears to adequately characterize the H2O and CO features."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "The late spectrum was dominated by molecular bands (Tables 3, 4, and 5), the most prominent of which are the H2O and CO bands."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band 2.3 µm"
+    ],
+    "region": "expanding circumstellar cloud",
+    "facility": "Lick NIRIS, IRTF BASS, IRTF SpeX",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.6e21",
+      "error": "25%",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "band model spectral fit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| CO ................................. | 6.6  10 21"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "650",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "VIS-NIR spectral fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "750",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibration/emission temperature from IR fit",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 8",
+       "quote": "A vibrational/emission temperature of 790 K is found for SiO, as opposed to the 750 K that appears to adequately characterize the H2O and CO features."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "By 2002 December, only the CO first-overtone band at 2.3 m was recognizable from the early spectrum (Figs. 6 and 7)."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X (4,0)",
+     "A-X (2,0)",
+     "A-X (6,0)"
+    ],
+    "region": "",
+    "facility": "Lick NIRIS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Fig. 6 caption",
+     "quote": "The red-trending A-X (4, 0) doublet of AlO at 1.225 and 1.244 m is particularly diagnostic."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "VO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X (0,0)",
+     "A-X (1,0)",
+     "A-X (2,0)",
+     "A-X (3,0)",
+     "B-X (0,0)",
+     "B-X (0,1)"
+    ],
+    "region": "",
+    "facility": "Lick NIRIS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "Other VO features were also evident, including the A-X (1, 0) 0.960 m, (2, 0) 0.888 m, and (3, 0) 0.822 m bands"
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "E-X (0,0)"
+    ],
+    "region": "",
+    "facility": "Lick NIRIS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "with only the E-X (0, 0) band at 0.84 m appearing as an underlying contribution to the stronger VO B-X (0, 1) band."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "outer photosphere layer",
+    "facility": "Lick NIRIS, IRTF BASS, IRTF SpeX",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e23",
+      "error": "25%",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "band model spectral fit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| OH.................................  | 1.0  10 23"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for IR fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "We assume that the OH and SH contributions are confined to the outer photosphere layer and have adopted a temperature of 1500 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "Key structures include photospheric OH and SH and shell complexes from H2O and SiO overtones."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "outer photosphere layer",
+    "facility": "IRTF BASS, IRTF SpeX",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.5e21",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "scaled from OH by S/O solar ratio",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| SH ................................. | 2.5  10 21"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for IR fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "We assume that the OH and SH contributions are confined to the outer photosphere layer and have adopted a temperature of 1500 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "Key structures include photospheric OH and SH and shell complexes from H2O and SiO overtones."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "fundamental 8.14 µm",
+     "first overtone 4.09 µm"
+    ],
+    "region": "expanding circumstellar cloud",
+    "facility": "IRTF BASS, IRTF SpeX",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.7e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "scaled from H2O by Si/O ratio; band model fit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| SiO ................................ | 6.7  10 20"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "650",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "cloud Trot from VIS-NIR fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "790",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational/emission temperature from IR fit",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 8",
+       "quote": "A vibrational/emission temperature of 790 K is found for SiO"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 7.2",
+     "quote": "It is noted that the SiO fundamental at 8.14 m shows up as an absorption feature, whereas the SiO (2) overtone at 4.09 m appears as an emission feature"
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "7.4 µm band",
+     "8.5 µm band"
+    ],
+    "region": "expanding circumstellar cloud (cold layer absorption)",
+    "facility": "IRTF BASS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.8e19",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "band model spectral fit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| SO2 (cloud) ...................      | 1.8  10 19"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "650",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "cloud Trot from VIS-NIR fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 7.2",
+     "quote": "the much stronger IR bands of SO2 lead to strong absorption features centered at 7.4 and 8.5 m"
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "NO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "expanding circumstellar cloud (cold layer absorption)",
+    "facility": "IRTF BASS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.1e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "band model spectral fit; scaled from H2O by N/O",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| NO.................................  | 2.1  10 20"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "650",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "cloud Trot from VIS-NIR fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 7.2",
+     "quote": "NO shows up in absorption based on a total column amount of 10% of the N/O abundance ratio of 0.21 applied to the H2O."
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "H2S",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "IR fundamental bands"
+    ],
+    "region": "expanding circumstellar cloud",
+    "facility": "IRTF BASS",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 7.2",
+     "quote": "However, because of its extremely weak IR fundamental absorption bands (they are all about 2 orders of magnitude weaker than typical IR bands), no discernible emission or absorption features were evident in the modeled spectrum."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "9.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 9.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from model, assuming vc=250 km/s"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Hubble light-echo distance"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.11",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.11,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cloud mass, Table 5, vc=250 km/s"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.04",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.04,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "abstract value"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "250",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 250,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed cloud expansion velocity from P Cygni profiles"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "2100",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photosphere blackbody temperature, late spectrum"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "radius",
+    "value": "8.8",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photosphere radius"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_size",
+    "value": "43",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cloud radius at 10.5 months after outburst"
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "B3 V companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Desidera & Munari 2002; Wagner & Starrfield 2002",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2004ApJ...607..460L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own near- and mid-IR spectra of V838 Mon showing molecular bands from an expanding circumstellar shell, which it models to derive column densities.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The later spectra showed absorption by gaseous H2O, CO, AlO, TiO, SiO, SO2, OH, VO, and SH, as well as a complex of emission near 10 m reminiscent of silicate emission\"}},\"targets\":[\"V838 Mon\"],\"paper_notes\":\"The paper reports 0.8–14 µm IR spectra of V838 Mon taken with NIRIS, BASS and SpeX from 2002 to 2003. In the late spectra, molecular bands (H2O, CO, AlO, VO, TiO, OH, SH, SiO, SO2, NO) are fitted with a two-layer shell model; column densities come from Table 4. H2S was included in the model but produced no visible features, so it is recorded as not detected. The paper suggests the object is an AGB star; it was included here as a red-transient evolved star.\",\"observations\":[{\"targets\":[\"V838 Mon\"],\"facility\":\"Lick 3 m NIRIS\",\"spectral_coverage\":\"0.8-2.5 µm\",\"sensitivity\":\"\",\"beam\":\"2\\\" wide slit\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"the Near Infrared Imaging Spectrograph (NIRIS; 0.82.5 m)\"}},{\"targets\":[\"V838 Mon\"],\"facility\":\"IRTF BASS\",\"spectral_coverage\":\"3-14 µm\",\"sensitivity\":\"\",\"beam\":\"3.3\\\" aperture\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"the Broadband Array Spectrograph (BASS; 3-14 m)\"}},{\"targets\":[\"V838 Mon\"],\"facility\":\"IRTF SpeX\",\"spectral_coverage\":\"2.1-4.6 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report on the results of a number of infrared spectra (0.8-2.5, 2.1-4.6, and 3-14 m) of V838 Monocerotis\"}}],\"records\":[{\"target\":\"V838 Mon\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"expanding circumstellar cloud (hot and cold layers)\",\"facility\":\"Lick NIRIS, IRTF BASS, IRTF SpeX\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.6e22\",\"error\":\"25%\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"band model spectral fit\",\"evidence\":{\"page\":7,\"location\":\"Table 4\",\"quote\":\"| H2O ...............................  | 1.6  10 22\"}},{\"kind\":\"rotational_temperature\",\"value\":\"650\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"VIS-NIR spectral fit\",\"evidence\":{\"page\":10,\"location\":\"Sect. 7.2\",\"quote\":\"This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits.\"}},{\"kind\":\"excitation_temperature\",\"value\":\"750\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibration/emission temperature from IR fit\",\"evidence\":{\"page\":12,\"location\":\"Sect. 8\",\"quote\":\"A vibrational/emission temperature of 790 K is found for SiO, as opposed to the 750 K that appears to adequately characterize the H2O and CO features.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 5\",\"quote\":\"The late spectrum was dominated by molecular bands (Tables 3, 4, and 5), the most prominent of which are the H2O and CO bands.\"}},{\"target\":\"V838 Mon\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first-overtone band 2.3 µm\"],\"region\":\"expanding circumstellar cloud\",\"facility\":\"Lick NIRIS, IRTF BASS, IRTF SpeX\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.6e21\",\"error\":\"25%\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"band model spectral fit\",\"evidence\":{\"page\":7,\"location\":\"Table 4\",\"quote\":\"| CO ................................. | 6.6  10 21\"}},{\"kind\":\"rotational_temperature\",\"value\":\"650\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"VIS-NIR spectral fit\",\"evidence\":{\"page\":10,\"location\":\"Sect. 7.2\",\"quote\":\"This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits.\"}},{\"kind\":\"excitation_temperature\",\"value\":\"750\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibration/emission temperature from IR fit\",\"evidence\":{\"page\":12,\"location\":\"Sect. 8\",\"quote\":\"A vibrational/emission temperature of 790 K is found for SiO, as opposed to the 750 K that appears to adequately characterize the H2O and CO features.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 5\",\"quote\":\"By 2002 December, only the CO first-overtone band at 2.3 m was recognizable from the early spectrum (Figs. 6 and 7).\"}},{\"target\":\"V838 Mon\",\"species\":\"AlO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"A-X (4,0)\",\"A-X (2,0)\",\"A-X (6,0)\"],\"region\":\"\",\"facility\":\"Lick NIRIS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Fig. 6 caption\",\"quote\":\"The red-trending A-X (4, 0) doublet of AlO at 1.225 and 1.244 m is particularly diagnostic.\"}},{\"target\":\"V838 Mon\",\"species\":\"VO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"A-X (0,0)\",\"A-X (1,0)\",\"A-X (2,0)\",\"A-X (3,0)\",\"B-X (0,0)\",\"B-X (0,1)\"],\"region\":\"\",\"facility\":\"Lick NIRIS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 5\",\"quote\":\"Other VO features were also evident, including the A-X (1, 0) 0.960 m, (2, 0) 0.888 m, and (3, 0) 0.822 m bands\"}},{\"target\":\"V838 Mon\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"E-X (0,0)\"],\"region\":\"\",\"facility\":\"Lick NIRIS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 5\",\"quote\":\"with only the E-X (0, 0) band at 0.84 m appearing as an underlying contribution to the stronger VO B-X (0, 1) band.\"}},{\"target\":\"V838 Mon\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"outer photosphere layer\",\"facility\":\"Lick NIRIS, IRTF BASS, IRTF SpeX\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.0e23\",\"error\":\"25%\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"band model spectral fit\",\"evidence\":{\"page\":7,\"location\":\"Table 4\",\"quote\":\"| OH.................................  | 1.0  10 23\"}},{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted for IR fit\",\"evidence\":{\"page\":10,\"location\":\"Sect. 7.2\",\"quote\":\"We assume that the OH and SH contributions are confined to the outer photosphere layer and have adopted a temperature of 1500 K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 5\",\"quote\":\"Key structures include photospheric OH and SH and shell complexes from H2O and SiO overtones.\"}},{\"target\":\"V838 Mon\",\"species\":\"SH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"outer photosphere layer\",\"facility\":\"IRTF BASS, IRTF SpeX\",\"observations\":[1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.5e21\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"scaled from OH by S/O solar ratio\",\"evidence\":{\"page\":7,\"location\":\"Table 4\",\"quote\":\"| SH ................................. | 2.5  10 21\"}},{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted for IR fit\",\"evidence\":{\"page\":10,\"location\":\"Sect. 7.2\",\"quote\":\"We assume that the OH and SH contributions are confined to the outer photosphere layer and have adopted a temperature of 1500 K\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 5\",\"quote\":\"Key structures include photospheric OH and SH and shell complexes from H2O and SiO overtones.\"}},{\"target\":\"V838 Mon\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"fundamental 8.14 µm\",\"first overtone 4.09 µm\"],\"region\":\"expanding circumstellar cloud\",\"facility\":\"IRTF BASS, IRTF SpeX\",\"observations\":[1,2],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"6.7e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"scaled from H2O by Si/O ratio; band model fit\",\"evidence\":{\"page\":7,\"location\":\"Table 4\",\"quote\":\"| SiO ................................ | 6.7  10 20\"}},{\"kind\":\"rotational_temperature\",\"value\":\"650\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"cloud Trot from VIS-NIR fit\",\"evidence\":{\"page\":10,\"location\":\"Sect. 7.2\",\"quote\":\"This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits.\"}},{\"kind\":\"excitation_temperature\",\"value\":\"790\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"vibrational/emission temperature from IR fit\",\"evidence\":{\"page\":12,\"location\":\"Sect. 8\",\"quote\":\"A vibrational/emission temperature of 790 K is found for SiO\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":10,\"location\":\"Sect. 7.2\",\"quote\":\"It is noted that the SiO fundamental at 8.14 m shows up as an absorption feature, whereas the SiO (2) overtone at 4.09 m appears as an emission feature\"}},{\"target\":\"V838 Mon\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"7.4 µm band\",\"8.5 µm band\"],\"region\":\"expanding circumstellar cloud (cold layer absorption)\",\"facility\":\"IRTF BASS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1.8e19\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"band model spectral fit\",\"evidence\":{\"page\":7,\"location\":\"Table 4\",\"quote\":\"| SO2 (cloud) ...................      | 1.8  10 19\"}},{\"kind\":\"rotational_temperature\",\"value\":\"650\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"cloud Trot from VIS-NIR fit\",\"evidence\":{\"page\":10,\"location\":\"Sect. 7.2\",\"quote\":\"This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 7.2\",\"quote\":\"the much stronger IR bands of SO2 lead to strong absorption features centered at 7.4 and 8.5 m\"}},{\"target\":\"V838 Mon\",\"species\":\"NO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"expanding circumstellar cloud (cold layer absorption)\",\"facility\":\"IRTF BASS\",\"observations\":[1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.1e20\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"band model spectral fit; scaled from H2O by N/O\",\"evidence\":{\"page\":7,\"location\":\"Table 4\",\"quote\":\"| NO.................................  | 2.1  10 20\"}},{\"kind\":\"rotational_temperature\",\"value\":\"650\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"cloud Trot from VIS-NIR fit\",\"evidence\":{\"page\":10,\"location\":\"Sect. 7.2\",\"quote\":\"This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 7.2\",\"quote\":\"NO shows up in absorption based on a total column amount of 10% of the N/O abundance ratio of 0.21 applied to the H2O.\"}},{\"target\":\"V838 Mon\",\"species\":\"H2S\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"IR fundamental bands\"],\"region\":\"expanding circumstellar cloud\",\"facility\":\"IRTF BASS\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":11,\"location\":\"Sect. 7.2\",\"quote\":\"However, because of its extremely weak IR fundamental absorption bands (they are all about 2 orders of magnitude weaker than typical IR bands), no discernible emission or absorption features were evident in the modeled spectrum.\"}}],\"stellar_parameters\":[{\"target\":\"V838 Mon\",\"param\":\"distance\",\"value\":\"9.2\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":9.2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from model, assuming vc=250 km/s\"},{\"target\":\"V838 Mon\",\"param\":\"distance\",\"value\":\"6\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":6,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Hubble light-echo distance\"},{\"target\":\"V838 Mon\",\"param\":\"shell_mass\",\"value\":\"0.11\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":0.11,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"cloud mass, Table 5, vc=250 km/s\"},{\"target\":\"V838 Mon\",\"param\":\"shell_mass\",\"value\":\"0.04\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":0.04,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"abstract value\"},{\"target\":\"V838 Mon\",\"param\":\"expansion_velocity\",\"value\":\"250\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":250,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed cloud expansion velocity from P Cygni profiles\"},{\"target\":\"V838 Mon\",\"param\":\"teff\",\"value\":\"2100\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2100,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"photosphere blackbody temperature, late spectrum\"},{\"target\":\"V838 Mon\",\"param\":\"radius\",\"value\":\"8.8\",\"unit\":\"AU\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"photosphere radius\"},{\"target\":\"V838 Mon\",\"param\":\"shell_size\",\"value\":\"43\",\"unit\":\"AU\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"cloud radius at 10.5 months after outburst\"},{\"target\":\"V838 Mon\",\"param\":\"binarity\",\"value\":\"B3 V companion\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Desidera & Munari 2002; Wagner & Starrfield 2002\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2004ApJ...607..460L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own near- and mid-IR spectra of V838 Mon showing molecular bands from an expanding circumstellar shell, which it models to derive column densities.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "The later spectra showed absorption by gaseous H2O, CO, AlO, TiO, SiO, SO2, OH, VO, and SH, as well as a complex of emission near 10 m reminiscent of silicate emission"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "V838 Mon"
+  ],
+  "paper_notes": "The paper reports 0.8–14 µm IR spectra of V838 Mon taken with NIRIS, BASS and SpeX from 2002 to 2003. In the late spectra, molecular bands (H2O, CO, AlO, VO, TiO, OH, SH, SiO, SO2, NO) are fitted with a two-layer shell model; column densities come from Table 4. H2S was included in the model but produced no visible features, so it is recorded as not detected. The paper suggests the object is an AGB star; it was included here as a red-transient evolved star.",
+  "observations": [
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "Lick 3 m NIRIS",
+    "spectral_coverage": "0.8-2.5 µm",
+    "sensitivity": "",
+    "beam": "2\" wide slit",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the Near Infrared Imaging Spectrograph (NIRIS; 0.82.5 m)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "IRTF BASS",
+    "spectral_coverage": "3-14 µm",
+    "sensitivity": "",
+    "beam": "3.3\" aperture",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the Broadband Array Spectrograph (BASS; 3-14 m)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "V838 Mon"
+    ],
+    "facility": "IRTF SpeX",
+    "spectral_coverage": "2.1-4.6 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report on the results of a number of infrared spectra (0.8-2.5, 2.1-4.6, and 3-14 m) of V838 Monocerotis"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "V838 Mon",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "expanding circumstellar cloud (hot and cold layers)",
+    "facility": "Lick NIRIS, IRTF BASS, IRTF SpeX",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.6e22",
+      "error": "25%",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "band model spectral fit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| H2O ...............................  | 1.6  10 22"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "650",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "VIS-NIR spectral fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "750",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibration/emission temperature from IR fit",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 8",
+       "quote": "A vibrational/emission temperature of 790 K is found for SiO, as opposed to the 750 K that appears to adequately characterize the H2O and CO features."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "The late spectrum was dominated by molecular bands (Tables 3, 4, and 5), the most prominent of which are the H2O and CO bands."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1.6e22",
+       "tokens": [
+        "1.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "650",
+       "tokens": [
+        "650"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "750",
+       "tokens": [
+        "750"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "first-overtone band 2.3 µm"
+    ],
+    "region": "expanding circumstellar cloud",
+    "facility": "Lick NIRIS, IRTF BASS, IRTF SpeX",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.6e21",
+      "error": "25%",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "band model spectral fit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| CO ................................. | 6.6  10 21"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "650",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "VIS-NIR spectral fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "750",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibration/emission temperature from IR fit",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 8",
+       "quote": "A vibrational/emission temperature of 790 K is found for SiO, as opposed to the 750 K that appears to adequately characterize the H2O and CO features."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "By 2002 December, only the CO first-overtone band at 2.3 m was recognizable from the early spectrum (Figs. 6 and 7)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "6.6e21",
+       "tokens": [
+        "6.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "650",
+       "tokens": [
+        "650"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "750",
+       "tokens": [
+        "750"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X (4,0)",
+     "A-X (2,0)",
+     "A-X (6,0)"
+    ],
+    "region": "",
+    "facility": "Lick NIRIS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Fig. 6 caption",
+     "quote": "The red-trending A-X (4, 0) doublet of AlO at 1.225 and 1.244 m is particularly diagnostic."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "VO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "A-X (0,0)",
+     "A-X (1,0)",
+     "A-X (2,0)",
+     "A-X (3,0)",
+     "B-X (0,0)",
+     "B-X (0,1)"
+    ],
+    "region": "",
+    "facility": "Lick NIRIS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "Other VO features were also evident, including the A-X (1, 0) 0.960 m, (2, 0) 0.888 m, and (3, 0) 0.822 m bands"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "E-X (0,0)"
+    ],
+    "region": "",
+    "facility": "Lick NIRIS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "with only the E-X (0, 0) band at 0.84 m appearing as an underlying contribution to the stronger VO B-X (0, 1) band."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "outer photosphere layer",
+    "facility": "Lick NIRIS, IRTF BASS, IRTF SpeX",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.0e23",
+      "error": "25%",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "band model spectral fit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| OH.................................  | 1.0  10 23"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for IR fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "We assume that the OH and SH contributions are confined to the outer photosphere layer and have adopted a temperature of 1500 K"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "6",
+      "error": "",
+      "limit": "none",
+      "unit": "column relative to H2O",
+      "method": "band model spectral fit",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 7.1",
+       "quote": "OH is a much more prevalent species in terms of its 6 times larger column amount"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "Key structures include photospheric OH and SH and shell complexes from H2O and SiO overtones."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1.0e23",
+       "tokens": [
+        "1023"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": false
+      },
+      {
+       "value": "1500",
+       "tokens": [
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "6",
+       "tokens": [
+        "6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "outer photosphere layer",
+    "facility": "IRTF BASS, IRTF SpeX",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.5e21",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "scaled from OH by S/O solar ratio",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| SH ................................. | 2.5  10 21"
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "1500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted for IR fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "We assume that the OH and SH contributions are confined to the outer photosphere layer and have adopted a temperature of 1500 K"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.022",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to OH",
+      "method": "adopted S/O solar abundance ratio used to scale SH column from OH",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "The SH column amount in the outer photosphere was set by scaling the VIS-NIRdetermined OH column amount by the S/O solar abundance ratio of 0.022."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 5",
+     "quote": "Key structures include photospheric OH and SH and shell complexes from H2O and SiO overtones."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "2.5e21",
+       "tokens": [
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1500",
+       "tokens": [
+        "1500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.022",
+       "tokens": [
+        "0.022"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "fundamental 8.14 µm",
+     "first overtone 4.09 µm"
+    ],
+    "region": "expanding circumstellar cloud",
+    "facility": "IRTF BASS, IRTF SpeX",
+    "observations": [
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "6.7e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "scaled from H2O by Si/O ratio; band model fit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| SiO ................................ | 6.7  10 20"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "650",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "cloud Trot from VIS-NIR fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "790",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "vibrational/emission temperature from IR fit",
+      "evidence": {
+       "page": 12,
+       "location": "Sect. 8",
+       "quote": "A vibrational/emission temperature of 790 K is found for SiO"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.042",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2O",
+      "method": "adopted Si/O ratio used to scale SiO column from H2O",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "The total SiO column amount was scaled from the H2O column amount using the Si/O ratio of 0.042."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. 7.2",
+     "quote": "It is noted that the SiO fundamental at 8.14 m shows up as an absorption feature, whereas the SiO (2) overtone at 4.09 m appears as an emission feature"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": [
+      {
+       "value": "6.7e20",
+       "tokens": [
+        "6.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "650",
+       "tokens": [
+        "650"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "790",
+       "tokens": [
+        "790"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.042",
+       "tokens": [
+        "0.042"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "7.4 µm band",
+     "8.5 µm band"
+    ],
+    "region": "expanding circumstellar cloud (cold layer absorption)",
+    "facility": "IRTF BASS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1.8e19",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "band model spectral fit",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| SO2 (cloud) ...................      | 1.8  10 19"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "650",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "cloud Trot from VIS-NIR fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "5%",
+      "error": "",
+      "limit": "none",
+      "unit": "column relative to H2S",
+      "method": "model column assumption",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 7.2",
+       "quote": "In contrast, the much stronger IR bands of SO2 lead to strong absorption features centered at 7.4 and 8.5 m, at a total column amount of 5% of that for H2S."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "750",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "cloud emission temperature TBB,c from IR fit (single source function for all molecules)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 3",
+       "quote": "Cloud emission temperature, TBB, c ....................................        | 750 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 7.2",
+     "quote": "the much stronger IR bands of SO2 lead to strong absorption features centered at 7.4 and 8.5 m"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "1.8e19",
+       "tokens": [
+        "1.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "650",
+       "tokens": [
+        "650"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5%",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "750",
+       "tokens": [
+        "750"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "NO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "expanding circumstellar cloud (cold layer absorption)",
+    "facility": "IRTF BASS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.1e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "band model spectral fit; scaled from H2O by N/O",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| NO.................................  | 2.1  10 20"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "650",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "cloud Trot from VIS-NIR fit",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 7.2",
+       "quote": "This temperature should be more representative than the 650 K temperature used in the VIS-NIR analysis, which was really driven by the H2O and CO spectral fits."
+      }
+     },
+     {
+      "kind": "excitation_temperature",
+      "value": "750",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "cloud emission temperature TBB,c from IR fit (single source function for all molecules)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 3",
+       "quote": "Cloud emission temperature, TBB, c ....................................        | 750 K"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 7.2",
+     "quote": "NO shows up in absorption based on a total column amount of 10% of the N/O abundance ratio of 0.21 applied to the H2O."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "2.1e20",
+       "tokens": [
+        "2.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "650",
+       "tokens": [
+        "650"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "750",
+       "tokens": [
+        "750"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "species": "H2S",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "IR fundamental bands"
+    ],
+    "region": "expanding circumstellar cloud",
+    "facility": "IRTF BASS",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "3.5e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "assumed model column, scaled from H2O by S/O ratio; no discernible features",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| H2S ................................ | 3.5  10 20"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.022",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2O",
+      "method": "adopted S/O abundance ratio used to scale H2S column from H2O",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 7.2",
+       "quote": "The potential presence of H2S in the cloud was evaluated using a column amount scaled from H2O based on the S/O abundance ratio of 0.022."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 7.2",
+     "quote": "However, because of its extremely weak IR fundamental absorption bands (they are all about 2 orders of magnitude weaker than typical IR bands), no discernible emission or absorption features were evident in the modeled spectrum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": [
+      {
+       "value": "3.5e20",
+       "tokens": [
+        "3.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "0.022",
+       "tokens": [
+        "0.022"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "9.2",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 9.2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from model, assuming vc=250 km/s",
+    "audit": {
+     "tokens": [
+      "9.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "distance",
+    "value": "6",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 6,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Hubble light-echo distance",
+    "audit": {
+     "tokens": [
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.11",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.11,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cloud mass, Table 5, vc=250 km/s",
+    "audit": {
+     "tokens": [
+      "0.11"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.04",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.04,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "abstract value",
+    "audit": {
+     "tokens": [
+      "0.04"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "250",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 250,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed cloud expansion velocity from P Cygni profiles",
+    "audit": {
+     "tokens": [
+      "250"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "2100",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photosphere blackbody temperature, late spectrum",
+    "audit": {
+     "tokens": [
+      "2100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "radius",
+    "value": "8.8",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photosphere radius",
+    "audit": {
+     "tokens": [
+      "8.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_size",
+    "value": "43",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cloud radius at 10.5 months after outburst",
+    "audit": {
+     "tokens": [
+      "43"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "binarity",
+    "value": "B3 V companion",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Desidera & Munari 2002; Wagner & Starrfield 2002",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.13",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.13,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cloud mass for infinitesimal shell thickness, vc=250 km/s",
+    "audit": {
+     "tokens": [
+      "0.13"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.76",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.76,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "if OH associated with expelled cloud (rejected)",
+    "audit": {
+     "tokens": [
+      "0.76"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.046",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.046,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "recalculated for 6 kpc / 160 km/s",
+    "audit": {
+     "tokens": [
+      "0.046"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_mass",
+    "value": "0.031",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.031,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "based on carbon column from CO, 160 km/s",
+    "audit": {
+     "tokens": [
+      "0.031"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "current_mass",
+    "value": "0.008-0.03",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 0.019,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mass of outer photosphere from OH column",
+    "audit": {
+     "tokens": [
+      "0.008",
+      "0.03"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "160",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 160,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "implied by 6 kpc Hubble distance",
+    "audit": {
+     "tokens": [
+      "160"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "expansion_velocity",
+    "value": "100-400",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 250,
+    "origin": "adopted",
+    "cited": "Munari et al. 2002b; Osiwala et al. 2004; Wagner & Starrfield 2002",
+    "note": "consensus range from P Cygni profiles",
+    "audit": {
+     "tokens": [
+      "100",
+      "400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "radius",
+    "value": "5.6",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "photosphere radius for 160 km/s",
+    "audit": {
+     "tokens": [
+      "5.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "shell_size",
+    "value": "28",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "cloud radius for 160 km/s",
+    "audit": {
+     "tokens": [
+      "28"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "2700",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 2700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "graybody fit to early (2002 January) spectrum",
+    "audit": {
+     "tokens": [
+      "2700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "teff",
+    "value": "2000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 2000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "blackbody fit to late 0.8-2.5 µm continuum",
+    "audit": {
+     "tokens": [
+      "2000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V838 Mon",
+    "param": "spectral_type",
+    "value": "later than . . . M10 III",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Desidera & Munari (2002)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2004,
+ "audit_summary": {
+  "exact": 11
+ }
+}

@@ -1,0 +1,539 @@
+{
+ "bibcode": "2005A&A...437..127L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "e6ad4280a4a96229d15f9be33c7821f5139941110c6cd4db038b29e4f4b3ab8c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 40939,
+    "sha256": "da6279d438f574e9401ee46d4424ef06104867332a3cd5dd84b84138c8ae7134"
+   }
+  },
+  "source_sha256": "da6279d438f574e9401ee46d4424ef06104867332a3cd5dd84b84138c8ae7134",
+  "started": "2026-11-13T20:32:10+00:00",
+  "finished": "2026-11-13T20:32:41+00:00",
+  "conversation_id": "0d94c0c7-e714-49da-b9e1-ac96399c9ecd",
+  "usage": {
+   "input_tokens": 26435,
+   "output_tokens": 2449,
+   "thinking_tokens": 572,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 21646,
+   "total_tokens": 28884,
+   "cost_usd": 0.2231134
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-13T20:32:30+00:00",
+    "seconds": 20.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "0d94c0c7-e714-49da-b9e1-ac96399c9ecd",
+    "usage": {
+     "input_tokens": 26435,
+     "output_tokens": 2449,
+     "thinking_tokens": 572,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 21646,
+     "total_tokens": 28884,
+     "cost_usd": 0.2231134
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "c7e530fe4d9649eb157aaa3a7cf79af96681acc78e1a7e5530f4db3d033bc445",
+   "notes": "Added the photospheric radius (Rph ≈ 10^14 cm) and the H2O masering-region radius (Rm ≈ (1-2) × 10^15 cm) as stellar parameters; no molecular records were missing.",
+   "added": [
+    "parameter S Per radius=10^14",
+    "parameter S Per shell_size=(1-2) × 10^15"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-13T20:32:41+00:00",
+     "seconds": 10.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "6200e2fe-ee90-4e8c-b842-cf512c2eae4d",
+     "usage": {
+      "input_tokens": 44844,
+      "output_tokens": 886,
+      "thinking_tokens": 214,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 41535,
+      "total_tokens": 45730,
+      "cost_usd": 0.3506694
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2005A&A...437..127L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own 1981-2002 monitoring of the circumstellar 22 GHz H2O maser of the red supergiant S Per with the RT-22 telescope.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "In this work we report H2O line observations of the M-type supergiant S Per (BD+57 ◦ 552, HD 14528, IRC+60088, IRAS 02192+5821) in the H2O 616-523 line (λ = 1.35 cm), carried out from 1981 to 2002."
+   }
+  },
+  "targets": [
+   "S Per"
+  ],
+  "paper_notes": "The paper reports long-term single-dish monitoring (113 spectra, 1981-2002) of the 22 GHz H2O 6(16)-5(23) maser in the red supergiant S Per with the Pushchino RT-22 telescope, and compares it with the visual light curve. Only the H2O maser is recorded. The OH, SiO and CO data are cited from other works, so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "Pushchino RT-22 22 GHz (128-channel filter-bank)",
+    "spectral_coverage": "H2O 616-523 line (22 GHz); VLSR -53 to -21 km s-1",
+    "sensitivity": "3σ about 10 Jy (15 min integration, 7.5 kHz = 0.101 km s-1 resolution)",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The integration time of each record was about 15 min, yielding a 3σ sensitivity of about 10 Jy."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(1,6)-5(2,3)"
+    ],
+    "region": "circumstellar envelope, H2O maser zone (Rm ≈ (1-2) × 10^15 cm); blueshifted -44 km/s feature toward the stellar disc",
+    "facility": "Pushchino RT-22",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 1",
+     "quote": "In this work we report H2O line observations of the M-type supergiant S Per (BD+57 ◦ 552, HD 14528, IRC+60088, IRAS 02192+5821) in the H2O 616-523 line (λ = 1.35 cm), carried out from 1981 to 2002."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "",
+    "note": "from distance of h, χ Per cluster"
+   },
+   {
+    "target": "S Per",
+    "param": "luminosity",
+    "value": "10^5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Gahm & Hultqvist 1976",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "radius",
+    "value": "(1.7-2.5) × 10^14",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Marvel 1996; Richards et al. 1999",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "M3Iae-M7",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. 1987",
+    "note": "spectral type variation limits, GCVS"
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -37,
+    "origin": "adopted",
+    "cited": "Josselin et al. 1998",
+    "note": "LSR"
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-38.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "mid-point of OH 1612 MHz peaks; adopted value"
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "17",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "Josselin et al. 1998",
+    "note": ""
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "2.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 2.7e-05,
+    "origin": "adopted",
+    "cited": "Gehrz & Woolf 1971",
+    "note": "from IR 10-µm silicate feature"
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "6.4e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 6.4e-06,
+    "origin": "adopted",
+    "cited": "González-Alfonso et al. 1998",
+    "note": "from CO J=2-1"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2005A&A...437..127L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own 1981-2002 monitoring of the circumstellar 22 GHz H2O maser of the red supergiant S Per with the RT-22 telescope.\",\"evidence\":{\"page\":1,\"location\":\"Sect. 1\",\"quote\":\"In this work we report H2O line observations of the M-type supergiant S Per (BD+57 ◦ 552, HD 14528, IRC+60088, IRAS 02192+5821) in the H2O 616-523 line (λ = 1.35 cm), carried out from 1981 to 2002.\"}},\"targets\":[\"S Per\"],\"paper_notes\":\"The paper reports long-term single-dish monitoring (113 spectra, 1981-2002) of the 22 GHz H2O 6(16)-5(23) maser in the red supergiant S Per with the Pushchino RT-22 telescope, and compares it with the visual light curve. Only the H2O maser is recorded. The OH, SiO and CO data are cited from other works, so they are not extracted.\",\"observations\":[{\"targets\":[\"S Per\"],\"facility\":\"Pushchino RT-22 22 GHz (128-channel filter-bank)\",\"spectral_coverage\":\"H2O 616-523 line (22 GHz); VLSR -53 to -21 km s-1\",\"sensitivity\":\"3σ about 10 Jy (15 min integration, 7.5 kHz = 0.101 km s-1 resolution)\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"The integration time of each record was about 15 min, yielding a 3σ sensitivity of about 10 Jy.\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6(1,6)-5(2,3)\"],\"region\":\"circumstellar envelope, H2O maser zone (Rm ≈ (1-2) × 10^15 cm); blueshifted -44 km/s feature toward the stellar disc\",\"facility\":\"Pushchino RT-22\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. 1\",\"quote\":\"In this work we report H2O line observations of the M-type supergiant S Per (BD+57 ◦ 552, HD 14528, IRC+60088, IRAS 02192+5821) in the H2O 616-523 line (λ = 1.35 cm), carried out from 1981 to 2002.\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"from distance of h, χ Per cluster\"},{\"target\":\"S Per\",\"param\":\"luminosity\",\"value\":\"10^5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Gahm & Hultqvist 1976\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"radius\",\"value\":\"(1.7-2.5) × 10^14\",\"unit\":\"cm\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Marvel 1996; Richards et al. 1999\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"spectral_type\",\"value\":\"M3Iae-M7\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kholopov et al. 1987\",\"note\":\"spectral type variation limits, GCVS\"},{\"target\":\"S Per\",\"param\":\"systemic_velocity\",\"value\":\"-37\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-37,\"origin\":\"adopted\",\"cited\":\"Josselin et al. 1998\",\"note\":\"LSR\"},{\"target\":\"S Per\",\"param\":\"systemic_velocity\",\"value\":\"-38.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-38.5,\"origin\":\"adopted\",\"cited\":\"Diamond et al. 1987\",\"note\":\"mid-point of OH 1612 MHz peaks; adopted value\"},{\"target\":\"S Per\",\"param\":\"expansion_velocity\",\"value\":\"17\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":17,\"origin\":\"adopted\",\"cited\":\"Josselin et al. 1998\",\"note\":\"\"},{\"target\":\"S Per\",\"param\":\"mass_loss_rate\",\"value\":\"2.7e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.000027,\"origin\":\"adopted\",\"cited\":\"Gehrz & Woolf 1971\",\"note\":\"from IR 10-µm silicate feature\"},{\"target\":\"S Per\",\"param\":\"mass_loss_rate\",\"value\":\"6.4e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0000064,\"origin\":\"adopted\",\"cited\":\"González-Alfonso et al. 1998\",\"note\":\"from CO J=2-1\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2005A&A...437..127L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own 1981-2002 monitoring of the circumstellar 22 GHz H2O maser of the red supergiant S Per with the RT-22 telescope.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "In this work we report H2O line observations of the M-type supergiant S Per (BD+57 ◦ 552, HD 14528, IRC+60088, IRAS 02192+5821) in the H2O 616-523 line (λ = 1.35 cm), carried out from 1981 to 2002."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "S Per"
+  ],
+  "paper_notes": "The paper reports long-term single-dish monitoring (113 spectra, 1981-2002) of the 22 GHz H2O 6(16)-5(23) maser in the red supergiant S Per with the Pushchino RT-22 telescope, and compares it with the visual light curve. Only the H2O maser is recorded. The OH, SiO and CO data are cited from other works, so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "S Per"
+    ],
+    "facility": "Pushchino RT-22 22 GHz (128-channel filter-bank)",
+    "spectral_coverage": "H2O 616-523 line (22 GHz); VLSR -53 to -21 km s-1",
+    "sensitivity": "3σ about 10 Jy (15 min integration, 7.5 kHz = 0.101 km s-1 resolution)",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The integration time of each record was about 15 min, yielding a 3σ sensitivity of about 10 Jy."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(1,6)-5(2,3)"
+    ],
+    "region": "circumstellar envelope, H2O maser zone (Rm ≈ (1-2) × 10^15 cm); blueshifted -44 km/s feature toward the stellar disc",
+    "facility": "Pushchino RT-22",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 1",
+     "quote": "In this work we report H2O line observations of the M-type supergiant S Per (BD+57 ◦ 552, HD 14528, IRC+60088, IRAS 02192+5821) in the H2O 616-523 line (λ = 1.35 cm), carried out from 1981 to 2002."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "",
+    "note": "from distance of h, χ Per cluster",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "luminosity",
+    "value": "10^5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "105"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Gahm & Hultqvist 1976",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "radius",
+    "value": "(1.7-2.5) × 10^14",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Marvel 1996; Richards et al. 1999",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.7",
+      "2.5",
+      "1014"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "M3Iae-M7",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. 1987",
+    "note": "spectral type variation limits, GCVS",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -37,
+    "origin": "adopted",
+    "cited": "Josselin et al. 1998",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-38.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "mid-point of OH 1612 MHz peaks; adopted value",
+    "audit": {
+     "tokens": [
+      "38.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "expansion_velocity",
+    "value": "17",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17,
+    "origin": "adopted",
+    "cited": "Josselin et al. 1998",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "2.7e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 2.7e-05,
+    "origin": "adopted",
+    "cited": "Gehrz & Woolf 1971",
+    "note": "from IR 10-µm silicate feature",
+    "audit": {
+     "tokens": [
+      "2.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "mass_loss_rate",
+    "value": "6.4e-6",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 6.4e-06,
+    "origin": "adopted",
+    "cited": "González-Alfonso et al. 1998",
+    "note": "from CO J=2-1",
+    "audit": {
+     "tokens": [
+      "6.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "radius",
+    "value": "10^14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "photospheric radius Rph used in shock-propagation estimate",
+    "audit": {
+     "tokens": [
+      "1014"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "(1-2) × 10^15",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "radius of H2O masering region Rm",
+    "audit": {
+     "tokens": [
+      "1",
+      "2",
+      "1015"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2005,
+ "audit_summary": {
+  "exact": 1
+ }
+}

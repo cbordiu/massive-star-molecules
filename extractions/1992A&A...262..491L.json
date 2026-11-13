@@ -1,0 +1,836 @@
+{
+ "bibcode": "1992A&A...262..491L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "4e12ebe1e5ccb7e79fbd2f6ec47f28143dafa3e9bf7a1bf7edfcf8a78b02452c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 39489,
+    "sha256": "567abdab536c52764b1f9f14e00fe2a51468eca5f8201ad093bb4f60b5c0120e"
+   }
+  },
+  "source_sha256": "567abdab536c52764b1f9f14e00fe2a51468eca5f8201ad093bb4f60b5c0120e",
+  "started": "2026-11-11T20:32:22+00:00",
+  "finished": "2026-11-11T20:33:09+00:00",
+  "conversation_id": "bf35aa69-5d7d-41c5-817b-3f39861b15b1",
+  "usage": {
+   "input_tokens": 25684,
+   "output_tokens": 3672,
+   "thinking_tokens": 1002,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 20895,
+   "total_tokens": 29356,
+   "cost_usd": 0.24156539999999999
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:32:50+00:00",
+    "seconds": 28.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "bf35aa69-5d7d-41c5-817b-3f39861b15b1",
+    "usage": {
+     "input_tokens": 25684,
+     "output_tokens": 3672,
+     "thinking_tokens": 1002,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 20895,
+     "total_tokens": 29356,
+     "cost_usd": 0.24156539999999999
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "c2e4a35dfaee3aeb0d8711b5ec7fc31f93bb6fed306e7b71219b3a6def646555",
+   "notes": "Added stellar parameters only: Table 2 mass-loss rates for VY CMa and NML Cyg (exponents garbled, numeric left null), SiO emitting-region diameters from Table 1 for all three stars, and the ~3e16 cm linear size for IRC+10420; no molecular species were missing.",
+   "added": [
+    "parameter VY CMa mass_loss_rate=2.310%",
+    "parameter NML Cyg mass_loss_rate=1.610",
+    "parameter VY CMa shell_size=<3",
+    "parameter NML Cyg shell_size=1.3",
+    "parameter IRC+10420 shell_size=2.4",
+    "parameter IRC+10420 shell_size=3 10^16"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:33:09+00:00",
+     "seconds": 18.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "1a0e8190-854c-415d-9765-504320a626e3",
+     "usage": {
+      "input_tokens": 44364,
+      "output_tokens": 2020,
+      "thinking_tokens": 772,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 41055,
+      "total_tokens": 46384,
+      "cost_usd": 0.3695094
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1992A&A...262..491L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Plateau de Bure interferometric observations of SiO v=0 J=2-1 emission from evolved stars, including the red supergiants VY CMa and NML Cyg and the yellow hypergiant IRC+10420.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Using the IRAM interferometer on Plateau de Bure we observed the SiO v=0 J=2-1 emission from the O-rich evolved stars RX Boo, VY CMa, R Cas, o Cet, NML Cyg, W Hya, R Leo, IK Tau, IRC+10011, and IRC+10420"
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "NML Cyg",
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper maps SiO v=0 J=2-1 thermal emission with the IRAM Plateau de Bure interferometer toward 12 evolved stars. Only the massive evolved stars were extracted: the red supergiants VY CMa and NML Cyg and the supergiant IRC+10420. The AGB stars and IRC+10216 are outside the atlas scope. Each massive star gets one SiO record, with the average brightness temperature from Table 2 used as an estimate of the excitation temperature.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg",
+     "IRC+10420"
+    ],
+    "facility": "IRAM Plateau de Bure Interferometer, 3 mm (SiO v=0 J=2-1)",
+    "spectral_coverage": "SiO (v=0, J=2-1) at 86.847 GHz",
+    "sensitivity": "",
+    "beam": "synthesized clean beams 2\" to 5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "At the observing frequency of 86.847 GHz, this corresponds to 1.05 and 2.10 km s~!; the effective velocity resolutions are 1.95 and 2.90 km s~!."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=2-1"
+    ],
+    "region": "inner envelope, SiO emitting region unresolved/poorly constrained (diameter <3\")",
+    "facility": "IRAM Plateau de Bure Interferometer",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "390",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "average brightness temperature from source flux and radius (optically thick, approximates Tex)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2",
+       "quote": "| VY CMa    | 1500°           | 2.310%              | <310!         | > 390    |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 1",
+     "quote": "| VY CMa    | 07           |           20 |    54.76 | -25           | 40            | 12.0%     |          19 |              36 | IS+1             | <3             |"
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=2-1"
+    ],
+    "region": "inner envelope, SiO emitting region (diameter ~1.3\")",
+    "facility": "IRAM Plateau de Bure Interferometer",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "470",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "average brightness temperature from source flux and radius (optically thick, approximates Tex)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2",
+       "quote": "| NML Cyg   | 2000/           | 1.610               | 19 10%        | 470      |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 1",
+     "quote": "| NML Cyg   | 20           |           44 |    33.87 | 39            | 55            | 57.0      |          -1 |              26 | 3.4+ 0.3         | 1.3401         |"
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=2-1"
+    ],
+    "region": "inner envelope, SiO emitting region (diameter 2.4\", radius ~3e16 cm)",
+    "facility": "IRAM Plateau de Bure Interferometer",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "280",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "average brightness temperature from source flux and radius (optically thick, approximates Tex)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2",
+       "quote": "| IRC+10420 | 1500°           | 2.61074             | 3.2 10%°      | 280      |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 1",
+     "quote": "| IRC+10420 | 19           |           24 |    26.70 | 11            | 15            | 11.0      |          81 |              52 | 7.0 40.3         | 2.4+0,3        |"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "2000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Morris & Jura (1983)",
+    "note": ""
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "2.6e-4",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 0.00026,
+    "origin": "adopted",
+    "cited": "Bujarrabal et al. (1989) or Knapp & Morris (1985)",
+    "note": "Table 2, exponent garbled in source text"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "36",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 36,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal velocity from CO spectra"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "26",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal velocity from CO spectra"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "52",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 52,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal velocity from CO spectra"
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "19",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 19,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR, Table 1"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -1,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR, Table 1"
+   },
+   {
+    "target": "IRC+10420",
+    "param": "systemic_velocity",
+    "value": "81",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 81,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR, Table 1"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1992A&A...262..491L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new Plateau de Bure interferometric observations of SiO v=0 J=2-1 emission from evolved stars, including the red supergiants VY CMa and NML Cyg and the yellow hypergiant IRC+10420.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Using the IRAM interferometer on Plateau de Bure we observed the SiO v=0 J=2-1 emission from the O-rich evolved stars RX Boo, VY CMa, R Cas, o Cet, NML Cyg, W Hya, R Leo, IK Tau, IRC+10011, and IRC+10420\"}},\"targets\":[\"VY CMa\",\"NML Cyg\",\"IRC+10420\"],\"paper_notes\":\"The paper maps SiO v=0 J=2-1 thermal emission with the IRAM Plateau de Bure interferometer toward 12 evolved stars. Only the massive evolved stars were extracted: the red supergiants VY CMa and NML Cyg and the supergiant IRC+10420. The AGB stars and IRC+10216 are outside the atlas scope. Each massive star gets one SiO record, with the average brightness temperature from Table 2 used as an estimate of the excitation temperature.\",\"observations\":[{\"targets\":[\"VY CMa\",\"NML Cyg\",\"IRC+10420\"],\"facility\":\"IRAM Plateau de Bure Interferometer, 3 mm (SiO v=0 J=2-1)\",\"spectral_coverage\":\"SiO (v=0, J=2-1) at 86.847 GHz\",\"sensitivity\":\"\",\"beam\":\"synthesized clean beams 2\\\" to 5\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"At the observing frequency of 86.847 GHz, this corresponds to 1.05 and 2.10 km s~!; the effective velocity resolutions are 1.95 and 2.90 km s~!.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"inner envelope, SiO emitting region unresolved/poorly constrained (diameter <3\\\")\",\"facility\":\"IRAM Plateau de Bure Interferometer\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"390\",\"error\":\"\",\"limit\":\"lower\",\"unit\":\"K\",\"method\":\"average brightness temperature from source flux and radius (optically thick, approximates Tex)\",\"evidence\":{\"page\":7,\"location\":\"Table 2\",\"quote\":\"| VY CMa    | 1500°           | 2.310%              | <310!         | > 390    |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| VY CMa    | 07           |           20 |    54.76 | -25           | 40            | 12.0%     |          19 |              36 | IS+1             | <3             |\"}},{\"target\":\"NML Cyg\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"inner envelope, SiO emitting region (diameter ~1.3\\\")\",\"facility\":\"IRAM Plateau de Bure Interferometer\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"470\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"average brightness temperature from source flux and radius (optically thick, approximates Tex)\",\"evidence\":{\"page\":7,\"location\":\"Table 2\",\"quote\":\"| NML Cyg   | 2000/           | 1.610               | 19 10%        | 470      |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| NML Cyg   | 20           |           44 |    33.87 | 39            | 55            | 57.0      |          -1 |              26 | 3.4+ 0.3         | 1.3401         |\"}},{\"target\":\"IRC+10420\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"inner envelope, SiO emitting region (diameter 2.4\\\", radius ~3e16 cm)\",\"facility\":\"IRAM Plateau de Bure Interferometer\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"280\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"average brightness temperature from source flux and radius (optically thick, approximates Tex)\",\"evidence\":{\"page\":7,\"location\":\"Table 2\",\"quote\":\"| IRC+10420 | 1500°           | 2.61074             | 3.2 10%°      | 280      |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Table 1\",\"quote\":\"| IRC+10420 | 19           |           24 |    26.70 | 11            | 15            | 11.0      |          81 |              52 | 7.0 40.3         | 2.4+0,3        |\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"2000\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"adopted\",\"cited\":\"Morris & Jura (1983)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"2.6e-4\",\"unit\":\"M_sun/yr\",\"limit\":\"none\",\"numeric\":0.00026,\"origin\":\"adopted\",\"cited\":\"Bujarrabal et al. (1989) or Knapp & Morris (1985)\",\"note\":\"Table 2, exponent garbled in source text\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"36\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":36,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"terminal velocity from CO spectra\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"26\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":26,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"terminal velocity from CO spectra\"},{\"target\":\"IRC+10420\",\"param\":\"expansion_velocity\",\"value\":\"52\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":52,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"terminal velocity from CO spectra\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"19\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":19,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR, Table 1\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"-1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-1,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR, Table 1\"},{\"target\":\"IRC+10420\",\"param\":\"systemic_velocity\",\"value\":\"81\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":81,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR, Table 1\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1992A&A...262..491L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Plateau de Bure interferometric observations of SiO v=0 J=2-1 emission from evolved stars, including the red supergiants VY CMa and NML Cyg and the yellow hypergiant IRC+10420.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Using the IRAM interferometer on Plateau de Bure we observed the SiO v=0 J=2-1 emission from the O-rich evolved stars RX Boo, VY CMa, R Cas, o Cet, NML Cyg, W Hya, R Leo, IK Tau, IRC+10011, and IRC+10420"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "NML Cyg",
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper maps SiO v=0 J=2-1 thermal emission with the IRAM Plateau de Bure interferometer toward 12 evolved stars. Only the massive evolved stars were extracted: the red supergiants VY CMa and NML Cyg and the supergiant IRC+10420. The AGB stars and IRC+10216 are outside the atlas scope. Each massive star gets one SiO record, with the average brightness temperature from Table 2 used as an estimate of the excitation temperature.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa",
+     "NML Cyg",
+     "IRC+10420"
+    ],
+    "facility": "IRAM Plateau de Bure Interferometer, 3 mm (SiO v=0 J=2-1)",
+    "spectral_coverage": "SiO (v=0, J=2-1) at 86.847 GHz",
+    "sensitivity": "",
+    "beam": "synthesized clean beams 2\" to 5\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "At the observing frequency of 86.847 GHz, this corresponds to 1.05 and 2.10 km s~!; the effective velocity resolutions are 1.95 and 2.90 km s~!."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=2-1"
+    ],
+    "region": "inner envelope, SiO emitting region unresolved/poorly constrained (diameter <3\")",
+    "facility": "IRAM Plateau de Bure Interferometer",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "390",
+      "error": "",
+      "limit": "lower",
+      "unit": "K",
+      "method": "average brightness temperature from source flux and radius (optically thick, approximates Tex)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2",
+       "quote": "| VY CMa    | 1500°           | 2.310%              | <310!         | > 390    |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 1",
+     "quote": "| VY CMa    | 07           |           20 |    54.76 | -25           | 40            | 12.0%     |          19 |              36 | IS+1             | <3             |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "390",
+       "tokens": [
+        "390"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=2-1"
+    ],
+    "region": "inner envelope, SiO emitting region (diameter ~1.3\")",
+    "facility": "IRAM Plateau de Bure Interferometer",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "470",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "average brightness temperature from source flux and radius (optically thick, approximates Tex)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2",
+       "quote": "| NML Cyg   | 2000/           | 1.610               | 19 10%        | 470      |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 1",
+     "quote": "| NML Cyg   | 20           |           44 |    33.87 | 39            | 55            | 57.0      |          -1 |              26 | 3.4+ 0.3         | 1.3401         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "470",
+       "tokens": [
+        "470"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=0 J=2-1"
+    ],
+    "region": "inner envelope, SiO emitting region (diameter 2.4\", radius ~3e16 cm)",
+    "facility": "IRAM Plateau de Bure Interferometer",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "excitation_temperature",
+      "value": "280",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "average brightness temperature from source flux and radius (optically thick, approximates Tex)",
+      "evidence": {
+       "page": 7,
+       "location": "Table 2",
+       "quote": "| IRC+10420 | 1500°           | 2.61074             | 3.2 10%°      | 280      |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 1",
+     "quote": "| IRC+10420 | 19           |           24 |    26.70 | 11            | 15            | 11.0      |          81 |              52 | 7.0 40.3         | 2.4+0,3        |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "280",
+       "tokens": [
+        "280"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "2000",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "adopted",
+    "cited": "Morris & Jura (1983)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "2.6e-4",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": 0.00026,
+    "origin": "adopted",
+    "cited": "Bujarrabal et al. (1989) or Knapp & Morris (1985)",
+    "note": "Table 2, exponent garbled in source text",
+    "audit": {
+     "tokens": [
+      "2.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "36",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 36,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal velocity from CO spectra",
+    "audit": {
+     "tokens": [
+      "36"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "26",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal velocity from CO spectra",
+    "audit": {
+     "tokens": [
+      "26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "52",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 52,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal velocity from CO spectra",
+    "audit": {
+     "tokens": [
+      "52"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "19",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 19,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR, Table 1",
+    "audit": {
+     "tokens": [
+      "19"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -1,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR, Table 1",
+    "audit": {
+     "tokens": [
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "systemic_velocity",
+    "value": "81",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 81,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR, Table 1",
+    "audit": {
+     "tokens": [
+      "81"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.310%",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bujarrabal et al. (1989) or Knapp & Morris (1985)",
+    "note": "Table 2; exponent garbled in source text",
+    "audit": {
+     "tokens": [
+      "2.310"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "1.610",
+    "unit": "M_sun/yr",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Bujarrabal et al. (1989) or Knapp & Morris (1985)",
+    "note": "Table 2; exponent garbled in source text",
+    "audit": {
+     "tokens": [
+      "1.610"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "<3",
+    "unit": "arcsec",
+    "limit": "upper",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "half-power diameter of SiO v=0 J=2-1 emitting region, Table 1",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "shell_size",
+    "value": "1.3",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "half-power diameter of SiO emitting region, Table 1 (printed '1.3401', i.e. 1.3 ± 0.1)",
+    "audit": {
+     "tokens": [
+      "1.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "2.4",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "half-power diameter of SiO emitting region, Table 1 (2.4 ± 0.3)",
+    "audit": {
+     "tokens": [
+      "2.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "3 10^16",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "linear radius of SiO emitting region (Sect. 3.2; Table 2 gives 3.2e16 cm, garbled)",
+    "audit": {
+     "tokens": [
+      "3",
+      "1016"
+     ],
+     "in_paper": false
+    }
+   }
+  ]
+ },
+ "year": 1992,
+ "audit_summary": {
+  "exact": 3
+ }
+}

@@ -1,0 +1,777 @@
+{
+ "bibcode": "2007ApJ...666L..29T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c137793bc9678a437b2ef98841138ff357f10d46ce807b8c962e5f488a1d9a9a",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 21912,
+    "sha256": "845da1ef4b9eac3e4b58a73328723160e3a5d6c45dda1a3cfe513bad1fe9b436"
+   }
+  },
+  "source_sha256": "845da1ef4b9eac3e4b58a73328723160e3a5d6c45dda1a3cfe513bad1fe9b436",
+  "started": "2026-11-13T20:35:12+00:00",
+  "finished": "2026-11-13T20:36:08+00:00",
+  "conversation_id": "2cd9e813-d5c9-4ba8-8f31-013c798c8eed",
+  "usage": {
+   "input_tokens": 41425,
+   "output_tokens": 6206,
+   "thinking_tokens": 796,
+   "cache_read_tokens": 23638,
+   "cache_write_tokens": 17783,
+   "total_tokens": 47631,
+   "cost_usd": 0.27112759999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-13T20:35:57+00:00",
+    "seconds": 45.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "2cd9e813-d5c9-4ba8-8f31-013c798c8eed",
+    "usage": {
+     "input_tokens": 41425,
+     "output_tokens": 6206,
+     "thinking_tokens": 796,
+     "cache_read_tokens": 23638,
+     "cache_write_tokens": 17783,
+     "total_tokens": 47631,
+     "cost_usd": 0.27112759999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "c17ebc96a2d604fa30d6d36e8a28e62937b0e3fa9c3e8359287626251671fbdc",
+   "notes": "Added the adopted ~12″ maximum CO extent of the spherical wind as a shell_size; no molecular records or quantities were missing.",
+   "added": [
+    "parameter VY CMa shell_size=12"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-13T20:36:08+00:00",
+     "seconds": 11.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "114d779b-42c6-4047-b3ce-ac03dfbc39c5",
+     "usage": {
+      "input_tokens": 30686,
+      "output_tokens": 876,
+      "thinking_tokens": 324,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 27377,
+      "total_tokens": 31562,
+      "cost_usd": 0.23720539999999998
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2007ApJ...666L..29T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ARO SMT detections of PO in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "A new interstellar molecule, PO (X 2Pr ), has been detected toward the envelope of the oxygen-rich supergiant star VY Canis Majoris (VY CMa) using the Submillimeter Telescope of the Arizona Radio Observatory."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports ARO SMT 1 mm observations of VY CMa that give the first detection of PO, with its column density, rotational temperature and abundance. Records were also extracted for SO2, seen in the 284 GHz spectrum, and for PS and 33SO2, which were searched for but not detected (33SO2 was ruled out as a contaminant).",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 10 m, ALMA Band 6 receiver (240 GHz, LSB)",
+    "spectral_coverage": "239.9-240.2 GHz",
+    "sensitivity": "",
+    "beam": "31″",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 3",
+     "quote": "Two rotational transitions of PO were observed toward VY CMa: the at 239.9-240.2 GHz"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 10 m, ALMA Band 6 receiver (284 GHz, USB)",
+    "spectral_coverage": "283.6-283.8 GHz",
+    "sensitivity": "",
+    "beam": "26″",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 3",
+     "quote": "J p at 283.6-283.8 GHz"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5.5-4.5 e",
+     "J=5.5-4.5 f",
+     "J=6.5-5.5 e",
+     "J=6.5-5.5 f",
+     "2 mm lines (not detected)"
+    ],
+    "region": "spherical wind, source ~1″ in extent",
+    "facility": "ARO SMT",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.8e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "two transitions, assumed source size 1″",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "the column density of PO is estimated to be N tot ≃ 2.8 # 10 15 cm-2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "45",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "two transitions; approximate (~)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "with a rotational temperature of K. T ∼ 45 rot"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "9e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "mass-loss rate 2e-4 Msun/yr for spherical flow; approximate (~)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "cal-8 f ∼ 9#10 culation"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1",
+      "error": "",
+      "limit": "none",
+      "unit": "PO/PN, relative to PN",
+      "method": "approximate",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "resulting in a PO/PN ratio of approximately 1."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "A new interstellar molecule, PO (X 2Pr ), has been detected toward the envelope of the oxygen-rich supergiant star VY Canis Majoris (VY CMa)"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16(0,16)-15(1,15)"
+    ],
+    "region": "blue- and redshifted outflows",
+    "facility": "ARO SMT",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption",
+     "quote": "they do not contain the blue- and redshifted wings prominent in sulfur-bearing molecules, as exhibited by the transition of SO 2 in the 284 GHz 16 r 15 0, 16 1, 15 spectrum."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13.5-12.5"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "There are no obvious features in our spectrum at these frequencies (see Fig. 1)."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "33SO2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "20(1,19)-20(0,20)"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "It is clearly not present in the spectrum. Therefore, 33 SO 2 is not a contaminant."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000",
+    "note": "supergiant"
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3000,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "(2-4)e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000",
+    "note": "2e-4 used for spherical flow"
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2e14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2000",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "26",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "V_LSR assumed in Fig. 1; observed lines ~25 km/s"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2007ApJ...666L..29T\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ARO SMT detections of PO in the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"A new interstellar molecule, PO (X 2Pr ), has been detected toward the envelope of the oxygen-rich supergiant star VY Canis Majoris (VY CMa) using the Submillimeter Telescope of the Arizona Radio Observatory.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports ARO SMT 1 mm observations of VY CMa that give the first detection of PO, with its column density, rotational temperature and abundance. Records were also extracted for SO2, seen in the 284 GHz spectrum, and for PS and 33SO2, which were searched for but not detected (33SO2 was ruled out as a contaminant).\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ARO SMT 10 m, ALMA Band 6 receiver (240 GHz, LSB)\",\"spectral_coverage\":\"239.9-240.2 GHz\",\"sensitivity\":\"\",\"beam\":\"31″\",\"evidence\":{\"page\":1,\"location\":\"Sect. 3\",\"quote\":\"Two rotational transitions of PO were observed toward VY CMa: the at 239.9-240.2 GHz\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ARO SMT 10 m, ALMA Band 6 receiver (284 GHz, USB)\",\"spectral_coverage\":\"283.6-283.8 GHz\",\"sensitivity\":\"\",\"beam\":\"26″\",\"evidence\":{\"page\":1,\"location\":\"Sect. 3\",\"quote\":\"J p at 283.6-283.8 GHz\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"PO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=5.5-4.5 e\",\"J=5.5-4.5 f\",\"J=6.5-5.5 e\",\"J=6.5-5.5 f\",\"2 mm lines (not detected)\"],\"region\":\"spherical wind, source ~1″ in extent\",\"facility\":\"ARO SMT\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2.8e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"two transitions, assumed source size 1″\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.1\",\"quote\":\"the column density of PO is estimated to be N tot ≃ 2.8 # 10 15 cm-2\"}},{\"kind\":\"rotational_temperature\",\"value\":\"45\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"two transitions; approximate (~)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.1\",\"quote\":\"with a rotational temperature of K. T ∼ 45 rot\"}},{\"kind\":\"abundance\",\"value\":\"9e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"mass-loss rate 2e-4 Msun/yr for spherical flow; approximate (~)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.1\",\"quote\":\"cal-8 f ∼ 9#10 culation\"}},{\"kind\":\"abundance_ratio\",\"value\":\"1\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"PO/PN, relative to PN\",\"method\":\"approximate\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.1\",\"quote\":\"resulting in a PO/PN ratio of approximately 1.\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"A new interstellar molecule, PO (X 2Pr ), has been detected toward the envelope of the oxygen-rich supergiant star VY Canis Majoris (VY CMa)\"}},{\"target\":\"VY CMa\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"16(0,16)-15(1,15)\"],\"region\":\"blue- and redshifted outflows\",\"facility\":\"ARO SMT\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Fig. 1 caption\",\"quote\":\"they do not contain the blue- and redshifted wings prominent in sulfur-bearing molecules, as exhibited by the transition of SO 2 in the 284 GHz 16 r 15 0, 16 1, 15 spectrum.\"}},{\"target\":\"VY CMa\",\"species\":\"PS\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"J=13.5-12.5\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"There are no obvious features in our spectrum at these frequencies (see Fig. 1).\"}},{\"target\":\"VY CMa\",\"species\":\"33SO2\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"20(1,19)-20(0,20)\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"It is clearly not present in the spectrum. Therefore, 33 SO 2 is not a contaminant.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000\",\"note\":\"supergiant\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"3000\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":3000,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"(2-4)e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.0003,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000\",\"note\":\"2e-4 used for spherical flow\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"2e14\",\"unit\":\"cm\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Monnier et al. 2000\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"26\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":26,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"V_LSR assumed in Fig. 1; observed lines ~25 km/s\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2007ApJ...666L..29T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ARO SMT detections of PO in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "A new interstellar molecule, PO (X 2Pr ), has been detected toward the envelope of the oxygen-rich supergiant star VY Canis Majoris (VY CMa) using the Submillimeter Telescope of the Arizona Radio Observatory."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports ARO SMT 1 mm observations of VY CMa that give the first detection of PO, with its column density, rotational temperature and abundance. Records were also extracted for SO2, seen in the 284 GHz spectrum, and for PS and 33SO2, which were searched for but not detected (33SO2 was ruled out as a contaminant).",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 10 m, ALMA Band 6 receiver (240 GHz, LSB)",
+    "spectral_coverage": "239.9-240.2 GHz",
+    "sensitivity": "",
+    "beam": "31″",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 3",
+     "quote": "Two rotational transitions of PO were observed toward VY CMa: the at 239.9-240.2 GHz"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 10 m, ALMA Band 6 receiver (284 GHz, USB)",
+    "spectral_coverage": "283.6-283.8 GHz",
+    "sensitivity": "",
+    "beam": "26″",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 3",
+     "quote": "J p at 283.6-283.8 GHz"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "PO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=5.5-4.5 e",
+     "J=5.5-4.5 f",
+     "J=6.5-5.5 e",
+     "J=6.5-5.5 f",
+     "2 mm lines (not detected)"
+    ],
+    "region": "spherical wind, source ~1″ in extent",
+    "facility": "ARO SMT",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2.8e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "two transitions, assumed source size 1″",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "the column density of PO is estimated to be N tot ≃ 2.8 # 10 15 cm-2"
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "45",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "two transitions; approximate (~)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "with a rotational temperature of K. T ∼ 45 rot"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "9e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "mass-loss rate 2e-4 Msun/yr for spherical flow; approximate (~)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "cal-8 f ∼ 9#10 culation"
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1",
+      "error": "",
+      "limit": "none",
+      "unit": "PO/PN, relative to PN",
+      "method": "approximate",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "resulting in a PO/PN ratio of approximately 1."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "A new interstellar molecule, PO (X 2Pr ), has been detected toward the envelope of the oxygen-rich supergiant star VY Canis Majoris (VY CMa)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "2.8e15",
+       "tokens": [
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "45",
+       "tokens": [
+        "45"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9e-8",
+       "tokens": [
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1",
+       "tokens": [
+        "1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "16(0,16)-15(1,15)"
+    ],
+    "region": "blue- and redshifted outflows",
+    "facility": "ARO SMT",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption",
+     "quote": "they do not contain the blue- and redshifted wings prominent in sulfur-bearing molecules, as exhibited by the transition of SO 2 in the 284 GHz 16 r 15 0, 16 1, 15 spectrum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "PS",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=13.5-12.5"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "There are no obvious features in our spectrum at these frequencies (see Fig. 1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "fuzzy",
+      "page": 2,
+      "similarity": 1.0
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "33SO2",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "20(1,19)-20(0,20)"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "It is clearly not present in the spectrum. Therefore, 33 SO 2 is not a contaminant."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000",
+    "note": "supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "3000",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 3000,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "(2-4)e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Smith et al. 2001; Monnier et al. 2000",
+    "note": "2e-4 used for spherical flow",
+    "audit": {
+     "tokens": [
+      "2",
+      "4",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2e14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2000",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "26",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "V_LSR assumed in Fig. 1; observed lines ~25 km/s",
+    "audit": {
+     "tokens": [
+      "26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "12",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": 12,
+    "origin": "adopted",
+    "cited": "Ziurys et al. 2007",
+    "note": "maximum extent of the spherical wind in CO",
+    "audit": {
+     "tokens": [
+      "12"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2007,
+ "audit_summary": {
+  "exact": 3,
+  "fuzzy": 1
+ }
+}

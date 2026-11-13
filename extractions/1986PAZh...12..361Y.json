@@ -1,0 +1,352 @@
+{
+ "bibcode": "1986PAZh...12..361Y",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "2ecf863e53bd338f7d4cda347a157419031756aa49be4097a5c8cd4cb0fae22e",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 11124,
+    "sha256": "3330b0d2a69a97b1df0c606f0b9afdb0452c7dd700bfa24758312c0f67093844"
+   }
+  },
+  "source_sha256": "3330b0d2a69a97b1df0c606f0b9afdb0452c7dd700bfa24758312c0f67093844",
+  "started": "2026-11-11T20:24:38+00:00",
+  "finished": "2026-11-11T20:25:02+00:00",
+  "conversation_id": "096947f0-df84-4f9a-8829-580d5691de33",
+  "usage": {
+   "input_tokens": 14107,
+   "output_tokens": 1423,
+   "thinking_tokens": 317,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 9318,
+   "total_tokens": 15530,
+   "cost_usd": 0.1039694
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:24:52+00:00",
+    "seconds": 13.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "096947f0-df84-4f9a-8829-580d5691de33",
+    "usage": {
+     "input_tokens": 14107,
+     "output_tokens": 1423,
+     "thinking_tokens": 317,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 9318,
+     "total_tokens": 15530,
+     "cost_usd": 0.1039694
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "cf83d145adbb4948d818d8eee106db61a6f5f5178b6bfc7d11cd21e51064b1f2",
+   "notes": "Added the adopted masing-region size (2.5 x 1 arcsec, from VLBI) as a shell_size stellar parameter; no further species or quantities are missing.",
+   "added": [
+    "parameter VY CMa shell_size=2.5 x 1"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:25:02+00:00",
+     "seconds": 10.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "aff5d0c3-501f-4be8-939f-08a9ee22494b",
+     "usage": {
+      "input_tokens": 19238,
+      "output_tokens": 755,
+      "thinking_tokens": 218,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 15929,
+      "total_tokens": 19993,
+      "cost_usd": 0.14320139999999998
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1986PAZh...12..361Y",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own RATAN-600 monitoring of the OH main-line masers in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "From May 1983 to April 1985 the VY CMa source was observed in the 1665-, 1667-MHz principal OH maser emission lines with the RATAN-600 radio telescope"
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports two years of RATAN-600 monitoring of the 1665 and 1667 MHz OH masers in VY CMa, including a flare in February–March 1985 when satellite features appeared. Because only maser lines were observed, there is one OH maser record and it has no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "RATAN-600 (18 cm, OH main lines)",
+    "spectral_coverage": "OH 1665, 1667 MHz",
+    "sensitivity": "rms 1.2 Jy per channel (5.5/5.4 km/sec resolution)",
+    "beam": "2'.6 x 45'",
+    "evidence": {
+     "page": 1,
+     "location": "Observations",
+     "quote": "For each trace the rms fluctuations in the channels was 1.2 Jy."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "maser clouds in the outer layers of the circumstellar disk; dominant feature at +4 km/sec, with symmetric satellite features during the 1985 flare",
+    "facility": "RATAN-600",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. results",
+     "quote": "Figure 1 shows the profiles of the principal OH maser emission lines recorded for the VY CMa source in each set of observations."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M3e-M5e I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2740",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2740,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stated as M = 20 Msun"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1986PAZh...12..361Y\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own RATAN-600 monitoring of the OH main-line masers in the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"From May 1983 to April 1985 the VY CMa source was observed in the 1665-, 1667-MHz principal OH maser emission lines with the RATAN-600 radio telescope\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports two years of RATAN-600 monitoring of the 1665 and 1667 MHz OH masers in VY CMa, including a flare in February–March 1985 when satellite features appeared. Because only maser lines were observed, there is one OH maser record and it has no quantities.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"RATAN-600 (18 cm, OH main lines)\",\"spectral_coverage\":\"OH 1665, 1667 MHz\",\"sensitivity\":\"rms 1.2 Jy per channel (5.5/5.4 km/sec resolution)\",\"beam\":\"2'.6 x 45'\",\"evidence\":{\"page\":1,\"location\":\"Observations\",\"quote\":\"For each trace the rms fluctuations in the channels was 1.2 Jy.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1665 MHz\",\"1667 MHz\"],\"region\":\"maser clouds in the outer layers of the circumstellar disk; dominant feature at +4 km/sec, with symmetric satellite features during the 1985 flare\",\"facility\":\"RATAN-600\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. results\",\"quote\":\"Figure 1 shows the profiles of the principal OH maser emission lines recorded for the VY CMa source in each set of observations.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M3e-M5e I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"2740\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2740,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"stated as M = 20 Msun\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1986PAZh...12..361Y",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own RATAN-600 monitoring of the OH main-line masers in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "From May 1983 to April 1985 the VY CMa source was observed in the 1665-, 1667-MHz principal OH maser emission lines with the RATAN-600 radio telescope"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports two years of RATAN-600 monitoring of the 1665 and 1667 MHz OH masers in VY CMa, including a flare in February–March 1985 when satellite features appeared. Because only maser lines were observed, there is one OH maser record and it has no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "RATAN-600 (18 cm, OH main lines)",
+    "spectral_coverage": "OH 1665, 1667 MHz",
+    "sensitivity": "rms 1.2 Jy per channel (5.5/5.4 km/sec resolution)",
+    "beam": "2'.6 x 45'",
+    "evidence": {
+     "page": 1,
+     "location": "Observations",
+     "quote": "For each trace the rms fluctuations in the channels was 1.2 Jy."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "maser clouds in the outer layers of the circumstellar disk; dominant feature at +4 km/sec, with symmetric satellite features during the 1985 flare",
+    "facility": "RATAN-600",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. results",
+     "quote": "Figure 1 shows the profiles of the principal OH maser emission lines recorded for the VY CMa source in each set of observations."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M3e-M5e I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2740",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2740,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2740"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stated as M = 20 Msun",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "2.5 x 1",
+    "unit": "arcsec",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Rosen et al. 1978",
+    "note": "angular size of the OH/H2O/SiO masing region from VLBI; ~7e3 x 3.2e3 R_sun at 1.5 kpc",
+    "audit": {
+     "tokens": [
+      "2.5",
+      "1"
+     ],
+     "in_paper": false
+    }
+   }
+  ]
+ },
+ "year": 1986,
+ "audit_summary": {
+  "exact": 1
+ }
+}

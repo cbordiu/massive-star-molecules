@@ -1,0 +1,642 @@
+{
+ "bibcode": "1992Ap&SS.192...53Y",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "e96406a79b94d63a97d4bf0116a03d17fd16e7d7756a5fe7030f76bfbdbb11c1",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 18866,
+    "sha256": "51b050547079482977952678394f22755c92460abed9af880f4ab772874085c5"
+   }
+  },
+  "source_sha256": "51b050547079482977952678394f22755c92460abed9af880f4ab772874085c5",
+  "started": "2026-11-11T20:32:09+00:00",
+  "finished": "2026-11-11T20:32:46+00:00",
+  "conversation_id": "f79f8786-646c-4643-9a09-bfc6fefbcbb1",
+  "usage": {
+   "input_tokens": 17234,
+   "output_tokens": 3274,
+   "thinking_tokens": 676,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 12445,
+   "total_tokens": 20508,
+   "cost_usd": 0.16600539999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:32:35+00:00",
+    "seconds": 26.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f79f8786-646c-4643-9a09-bfc6fefbcbb1",
+    "usage": {
+     "input_tokens": 17234,
+     "output_tokens": 3274,
+     "thinking_tokens": 676,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 12445,
+     "total_tokens": 20508,
+     "cost_usd": 0.16600539999999997
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "c2979053f520ff298b97276dfdf38711930d98e28e83430ad226a670e275a789",
+   "notes": "Added the outer OH 1612 MHz maser shell radius as a shell size and the innermost SiO-shell expansion velocity; no missing species or quantities.",
+   "added": [
+    "parameter VX Sgr shell_size=2.08e16",
+    "parameter VX Sgr expansion_velocity=5.57"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:32:46+00:00",
+     "seconds": 10.8,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "673cccb8-d5df-45f9-8985-473353927ec0",
+     "usage": {
+      "input_tokens": 26891,
+      "output_tokens": 975,
+      "thinking_tokens": 278,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 23582,
+      "total_tokens": 27866,
+      "cost_usd": 0.2088254
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1992Ap&SS.192...53Y",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses interferometric SiO, H2O and OH maser data of the red supergiant VX Sgr to derive circumstellar shell structure.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "By use of the data for VLBI observation of SiO masrs, and MERLIN observation of H,O and OH masers of VX Sgr, we found that the SiO, HO, OH 1665/7, OH 1612 masers occur on a few separated shells"
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper reanalyses published SiO VLBI data (Lane 1984) and MERLIN H2O and OH maser data (Chapman & Cohen 1986) of VX Sgr, fitting maser components to thin expanding shells. Records are maser-only (SiO, H2O, OH), so no quantities are attached; the shell radii and velocities are described in each record's region field.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBI (SiO maser, data of Lane 1984)",
+    "spectral_coverage": "SiO maser",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "By use of the data for VLBI observation of SiO masrs, and MERLIN observation of H,O and OH masers of VX Sgr"
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "MERLIN (H2O 22 GHz maser, data of Chapman and Cohen 1986)",
+    "spectral_coverage": "H2O 22 GHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 1",
+     "quote": "The H,O 22 GHz maser line is also a high-excitation transition between the 6,, and 5,, rotational levels"
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "MERLIN (OH 1612/1665/1667 MHz masers, data of Chapman and Cohen 1986)",
+    "spectral_coverage": "OH 1665/7 and OH 1612 MHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "we found that the SiO, HO, OH 1665/7, OH 1612 masers occur on a few separated shells"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "two thin shells (a, b) with radii ~4.41e14 and 9.87e14 cm",
+    "facility": "VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "There are 17 components for SiO masers: 7 red shift components and 10 blue shift components."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(1,6)-5(2,3) 22 GHz"
+    ],
+    "region": "three thin shells (c, d, e) with radii ~1.26e15-4.18e15 cm",
+    "facility": "MERLIN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "There are 15 components for H,O maser: 3 red shift components and 12 blue shift components."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz",
+     "1612 MHz"
+    ],
+    "region": "1665/7 MHz masers on two thin shells (f, g; ~1e15 cm); 1612 MHz masers on two outer thin shells (h, i; ~1.8-2.1e16 cm)",
+    "facility": "MERLIN",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "There are 14 components for OH 1665/7 maser: 4 red-shift components and 10 blue-shift components."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4e-Ia - M9.5",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Humphreys et al., 1972",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "4.2e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.62,
+    "origin": "adopted",
+    "cited": "Humphreys, 1974",
+    "note": "exponent garbled in text layer ('4.2 x 10° Lo')"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "2.4e14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "exponent garbled in text layer"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Paczynski, 1970",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3 ± 0.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman and Cohen, 1986",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "21.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 21,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outermost OH 1612 MHz maser shell i; inner shells 5.57-19.5 km/s"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1992Ap&SS.192...53Y\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses interferometric SiO, H2O and OH maser data of the red supergiant VX Sgr to derive circumstellar shell structure.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"By use of the data for VLBI observation of SiO masrs, and MERLIN observation of H,O and OH masers of VX Sgr, we found that the SiO, HO, OH 1665/7, OH 1612 masers occur on a few separated shells\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"The paper reanalyses published SiO VLBI data (Lane 1984) and MERLIN H2O and OH maser data (Chapman & Cohen 1986) of VX Sgr, fitting maser components to thin expanding shells. Records are maser-only (SiO, H2O, OH), so no quantities are attached; the shell radii and velocities are described in each record's region field.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"VLBI (SiO maser, data of Lane 1984)\",\"spectral_coverage\":\"SiO maser\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"By use of the data for VLBI observation of SiO masrs, and MERLIN observation of H,O and OH masers of VX Sgr\"}},{\"targets\":[\"VX Sgr\"],\"facility\":\"MERLIN (H2O 22 GHz maser, data of Chapman and Cohen 1986)\",\"spectral_coverage\":\"H2O 22 GHz\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 1\",\"quote\":\"The H,O 22 GHz maser line is also a high-excitation transition between the 6,, and 5,, rotational levels\"}},{\"targets\":[\"VX Sgr\"],\"facility\":\"MERLIN (OH 1612/1665/1667 MHz masers, data of Chapman and Cohen 1986)\",\"spectral_coverage\":\"OH 1665/7 and OH 1612 MHz\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"we found that the SiO, HO, OH 1665/7, OH 1612 masers occur on a few separated shells\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"two thin shells (a, b) with radii ~4.41e14 and 9.87e14 cm\",\"facility\":\"VLBI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"There are 17 components for SiO masers: 7 red shift components and 10 blue shift components.\"}},{\"target\":\"VX Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6(1,6)-5(2,3) 22 GHz\"],\"region\":\"three thin shells (c, d, e) with radii ~1.26e15-4.18e15 cm\",\"facility\":\"MERLIN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"There are 15 components for H,O maser: 3 red shift components and 12 blue shift components.\"}},{\"target\":\"VX Sgr\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1665 MHz\",\"1667 MHz\",\"1612 MHz\"],\"region\":\"1665/7 MHz masers on two thin shells (f, g; ~1e15 cm); 1612 MHz masers on two outer thin shells (h, i; ~1.8-2.1e16 cm)\",\"facility\":\"MERLIN\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"There are 14 components for OH 1665/7 maser: 4 red-shift components and 10 blue-shift components.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M4e-Ia - M9.5\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.7\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"Humphreys et al., 1972\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"luminosity\",\"value\":\"4.2e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.62,\"origin\":\"adopted\",\"cited\":\"Humphreys, 1974\",\"note\":\"exponent garbled in text layer ('4.2 x 10° Lo')\"},{\"target\":\"VX Sgr\",\"param\":\"teff\",\"value\":\"2500\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":2500,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"2.4e14\",\"unit\":\"cm\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"exponent garbled in text layer\"},{\"target\":\"VX Sgr\",\"param\":\"current_mass\",\"value\":\"10\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":10,\"origin\":\"adopted\",\"cited\":\"Paczynski, 1970\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.3 ± 0.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Chapman and Cohen, 1986\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"21.0\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":21,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outermost OH 1612 MHz maser shell i; inner shells 5.57-19.5 km/s\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1992Ap&SS.192...53Y",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses interferometric SiO, H2O and OH maser data of the red supergiant VX Sgr to derive circumstellar shell structure.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "By use of the data for VLBI observation of SiO masrs, and MERLIN observation of H,O and OH masers of VX Sgr, we found that the SiO, HO, OH 1665/7, OH 1612 masers occur on a few separated shells"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper reanalyses published SiO VLBI data (Lane 1984) and MERLIN H2O and OH maser data (Chapman & Cohen 1986) of VX Sgr, fitting maser components to thin expanding shells. Records are maser-only (SiO, H2O, OH), so no quantities are attached; the shell radii and velocities are described in each record's region field.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBI (SiO maser, data of Lane 1984)",
+    "spectral_coverage": "SiO maser",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "By use of the data for VLBI observation of SiO masrs, and MERLIN observation of H,O and OH masers of VX Sgr"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "MERLIN (H2O 22 GHz maser, data of Chapman and Cohen 1986)",
+    "spectral_coverage": "H2O 22 GHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 1",
+     "quote": "The H,O 22 GHz maser line is also a high-excitation transition between the 6,, and 5,, rotational levels"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "MERLIN (OH 1612/1665/1667 MHz masers, data of Chapman and Cohen 1986)",
+    "spectral_coverage": "OH 1665/7 and OH 1612 MHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "we found that the SiO, HO, OH 1665/7, OH 1612 masers occur on a few separated shells"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "two thin shells (a, b) with radii ~4.41e14 and 9.87e14 cm",
+    "facility": "VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "There are 17 components for SiO masers: 7 red shift components and 10 blue shift components."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(1,6)-5(2,3) 22 GHz"
+    ],
+    "region": "three thin shells (c, d, e) with radii ~1.26e15-4.18e15 cm",
+    "facility": "MERLIN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "There are 15 components for H,O maser: 3 red shift components and 12 blue shift components."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz",
+     "1612 MHz"
+    ],
+    "region": "1665/7 MHz masers on two thin shells (f, g; ~1e15 cm); 1612 MHz masers on two outer thin shells (h, i; ~1.8-2.1e16 cm)",
+    "facility": "MERLIN",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "There are 14 components for OH 1665/7 maser: 4 red-shift components and 10 blue-shift components."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4e-Ia - M9.5",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Humphreys et al., 1972",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "4.2e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.62,
+    "origin": "adopted",
+    "cited": "Humphreys, 1974",
+    "note": "exponent garbled in text layer ('4.2 x 10° Lo')",
+    "audit": {
+     "tokens": [
+      "4.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "approx",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "2.4e14",
+    "unit": "cm",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "exponent garbled in text layer",
+    "audit": {
+     "tokens": [
+      "2.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "current_mass",
+    "value": "10",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "adopted",
+    "cited": "Paczynski, 1970",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3 ± 0.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman and Cohen, 1986",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.3",
+      "0.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "21.0",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 21,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outermost OH 1612 MHz maser shell i; inner shells 5.57-19.5 km/s",
+    "audit": {
+     "tokens": [
+      "21.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "2.08e16",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of outermost OH 1612 MHz maser shell (shell i); exponent garbled in text layer",
+    "audit": {
+     "tokens": [
+      "2.08"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "5.57",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.57,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "innermost SiO maser shell a",
+    "audit": {
+     "tokens": [
+      "5.57"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1992,
+ "audit_summary": {
+  "exact": 3
+ }
+}

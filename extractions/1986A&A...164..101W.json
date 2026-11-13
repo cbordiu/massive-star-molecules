@@ -1,0 +1,347 @@
+{
+ "bibcode": "1986A&A...164..101W",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "8c7c9d7387592ccdcf17b3472ab7acdd50253b9db3c0cdc56d24c11ba8b03b8d",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 17046,
+    "sha256": "9e7c16c54d422c084a9571b8bb3918780816a9bdb0761e1ce21acab7921c2748"
+   }
+  },
+  "source_sha256": "9e7c16c54d422c084a9571b8bb3918780816a9bdb0761e1ce21acab7921c2748",
+  "started": "2026-11-11T20:25:21+00:00",
+  "finished": "2026-11-11T20:25:52+00:00",
+  "conversation_id": "cfcc9c2a-63ca-43b6-b066-db9d0fa69da8",
+  "usage": {
+   "input_tokens": 34556,
+   "output_tokens": 2672,
+   "thinking_tokens": 328,
+   "cache_read_tokens": 21271,
+   "cache_write_tokens": 13281,
+   "total_tokens": 37228,
+   "cost_usd": 0.1639582
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:25:42+00:00",
+    "seconds": 21.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "cfcc9c2a-63ca-43b6-b066-db9d0fa69da8",
+    "usage": {
+     "input_tokens": 34556,
+     "output_tokens": 2672,
+     "thinking_tokens": 328,
+     "cache_read_tokens": 21271,
+     "cache_write_tokens": 13281,
+     "total_tokens": 37228,
+     "cost_usd": 0.1639582
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "dad83a128b1f684f66a3802a97bcf57a31f1c0fbbc58ea5ad920d470903db995",
+   "notes": "Added the spectral type (red supergiant) and the heliocentric stellar-absorption radial velocity from Table 4; no molecular records were missing.",
+   "added": [
+    "parameter VY CMa spectral_type=red supergiant",
+    "parameter VY CMa systemic_velocity=+ 60"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:25:52+00:00",
+     "seconds": 9.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "d42cdcc2-463a-4314-8b28-52f893279574",
+     "usage": {
+      "input_tokens": 24018,
+      "output_tokens": 920,
+      "thinking_tokens": 314,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 20709,
+      "total_tokens": 24938,
+      "cost_usd": 0.1847414
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1986A&A...164..101W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own echelle spectra of the red supergiant VY CMa showing TiO (and ScO) emission bands, which it attributes to the cool circumstellar envelope.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "Our echelle spectra show not only the previously seen heads but also resolved rotational structure in the TiO y' band in the 161856240A region."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents optical echelle spectra of VY CMa taken at CTIO in December 1983. They show resolved rotational emission structure of the TiO γ' band, with a rotational temperature of about 500 K, and saturated ScO band heads, both attributed to a cool, optically thin envelope. The OH, H2O and SiO masers are only cited from other works, so they get no records.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "CTIO 4-m echelle spectrograph",
+    "spectral_coverage": "45000 to 18000 incompletely",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 1",
+     "quote": "The spectra cover the region of 45000 to 18000 incompletely since two settings of the cross-disperser but only one setting of the echelle grating were used."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "γ' band R heads",
+     "γ' band Q heads",
+     "γ' band P lines (P1, P2, P3 branches)"
+    ],
+    "region": "extensive cool optically thin envelope",
+    "facility": "CTIO 4-m echelle spectrograph",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "approximate (\"near 500K\"); fit to TiO emission (preliminary, J.G. Phillips)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "Preliminary attempts by Prof. J.G. Phillips to fit the TiO emission yield fairly good fits with a rotational temperature near 500K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Our echelle spectra show not only the previously seen heads but also resolved rotational structure in the TiO y' band in the 161856240A region."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "ScO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "band heads at 6026 and 6079 A"
+    ],
+    "region": "",
+    "facility": "CTIO 4-m echelle spectrograph",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The ScO heads at 26026 and 16079 A are present and overexposed on our spectra."
+    }
+   }
+  ],
+  "stellar_parameters": []
+ },
+ "raw_response": "{\"bibcode\":\"1986A&A...164..101W\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own echelle spectra of the red supergiant VY CMa showing TiO (and ScO) emission bands, which it attributes to the cool circumstellar envelope.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Our echelle spectra show not only the previously seen heads but also resolved rotational structure in the TiO y' band in the 161856240A region.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents optical echelle spectra of VY CMa taken at CTIO in December 1983. They show resolved rotational emission structure of the TiO γ' band, with a rotational temperature of about 500 K, and saturated ScO band heads, both attributed to a cool, optically thin envelope. The OH, H2O and SiO masers are only cited from other works, so they get no records.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"CTIO 4-m echelle spectrograph\",\"spectral_coverage\":\"45000 to 18000 incompletely\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 1\",\"quote\":\"The spectra cover the region of 45000 to 18000 incompletely since two settings of the cross-disperser but only one setting of the echelle grating were used.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"γ' band R heads\",\"γ' band Q heads\",\"γ' band P lines (P1, P2, P3 branches)\"],\"region\":\"extensive cool optically thin envelope\",\"facility\":\"CTIO 4-m echelle spectrograph\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"500\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"approximate (\\\"near 500K\\\"); fit to TiO emission (preliminary, J.G. Phillips)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Preliminary attempts by Prof. J.G. Phillips to fit the TiO emission yield fairly good fits with a rotational temperature near 500K.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Our echelle spectra show not only the previously seen heads but also resolved rotational structure in the TiO y' band in the 161856240A region.\"}},{\"target\":\"VY CMa\",\"species\":\"ScO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"band heads at 6026 and 6079 A\"],\"region\":\"\",\"facility\":\"CTIO 4-m echelle spectrograph\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The ScO heads at 26026 and 16079 A are present and overexposed on our spectra.\"}}],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1986A&A...164..101W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own echelle spectra of the red supergiant VY CMa showing TiO (and ScO) emission bands, which it attributes to the cool circumstellar envelope.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "Our echelle spectra show not only the previously seen heads but also resolved rotational structure in the TiO y' band in the 161856240A region."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents optical echelle spectra of VY CMa taken at CTIO in December 1983. They show resolved rotational emission structure of the TiO γ' band, with a rotational temperature of about 500 K, and saturated ScO band heads, both attributed to a cool, optically thin envelope. The OH, H2O and SiO masers are only cited from other works, so they get no records.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "CTIO 4-m echelle spectrograph",
+    "spectral_coverage": "45000 to 18000 incompletely",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 1",
+     "quote": "The spectra cover the region of 45000 to 18000 incompletely since two settings of the cross-disperser but only one setting of the echelle grating were used."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "γ' band R heads",
+     "γ' band Q heads",
+     "γ' band P lines (P1, P2, P3 branches)"
+    ],
+    "region": "extensive cool optically thin envelope",
+    "facility": "CTIO 4-m echelle spectrograph",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "500",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "approximate (\"near 500K\"); fit to TiO emission (preliminary, J.G. Phillips)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "Preliminary attempts by Prof. J.G. Phillips to fit the TiO emission yield fairly good fits with a rotational temperature near 500K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Our echelle spectra show not only the previously seen heads but also resolved rotational structure in the TiO y' band in the 161856240A region."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "500",
+       "tokens": [
+        "500"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "ScO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "band heads at 6026 and 6079 A"
+    ],
+    "region": "",
+    "facility": "CTIO 4-m echelle spectrograph",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The ScO heads at 26026 and 16079 A are present and overexposed on our spectra."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Described as 'The red supergiant, VY CMa' in the Introduction.",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "+ 60",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Heliocentric radial velocity of the stellar absorption lines (Table 4); for LSR subtract 19 km/s.",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1986,
+ "audit_summary": {
+  "exact": 2
+ }
+}

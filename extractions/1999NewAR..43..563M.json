@@ -1,0 +1,324 @@
+{
+ "bibcode": "1999NewAR..43..563M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "7f59dac6f32c7c571ffed10d520b50978240ba8003113378fedd4826710b1da9",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 16754,
+    "sha256": "ac033be6f7514e80ee7245999602b06156dd41693a293b352ba0cd4681882900"
+   }
+  },
+  "source_sha256": "ac033be6f7514e80ee7245999602b06156dd41693a293b352ba0cd4681882900",
+  "started": "2026-11-11T20:46:04+00:00",
+  "finished": "2026-11-11T20:46:30+00:00",
+  "conversation_id": "a2b88a39-ee6a-48c6-995c-5a13d1dc8a63",
+  "usage": {
+   "input_tokens": 15667,
+   "output_tokens": 2012,
+   "thinking_tokens": 755,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 10878,
+   "total_tokens": 17679,
+   "cost_usd": 0.1282294
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:46:22+00:00",
+    "seconds": 18.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a2b88a39-ee6a-48c6-995c-5a13d1dc8a63",
+    "usage": {
+     "input_tokens": 15667,
+     "output_tokens": 2012,
+     "thinking_tokens": 755,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 10878,
+     "total_tokens": 17679,
+     "cost_usd": 0.1282294
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "92a039633c5eddcb4f5abd31ff37aafec4532c249be40ac010ae0fd98669fb7d",
+   "notes": "Added the approximately 1000 AU size of the outer 1612 MHz OH shell in S Per as an adopted stellar parameter; nothing else is missing.",
+   "added": [
+    "parameter S Per shell_size=1000"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:46:30+00:00",
+     "seconds": 8.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "1f2f1c92-5cb5-4746-b600-200fbc8f7c4f",
+     "usage": {
+      "input_tokens": 22484,
+      "output_tokens": 767,
+      "thinking_tokens": 363,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 19175,
+      "total_tokens": 23251,
+      "cost_usd": 0.16940940000000002
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1999NewAR..43..563M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VLBI observations of OH main-line masers in the envelopes of the red supergiants S Per and VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Both S Per and VX Sgr were detected on transatlantic baselines, showing that at least some of the maser spots are very compact with sizes less than around 2 mas."
+   }
+  },
+  "targets": [
+   "S Per",
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper reports EVN plus US VLBI observations, made in March 1997, of the OH main-line masers at 1665 and 1667 MHz in S Per, VX Sgr and OH53.6-0.2. Records were kept for the two red supergiants, S Per and VX Sgr. OH53.6-0.2 is left out because the paper gives no sign that it is a massive star. The H2O and 1612 MHz OH masers come from cited MERLIN data (Richards et al. 1999), so they are not recorded, and maser lines carry no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "VX Sgr"
+    ],
+    "facility": "VLBI (6 EVN + 3 US antennas), MkIV, OH 18 cm main lines",
+    "spectral_coverage": "OH main lines 1665 and 1667 MHz (four 500 kHz bands)",
+    "sensitivity": "rms noise around 5 mJy/beam in one spectral channel (0.17 km/s)",
+    "beam": "2.5 x 7.0 mas (natural weighting, no taper)",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "were observed in the main lines of OH at l18 cm in March 1997 with a VLBI array consisting of 6 EVN antennas and 3 in the USA."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "main-line OH about 100 AU from the star, in a thick shell near the H2O maser region; the most blue-shifted 'fast OH' lies at the centre",
+    "facility": "VLBI (EVN + US)",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The observations confirm that in S Per there is main line OH emission close to star at a similar distance (ł 100 AU) as the H O 2 shell."
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "compact maser spots",
+    "facility": "VLBI (EVN + US)",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Both S Per and VX Sgr were detected on transatlantic baselines, showing that at least some of the maser spots are very compact with sizes less than around 2 mas."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "100",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Radius of the main-line OH maser shell"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1999NewAR..43..563M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own VLBI observations of OH main-line masers in the envelopes of the red supergiants S Per and VX Sgr.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Both S Per and VX Sgr were detected on transatlantic baselines, showing that at least some of the maser spots are very compact with sizes less than around 2 mas.\"}},\"targets\":[\"S Per\",\"VX Sgr\"],\"paper_notes\":\"The paper reports EVN plus US VLBI observations, made in March 1997, of the OH main-line masers at 1665 and 1667 MHz in S Per, VX Sgr and OH53.6-0.2. Records were kept for the two red supergiants, S Per and VX Sgr. OH53.6-0.2 is left out because the paper gives no sign that it is a massive star. The H2O and 1612 MHz OH masers come from cited MERLIN data (Richards et al. 1999), so they are not recorded, and maser lines carry no quantities.\",\"observations\":[{\"targets\":[\"S Per\",\"VX Sgr\"],\"facility\":\"VLBI (6 EVN + 3 US antennas), MkIV, OH 18 cm main lines\",\"spectral_coverage\":\"OH main lines 1665 and 1667 MHz (four 500 kHz bands)\",\"sensitivity\":\"rms noise around 5 mJy/beam in one spectral channel (0.17 km/s)\",\"beam\":\"2.5 x 7.0 mas (natural weighting, no taper)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"were observed in the main lines of OH at l18 cm in March 1997 with a VLBI array consisting of 6 EVN antennas and 3 in the USA.\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1665 MHz\",\"1667 MHz\"],\"region\":\"main-line OH about 100 AU from the star, in a thick shell near the H2O maser region; the most blue-shifted 'fast OH' lies at the centre\",\"facility\":\"VLBI (EVN + US)\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"The observations confirm that in S Per there is main line OH emission close to star at a similar distance (ł 100 AU) as the H O 2 shell.\"}},{\"target\":\"VX Sgr\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1665 MHz\",\"1667 MHz\"],\"region\":\"compact maser spots\",\"facility\":\"VLBI (EVN + US)\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Both S Per and VX Sgr were detected on transatlantic baselines, showing that at least some of the maser spots are very compact with sizes less than around 2 mas.\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"shell_size\",\"value\":\"100\",\"unit\":\"AU\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Radius of the main-line OH maser shell\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1999NewAR..43..563M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VLBI observations of OH main-line masers in the envelopes of the red supergiants S Per and VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Both S Per and VX Sgr were detected on transatlantic baselines, showing that at least some of the maser spots are very compact with sizes less than around 2 mas."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "S Per",
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper reports EVN plus US VLBI observations, made in March 1997, of the OH main-line masers at 1665 and 1667 MHz in S Per, VX Sgr and OH53.6-0.2. Records were kept for the two red supergiants, S Per and VX Sgr. OH53.6-0.2 is left out because the paper gives no sign that it is a massive star. The H2O and 1612 MHz OH masers come from cited MERLIN data (Richards et al. 1999), so they are not recorded, and maser lines carry no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "VX Sgr"
+    ],
+    "facility": "VLBI (6 EVN + 3 US antennas), MkIV, OH 18 cm main lines",
+    "spectral_coverage": "OH main lines 1665 and 1667 MHz (four 500 kHz bands)",
+    "sensitivity": "rms noise around 5 mJy/beam in one spectral channel (0.17 km/s)",
+    "beam": "2.5 x 7.0 mas (natural weighting, no taper)",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "were observed in the main lines of OH at l18 cm in March 1997 with a VLBI array consisting of 6 EVN antennas and 3 in the USA."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "main-line OH about 100 AU from the star, in a thick shell near the H2O maser region; the most blue-shifted 'fast OH' lies at the centre",
+    "facility": "VLBI (EVN + US)",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "The observations confirm that in S Per there is main line OH emission close to star at a similar distance (ł 100 AU) as the H O 2 shell."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1665 MHz",
+     "1667 MHz"
+    ],
+    "region": "compact maser spots",
+    "facility": "VLBI (EVN + US)",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Both S Per and VX Sgr were detected on transatlantic baselines, showing that at least some of the maser spots are very compact with sizes less than around 2 mas."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "100",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Radius of the main-line OH maser shell",
+    "audit": {
+     "tokens": [
+      "100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "shell_size",
+    "value": "1000",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Richards et al., 1999",
+    "note": "Radius of the outer 1612 MHz OH maser shell, from MERLIN observations",
+    "audit": {
+     "tokens": [
+      "1000"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1999,
+ "audit_summary": {
+  "exact": 2
+ }
+}

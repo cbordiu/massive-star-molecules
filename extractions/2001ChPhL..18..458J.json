@@ -1,0 +1,327 @@
+{
+ "bibcode": "2001ChPhL..18..458J",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "9db20d22a3db6e261d2efb458dd3cc38c892b01e04460b674b88a1f1d7711c07",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 25468,
+    "sha256": "5071d72f22261e945d453414e345c15e18554adebbe5b960f623f3ba72721ee1"
+   }
+  },
+  "source_sha256": "5071d72f22261e945d453414e345c15e18554adebbe5b960f623f3ba72721ee1",
+  "started": "2026-11-13T20:20:39+00:00",
+  "finished": "2026-11-13T20:21:13+00:00",
+  "conversation_id": "d84fa820-1063-42b1-8ce2-c64f62e72d1e",
+  "usage": {
+   "input_tokens": 30288,
+   "output_tokens": 2134,
+   "thinking_tokens": 831,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 30286,
+   "total_tokens": 32422,
+   "cost_usd": 0.284976
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-13T20:20:59+00:00",
+    "seconds": 19.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d84fa820-1063-42b1-8ce2-c64f62e72d1e",
+    "usage": {
+     "input_tokens": 30288,
+     "output_tokens": 2134,
+     "thinking_tokens": 831,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 30286,
+     "total_tokens": 32422,
+     "cost_usd": 0.284976
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "22568257a2f7f65c7c463406e1448bfc71b6f45f272c22e26a26657a0e087d16",
+   "notes": "Added VY CMa's spectral type (M5e, decoded from the font-encoded introduction); no species or quantities were missing, since the clump parameters come from maser lines and OH is only cited.",
+   "added": [
+    "parameter VY CMa spectral_type=M5e"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-13T20:21:13+00:00",
+     "seconds": 14.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "889fe450-637a-4a8f-9dab-be5398bc5830",
+     "usage": {
+      "input_tokens": 51767,
+      "output_tokens": 1251,
+      "thinking_tokens": 630,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 48458,
+      "total_tokens": 53018,
+      "cost_usd": 0.4133534
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2001ChPhL..18..458J",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own monitoring observations of the 22 GHz H2O maser from the red supergiant VY CMa.",
+   "evidence": {
+    "page": 2,
+    "location": "Fig. 1 caption (figure text layer)",
+    "quote": "Spectrum of the 22 GHz water maser emission\nfrom VY CMa using the 25 m radio telescope at the\nUrumqi Astronomical Observatory."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents 22 GHz H2O maser spectra of the red supergiant VY CMa taken with the Urumqi 25 m telescope (1999) and the Delingha 13.7 m telescope (1993), and interprets the redshifted features as infall in a circumstellar disk. Most of the body text is font-encoded, so quotes come only from the readable figure text layer. Clump parameters derived from the maser lines are not extracted, following the maser rule, and OH is only cited from other work.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Urumqi 25 m radio telescope, 22 GHz",
+    "spectral_coverage": "22 GHz H2O maser line",
+    "sensitivity": "1σ = 1.6 Jy (400 s on-source)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption (figure text layer)",
+     "quote": "The on-source integration time is 400 s (1 = 1:6 Jy)."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Purple Mountain Observatory 13.7 m telescope (Delingha/Qinghai station), 22 GHz",
+    "spectral_coverage": "22 GHz H2O maser line",
+    "sensitivity": "1σ = 35 Jy (120 s on-source)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 2 caption (figure text layer)",
+     "quote": "The on-source integration time is 120 s\n(1 = 35 Jy)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "clumps in an inclined circumstellar disk about 10 stellar radii from the star; all features redshifted (interpreted as infall)",
+    "facility": "Urumqi 25 m; PMO 13.7 m Delingha",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. results (figure text layer)",
+     "quote": "From the observed spectrum with the Urumqi telescope, we draw three conclusions concerning the H2 O\nmaser emission in VY CMa. Firstly, we found that\nall of the H2O maser features are redshifted with respect to 17.6 kms 1 stellar velocity."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "17.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.6,
+    "origin": "adopted",
+    "cited": "Reid and Dickinson 1976",
+    "note": "stellar velocity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Herbig 1972",
+    "note": "value decoded from font-encoded text"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2001ChPhL..18..458J\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own monitoring observations of the 22 GHz H2O maser from the red supergiant VY CMa.\",\"evidence\":{\"page\":2,\"location\":\"Fig. 1 caption (figure text layer)\",\"quote\":\"Spectrum of the 22 GHz water maser emission\\nfrom VY CMa using the 25 m radio telescope at the\\nUrumqi Astronomical Observatory.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents 22 GHz H2O maser spectra of the red supergiant VY CMa taken with the Urumqi 25 m telescope (1999) and the Delingha 13.7 m telescope (1993), and interprets the redshifted features as infall in a circumstellar disk. Most of the body text is font-encoded, so quotes come only from the readable figure text layer. Clump parameters derived from the maser lines are not extracted, following the maser rule, and OH is only cited from other work.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"Urumqi 25 m radio telescope, 22 GHz\",\"spectral_coverage\":\"22 GHz H2O maser line\",\"sensitivity\":\"1σ = 1.6 Jy (400 s on-source)\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Fig. 1 caption (figure text layer)\",\"quote\":\"The on-source integration time is 400 s (1 = 1:6 Jy).\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"Purple Mountain Observatory 13.7 m telescope (Delingha/Qinghai station), 22 GHz\",\"spectral_coverage\":\"22 GHz H2O maser line\",\"sensitivity\":\"1σ = 35 Jy (120 s on-source)\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Fig. 2 caption (figure text layer)\",\"quote\":\"The on-source integration time is 120 s\\n(1 = 35 Jy).\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"22 GHz\"],\"region\":\"clumps in an inclined circumstellar disk about 10 stellar radii from the star; all features redshifted (interpreted as infall)\",\"facility\":\"Urumqi 25 m; PMO 13.7 m Delingha\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. results (figure text layer)\",\"quote\":\"From the observed spectrum with the Urumqi telescope, we draw three conclusions concerning the H2 O\\nmaser emission in VY CMa. Firstly, we found that\\nall of the H2O maser features are redshifted with respect to 17.6 kms 1 stellar velocity.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"17.6\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":17.6,\"origin\":\"adopted\",\"cited\":\"Reid and Dickinson 1976\",\"note\":\"stellar velocity\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Herbig 1972\",\"note\":\"value decoded from font-encoded text\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2001ChPhL..18..458J",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own monitoring observations of the 22 GHz H2O maser from the red supergiant VY CMa.",
+   "evidence": {
+    "page": 2,
+    "location": "Fig. 1 caption (figure text layer)",
+    "quote": "Spectrum of the 22 GHz water maser emission\nfrom VY CMa using the 25 m radio telescope at the\nUrumqi Astronomical Observatory."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents 22 GHz H2O maser spectra of the red supergiant VY CMa taken with the Urumqi 25 m telescope (1999) and the Delingha 13.7 m telescope (1993), and interprets the redshifted features as infall in a circumstellar disk. Most of the body text is font-encoded, so quotes come only from the readable figure text layer. Clump parameters derived from the maser lines are not extracted, following the maser rule, and OH is only cited from other work.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Urumqi 25 m radio telescope, 22 GHz",
+    "spectral_coverage": "22 GHz H2O maser line",
+    "sensitivity": "1σ = 1.6 Jy (400 s on-source)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1 caption (figure text layer)",
+     "quote": "The on-source integration time is 400 s (1 = 1:6 Jy)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Purple Mountain Observatory 13.7 m telescope (Delingha/Qinghai station), 22 GHz",
+    "spectral_coverage": "22 GHz H2O maser line",
+    "sensitivity": "1σ = 35 Jy (120 s on-source)",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 2 caption (figure text layer)",
+     "quote": "The on-source integration time is 120 s\n(1 = 35 Jy)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "22 GHz"
+    ],
+    "region": "clumps in an inclined circumstellar disk about 10 stellar radii from the star; all features redshifted (interpreted as infall)",
+    "facility": "Urumqi 25 m; PMO 13.7 m Delingha",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. results (figure text layer)",
+     "quote": "From the observed spectrum with the Urumqi telescope, we draw three conclusions concerning the H2 O\nmaser emission in VY CMa. Firstly, we found that\nall of the H2O maser features are redshifted with respect to 17.6 kms 1 stellar velocity."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "17.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.6,
+    "origin": "adopted",
+    "cited": "Reid and Dickinson 1976",
+    "note": "stellar velocity",
+    "audit": {
+     "tokens": [
+      "17.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Herbig 1972",
+    "note": "value decoded from font-encoded text",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": false
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5e",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "decoded from font-encoded introduction ('well-known 5e irregular variable supergiant'); M glyph lost in encoding",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2001,
+ "audit_summary": {
+  "exact": 1
+ }
+}

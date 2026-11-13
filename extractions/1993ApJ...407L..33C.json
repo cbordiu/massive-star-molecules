@@ -1,0 +1,357 @@
+{
+ "bibcode": "1993ApJ...407L..33C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "a3ed03926eaa045c636a05b9205284f38d95554a28616a2e748a190e9ed3f247",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 18997,
+    "sha256": "3ff6293b74e1d48ee52230df8a1b82dab397b23e25052facd7d09a675c1cc93e"
+   }
+  },
+  "source_sha256": "3ff6293b74e1d48ee52230df8a1b82dab397b23e25052facd7d09a675c1cc93e",
+  "started": "2026-11-11T20:33:22+00:00",
+  "finished": "2026-11-11T20:33:54+00:00",
+  "conversation_id": "e0b87479-6cc8-49fc-ac35-7c766b609bda",
+  "usage": {
+   "input_tokens": 16852,
+   "output_tokens": 2325,
+   "thinking_tokens": 878,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 12063,
+   "total_tokens": 19177,
+   "cost_usd": 0.1439694
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:33:41+00:00",
+    "seconds": 19.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "e0b87479-6cc8-49fc-ac35-7c766b609bda",
+    "usage": {
+     "input_tokens": 16852,
+     "output_tokens": 2325,
+     "thinking_tokens": 878,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 12063,
+     "total_tokens": 19177,
+     "cost_usd": 0.1439694
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "81661806ef351c2cb96864d3ac9e911d38b8595fa1bd2fb829dd3f5e911b6435",
+   "notes": "Added the stellar radius (10^14 cm) adopted for the LVG model; the SiO record is maser-only, so the model's column density, abundance, density and temperature stay out.",
+   "added": [
+    "parameter VY CMa radius=1e14"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:33:54+00:00",
+     "seconds": 12.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "4a522341-f722-4cde-a4a8-11e791b5428a",
+     "usage": {
+      "input_tokens": 25084,
+      "output_tokens": 831,
+      "thinking_tokens": 302,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 21775,
+      "total_tokens": 25915,
+      "cost_usd": 0.1914894
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1993ApJ...407L..33C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new IRAM 30 m and Yebes observations of SiO maser lines in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the detection of the v = 4 J = 5-4 transition of SiO in VY CMa, together with 13 maser lines of the same molecule corresponding to the rotational lines J = 1-0 to J = 6-5 of the vibrational levels 1-3."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports SiO maser lines from vibrational states v=1–4 in the red supergiant VY CMa, observed with the IRAM 30 m and Yebes 13.7 m telescopes, including the first v=4 J=5-4 maser. There is one SiO maser record. Following the maser rule, it carries no quantities, so the LVG-model column density and density constraints were left out.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "IRAM 30 m (SIS receivers at 1, 2 and 3 mm)",
+    "spectral_coverage": "SiO v = 1-4 J = 2-1 to J = 6-5 lines",
+    "sensitivity": "3 σ level of 0.03 K (main-beam) for v=2 and v=3 J=2-1 non-detections",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "The observations of the v = 1-4 J = 2-1 to J = 6-5 lines of SiO were carried out in 1991 September and 1992 January with the 30 m IRAM radio telescope."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Yebes 13.7 m",
+    "spectral_coverage": "SiO v = 1-4 J = 1-0 lines",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The v = 1-4 J = 1-0 lines were observed with the 13.7 m radio telescope of the Centro Astronomico de Yebes."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=1-0",
+     "v=1 J=2-1",
+     "v=1 J=3-2",
+     "v=1 J=4-3",
+     "v=1 J=5-4",
+     "v=1 J=6-5",
+     "v=2 J=1-0",
+     "v=2 J=2-1 (not detected)",
+     "v=2 J=3-2",
+     "v=2 J=4-3",
+     "v=2 J=6-5",
+     "v=3 J=1-0",
+     "v=3 J=2-1 (not detected)",
+     "v=3 J=4-3",
+     "v=3 J=5-4",
+     "v=4 J=5-4"
+    ],
+    "region": "dense clumps in the innermost envelope, a few stellar radii from the star",
+    "facility": "IRAM 30 m; Yebes 13.7 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection of the v = 4 J = 5-4 transition of SiO in VY CMa, together with 13 maser lines of the same molecule corresponding to the rotational lines J = 1-0 to J = 6-5 of the vibrational levels 1-3."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "late (M5) supergiant"
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "",
+    "note": "temperature of the central star adopted in the LVG maser model"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1993ApJ...407L..33C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new IRAM 30 m and Yebes observations of SiO maser lines in the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection of the v = 4 J = 5-4 transition of SiO in VY CMa, together with 13 maser lines of the same molecule corresponding to the rotational lines J = 1-0 to J = 6-5 of the vibrational levels 1-3.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports SiO maser lines from vibrational states v=1–4 in the red supergiant VY CMa, observed with the IRAM 30 m and Yebes 13.7 m telescopes, including the first v=4 J=5-4 maser. There is one SiO maser record. Following the maser rule, it carries no quantities, so the LVG-model column density and density constraints were left out.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"IRAM 30 m (SIS receivers at 1, 2 and 3 mm)\",\"spectral_coverage\":\"SiO v = 1-4 J = 2-1 to J = 6-5 lines\",\"sensitivity\":\"3 σ level of 0.03 K (main-beam) for v=2 and v=3 J=2-1 non-detections\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"The observations of the v = 1-4 J = 2-1 to J = 6-5 lines of SiO were carried out in 1991 September and 1992 January with the 30 m IRAM radio telescope.\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"Yebes 13.7 m\",\"spectral_coverage\":\"SiO v = 1-4 J = 1-0 lines\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The v = 1-4 J = 1-0 lines were observed with the 13.7 m radio telescope of the Centro Astronomico de Yebes.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1 J=1-0\",\"v=1 J=2-1\",\"v=1 J=3-2\",\"v=1 J=4-3\",\"v=1 J=5-4\",\"v=1 J=6-5\",\"v=2 J=1-0\",\"v=2 J=2-1 (not detected)\",\"v=2 J=3-2\",\"v=2 J=4-3\",\"v=2 J=6-5\",\"v=3 J=1-0\",\"v=3 J=2-1 (not detected)\",\"v=3 J=4-3\",\"v=3 J=5-4\",\"v=4 J=5-4\"],\"region\":\"dense clumps in the innermost envelope, a few stellar radii from the star\",\"facility\":\"IRAM 30 m; Yebes 13.7 m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection of the v = 4 J = 5-4 transition of SiO in VY CMa, together with 13 maser lines of the same molecule corresponding to the rotational lines J = 1-0 to J = 6-5 of the vibrational levels 1-3.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"late (M5) supergiant\"},{\"target\":\"VY CMa\",\"param\":\"teff\",\"value\":\"2800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2800,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"temperature of the central star adopted in the LVG maser model\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1993ApJ...407L..33C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new IRAM 30 m and Yebes observations of SiO maser lines in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the detection of the v = 4 J = 5-4 transition of SiO in VY CMa, together with 13 maser lines of the same molecule corresponding to the rotational lines J = 1-0 to J = 6-5 of the vibrational levels 1-3."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports SiO maser lines from vibrational states v=1–4 in the red supergiant VY CMa, observed with the IRAM 30 m and Yebes 13.7 m telescopes, including the first v=4 J=5-4 maser. There is one SiO maser record. Following the maser rule, it carries no quantities, so the LVG-model column density and density constraints were left out.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "IRAM 30 m (SIS receivers at 1, 2 and 3 mm)",
+    "spectral_coverage": "SiO v = 1-4 J = 2-1 to J = 6-5 lines",
+    "sensitivity": "3 σ level of 0.03 K (main-beam) for v=2 and v=3 J=2-1 non-detections",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "The observations of the v = 1-4 J = 2-1 to J = 6-5 lines of SiO were carried out in 1991 September and 1992 January with the 30 m IRAM radio telescope."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "Yebes 13.7 m",
+    "spectral_coverage": "SiO v = 1-4 J = 1-0 lines",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The v = 1-4 J = 1-0 lines were observed with the 13.7 m radio telescope of the Centro Astronomico de Yebes."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=1-0",
+     "v=1 J=2-1",
+     "v=1 J=3-2",
+     "v=1 J=4-3",
+     "v=1 J=5-4",
+     "v=1 J=6-5",
+     "v=2 J=1-0",
+     "v=2 J=2-1 (not detected)",
+     "v=2 J=3-2",
+     "v=2 J=4-3",
+     "v=2 J=6-5",
+     "v=3 J=1-0",
+     "v=3 J=2-1 (not detected)",
+     "v=3 J=4-3",
+     "v=3 J=5-4",
+     "v=4 J=5-4"
+    ],
+    "region": "dense clumps in the innermost envelope, a few stellar radii from the star",
+    "facility": "IRAM 30 m; Yebes 13.7 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report the detection of the v = 4 J = 5-4 transition of SiO in VY CMa, together with 13 maser lines of the same molecule corresponding to the rotational lines J = 1-0 to J = 6-5 of the vibrational levels 1-3."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "late (M5) supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "adopted",
+    "cited": "",
+    "note": "temperature of the central star adopted in the LVG maser model",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 100000000000000,
+    "origin": "adopted",
+    "cited": "",
+    "note": "stellar radius adopted in the LVG maser calculations (printed as 10'* cm, i.e. 10^14 cm)",
+    "audit": {
+     "tokens": [
+      "1014"
+     ],
+     "in_paper": false
+    }
+   }
+  ]
+ },
+ "year": 1993,
+ "audit_summary": {
+  "exact": 1
+ }
+}

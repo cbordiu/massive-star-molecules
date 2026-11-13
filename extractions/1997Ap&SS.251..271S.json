@@ -1,0 +1,396 @@
+{
+ "bibcode": "1997Ap&SS.251..271S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "0ce60ec989c96e9be1fb5bebc3d0f9f78873afbe5d10ace76d09fb161452ba42",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 8300,
+    "sha256": "448c773a9b38d0503a702fb372d6ee54eced2bda8eacab89d07d407ba3af0adb"
+   }
+  },
+  "source_sha256": "448c773a9b38d0503a702fb372d6ee54eced2bda8eacab89d07d407ba3af0adb",
+  "started": "2026-11-11T20:40:52+00:00",
+  "finished": "2026-11-11T20:41:30+00:00",
+  "conversation_id": "3d2e775a-34d9-40a1-9447-cb9bbbbab325",
+  "usage": {
+   "input_tokens": 28214,
+   "output_tokens": 3603,
+   "thinking_tokens": 747,
+   "cache_read_tokens": 17737,
+   "cache_write_tokens": 10473,
+   "total_tokens": 31817,
+   "cost_usd": 0.1594074
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:41:20+00:00",
+    "seconds": 28.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "3d2e775a-34d9-40a1-9447-cb9bbbbab325",
+    "usage": {
+     "input_tokens": 28214,
+     "output_tokens": 3603,
+     "thinking_tokens": 747,
+     "cache_read_tokens": 17737,
+     "cache_write_tokens": 10473,
+     "total_tokens": 31817,
+     "cost_usd": 0.1594074
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "af4e5a6a3d7d10e1bb0fe3e0a7a8028d1879f2f514bab26f5885adeb1e4f084d",
+   "notes": "Added the adopted mass-loss rate (Oudmaijer et al. 1996) and the supergiant classification (Jones et al. 1993) for IRC +10420; no missing species or quantities.",
+   "added": [
+    "parameter IRC +10420 mass_loss_rate=~5e-4",
+    "parameter IRC +10420 spectral_type=supergiant"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:41:30+00:00",
+     "seconds": 9.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "0ddc3201-8591-4a15-bb1c-cc49aec7bed3",
+     "usage": {
+      "input_tokens": 17240,
+      "output_tokens": 938,
+      "thinking_tokens": 263,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 13931,
+      "total_tokens": 18178,
+      "cost_usd": 0.1308774
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1997Ap&SS.251..271S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ISO SWS and LWS spectra of the supergiant IRC +10420 that show circumstellar OH far-IR lines in absorption and emission.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We present ISO! observations of the strong OH maser source IRC +10420. Our spectra clearly show the 34.6-4m doublet in absorption, and the ensuing rotational cascade lines at 98.7, L63 and 79 wm in emission."
+   }
+  },
+  "targets": [
+   "IRC +10420"
+  ],
+  "paper_notes": "The paper presents ISO SWS spectra of the OH 34.6 µm absorption line and an ISO LWS 43–197 µm spectrum with OH rotational emission lines (79.2, 98.7, 119, 163.2 µm) toward IRC +10420, which directly confirm the radiative pumping of the OH masers. A single OH record was extracted. The 1612-MHz maser flux is only cited from Nedoluha & Bowers (1992), so it is not recorded as a maser observation.",
+  "observations": [
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "ISO SWS Band 4 (SWS06 and SWS02 modes)",
+    "spectral_coverage": "34.6 µm OH line",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We obtained spectra covering the 34.6-4m OH line using SWS (de Graauw et al. 1996) in the S06 (Fig. 1) and S02 (not shown) modes."
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "ISO LWS grating",
+    "spectral_coverage": "48-197 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We obtained a 48-197j4m LWS grating scan with 2.4 seconds integration time per point."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC +10420",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "34.6 µm (absorption)",
+     "98.7 µm",
+     "163.2 µm",
+     "79.2 µm",
+     "119 µm",
+     "53 µm (absorption, undetected)"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "ISO SWS and ISO LWS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "percent; approximate pumping efficiency (1612-MHz maser photon rate / 79.2-µm pump-line photon rate)",
+      "method": "ratio of photon rates; 1612-MHz rate from Nedoluha & Bowers 1992",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 2",
+       "quote": "this gives an efficiency of around 3 percent."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "All three OH emission lines in the EGS pumping scheme are detected, as well as the 119-ym line."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "4-6",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": ""
+   },
+   {
+    "target": "IRC +10420",
+    "param": "luminosity",
+    "value": "~5e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": "Printed as '~5 «10° Lo' (garbled text layer); exponent read as 5."
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1997Ap&SS.251..271S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new ISO SWS and LWS spectra of the supergiant IRC +10420 that show circumstellar OH far-IR lines in absorption and emission.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We present ISO! observations of the strong OH maser source IRC +10420. Our spectra clearly show the 34.6-4m doublet in absorption, and the ensuing rotational cascade lines at 98.7, L63 and 79 wm in emission.\"}},\"targets\":[\"IRC +10420\"],\"paper_notes\":\"The paper presents ISO SWS spectra of the OH 34.6 µm absorption line and an ISO LWS 43–197 µm spectrum with OH rotational emission lines (79.2, 98.7, 119, 163.2 µm) toward IRC +10420, which directly confirm the radiative pumping of the OH masers. A single OH record was extracted. The 1612-MHz maser flux is only cited from Nedoluha & Bowers (1992), so it is not recorded as a maser observation.\",\"observations\":[{\"targets\":[\"IRC +10420\"],\"facility\":\"ISO SWS Band 4 (SWS06 and SWS02 modes)\",\"spectral_coverage\":\"34.6 µm OH line\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"We obtained spectra covering the 34.6-4m OH line using SWS (de Graauw et al. 1996) in the S06 (Fig. 1) and S02 (not shown) modes.\"}},{\"targets\":[\"IRC +10420\"],\"facility\":\"ISO LWS grating\",\"spectral_coverage\":\"48-197 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"We obtained a 48-197j4m LWS grating scan with 2.4 seconds integration time per point.\"}}],\"records\":[{\"target\":\"IRC +10420\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"34.6 µm (absorption)\",\"98.7 µm\",\"163.2 µm\",\"79.2 µm\",\"119 µm\",\"53 µm (absorption, undetected)\"],\"region\":\"circumstellar envelope (OH maser shell)\",\"facility\":\"ISO SWS and ISO LWS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"other\",\"value\":\"3\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"percent; approximate pumping efficiency (1612-MHz maser photon rate / 79.2-µm pump-line photon rate)\",\"method\":\"ratio of photon rates; 1612-MHz rate from Nedoluha & Bowers 1992\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"this gives an efficiency of around 3 percent.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"All three OH emission lines in the EGS pumping scheme are detected, as well as the 119-ym line.\"}}],\"stellar_parameters\":[{\"target\":\"IRC +10420\",\"param\":\"distance\",\"value\":\"4-6\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"Jones et al. (1993)\",\"note\":\"\"},{\"target\":\"IRC +10420\",\"param\":\"luminosity\",\"value\":\"~5e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Jones et al. (1993)\",\"note\":\"Printed as '~5 «10° Lo' (garbled text layer); exponent read as 5.\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1997Ap&SS.251..271S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new ISO SWS and LWS spectra of the supergiant IRC +10420 that show circumstellar OH far-IR lines in absorption and emission.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We present ISO! observations of the strong OH maser source IRC +10420. Our spectra clearly show the 34.6-4m doublet in absorption, and the ensuing rotational cascade lines at 98.7, L63 and 79 wm in emission."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRC +10420"
+  ],
+  "paper_notes": "The paper presents ISO SWS spectra of the OH 34.6 µm absorption line and an ISO LWS 43–197 µm spectrum with OH rotational emission lines (79.2, 98.7, 119, 163.2 µm) toward IRC +10420, which directly confirm the radiative pumping of the OH masers. A single OH record was extracted. The 1612-MHz maser flux is only cited from Nedoluha & Bowers (1992), so it is not recorded as a maser observation.",
+  "observations": [
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "ISO SWS Band 4 (SWS06 and SWS02 modes)",
+    "spectral_coverage": "34.6 µm OH line",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We obtained spectra covering the 34.6-4m OH line using SWS (de Graauw et al. 1996) in the S06 (Fig. 1) and S02 (not shown) modes."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "IRC +10420"
+    ],
+    "facility": "ISO LWS grating",
+    "spectral_coverage": "48-197 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We obtained a 48-197j4m LWS grating scan with 2.4 seconds integration time per point."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC +10420",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "34.6 µm (absorption)",
+     "98.7 µm",
+     "163.2 µm",
+     "79.2 µm",
+     "119 µm",
+     "53 µm (absorption, undetected)"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "ISO SWS and ISO LWS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "3",
+      "error": "",
+      "limit": "none",
+      "unit": "percent; approximate pumping efficiency (1612-MHz maser photon rate / 79.2-µm pump-line photon rate)",
+      "method": "ratio of photon rates; 1612-MHz rate from Nedoluha & Bowers 1992",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 2",
+       "quote": "this gives an efficiency of around 3 percent."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "All three OH emission lines in the EGS pumping scheme are detected, as well as the 119-ym line."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC +10420",
+    "param": "distance",
+    "value": "4-6",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4",
+      "6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "luminosity",
+    "value": "~5e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": "Printed as '~5 «10° Lo' (garbled text layer); exponent read as 5.",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "mass_loss_rate",
+    "value": "~5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0005,
+    "origin": "adopted",
+    "cited": "Oudmaijer et al. 1996",
+    "note": "Derived from CO observations; printed as '5 x10-* Mayr!' (garbled text layer), exponent read as -4.",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC +10420",
+    "param": "spectral_type",
+    "value": "supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Jones et al. (1993)",
+    "note": "Described as evolving from red supergiant towards Wolf-Rayet stage.",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1997,
+ "audit_summary": {
+  "exact": 1
+ }
+}

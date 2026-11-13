@@ -1,0 +1,669 @@
+{
+ "bibcode": "2008PASJ...60.1057M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "965417692fc6dda1811847d8a91c30e82f8b52859f3d427c3828d092dbf355cc",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 65865,
+    "sha256": "92004bd08d469003abfc2a8709b020c05706d2a46cc6d9b74e5ed0f578bf1e2e"
+   }
+  },
+  "source_sha256": "92004bd08d469003abfc2a8709b020c05706d2a46cc6d9b74e5ed0f578bf1e2e",
+  "started": "2026-11-13T20:39:34+00:00",
+  "finished": "2026-11-13T20:40:21+00:00",
+  "conversation_id": "d82ceae8-b1db-43a7-bca6-e5d7cbad736e",
+  "usage": {
+   "input_tokens": 32868,
+   "output_tokens": 2546,
+   "thinking_tokens": 523,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 28079,
+   "total_tokens": 35414,
+   "cost_usd": 0.2765174
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-13T20:39:55+00:00",
+    "seconds": 21.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d82ceae8-b1db-43a7-bca6-e5d7cbad736e",
+    "usage": {
+     "input_tokens": 32868,
+     "output_tokens": 2546,
+     "thinking_tokens": 523,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 28079,
+     "total_tokens": 35414,
+     "cost_usd": 0.2765174
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "dbee37af7de0ff1a7dea860126a95a1cf3bd93ac544908071ecfbdf2e566cd49",
+   "notes": "Added missing stellar parameters (2.7 kpc parallax distance, the 9e4 and previously adopted 10000 L_sun luminosities, four expansion velocities and two systemic velocities); no molecular species were missing.",
+   "added": [
+    "parameter IRC NUL10414 distance=2.7",
+    "parameter IRC NUL10414 luminosity=9e4",
+    "parameter IRC NUL10414 luminosity=10000",
+    "parameter IRC NUL10414 expansion_velocity=3.8-13.8",
+    "parameter IRC NUL10414 expansion_velocity=8-17",
+    "parameter IRC NUL10414 expansion_velocity=15",
+    "parameter IRC NUL10414 systemic_velocity=39.8",
+    "parameter IRC NUL10414 systemic_velocity=40-43",
+    "parameter IRC NUL10414 systemic_velocity=43.2"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-13T20:40:21+00:00",
+     "seconds": 25.3,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b8259546-0ca2-4ffa-96ca-84af5e76f4fd",
+     "usage": {
+      "input_tokens": 117686,
+      "output_tokens": 3158,
+      "thinking_tokens": 424,
+      "cache_read_tokens": 61150,
+      "cache_write_tokens": 56530,
+      "total_tokens": 120844,
+      "cost_usd": 0.527654
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2008PASJ...60.1057M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VERA VLBI observations of circumstellar H2O maser emission in IRC -10414 and concludes from its luminosity of (1-2)e5 Lsun that the star is a supergiant.",
+   "evidence": {
+    "page": 10,
+    "location": "Sect. 4.3",
+    "quote": "Our estimated distance (2-3kpc) gives a stellar luminosity of (1-2)STX10 5 Lˇ, forcing us to conclude that IRC NUL10414 should be a supergiant rather than a typical AGB star"
+   }
+  },
+  "targets": [
+   "IRC NUL10414"
+  ],
+  "paper_notes": "The paper reports five epochs of VERA VLBI imaging of the 22 GHz H2O maser in IRC -10414, which show a bipolar outflow. From the revised distance (2-3 kpc) the authors conclude the star is a supergiant. One maser record was extracted for H2O, with no quantities; OH and SiO masers are only cited from other works.",
+  "observations": [
+   {
+    "targets": [
+     "IRC NUL10414"
+    ],
+    "facility": "VERA (22 GHz H2O maser, VLBI)",
+    "spectral_coverage": "H2O 616-523 at 22.235080 GHz; two 16 MHz base band channels",
+    "sensitivity": "1-σ level noise 1.0-4.1 Jy beam-1 depending on epoch; velocity resolution 0.21 km s-1",
+    "beam": "2 mas x 1 mas typical (1.6x0.8 to 6.5x3.1 mas)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observed frequencies of the maser lines were converted to the local-standard of rest (LSR) velocities using a rest frequency of 22.235080 GHz for the H2O 616-523 transition."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC NUL10414",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(1,6)-5(2,3)"
+    ],
+    "region": "Maser region of the circumstellar envelope over 70 mas x 260 mas, comprising a spherically expanding shell and a north-south bipolar outflow",
+    "facility": "VERA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report on results of five-epoch VLBI observations of H2O maser emission in the M-type star IRC NUL10414, carried out with the VLBI Exploration of Radio Astrometry (VERA)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC NUL10414",
+    "param": "spectral_type",
+    "value": "M8 giant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lockwood 1985",
+    "note": ""
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Model fitting, ±0.2 kpc; this is the adopted value. Statistical parallax gives 3.1±0.4 kpc in the abstract and 2.7±0.9 kpc in Sect. 3.3."
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "distance",
+    "value": "3.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Statistical parallax, ±0.4 kpc (abstract)."
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "distance",
+    "value": "0.7",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 0.7,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1989",
+    "note": "Previous value (710 pc), which this paper rejects."
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "luminosity",
+    "value": "(1-2)e5",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "For D = 2-3 kpc."
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "mass_loss_rate",
+    "value": "(3.3-7.2)e-5",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 5.25e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Rescaled to the revised distance."
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "mass_loss_rate",
+    "value": "4e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 4e-06,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1989",
+    "note": "Derived from the infrared spectrum."
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "systemic_velocity",
+    "value": "42.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 42.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Intensity-averaged LSR velocity of the H2O masers."
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "expansion_velocity",
+    "value": "10",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Spherically expanding flow at D = 2 kpc; the bipolar outflow is about 15 km s-1."
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "shell_size",
+    "value": "200-300",
+    "unit": "AU",
+    "limit": "range",
+    "numeric": 250,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Radius of the H2O maser distribution."
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2008PASJ...60.1057M\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own VERA VLBI observations of circumstellar H2O maser emission in IRC -10414 and concludes from its luminosity of (1-2)e5 Lsun that the star is a supergiant.\",\"evidence\":{\"page\":10,\"location\":\"Sect. 4.3\",\"quote\":\"Our estimated distance (2-3kpc) gives a stellar luminosity of (1-2)STX10 5 Lˇ, forcing us to conclude that IRC NUL10414 should be a supergiant rather than a typical AGB star\"}},\"targets\":[\"IRC NUL10414\"],\"paper_notes\":\"The paper reports five epochs of VERA VLBI imaging of the 22 GHz H2O maser in IRC -10414, which show a bipolar outflow. From the revised distance (2-3 kpc) the authors conclude the star is a supergiant. One maser record was extracted for H2O, with no quantities; OH and SiO masers are only cited from other works.\",\"observations\":[{\"targets\":[\"IRC NUL10414\"],\"facility\":\"VERA (22 GHz H2O maser, VLBI)\",\"spectral_coverage\":\"H2O 616-523 at 22.235080 GHz; two 16 MHz base band channels\",\"sensitivity\":\"1-σ level noise 1.0-4.1 Jy beam-1 depending on epoch; velocity resolution 0.21 km s-1\",\"beam\":\"2 mas x 1 mas typical (1.6x0.8 to 6.5x3.1 mas)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The observed frequencies of the maser lines were converted to the local-standard of rest (LSR) velocities using a rest frequency of 22.235080 GHz for the H2O 616-523 transition.\"}}],\"records\":[{\"target\":\"IRC NUL10414\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6(1,6)-5(2,3)\"],\"region\":\"Maser region of the circumstellar envelope over 70 mas x 260 mas, comprising a spherically expanding shell and a north-south bipolar outflow\",\"facility\":\"VERA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report on results of five-epoch VLBI observations of H2O maser emission in the M-type star IRC NUL10414, carried out with the VLBI Exploration of Radio Astrometry (VERA).\"}}],\"stellar_parameters\":[{\"target\":\"IRC NUL10414\",\"param\":\"spectral_type\",\"value\":\"M8 giant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Lockwood 1985\",\"note\":\"\"},{\"target\":\"IRC NUL10414\",\"param\":\"distance\",\"value\":\"2.0\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Model fitting, ±0.2 kpc; this is the adopted value. Statistical parallax gives 3.1±0.4 kpc in the abstract and 2.7±0.9 kpc in Sect. 3.3.\"},{\"target\":\"IRC NUL10414\",\"param\":\"distance\",\"value\":\"3.1\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":3.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Statistical parallax, ±0.4 kpc (abstract).\"},{\"target\":\"IRC NUL10414\",\"param\":\"distance\",\"value\":\"0.7\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":0.7,\"origin\":\"adopted\",\"cited\":\"Jura & Kleinmann 1989\",\"note\":\"Previous value (710 pc), which this paper rejects.\"},{\"target\":\"IRC NUL10414\",\"param\":\"luminosity\",\"value\":\"(1-2)e5\",\"unit\":\"L_sun\",\"limit\":\"range\",\"numeric\":5.18,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"For D = 2-3 kpc.\"},{\"target\":\"IRC NUL10414\",\"param\":\"mass_loss_rate\",\"value\":\"(3.3-7.2)e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.0000525,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Rescaled to the revised distance.\"},{\"target\":\"IRC NUL10414\",\"param\":\"mass_loss_rate\",\"value\":\"4e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000004,\"origin\":\"adopted\",\"cited\":\"Jura & Kleinmann 1989\",\"note\":\"Derived from the infrared spectrum.\"},{\"target\":\"IRC NUL10414\",\"param\":\"systemic_velocity\",\"value\":\"42.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":42.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Intensity-averaged LSR velocity of the H2O masers.\"},{\"target\":\"IRC NUL10414\",\"param\":\"expansion_velocity\",\"value\":\"10\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":10,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Spherically expanding flow at D = 2 kpc; the bipolar outflow is about 15 km s-1.\"},{\"target\":\"IRC NUL10414\",\"param\":\"shell_size\",\"value\":\"200-300\",\"unit\":\"AU\",\"limit\":\"range\",\"numeric\":250,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Radius of the H2O maser distribution.\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2008PASJ...60.1057M",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own VERA VLBI observations of circumstellar H2O maser emission in IRC -10414 and concludes from its luminosity of (1-2)e5 Lsun that the star is a supergiant.",
+   "evidence": {
+    "page": 10,
+    "location": "Sect. 4.3",
+    "quote": "Our estimated distance (2-3kpc) gives a stellar luminosity of (1-2)STX10 5 Lˇ, forcing us to conclude that IRC NUL10414 should be a supergiant rather than a typical AGB star"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 10
+   }
+  },
+  "targets": [
+   "IRC NUL10414"
+  ],
+  "paper_notes": "The paper reports five epochs of VERA VLBI imaging of the 22 GHz H2O maser in IRC -10414, which show a bipolar outflow. From the revised distance (2-3 kpc) the authors conclude the star is a supergiant. One maser record was extracted for H2O, with no quantities; OH and SiO masers are only cited from other works.",
+  "observations": [
+   {
+    "targets": [
+     "IRC NUL10414"
+    ],
+    "facility": "VERA (22 GHz H2O maser, VLBI)",
+    "spectral_coverage": "H2O 616-523 at 22.235080 GHz; two 16 MHz base band channels",
+    "sensitivity": "1-σ level noise 1.0-4.1 Jy beam-1 depending on epoch; velocity resolution 0.21 km s-1",
+    "beam": "2 mas x 1 mas typical (1.6x0.8 to 6.5x3.1 mas)",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The observed frequencies of the maser lines were converted to the local-standard of rest (LSR) velocities using a rest frequency of 22.235080 GHz for the H2O 616-523 transition."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC NUL10414",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6(1,6)-5(2,3)"
+    ],
+    "region": "Maser region of the circumstellar envelope over 70 mas x 260 mas, comprising a spherically expanding shell and a north-south bipolar outflow",
+    "facility": "VERA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We report on results of five-epoch VLBI observations of H2O maser emission in the M-type star IRC NUL10414, carried out with the VLBI Exploration of Radio Astrometry (VERA)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC NUL10414",
+    "param": "spectral_type",
+    "value": "M8 giant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Lockwood 1985",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "distance",
+    "value": "2.0",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Model fitting, ±0.2 kpc; this is the adopted value. Statistical parallax gives 3.1±0.4 kpc in the abstract and 2.7±0.9 kpc in Sect. 3.3.",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "distance",
+    "value": "3.1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Statistical parallax, ±0.4 kpc (abstract).",
+    "audit": {
+     "tokens": [
+      "3.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "distance",
+    "value": "0.7",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 0.7,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1989",
+    "note": "Previous value (710 pc), which this paper rejects.",
+    "audit": {
+     "tokens": [
+      "0.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "luminosity",
+    "value": "(1-2)e5",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "For D = 2-3 kpc.",
+    "audit": {
+     "tokens": [
+      "1",
+      "2",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "mass_loss_rate",
+    "value": "(3.3-7.2)e-5",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 5.25e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Rescaled to the revised distance.",
+    "audit": {
+     "tokens": [
+      "3.3",
+      "7.2",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "mass_loss_rate",
+    "value": "4e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 4e-06,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1989",
+    "note": "Derived from the infrared spectrum.",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "systemic_velocity",
+    "value": "42.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 42.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Intensity-averaged LSR velocity of the H2O masers.",
+    "audit": {
+     "tokens": [
+      "42.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "expansion_velocity",
+    "value": "10",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 10,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Spherically expanding flow at D = 2 kpc; the bipolar outflow is about 15 km s-1.",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "shell_size",
+    "value": "200-300",
+    "unit": "AU",
+    "limit": "range",
+    "numeric": 250,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Radius of the H2O maser distribution.",
+    "audit": {
+     "tokens": [
+      "200",
+      "300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "distance",
+    "value": "2.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.7,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Statistical parallax, most reliable case (Mean iii+iv), ±0.9 kpc (Sect. 3.3, Table 3).",
+    "audit": {
+     "tokens": [
+      "2.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "luminosity",
+    "value": "9e4",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 4.95,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Abstract: L ~ 9e4 (D/2 kpc)^2 L_sun.",
+    "audit": {
+     "tokens": [
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "luminosity",
+    "value": "10000",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "Jura & Kleinmann 1989",
+    "note": "Previously assumed luminosity, rejected by this paper.",
+    "audit": {
+     "tokens": [
+      "10000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "expansion_velocity",
+    "value": "3.8-13.8",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 8.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Inner (40 mas, 80 AU) and outer (100 mas, 200 AU) thin shells of the expanding thick-shell model (Sect. 3.1).",
+    "audit": {
+     "tokens": [
+      "3.8",
+      "13.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "expansion_velocity",
+    "value": "8-17",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 12.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Model fitting: ~8 km/s near flow origin (~30 mas), ~17 km/s at outer edge (~150 mas) (Sect. 3.5).",
+    "audit": {
+     "tokens": [
+      "8",
+      "17"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "expansion_velocity",
+    "value": "15",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 15,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Speed of the bipolar outflow (Conclusions).",
+    "audit": {
+     "tokens": [
+      "15"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "systemic_velocity",
+    "value": "39.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 39.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "V0z from Model 2/3 fits, ±0.6/±0.5 km/s (Table 4).",
+    "audit": {
+     "tokens": [
+      "39.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "systemic_velocity",
+    "value": "40-43",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 41.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Stellar LSR velocity suggested by maser groups A/B and model fitting (Sect. 4.2).",
+    "audit": {
+     "tokens": [
+      "40",
+      "43"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC NUL10414",
+    "param": "systemic_velocity",
+    "value": "43.2",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 43.2,
+    "origin": "adopted",
+    "cited": "Blommaert et al. 1994",
+    "note": "From OH 1612 MHz double peaks.",
+    "audit": {
+     "tokens": [
+      "43.2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2008,
+ "audit_summary": {
+  "exact": 1
+ }
+}

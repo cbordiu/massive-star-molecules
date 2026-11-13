@@ -1,0 +1,457 @@
+{
+ "bibcode": "2001A&A...367..826J",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "928079b67cbfff9f95e1bfc894764e03358dd0b99dde9016f327e30b628605c5",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 27906,
+    "sha256": "c60d234f70c98fdc2fd5a26a807fc3ea61c98e6ebf7f242b275b531725b70973"
+   }
+  },
+  "source_sha256": "c60d234f70c98fdc2fd5a26a807fc3ea61c98e6ebf7f242b275b531725b70973",
+  "started": "2026-11-11T20:47:35+00:00",
+  "finished": "2026-11-11T20:49:28+00:00",
+  "conversation_id": "49366cb5-6703-4247-a523-83fb8bc51d71",
+  "usage": {
+   "input_tokens": 20824,
+   "output_tokens": 3540,
+   "thinking_tokens": 1088,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 16035,
+   "total_tokens": 24364,
+   "cost_usd": 0.20004539999999998
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:48:02+00:00",
+    "seconds": 27.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "49366cb5-6703-4247-a523-83fb8bc51d71",
+    "usage": {
+     "input_tokens": 20824,
+     "output_tokens": 3540,
+     "thinking_tokens": 1088,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 16035,
+     "total_tokens": 24364,
+     "cost_usd": 0.20004539999999998
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "FAILED (first answer kept as is)",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "f60d8bd731e58283cc9c1a3e622d889c5cb7833616192971c0efd19ef9993e06",
+   "notes": "",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:48:04+00:00",
+     "seconds": 1.7,
+     "ok": false,
+     "reason": "status ERROR (success, api_error): You've hit your 5-hour limit · resets 1am (Europe/Madrid)",
+     "conversation_id": "c8ee6fb0-ed9e-4efa-a53d-45bc7f184731",
+     "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 0,
+      "cost_usd": 0
+     },
+     "events": {},
+     "models": []
+    },
+    {
+     "at": "2026-11-11T20:48:26+00:00",
+     "seconds": 1.8,
+     "ok": false,
+     "reason": "status ERROR (success, api_error): You've hit your 5-hour limit · resets 1am (Europe/Madrid)",
+     "conversation_id": "93b10735-2977-426a-aa50-9edc75f1c852",
+     "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 0,
+      "cost_usd": 0
+     },
+     "events": {},
+     "models": []
+    },
+    {
+     "at": "2026-11-11T20:49:28+00:00",
+     "seconds": 1.9,
+     "ok": false,
+     "reason": "status ERROR (success, api_error): You've hit your 5-hour limit · resets 1am (Europe/Madrid)",
+     "conversation_id": "6a6b73b5-5aec-4384-9ec1-57227a9e17c2",
+     "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 0,
+      "cost_usd": 0
+     },
+     "events": {},
+     "models": []
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2001A&A...367..826J\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new IRAM 30 m CO, 13CO and HCO+ observations of the circumstellar envelope of HD 179821, a debated massive supergiant / post-red-supergiant candidate.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We present here new high sensitivity radio observations of HD 179821 in the circumstellar 12CO and 13CO lines. We also report the new detection of HCO+ in this object.\"}},\"targets\":[\"HD 179821\"],\"paper_notes\":\"The paper reports IRAM 30 m observations of 12CO(1-0, 2-1), 13CO(2-1) and HCO+(1-0) toward HD 179821, an object classed either as a massive supergiant or as a post-AGB star. It derives a mass-loss rate and an upper limit on 12C/13C. Molecules from earlier works (SiO, HNC, SO, H2S, CS, HCN) are only cited, so they are not extracted.\",\"observations\":[{\"targets\":[\"HD 179821\"],\"facility\":\"IRAM 30m SIS 3 mm\",\"spectral_coverage\":\"12CO(1-0), HCO+(1-0)\",\"sensitivity\":\"rms 0.02 K (12CO(1-0)); 0.003 K (HCO+(1-0), nine-position average), Tmb\",\"beam\":\"22\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"Four lines were observed simultaneously: 12CO(1-0) and (2-1), 13CO(2-1) and HCO+(1-0). We used SIS receivers at 3 and 1 mm. The half-power beam width is 22′′ and 10′′ at 3 and 1 mm respectively.\"}},{\"targets\":[\"HD 179821\"],\"facility\":\"IRAM 30m SIS 1 mm\",\"spectral_coverage\":\"12CO(2-1), 13CO(2-1)\",\"sensitivity\":\"rms 0.08 K (12CO(2-1)); 0.09 K (13CO(2-1)), Tmb\",\"beam\":\"10\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"Four lines were observed simultaneously: 12CO(1-0) and (2-1), 13CO(2-1) and HCO+(1-0). We used SIS receivers at 3 and 1 mm. The half-power beam width is 22′′ and 10′′ at 3 and 1 mm respectively.\"}}],\"records\":[{\"target\":\"HD 179821\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\",\"J=2-1\"],\"region\":\"resolved envelope, deconvolved radius 4.9\\\"\",\"facility\":\"IRAM 30m\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"other\",\"value\":\"2e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun yr-1 (mass-loss rate)\",\"method\":\"Loup et al. 1993 formula from CO(1-0), fco=5e-4, d=1 kpc\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.1\",\"quote\":\"Ṁ = 2 10−4 M yr−1 .\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"5\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"12C/13C\",\"method\":\"12CO(2-1)/13CO(2-1) intensity ratio corrected for saturation\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.2\",\"quote\":\"We thus obtain an upper limit of ∼5 for the 12C/13C abundance ratio.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| 12CO(2-1) | 97 37                 |         172.4 |        3.45 |      0.08 |\"}},{\"target\":\"HD 179821\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\"],\"region\":\"resolved envelope, ~14\\\" extent\",\"facility\":\"IRAM 30m\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Table 1\",\"quote\":\"| 13CO(2-1) | 98 34                 |          53.8 |        1.24 |      0.09 |\"}},{\"target\":\"HD 179821\",\"species\":\"HCO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"average over nine central positions of the envelope\",\"facility\":\"IRAM 30m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":5,\"location\":\"Sect. 5\",\"quote\":\"Furthermore, we detect for the first time the HCO+(1-0) line from HD 179821, which is a signature of an active photochemistry\"}}],\"stellar_parameters\":[{\"target\":\"HD 179821\",\"param\":\"spectral_type\",\"value\":\"G5 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Hrivnak et al. 1989\",\"note\":\"\"},{\"target\":\"HD 179821\",\"param\":\"distance\",\"value\":\"1\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"uncertain by about 50%\"},{\"target\":\"HD 179821\",\"param\":\"mass_loss_rate\",\"value\":\"2e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0002,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO(1-0), d=1 kpc\"},{\"target\":\"HD 179821\",\"param\":\"expansion_velocity\",\"value\":\"35\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":35,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO lines give 34-37 km/s\"},{\"target\":\"HD 179821\",\"param\":\"systemic_velocity\",\"value\":\"97\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":97,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR, from 12CO(2-1)\"},{\"target\":\"HD 179821\",\"param\":\"luminosity\",\"value\":\"1e4\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":4,\"origin\":\"adopted\",\"cited\":\"Bujarrabal et al. 1992\",\"note\":\"at 1 kpc\"},{\"target\":\"HD 179821\",\"param\":\"shell_size\",\"value\":\"7e16\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"radius of the CO envelope at 1 kpc\"},{\"target\":\"HD 179821\",\"param\":\"age\",\"value\":\"570\",\"unit\":\"yr\",\"limit\":\"none\",\"numeric\":570,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"kinematic age of the CO envelope\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2001A&A...367..826J",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new IRAM 30 m CO, 13CO and HCO+ observations of the circumstellar envelope of HD 179821, a debated massive supergiant / post-red-supergiant candidate.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We present here new high sensitivity radio observations of HD 179821 in the circumstellar 12CO and 13CO lines. We also report the new detection of HCO+ in this object."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "HD 179821"
+  ],
+  "paper_notes": "The paper reports IRAM 30 m observations of 12CO(1-0, 2-1), 13CO(2-1) and HCO+(1-0) toward HD 179821, an object classed either as a massive supergiant or as a post-AGB star. It derives a mass-loss rate and an upper limit on 12C/13C. Molecules from earlier works (SiO, HNC, SO, H2S, CS, HCN) are only cited, so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "HD 179821"
+    ],
+    "facility": "IRAM 30m SIS 3 mm",
+    "spectral_coverage": "12CO(1-0), HCO+(1-0)",
+    "sensitivity": "rms 0.02 K (12CO(1-0)); 0.003 K (HCO+(1-0), nine-position average), Tmb",
+    "beam": "22\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "Four lines were observed simultaneously: 12CO(1-0) and (2-1), 13CO(2-1) and HCO+(1-0). We used SIS receivers at 3 and 1 mm. The half-power beam width is 22′′ and 10′′ at 3 and 1 mm respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "HD 179821"
+    ],
+    "facility": "IRAM 30m SIS 1 mm",
+    "spectral_coverage": "12CO(2-1), 13CO(2-1)",
+    "sensitivity": "rms 0.08 K (12CO(2-1)); 0.09 K (13CO(2-1)), Tmb",
+    "beam": "10\"",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.2",
+     "quote": "Four lines were observed simultaneously: 12CO(1-0) and (2-1), 13CO(2-1) and HCO+(1-0). We used SIS receivers at 3 and 1 mm. The half-power beam width is 22′′ and 10′′ at 3 and 1 mm respectively."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "HD 179821",
+    "species": "12CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0",
+     "J=2-1"
+    ],
+    "region": "resolved envelope, deconvolved radius 4.9\"",
+    "facility": "IRAM 30m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "2e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "Loup et al. 1993 formula from CO(1-0), fco=5e-4, d=1 kpc",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.1",
+       "quote": "Ṁ = 2 10−4 M yr−1 ."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5",
+      "error": "",
+      "limit": "upper",
+      "unit": "12C/13C",
+      "method": "12CO(2-1)/13CO(2-1) intensity ratio corrected for saturation",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.2",
+       "quote": "We thus obtain an upper limit of ∼5 for the 12C/13C abundance ratio."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| 12CO(2-1) | 97 37                 |         172.4 |        3.45 |      0.08 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "2e-4",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HD 179821",
+    "species": "13CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=2-1"
+    ],
+    "region": "resolved envelope, ~14\" extent",
+    "facility": "IRAM 30m",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Table 1",
+     "quote": "| 13CO(2-1) | 98 34                 |          53.8 |        1.24 |      0.09 |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HD 179821",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "average over nine central positions of the envelope",
+    "facility": "IRAM 30m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 5",
+     "quote": "Furthermore, we detect for the first time the HCO+(1-0) line from HD 179821, which is a signature of an active photochemistry"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "HD 179821",
+    "param": "spectral_type",
+    "value": "G5 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Hrivnak et al. 1989",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "distance",
+    "value": "1",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1,
+    "origin": "adopted",
+    "cited": "",
+    "note": "uncertain by about 50%",
+    "audit": {
+     "tokens": [
+      "1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "mass_loss_rate",
+    "value": "2e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0002,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from CO(1-0), d=1 kpc",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO lines give 34-37 km/s",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "systemic_velocity",
+    "value": "97",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 97,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR, from 12CO(2-1)",
+    "audit": {
+     "tokens": [
+      "97"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "luminosity",
+    "value": "1e4",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 4,
+    "origin": "adopted",
+    "cited": "Bujarrabal et al. 1992",
+    "note": "at 1 kpc",
+    "audit": {
+     "tokens": [
+      "104"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "shell_size",
+    "value": "7e16",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radius of the CO envelope at 1 kpc",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HD 179821",
+    "param": "age",
+    "value": "570",
+    "unit": "yr",
+    "limit": "none",
+    "numeric": 570,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "kinematic age of the CO envelope",
+    "audit": {
+     "tokens": [
+      "570"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2001,
+ "audit_summary": {
+  "exact": 3
+ }
+}

@@ -1,0 +1,433 @@
+{
+ "bibcode": "1991A&A...249..465L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "fb195f12ec687f94b582982783fe7a80048aaec18332f208882ca1ad7e03e090",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 43858,
+    "sha256": "6c35f9ba5832aa7135c987f90d92ab89f484947a2f76547032d5b0897e51b9ea"
+   }
+  },
+  "source_sha256": "6c35f9ba5832aa7135c987f90d92ab89f484947a2f76547032d5b0897e51b9ea",
+  "started": "2026-11-11T20:31:02+00:00",
+  "finished": "2026-11-11T20:31:31+00:00",
+  "conversation_id": "13a4d71c-5148-42b2-afe9-556bd95f5408",
+  "usage": {
+   "input_tokens": 25867,
+   "output_tokens": 1952,
+   "thinking_tokens": 555,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 21078,
+   "total_tokens": 27819,
+   "cost_usd": 0.2086294
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:31:18+00:00",
+    "seconds": 15.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "13a4d71c-5148-42b2-afe9-556bd95f5408",
+    "usage": {
+     "input_tokens": 25867,
+     "output_tokens": 1952,
+     "thinking_tokens": 555,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 21078,
+     "total_tokens": 27819,
+     "cost_usd": 0.2086294
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "25e137d0da16250cca88d0fd2d5fa3a9490fd5520995ac813951890fb67c9ffb",
+   "notes": "Added the alternative systemic velocities (-41, -37 km/s LSR and the -38.1 km/s heliocentric value) and the 130 AU average H2O maser shell radius; no molecular records were missing.",
+   "added": [
+    "parameter S Persei systemic_velocity=-41",
+    "parameter S Persei systemic_velocity=-37",
+    "parameter S Persei systemic_velocity=-38.1+1.8",
+    "parameter S Persei shell_size=130"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:31:31+00:00",
+     "seconds": 13.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "599d7fc9-6640-45d7-9da9-777ec14b52e4",
+     "usage": {
+      "input_tokens": 43073,
+      "output_tokens": 1319,
+      "thinking_tokens": 319,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 39764,
+      "total_tokens": 44392,
+      "cost_usd": 0.3451614
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1991A&A...249..465L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own Haystack monitoring of the 22 GHz H2O maser from the red supergiant S Per's circumstellar shell.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We have monitored the M supergiant S Persei since 1984 optically and since 1987 for water maser emission at 22 GHz. The dozen H,O maser features show complex variations in intensity with many of the features varying independently of one another."
+   }
+  },
+  "targets": [
+   "S Persei"
+  ],
+  "paper_notes": "The paper reports Haystack 37 m monitoring of the 22 GHz H2O maser in the M supergiant S Per from 1987 to 1990, alongside optical photometry. One maser-only H2O record was extracted, with no quantities. OH and SiO masers are mentioned only as citations of other work, so they are not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "S Persei"
+    ],
+    "facility": "Haystack 37 m, 22 GHz",
+    "spectral_coverage": "H2O 6,,-5,, line at 22,235.080 MHz (5.55 MHz bandwidth)",
+    "sensitivity": "about 0.5 K (4-5 Jy) uncertainty at the three sigma level, 0.09 km/s resolution",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "using a bandwidth of 5.55 MHz with 1024 channels, resulting in a velocity resolution of 0.09 kms~'. The system temperatures typically were around 110K which produced on uncertainty in the flux value (at the three sigma level) of about 0.5 K (4-5 Jy)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Persei",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6,,-5,,"
+    ],
+    "region": "circumstellar maser shell; about a dozen features (A-F labelled) from -25 to -51 km/s, blue- and red-shifted sides",
+    "facility": "Haystack 37 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "S Per has a complex 22 GHz spectrum showing at least a dozen distinct features which range in velocity from -25 to -51kms~? centered on the stellar velocity."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Persei",
+    "param": "spectral_type",
+    "value": "M3eIa-M6eIa",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "varies during light cycle; printed as M3ela-M6ela"
+   },
+   {
+    "target": "S Persei",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Humphreys 1975",
+    "note": ""
+   },
+   {
+    "target": "S Persei",
+    "param": "systemic_velocity",
+    "value": "-38.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "LSR, mid-velocity of 1612 MHz OH spectrum"
+   },
+   {
+    "target": "S Persei",
+    "param": "expansion_velocity",
+    "value": "6-9",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 7.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "H2O masing region"
+   },
+   {
+    "target": "S Persei",
+    "param": "shell_size",
+    "value": "300",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": 300,
+    "origin": "adopted",
+    "cited": "Lane et al. 1987",
+    "note": "total extent of H2O maser region"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1991A&A...249..465L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own Haystack monitoring of the 22 GHz H2O maser from the red supergiant S Per's circumstellar shell.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We have monitored the M supergiant S Persei since 1984 optically and since 1987 for water maser emission at 22 GHz. The dozen H,O maser features show complex variations in intensity with many of the features varying independently of one another.\"}},\"targets\":[\"S Persei\"],\"paper_notes\":\"The paper reports Haystack 37 m monitoring of the 22 GHz H2O maser in the M supergiant S Per from 1987 to 1990, alongside optical photometry. One maser-only H2O record was extracted, with no quantities. OH and SiO masers are mentioned only as citations of other work, so they are not recorded.\",\"observations\":[{\"targets\":[\"S Persei\"],\"facility\":\"Haystack 37 m, 22 GHz\",\"spectral_coverage\":\"H2O 6,,-5,, line at 22,235.080 MHz (5.55 MHz bandwidth)\",\"sensitivity\":\"about 0.5 K (4-5 Jy) uncertainty at the three sigma level, 0.09 km/s resolution\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"using a bandwidth of 5.55 MHz with 1024 channels, resulting in a velocity resolution of 0.09 kms~'. The system temperatures typically were around 110K which produced on uncertainty in the flux value (at the three sigma level) of about 0.5 K (4-5 Jy).\"}}],\"records\":[{\"target\":\"S Persei\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"6,,-5,,\"],\"region\":\"circumstellar maser shell; about a dozen features (A-F labelled) from -25 to -51 km/s, blue- and red-shifted sides\",\"facility\":\"Haystack 37 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"S Per has a complex 22 GHz spectrum showing at least a dozen distinct features which range in velocity from -25 to -51kms~? centered on the stellar velocity.\"}}],\"stellar_parameters\":[{\"target\":\"S Persei\",\"param\":\"spectral_type\",\"value\":\"M3eIa-M6eIa\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"varies during light cycle; printed as M3ela-M6ela\"},{\"target\":\"S Persei\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Humphreys 1975\",\"note\":\"\"},{\"target\":\"S Persei\",\"param\":\"systemic_velocity\",\"value\":\"-38.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-38.5,\"origin\":\"adopted\",\"cited\":\"Diamond et al. 1987\",\"note\":\"LSR, mid-velocity of 1612 MHz OH spectrum\"},{\"target\":\"S Persei\",\"param\":\"expansion_velocity\",\"value\":\"6-9\",\"unit\":\"km s-1\",\"limit\":\"range\",\"numeric\":7.5,\"origin\":\"adopted\",\"cited\":\"Diamond et al. 1987\",\"note\":\"H2O masing region\"},{\"target\":\"S Persei\",\"param\":\"shell_size\",\"value\":\"300\",\"unit\":\"AU\",\"limit\":\"none\",\"numeric\":300,\"origin\":\"adopted\",\"cited\":\"Lane et al. 1987\",\"note\":\"total extent of H2O maser region\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1991A&A...249..465L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own Haystack monitoring of the 22 GHz H2O maser from the red supergiant S Per's circumstellar shell.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We have monitored the M supergiant S Persei since 1984 optically and since 1987 for water maser emission at 22 GHz. The dozen H,O maser features show complex variations in intensity with many of the features varying independently of one another."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "S Persei"
+  ],
+  "paper_notes": "The paper reports Haystack 37 m monitoring of the 22 GHz H2O maser in the M supergiant S Per from 1987 to 1990, alongside optical photometry. One maser-only H2O record was extracted, with no quantities. OH and SiO masers are mentioned only as citations of other work, so they are not recorded.",
+  "observations": [
+   {
+    "targets": [
+     "S Persei"
+    ],
+    "facility": "Haystack 37 m, 22 GHz",
+    "spectral_coverage": "H2O 6,,-5,, line at 22,235.080 MHz (5.55 MHz bandwidth)",
+    "sensitivity": "about 0.5 K (4-5 Jy) uncertainty at the three sigma level, 0.09 km/s resolution",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "using a bandwidth of 5.55 MHz with 1024 channels, resulting in a velocity resolution of 0.09 kms~'. The system temperatures typically were around 110K which produced on uncertainty in the flux value (at the three sigma level) of about 0.5 K (4-5 Jy)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Persei",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "6,,-5,,"
+    ],
+    "region": "circumstellar maser shell; about a dozen features (A-F labelled) from -25 to -51 km/s, blue- and red-shifted sides",
+    "facility": "Haystack 37 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "S Per has a complex 22 GHz spectrum showing at least a dozen distinct features which range in velocity from -25 to -51kms~? centered on the stellar velocity."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Persei",
+    "param": "spectral_type",
+    "value": "M3eIa-M6eIa",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "varies during light cycle; printed as M3ela-M6ela",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Persei",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Humphreys 1975",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Persei",
+    "param": "systemic_velocity",
+    "value": "-38.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "LSR, mid-velocity of 1612 MHz OH spectrum",
+    "audit": {
+     "tokens": [
+      "38.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Persei",
+    "param": "expansion_velocity",
+    "value": "6-9",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 7.5,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "H2O masing region",
+    "audit": {
+     "tokens": [
+      "6",
+      "9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Persei",
+    "param": "shell_size",
+    "value": "300",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": 300,
+    "origin": "adopted",
+    "cited": "Lane et al. 1987",
+    "note": "total extent of H2O maser region",
+    "audit": {
+     "tokens": [
+      "300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Persei",
+    "param": "systemic_velocity",
+    "value": "-41",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": -41,
+    "origin": "adopted",
+    "cited": "Humphreys (1970)",
+    "note": "LSR velocity from optical radial velocity; alternative to adopted -38.5",
+    "audit": {
+     "tokens": [
+      "41"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Persei",
+    "param": "systemic_velocity",
+    "value": "-37",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -37,
+    "origin": "adopted",
+    "cited": "Baudry et al. (1977)",
+    "note": "LSR, mid-velocity of 1612/1667 MHz OH centroids; alternative estimate",
+    "audit": {
+     "tokens": [
+      "37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Persei",
+    "param": "systemic_velocity",
+    "value": "-38.1+1.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -38.1,
+    "origin": "adopted",
+    "cited": "Humphreys (1970)",
+    "note": "heliocentric radial velocity, uncertainty ±1.8",
+    "audit": {
+     "tokens": [
+      "38.1",
+      "1.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Persei",
+    "param": "shell_size",
+    "value": "130",
+    "unit": "AU",
+    "limit": "approx",
+    "numeric": 130,
+    "origin": "adopted",
+    "cited": "Diamond et al. 1987",
+    "note": "average distance of H2O maser shell from the star (2e14 cm, 10-20 R*)",
+    "audit": {
+     "tokens": [
+      "130"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1991,
+ "audit_summary": {
+  "exact": 1
+ }
+}

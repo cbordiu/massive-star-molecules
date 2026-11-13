@@ -467,5 +467,52 @@
     "simbad_query": "AFGL 2999",
     "type": "Red supergiant candidate",
     "reason": "1984A&A...138..194U: 'GL2999 (AS 501), (l= 108.65, b= -0.86)'; SIMBAD resolves AFGL 2999 and AS 501 to the same object. The paper notes 'The evolutionary state of this source has been a subject of heated debate'. Type: the paper concludes 'that these objects are red supergiants', but SIMBAD lists an AGB star (M2 II-III); kept as a candidate."
+  },
+  "h Carinae": {
+    "simbad_query": "eta Car",
+    "reason": "The text layer of 2001ApJ...551L.101S reads the Symbol-font eta as 'h': 'Near-infrared long-slit spectra of the Homunculus Nebula surrounding h Carinae'. The Homunculus surrounds eta Car; h Car (HD 83183) is a different star."
+  },
+  "u Cep": {
+    "simbad_query": "mu. Cep",
+    "reason": "The text layer of 1995A&A...293..594B reads the Greek mu as 'u'; its Table 2 gives the position '21 | 43 | 30446 | 58 | 46 | 48.40' (J2000), which is mu Cep, not u Cep (HD 5679)."
+  },
+  "uCep": {
+    "simbad_query": "mu. Cep",
+    "reason": "OCR of the scanned 1994JKAS...27..133L drops the Greek mu; its source table lists the star as 'pe Cep | 21 4159 | +58 3300 | ... | M2ela' (B1950), which is mu Cep (M2 Ia)."
+  },
+  "IRC NUL10414": {
+    "simbad_query": "IRC -10414",
+    "reason": "2008PASJ...60.1051U gives 'IRCNUL10414 [RA(J2000.0) = 18h23m17:s866, Dec(J2000.0) = NUL13 ı 42 0 47: 00 67]'; Dec -13 deg puts the star in the IRC -10 zone, so 'NUL' is the minus sign lost from the text layer (IRC -10414, M7 I in SIMBAD)."
+  },
+  "IRCNUL10414": {
+    "simbad_query": "IRC -10414",
+    "reason": "2008PASJ...60.1051U: 'IRCNUL10414 [RA(J2000.0) = 18h23m17:s866, Dec(J2000.0) = NUL13 ı 42 0 47: 00 67]'; Dec -13 deg puts the star in the IRC -10 zone, so 'NUL' is the minus sign lost from the text layer (IRC -10414, M7 I in SIMBAD)."
+  },
+  "VXSgr": {
+    "simbad_query": "VX Sgr",
+    "reason": "The text layer of 2001A&A...371.1012S drops the space: 'the supergiant star VXSgr'."
+  },
+  "Hen S18": {
+    "simbad_query": "LHA 115-S 18",
+    "type": "B[e] supergiant",
+    "reason": "Henize's designation, which SIMBAD lists as LHA 115-S 18 (SMC; LHA 120-S 18 is in the LMC). 1989A&A...223..237M: 'Spectra in the 2um region are presented for the SMC Ble] supergiants R4, R50, and Hen S18'; SIMBAD lists a blue supergiant."
+  },
+  "R4": {
+    "simbad_query": "RMC 4",
+    "type": "B[e] supergiant",
+    "reason": "Radcliffe designation; SIMBAD resolves RMC 4 to LHA 115-S 6 (AzV 16), in the SMC. 1989A&A...223..237M: 'Spectra in the 2um region are presented for the SMC Ble] supergiants R4, R50, and Hen S18'; SIMBAD lists a blue supergiant."
+  },
+  "R50": {
+    "simbad_query": "RMC 50",
+    "type": "B[e] supergiant",
+    "reason": "Radcliffe designation; SIMBAD resolves RMC 50 to CPD-75 116, at 01h44m -74d41m in the SMC Wing. 1989A&A...223..237M: 'Spectra in the 2um region are presented for the SMC Ble] supergiants R4, R50, and Hen S18'; SIMBAD lists a blue supergiant."
+  },
+  "𝜂 Car": {
+    "simbad_query": "eta Car",
+    "reason": "2022MNRAS.517...47A writes the Greek eta as the mathematical italic '𝜂' (U+1D702), which SIMBAD does not parse."
+  },
+  "αOri": {
+    "simbad_query": "alf Ori",
+    "reason": "2018ApJ...869..157C writes 'αOri' without a space, which SIMBAD does not parse."
   }
 }

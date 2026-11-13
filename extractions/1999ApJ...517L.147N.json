@@ -1,0 +1,450 @@
+{
+ "bibcode": "1999ApJ...517L.147N",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "2b85076991aadd494af2dcc722304dcbb381ddf2ae4f3a0f7c877005e5a96491",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 24466,
+    "sha256": "21f5282c6cd95c1dd1ff9dbc0a7f4a6be3dbe0c2716bc3b6a34e58d4ea8e3797"
+   }
+  },
+  "source_sha256": "21f5282c6cd95c1dd1ff9dbc0a7f4a6be3dbe0c2716bc3b6a34e58d4ea8e3797",
+  "started": "2026-11-11T20:46:38+00:00",
+  "finished": "2026-11-11T20:47:11+00:00",
+  "conversation_id": "689272dc-3599-4617-8ff0-ffbf1f18868a",
+  "usage": {
+   "input_tokens": 18848,
+   "output_tokens": 3257,
+   "thinking_tokens": 582,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 14059,
+   "total_tokens": 22105,
+   "cost_usd": 0.1785774
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:47:03+00:00",
+    "seconds": 25.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "689272dc-3599-4617-8ff0-ffbf1f18868a",
+    "usage": {
+     "input_tokens": 18848,
+     "output_tokens": 3257,
+     "thinking_tokens": 582,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 14059,
+     "total_tokens": 22105,
+     "cost_usd": 0.1785774
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "97d6d4b1fe60fce0443cbe78451b5611b8c23f5e7af0958dbc6bb81bbeb1aff9",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:47:11+00:00",
+     "seconds": 7.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "57d10c84-77b4-4828-9295-0fd9b20fff3f",
+     "usage": {
+      "input_tokens": 30732,
+      "output_tokens": 604,
+      "thinking_tokens": 201,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 27423,
+      "total_tokens": 31336,
+      "cost_usd": 0.2321334
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1999ApJ...517L.147N\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own ISO SWS detections of far-infrared H2O emission and OH absorption from the circumstellar outflow of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the detection of numerous far-infrared emission lines of water vapor toward the supergiant star VY Canis Majoris.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper presents an ISO SWS 29.5–45 µm grating scan and Fabry-Perot spectra of three lines of VY CMa. It detects at least 41 water features, both ground-state and (010) ν2 rotational lines, with P Cygni profiles, and finds OH 34.6 µm absorption. There is one record each for H2O and OH, with their headline luminosity and photon-rate results.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ISO SWS grating (Band 4)\",\"spectral_coverage\":\"29.5 - 45 µm\",\"sensitivity\":\"1σ flux error ∼ several×10-20 Wcm-2\",\"beam\":\"20 × 33′′\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"A complete spectrum covering the 2.38 to 45 µm spectral region was obtained using the instrument's grating mode at a spectral resolving power λ/∆λ ∼ 1000 - 2500 (the 29.5 - 45 µm portion of which is presented here.)\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ISO SWS Fabry-Perot\",\"spectral_coverage\":\"H2O 725 - 616 (29.8367 µm), 441 - 312 (31.7721 µm), 432 - 303 (40.6909 µm)\",\"sensitivity\":\"\",\"beam\":\"17 × 40′′\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"the 725 - 616 line at 29.8367µm, the 441 - 312 line at 31.7721µm, and the 432 - 303 line at 40.6909µm.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"761 - 652\",\"762 - 651\",\"441 - 312\",\"643 - 616\",\"752 - 643\",\"660 - 551\",\"661 - 550\",\"1047 - 936\",\"550 - 523\",\"946 - 835\",\"734 - 625\",\"743 - 634\",\"533 - 404\",\"845 - 734\",\"651 - 542\",\"652 - 541\",\"752 - 725\",\"ν2 550 - 441\",\"ν2 551 - 440\",\"624 - 515\",\"123,10 - 1129\",\"744 - 633\",\"441 - 414\",\"1139 - 1028\",\"734 - 707\",\"550 - 441\",\"551 - 440\",\"642 - 533\",\"122,11 - 111,10\",\"844 - 817\",\"131,13 - 120,12\",\"130,13 - 121,12\",\"643 - 532\",\"ν2 541 - 432\",\"ν2 542 - 431\",\"432 - 303\",\"633 - 524\",\"1129 - 1038\",\"1038 - 927\",\"132,12 - 131,13\",\"131,12 - 130,13\",\"937 - 826\",\"ν2 523 - 414\",\"1138 - 1047\",\"111,10 - 1029\",\"121,12 - 110,11\",\"120,12 - 111,11\",\"ν2 735 - 624 ?\",\"541 - 432\",\"743 - 716\",\"542 - 431\",\"836 - 725\",\"725 - 616\"],\"region\":\"circumstellar outflow (P Cygni profiles, emission near terminal velocity)\",\"facility\":\"ISO SWS\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"other\",\"value\":\"25\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"L_sun (total luminosity of identified water lines)\",\"method\":\"assumed distance 1500 pc\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.1\",\"quote\":\"we find that the identified water features listed in Table 1 carry a total luminosity of 25 L⊙\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"At least 41 features are readily identifiable as water, corresponding to a density of more than 2 such features per micron of wavelength coverage.\"}},{\"target\":\"VY CMa\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2Π1/2(J = 5/2) ←2 Π3/2(J = 3/2)\",\"J = 5/2- ← 3/2+\",\"J = 5/2+ ← 3/2-\"],\"region\":\"shell where outflowing water is photodissociated\",\"facility\":\"ISO SWS grating\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"1.0e47\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"photons s-1 (total absorption rate in OH 34.6 µm feature)\",\"method\":\"spherical symmetry, distance 1500 pc\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.1\",\"quote\":\"we find that the total rate of absorption in the OH 34.6 µm feature is 1.0 × 1047 photons per second\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The only molecule other than water for which a feature has been identified in this spectral region is OH, the primary photodissociation product of water, which we detected by means of the 2Π1/2(J = 5/2) ←2 Π3/2(J = 3/2) absorption feature at 34.6µm.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M5Iae\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Danchi et al. 1994\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Danchi et al. 1994\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"1e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"lower\",\"numeric\":0.0001,\"origin\":\"adopted\",\"cited\":\"Danchi et al. 1994\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1500\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Lada & Reid 1978\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"25\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":25,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"fit to H2O Fabry-Perot P Cygni profiles\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"37\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":37,\"origin\":\"adopted\",\"cited\":\"Reid & Dickenson 1976\",\"note\":\"from SiO J=2-1\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"32\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":32,\"origin\":\"adopted\",\"cited\":\"Reid & Muhleman 1978\",\"note\":\"from OH 1612 MHz maser\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"18\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":18,\"origin\":\"adopted\",\"cited\":\"Reid & Dickenson 1976\",\"note\":\"LSR\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1999ApJ...517L.147N",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own ISO SWS detections of far-infrared H2O emission and OH absorption from the circumstellar outflow of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the detection of numerous far-infrared emission lines of water vapor toward the supergiant star VY Canis Majoris."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper presents an ISO SWS 29.5–45 µm grating scan and Fabry-Perot spectra of three lines of VY CMa. It detects at least 41 water features, both ground-state and (010) ν2 rotational lines, with P Cygni profiles, and finds OH 34.6 µm absorption. There is one record each for H2O and OH, with their headline luminosity and photon-rate results.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ISO SWS grating (Band 4)",
+    "spectral_coverage": "29.5 - 45 µm",
+    "sensitivity": "1σ flux error ∼ several×10-20 Wcm-2",
+    "beam": "20 × 33′′",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "A complete spectrum covering the 2.38 to 45 µm spectral region was obtained using the instrument's grating mode at a spectral resolving power λ/∆λ ∼ 1000 - 2500 (the 29.5 - 45 µm portion of which is presented here.)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ISO SWS Fabry-Perot",
+    "spectral_coverage": "H2O 725 - 616 (29.8367 µm), 441 - 312 (31.7721 µm), 432 - 303 (40.6909 µm)",
+    "sensitivity": "",
+    "beam": "17 × 40′′",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "the 725 - 616 line at 29.8367µm, the 441 - 312 line at 31.7721µm, and the 432 - 303 line at 40.6909µm."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "761 - 652",
+     "762 - 651",
+     "441 - 312",
+     "643 - 616",
+     "752 - 643",
+     "660 - 551",
+     "661 - 550",
+     "1047 - 936",
+     "550 - 523",
+     "946 - 835",
+     "734 - 625",
+     "743 - 634",
+     "533 - 404",
+     "845 - 734",
+     "651 - 542",
+     "652 - 541",
+     "752 - 725",
+     "ν2 550 - 441",
+     "ν2 551 - 440",
+     "624 - 515",
+     "123,10 - 1129",
+     "744 - 633",
+     "441 - 414",
+     "1139 - 1028",
+     "734 - 707",
+     "550 - 441",
+     "551 - 440",
+     "642 - 533",
+     "122,11 - 111,10",
+     "844 - 817",
+     "131,13 - 120,12",
+     "130,13 - 121,12",
+     "643 - 532",
+     "ν2 541 - 432",
+     "ν2 542 - 431",
+     "432 - 303",
+     "633 - 524",
+     "1129 - 1038",
+     "1038 - 927",
+     "132,12 - 131,13",
+     "131,12 - 130,13",
+     "937 - 826",
+     "ν2 523 - 414",
+     "1138 - 1047",
+     "111,10 - 1029",
+     "121,12 - 110,11",
+     "120,12 - 111,11",
+     "ν2 735 - 624 ?",
+     "541 - 432",
+     "743 - 716",
+     "542 - 431",
+     "836 - 725",
+     "725 - 616"
+    ],
+    "region": "circumstellar outflow (P Cygni profiles, emission near terminal velocity)",
+    "facility": "ISO SWS",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "25",
+      "error": "",
+      "limit": "none",
+      "unit": "L_sun (total luminosity of identified water lines)",
+      "method": "assumed distance 1500 pc",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.1",
+       "quote": "we find that the identified water features listed in Table 1 carry a total luminosity of 25 L⊙"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "At least 41 features are readily identifiable as water, corresponding to a density of more than 2 such features per micron of wavelength coverage."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "25",
+       "tokens": [
+        "25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2Π1/2(J = 5/2) ←2 Π3/2(J = 3/2)",
+     "J = 5/2- ← 3/2+",
+     "J = 5/2+ ← 3/2-"
+    ],
+    "region": "shell where outflowing water is photodissociated",
+    "facility": "ISO SWS grating",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1.0e47",
+      "error": "",
+      "limit": "none",
+      "unit": "photons s-1 (total absorption rate in OH 34.6 µm feature)",
+      "method": "spherical symmetry, distance 1500 pc",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.1",
+       "quote": "we find that the total rate of absorption in the OH 34.6 µm feature is 1.0 × 1047 photons per second"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "The only molecule other than water for which a feature has been identified in this spectral region is OH, the primary photodissociation product of water, which we detected by means of the 2Π1/2(J = 5/2) ←2 Π3/2(J = 3/2) absorption feature at 34.6µm."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "1.0e47",
+       "tokens": [
+        "1047"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5Iae",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "1e-4",
+    "unit": "M_sun yr-1",
+    "limit": "lower",
+    "numeric": 0.0001,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10-4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1500",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada & Reid 1978",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "fit to H2O Fabry-Perot P Cygni profiles",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "37",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 37,
+    "origin": "adopted",
+    "cited": "Reid & Dickenson 1976",
+    "note": "from SiO J=2-1",
+    "audit": {
+     "tokens": [
+      "37"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "32",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 32,
+    "origin": "adopted",
+    "cited": "Reid & Muhleman 1978",
+    "note": "from OH 1612 MHz maser",
+    "audit": {
+     "tokens": [
+      "32"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "18",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 18,
+    "origin": "adopted",
+    "cited": "Reid & Dickenson 1976",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1999,
+ "audit_summary": {
+  "exact": 2
+ }
+}

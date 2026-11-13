@@ -1,0 +1,533 @@
+{
+ "bibcode": "2001A&A...368L..34C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c0dba32d3798134539d90aaa0aa19871fdfebe6019f51e70f491ed1162436bad",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 20370,
+    "sha256": "55007e8a724e2ec1ee47c2e9e02ad65da9144362296da2b54f4affbbd1d5610f"
+   }
+  },
+  "source_sha256": "55007e8a724e2ec1ee47c2e9e02ad65da9144362296da2b54f4affbbd1d5610f",
+  "started": "2026-11-11T20:47:30+00:00",
+  "finished": "2026-11-11T20:49:40+00:00",
+  "conversation_id": "dc84c4ba-b376-4a70-8bf0-ef641899050e",
+  "usage": {
+   "input_tokens": 38546,
+   "output_tokens": 6268,
+   "thinking_tokens": 664,
+   "cache_read_tokens": 22251,
+   "cache_write_tokens": 16291,
+   "total_tokens": 44814,
+   "cost_usd": 0.2601542
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:48:15+00:00",
+    "seconds": 45.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "dc84c4ba-b376-4a70-8bf0-ef641899050e",
+    "usage": {
+     "input_tokens": 38546,
+     "output_tokens": 6268,
+     "thinking_tokens": 664,
+     "cache_read_tokens": 22251,
+     "cache_write_tokens": 16291,
+     "total_tokens": 44814,
+     "cost_usd": 0.2601542
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "FAILED (first answer kept as is)",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "53d1dd204e30a722d3cee0fcbf7f531df4a2aaf522fcd2105274479fe0d22a4b",
+   "notes": "",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:48:17+00:00",
+     "seconds": 1.8,
+     "ok": false,
+     "reason": "status ERROR (success, api_error): You've hit your 5-hour limit · resets 1am (Europe/Madrid)",
+     "conversation_id": "a7f85c49-19cb-4beb-9ce6-bd0add2a2b07",
+     "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 0,
+      "cost_usd": 0
+     },
+     "events": {},
+     "models": []
+    },
+    {
+     "at": "2026-11-11T20:48:39+00:00",
+     "seconds": 1.7,
+     "ok": false,
+     "reason": "status ERROR (success, api_error): You've hit your 5-hour limit · resets 1am (Europe/Madrid)",
+     "conversation_id": "edaf8ee5-9520-4b13-a4d3-18f92a215321",
+     "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 0,
+      "cost_usd": 0
+     },
+     "events": {},
+     "models": []
+    },
+    {
+     "at": "2026-11-11T20:49:40+00:00",
+     "seconds": 1.8,
+     "ok": false,
+     "reason": "status ERROR (success, api_error): You've hit your 5-hour limit · resets 1am (Europe/Madrid)",
+     "conversation_id": "a25f2e46-7c5b-4b77-a5c2-df51520df5c0",
+     "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 0,
+      "cost_usd": 0
+     },
+     "events": {},
+     "models": []
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2001A&A...368L..34C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new PdBI interferometric observations of thermal SiO emission from the circumstellar envelope of the yellow hypergiant IRC+10420.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We present observations of the v = 0 J = 2-1 thermal emission of SiO from the very luminous evolved star IRC+10420, performed with the Plateau de Bure interferometer.\"}},\"targets\":[\"IRC+10420\"],\"paper_notes\":\"The paper maps SiO v=0 J=2-1 with PdBI toward the yellow hypergiant IRC+10420 and finds a detached hollow shell with a radius of about 1e17 cm, which it models to get a rotational temperature of about 55 K. It also reanalyses the published CO J=1-0 data of Neri et al. (1998) to derive the mass-loss rate and envelope mass. OH masers and the CO detection are only cited and are not recorded as this paper's own detections.\",\"observations\":[{\"targets\":[\"IRC+10420\"],\"facility\":\"IRAM Plateau de Bure Interferometer, 3 mm\",\"spectral_coverage\":\"SiO v = 0 J = 2-1 (86846.998 MHz)\",\"sensitivity\":\"\",\"beam\":\"2.5\\\"×1.4\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Observations of the v = 0 J = 2-1 transition of SiO (at a rest frequency of 86846.998 MHz) were carried out with the IRAM 5-antenna interferometer at Plateau de Bure\"}}],\"records\":[{\"target\":\"IRC+10420\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v = 0 J = 2-1\"],\"region\":\"huge detached hollow shell, inner/outer radii 0.9e17-1.4e17 cm, plus a low-intensity halo up to 8\\\" in diameter\",\"facility\":\"IRAM PdBI\",\"observations\":[0],\"quantities\":[{\"kind\":\"rotational_temperature\",\"value\":\"55\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"shell model fit to maps (of the order of)\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.2\",\"quote\":\"The rotational temperature given by the model fitting is of the order of 55K, slightly larger than the observed brightness temperature due to beam dilution.\"}},{\"kind\":\"abundance\",\"value\":\"2e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed in model (constant in shell)\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"we took X(SiO) = 2 10-5, a value characteristic of the inner regions of AGB envelopes in which SiO is not locked in grains\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"Our maps of SiO v = 0 J = 2-1 emission systematically show a minimum for the central velocities, that disappears at the edges of the profile, for which only a compact clump is found.\"}},{\"target\":\"IRC+10420\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 1-0\"],\"region\":\"whole molecular envelope, outer CO radius 1.3e18 cm\",\"facility\":\"archival CO J=1-0 data from Neri et al. (1998)\",\"observations\":[],\"quantities\":[{\"kind\":\"other\",\"value\":\"3.6e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun/yr (mass-loss rate)\",\"method\":\"Loup et al. (1993) CO model, assuming X(CO)=4e-4, Vexp=35 km/s, d=5 kpc\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"Our procedure yields a mass loss rate equal to 3.6 10-4 M⊙ yr-1 and an outer CO radius equal to 1.3 1018 cm.\"}},{\"kind\":\"abundance\",\"value\":\"4e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"assumed typical O-rich value\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"a CO abundance of 4 10-4, a typical value for O-rich evolved stars\"}},{\"kind\":\"mass\",\"value\":\"4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (total molecular envelope)\",\"method\":\"CO model\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"a total mass for the molecular envelope of 4M⊙\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.1\",\"quote\":\"The CO J = 1-0 data of IRC+10420 from Neri et al. (1998) were used.\"}}],\"stellar_parameters\":[{\"target\":\"IRC+10420\",\"param\":\"spectral_type\",\"value\":\"F8Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"indications of recent increase up to A5 type (Klochkova et al. 1997)\"},{\"target\":\"IRC+10420\",\"param\":\"luminosity\",\"value\":\"7e5\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.85,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"at 5 kpc\"},{\"target\":\"IRC+10420\",\"param\":\"distance\",\"value\":\"5\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"3.6e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00036,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO J=1-0 modelling\"},{\"target\":\"IRC+10420\",\"param\":\"mass_loss_rate\",\"value\":\"5e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0005,\"origin\":\"adopted\",\"cited\":\"Kastner & Weintraub (1995); Neri et al. (1998)\",\"note\":\"\"},{\"target\":\"IRC+10420\",\"param\":\"expansion_velocity\",\"value\":\"35\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":35,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"adopted for CO modelling\"},{\"target\":\"IRC+10420\",\"param\":\"expansion_velocity\",\"value\":\"31\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":31,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SiO model fit\"},{\"target\":\"IRC+10420\",\"param\":\"shell_mass\",\"value\":\"4\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"total molecular envelope mass\"},{\"target\":\"IRC+10420\",\"param\":\"shell_size\",\"value\":\"0.9e17-1.4e17\",\"unit\":\"cm\",\"limit\":\"range\",\"numeric\":115000000000000000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"SiO shell inner and outer radii\"},{\"target\":\"IRC+10420\",\"param\":\"shell_size\",\"value\":\"1.3e18\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":1300000000000000000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"outer CO radius\"},{\"target\":\"IRC+10420\",\"param\":\"age\",\"value\":\"1.2e4\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":12000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"dynamical time of the envelope\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2001A&A...368L..34C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new PdBI interferometric observations of thermal SiO emission from the circumstellar envelope of the yellow hypergiant IRC+10420.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We present observations of the v = 0 J = 2-1 thermal emission of SiO from the very luminous evolved star IRC+10420, performed with the Plateau de Bure interferometer."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRC+10420"
+  ],
+  "paper_notes": "The paper maps SiO v=0 J=2-1 with PdBI toward the yellow hypergiant IRC+10420 and finds a detached hollow shell with a radius of about 1e17 cm, which it models to get a rotational temperature of about 55 K. It also reanalyses the published CO J=1-0 data of Neri et al. (1998) to derive the mass-loss rate and envelope mass. OH masers and the CO detection are only cited and are not recorded as this paper's own detections.",
+  "observations": [
+   {
+    "targets": [
+     "IRC+10420"
+    ],
+    "facility": "IRAM Plateau de Bure Interferometer, 3 mm",
+    "spectral_coverage": "SiO v = 0 J = 2-1 (86846.998 MHz)",
+    "sensitivity": "",
+    "beam": "2.5\"×1.4\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Observations of the v = 0 J = 2-1 transition of SiO (at a rest frequency of 86846.998 MHz) were carried out with the IRAM 5-antenna interferometer at Plateau de Bure"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRC+10420",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v = 0 J = 2-1"
+    ],
+    "region": "huge detached hollow shell, inner/outer radii 0.9e17-1.4e17 cm, plus a low-intensity halo up to 8\" in diameter",
+    "facility": "IRAM PdBI",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "rotational_temperature",
+      "value": "55",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "shell model fit to maps (of the order of)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3.2",
+       "quote": "The rotational temperature given by the model fitting is of the order of 55K, slightly larger than the observed brightness temperature due to beam dilution."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "2e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed in model (constant in shell)",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3.2",
+       "quote": "we took X(SiO) = 2 10-5, a value characteristic of the inner regions of AGB envelopes in which SiO is not locked in grains"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.2",
+     "quote": "Our maps of SiO v = 0 J = 2-1 emission systematically show a minimum for the central velocities, that disappears at the edges of the profile, for which only a compact clump is found."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "55",
+       "tokens": [
+        "55"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2e-5",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 1-0"
+    ],
+    "region": "whole molecular envelope, outer CO radius 1.3e18 cm",
+    "facility": "archival CO J=1-0 data from Neri et al. (1998)",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "3.6e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun/yr (mass-loss rate)",
+      "method": "Loup et al. (1993) CO model, assuming X(CO)=4e-4, Vexp=35 km/s, d=5 kpc",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3.1",
+       "quote": "Our procedure yields a mass loss rate equal to 3.6 10-4 M⊙ yr-1 and an outer CO radius equal to 1.3 1018 cm."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "4e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed typical O-rich value",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3.1",
+       "quote": "a CO abundance of 4 10-4, a typical value for O-rich evolved stars"
+      }
+     },
+     {
+      "kind": "mass",
+      "value": "4",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun (total molecular envelope)",
+      "method": "CO model",
+      "evidence": {
+       "page": 2,
+       "location": "Sect. 3.1",
+       "quote": "a total mass for the molecular envelope of 4M⊙"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3.1",
+     "quote": "The CO J = 1-0 data of IRC+10420 from Neri et al. (1998) were used."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3.6e-4",
+       "tokens": [
+        "3.6"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4",
+       "tokens": [
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRC+10420",
+    "param": "spectral_type",
+    "value": "F8Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "indications of recent increase up to A5 type (Klochkova et al. 1997)",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "luminosity",
+    "value": "7e5",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.85,
+    "origin": "adopted",
+    "cited": "",
+    "note": "at 5 kpc",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "distance",
+    "value": "5",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "3.6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00036,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from CO J=1-0 modelling",
+    "audit": {
+     "tokens": [
+      "3.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "mass_loss_rate",
+    "value": "5e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0005,
+    "origin": "adopted",
+    "cited": "Kastner & Weintraub (1995); Neri et al. (1998)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "35",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 35,
+    "origin": "adopted",
+    "cited": "",
+    "note": "adopted for CO modelling",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "expansion_velocity",
+    "value": "31",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 31,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "from SiO model fit",
+    "audit": {
+     "tokens": [
+      "31"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_mass",
+    "value": "4",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "total molecular envelope mass",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "0.9e17-1.4e17",
+    "unit": "cm",
+    "limit": "range",
+    "numeric": 115000000000000000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "SiO shell inner and outer radii",
+    "audit": {
+     "tokens": [
+      "0.9",
+      "1.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "shell_size",
+    "value": "1.3e18",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 1300000000000000000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "outer CO radius",
+    "audit": {
+     "tokens": [
+      "1.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC+10420",
+    "param": "age",
+    "value": "1.2e4",
+    "unit": "yr",
+    "limit": "approx",
+    "numeric": 12000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dynamical time of the envelope",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2001,
+ "audit_summary": {
+  "exact": 2
+ }
+}

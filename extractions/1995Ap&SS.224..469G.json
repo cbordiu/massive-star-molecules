@@ -1,0 +1,368 @@
+{
+ "bibcode": "1995Ap&SS.224..469G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "a45279af0e26d400a53f59e6a03fdf53ff762e900b7bd2f0da67be2562ce924f",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 4692,
+    "sha256": "1130ef7e07e4758be96f05c99edbc1943e52f319659c14bd97a28589e55275c4"
+   }
+  },
+  "source_sha256": "1130ef7e07e4758be96f05c99edbc1943e52f319659c14bd97a28589e55275c4",
+  "started": "2026-11-11T20:38:32+00:00",
+  "finished": "2026-11-11T20:38:53+00:00",
+  "conversation_id": "1b4853b2-53b8-4943-ac3a-f3f8ffc8a264",
+  "usage": {
+   "input_tokens": 11556,
+   "output_tokens": 1490,
+   "thinking_tokens": 264,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 6767,
+   "total_tokens": 13046,
+   "cost_usd": 0.0849014
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:38:44+00:00",
+    "seconds": 12.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "1b4853b2-53b8-4943-ac3a-f3f8ffc8a264",
+    "usage": {
+     "input_tokens": 11556,
+     "output_tokens": 1490,
+     "thinking_tokens": 264,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 6767,
+     "total_tokens": 13046,
+     "cost_usd": 0.0849014
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "baff6c119fe90571da4b74e357336dbe9b5fdd33ab2dc98a12a12ddc17ae4dec",
+   "notes": "Added the dust-shell inner radius (6.6 R* at phase 0.9 and 4.6 R* at phase 0.4) as shell_size stellar parameters; no molecular records were missing.",
+   "added": [
+    "parameter VX Sgr shell_size=6.6",
+    "parameter VX Sgr shell_size=4.6"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:38:53+00:00",
+     "seconds": 8.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "daa39454-8b54-4b53-914d-24c5c340d5fb",
+     "usage": {
+      "input_tokens": 14250,
+      "output_tokens": 795,
+      "thinking_tokens": 122,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 10941,
+      "total_tokens": 15045,
+      "cost_usd": 0.10409739999999999
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1995Ap&SS.224..469G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own VLBA observations of SiO v=1 J=1-0 maser emission in the extended atmosphere of the late-type supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Main text",
+    "quote": "Observations with the Very Long Baseline Array (VLBA) shows that the SiO (J = 1 + 0 v = 1) maser emission lies in the extended stellar atmosphere of the semi-regular variable star VX Sagittarii, projected in a ring-like region of radius 1.4 R,"
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "This conference abstract reports VLBA imaging of SiO v=1 J=1-0 maser emission toward the supergiant VX Sgr, which lies in a ring of radius 1.4 R*, together with mid-infrared interferometry of the dust shell. There is one maser record, with no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBA",
+    "spectral_coverage": "SiO (J = 1 + 0 v = 1)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Main text",
+     "quote": "Observations with the Very Long Baseline Array (VLBA) shows that the SiO (J = 1 + 0 v = 1) maser emission lies in the extended stellar atmosphere"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0 v = 1"
+    ],
+    "region": "extended stellar atmosphere, ring-like region of radius 1.4 R*",
+    "facility": "VLBA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Main text",
+     "quote": "Observations with the Very Long Baseline Array (VLBA) shows that the SiO (J = 1 + 0 v = 1) maser emission lies in the extended stellar atmosphere of the semi-regular variable star VX Sagittarii"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "late-type supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Humphreys, Strecker & Ney 1972",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "cited as Chapman & Cohen 19886 in the figure caption"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "12 ± 2",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at optical phase ~0.9, from IR interferometry modelling"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1995Ap&SS.224..469G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own VLBA observations of SiO v=1 J=1-0 maser emission in the extended atmosphere of the late-type supergiant VX Sgr.\",\"evidence\":{\"page\":1,\"location\":\"Main text\",\"quote\":\"Observations with the Very Long Baseline Array (VLBA) shows that the SiO (J = 1 + 0 v = 1) maser emission lies in the extended stellar atmosphere of the semi-regular variable star VX Sagittarii, projected in a ring-like region of radius 1.4 R,\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"This conference abstract reports VLBA imaging of SiO v=1 J=1-0 maser emission toward the supergiant VX Sgr, which lies in a ring of radius 1.4 R*, together with mid-infrared interferometry of the dust shell. There is one maser record, with no quantities.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"VLBA\",\"spectral_coverage\":\"SiO (J = 1 + 0 v = 1)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Main text\",\"quote\":\"Observations with the Very Long Baseline Array (VLBA) shows that the SiO (J = 1 + 0 v = 1) maser emission lies in the extended stellar atmosphere\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0 v = 1\"],\"region\":\"extended stellar atmosphere, ring-like region of radius 1.4 R*\",\"facility\":\"VLBA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Main text\",\"quote\":\"Observations with the Very Long Baseline Array (VLBA) shows that the SiO (J = 1 + 0 v = 1) maser emission lies in the extended stellar atmosphere of the semi-regular variable star VX Sagittarii\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"late-type supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"Humphreys, Strecker & Ney 1972\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Chapman & Cohen 1986\",\"note\":\"cited as Chapman & Cohen 19886 in the figure caption\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"12 ± 2\",\"unit\":\"mas\",\"limit\":\"none\",\"numeric\":12,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"at optical phase ~0.9, from IR interferometry modelling\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1995Ap&SS.224..469G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own VLBA observations of SiO v=1 J=1-0 maser emission in the extended atmosphere of the late-type supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Main text",
+    "quote": "Observations with the Very Long Baseline Array (VLBA) shows that the SiO (J = 1 + 0 v = 1) maser emission lies in the extended stellar atmosphere of the semi-regular variable star VX Sagittarii, projected in a ring-like region of radius 1.4 R,"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "This conference abstract reports VLBA imaging of SiO v=1 J=1-0 maser emission toward the supergiant VX Sgr, which lies in a ring of radius 1.4 R*, together with mid-infrared interferometry of the dust shell. There is one maser record, with no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBA",
+    "spectral_coverage": "SiO (J = 1 + 0 v = 1)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Main text",
+     "quote": "Observations with the Very Long Baseline Array (VLBA) shows that the SiO (J = 1 + 0 v = 1) maser emission lies in the extended stellar atmosphere"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0 v = 1"
+    ],
+    "region": "extended stellar atmosphere, ring-like region of radius 1.4 R*",
+    "facility": "VLBA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Main text",
+     "quote": "Observations with the Very Long Baseline Array (VLBA) shows that the SiO (J = 1 + 0 v = 1) maser emission lies in the extended stellar atmosphere of the semi-regular variable star VX Sagittarii"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "late-type supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Humphreys, Strecker & Ney 1972",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "cited as Chapman & Cohen 19886 in the figure caption",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "12 ± 2",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": 12,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "at optical phase ~0.9, from IR interferometry modelling",
+    "audit": {
+     "tokens": [
+      "12",
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "6.6",
+    "unit": "R*",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner radius of dust shell at optical phase ~0.9, from radiative-transfer fit to 11.15 um visibilities",
+    "audit": {
+     "tokens": [
+      "6.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "4.6",
+    "unit": "R*",
+    "limit": "none",
+    "numeric": 4.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner radius of dust shell at phase 0.4 (time of VLBA observations), same stellar radius",
+    "audit": {
+     "tokens": [
+      "4.6"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1995,
+ "audit_summary": {
+  "exact": 1
+ }
+}

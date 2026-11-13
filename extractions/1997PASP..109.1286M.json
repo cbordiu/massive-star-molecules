@@ -1,0 +1,82 @@
+{
+ "bibcode": "1997PASP..109.1286M",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "649f3fd896ce52ca58c75585367c410e089543b9ceca1671f8820d7750c33538",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 4626,
+    "sha256": "15ebe607535ef10386f3cf75e9e7af8f749166333a539c064efb508bcb70eded"
+   }
+  },
+  "source_sha256": "15ebe607535ef10386f3cf75e9e7af8f749166333a539c064efb508bcb70eded",
+  "started": "2026-11-11T20:40:46+00:00",
+  "finished": "2026-11-11T20:40:55+00:00",
+  "conversation_id": "811214f7-4e0f-4616-8062-1ac5d0283cf3",
+  "usage": {
+   "input_tokens": 11205,
+   "output_tokens": 851,
+   "thinking_tokens": 402,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 6416,
+   "total_tokens": 12056,
+   "cost_usd": 0.0693134
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:40:55+00:00",
+    "seconds": 9.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "811214f7-4e0f-4616-8062-1ac5d0283cf3",
+    "usage": {
+     "input_tokens": 11205,
+     "output_tokens": 851,
+     "thinking_tokens": 402,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 6416,
+     "total_tokens": 12056,
+     "cost_usd": 0.0693134
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1997PASP..109.1286M\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-TYPE\",\"reason\":\"This is a two-page PhD dissertation summary rather than a research article, even though it summarizes VLBA H2O maser observations of red supergiants such as VY CMa, VX Sgr, S Per and NML Cyg.\",\"evidence\":{\"page\":1,\"location\":\"Title\",\"quote\":\"## DISSERTATION SUMMARY\"}},\"targets\":[],\"paper_notes\":\"This is a short dissertation summary of multi-epoch VLBA/VLA 22 GHz H2O maser observations of seven evolved stars, including the red supergiants VY CMa, VX Sgr, S Per and NML Cyg. It is excluded as not a research article (EX-TYPE), so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1997PASP..109.1286M",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-TYPE",
+   "reason": "This is a two-page PhD dissertation summary rather than a research article, even though it summarizes VLBA H2O maser observations of red supergiants such as VY CMa, VX Sgr, S Per and NML Cyg.",
+   "evidence": {
+    "page": 1,
+    "location": "Title",
+    "quote": "## DISSERTATION SUMMARY"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [],
+  "paper_notes": "This is a short dissertation summary of multi-epoch VLBA/VLA 22 GHz H2O maser observations of seven evolved stars, including the red supergiants VY CMa, VX Sgr, S Per and NML Cyg. It is excluded as not a research article (EX-TYPE), so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1997,
+ "audit_summary": {}
+}

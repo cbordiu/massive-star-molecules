@@ -1,0 +1,237 @@
+{
+ "bibcode": "2006ApJS..165..360K",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "0ca1b7673f9706a220864e02a43479076cca33fe564a9cf5aa10fb003990e294",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 121576,
+    "sha256": "c10f7ad4151819f46a3554e1e526d3f6018685a625e9652e41a6c254fe9b8b7d"
+   }
+  },
+  "source_sha256": "c10f7ad4151819f46a3554e1e526d3f6018685a625e9652e41a6c254fe9b8b7d",
+  "started": "2026-11-13T20:41:23+00:00",
+  "finished": "2026-11-13T20:41:57+00:00",
+  "conversation_id": "bc8cca97-826c-49d7-90a0-6783ed40ee26",
+  "usage": {
+   "input_tokens": 51458,
+   "output_tokens": 2931,
+   "thinking_tokens": 1075,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 46669,
+   "total_tokens": 54389,
+   "cost_usd": 0.43293740000000003
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-13T20:41:49+00:00",
+    "seconds": 25.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "bc8cca97-826c-49d7-90a0-6783ed40ee26",
+    "usage": {
+     "input_tokens": 51458,
+     "output_tokens": 2931,
+     "thinking_tokens": 1075,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 46669,
+     "total_tokens": 54389,
+     "cost_usd": 0.43293740000000003
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "bdeda74a592c88380d9709d21f37dfe00db542a05eb391fd0e122e774d793a5b",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-13T20:41:57+00:00",
+     "seconds": 8.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "3471b864-bc19-42b9-8fc1-a4338bb38e62",
+     "usage": {
+      "input_tokens": 94277,
+      "output_tokens": 595,
+      "thinking_tokens": 194,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 90968,
+      "total_tokens": 94872,
+      "cost_usd": 0.7403133999999999
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2006ApJS..165..360K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new TRAO 14 m monitoring of SiO maser emission toward the supergiant VY CMa, among other late-type stars.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1.3\",\"quote\":\"This supergiant has a spectral type of M5 and shows the strongest SiO emission.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper monitors SiO J=2-1 and J=3-2 masers in 10 late-type stars with the TRAO 14 m telescope. Only VY CMa (a supergiant) is an evolved massive star. Its record covers SiO maser lines only, so no quantities were extracted. The other nine stars are AGB stars and are excluded.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"TRAO 14 m, 100 GHz SIS receiver (SiO J=2-1)\",\"spectral_coverage\":\"SiO v=1,2,3 J=2-1 (86.243442, 85.640456, 85.038010 GHz)\",\"sensitivity\":\"0.05 K rms (T_A*)\",\"beam\":\"HPBW ~50\\\" at 86 GHz\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"Integration time was 30Y 60 minutes to achieve 0.05 K rms\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"TRAO 14 m, 150 GHz SIS receiver (SiO J=3-2)\",\"spectral_coverage\":\"SiO v=1,2,3 J=3-2 (129.36337, 128.45889, 127.55524 GHz)\",\"sensitivity\":\"0.05 K rms (T_A*)\",\"beam\":\"HPBW ~40\\\" at 128 GHz\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"We observed six SiO v ¼ 1, 2, and 3, J ¼ 2Y1 and J ¼ 3Y2 transitions, which are listed in Table 1\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"28SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1, J=2-1\",\"v=1, J=3-2\",\"v=2, J=2-1\",\"v=2, J=3-2\",\"v=3, J=2-1\",\"v=3, J=3-2\"],\"region\":\"inner circumstellar envelope (SiO maser zone); unresolved. v=1 J=2-1 and J=3-2 detected at all epochs, v=2 J=2-1 marginal (2001 Jan 17); v=2 J=3-2 and v=3 lines not detected\",\"facility\":\"TRAO 14 m\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1.3\",\"quote\":\"The rare v ¼ 2, J ¼ 2Y1 maser emission was marginally detected on 2001 January 17, as shown in Figure 1.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kholopov et al. 1985\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"20.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":20.5,\"origin\":\"adopted\",\"cited\":\"Engels 1979\",\"note\":\"stellar velocity V*\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1400 ± 200\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.4,\"origin\":\"adopted\",\"cited\":\"Marvel 1997\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2006ApJS..165..360K",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new TRAO 14 m monitoring of SiO maser emission toward the supergiant VY CMa, among other late-type stars.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4.1.3",
+    "quote": "This supergiant has a spectral type of M5 and shows the strongest SiO emission."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper monitors SiO J=2-1 and J=3-2 masers in 10 late-type stars with the TRAO 14 m telescope. Only VY CMa (a supergiant) is an evolved massive star. Its record covers SiO maser lines only, so no quantities were extracted. The other nine stars are AGB stars and are excluded.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "TRAO 14 m, 100 GHz SIS receiver (SiO J=2-1)",
+    "spectral_coverage": "SiO v=1,2,3 J=2-1 (86.243442, 85.640456, 85.038010 GHz)",
+    "sensitivity": "0.05 K rms (T_A*)",
+    "beam": "HPBW ~50\" at 86 GHz",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "Integration time was 30Y 60 minutes to achieve 0.05 K rms"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "TRAO 14 m, 150 GHz SIS receiver (SiO J=3-2)",
+    "spectral_coverage": "SiO v=1,2,3 J=3-2 (129.36337, 128.45889, 127.55524 GHz)",
+    "sensitivity": "0.05 K rms (T_A*)",
+    "beam": "HPBW ~40\" at 128 GHz",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "We observed six SiO v ¼ 1, 2, and 3, J ¼ 2Y1 and J ¼ 3Y2 transitions, which are listed in Table 1"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "28SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1, J=2-1",
+     "v=1, J=3-2",
+     "v=2, J=2-1",
+     "v=2, J=3-2",
+     "v=3, J=2-1",
+     "v=3, J=3-2"
+    ],
+    "region": "inner circumstellar envelope (SiO maser zone); unresolved. v=1 J=2-1 and J=3-2 detected at all epochs, v=2 J=2-1 marginal (2001 Jan 17); v=2 J=3-2 and v=3 lines not detected",
+    "facility": "TRAO 14 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.1.3",
+     "quote": "The rare v ¼ 2, J ¼ 2Y1 maser emission was marginally detected on 2001 January 17, as shown in Figure 1."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. 1985",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "20.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20.5,
+    "origin": "adopted",
+    "cited": "Engels 1979",
+    "note": "stellar velocity V*",
+    "audit": {
+     "tokens": [
+      "20.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1400 ± 200",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.4,
+    "origin": "adopted",
+    "cited": "Marvel 1997",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1400",
+      "200"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2006,
+ "audit_summary": {
+  "exact": 1
+ }
+}

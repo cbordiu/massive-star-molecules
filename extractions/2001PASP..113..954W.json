@@ -1,0 +1,314 @@
+{
+ "bibcode": "2001PASP..113..954W",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "8f7a104f260d17343984b4f8944a8c37c85592a37760bdc6cba63d169c3ccf56",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 17305,
+    "sha256": "9137275a49c181fb29407751788356d186665940c3ad464fdb9f72b1ca693da4"
+   }
+  },
+  "source_sha256": "9137275a49c181fb29407751788356d186665940c3ad464fdb9f72b1ca693da4",
+  "started": "2026-11-13T20:29:41+00:00",
+  "finished": "2026-11-13T20:30:07+00:00",
+  "conversation_id": "009e16d7-c88b-48bf-92dc-c5b69d86e3a7",
+  "usage": {
+   "input_tokens": 15999,
+   "output_tokens": 1434,
+   "thinking_tokens": 361,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 11210,
+   "total_tokens": 17433,
+   "cost_usd": 0.1193254
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-13T20:29:54+00:00",
+    "seconds": 13.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "009e16d7-c88b-48bf-92dc-c5b69d86e3a7",
+    "usage": {
+     "input_tokens": 15999,
+     "output_tokens": 1434,
+     "thinking_tokens": 361,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 11210,
+     "total_tokens": 17433,
+     "cost_usd": 0.1193254
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "9173308c3b3b8b2aab86632b62ed5c369950a89cb31dfe1a68ffa049a9368e01",
+   "notes": "Added the 'M supergiant' spectral classification from the abstract. No molecular species or quantities were missing: the TiO rotational temperature of 600 K and the OH, H2O and SiO masers are only cited from other works.",
+   "added": [
+    "parameter VY CMa spectral_type=M supergiant"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-13T20:30:07+00:00",
+     "seconds": 12.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "dea302bc-4c24-46f9-83e6-239c325958a4",
+     "usage": {
+      "input_tokens": 22953,
+      "output_tokens": 976,
+      "thinking_tokens": 405,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 19644,
+      "total_tokens": 23929,
+      "cost_usd": 0.17734139999999998
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2001PASP..113..954W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New high-resolution optical spectra of the red supergiant VY CMa show TiO and ScO molecular bands in emission, which the paper attributes to a very low-temperature emission spectrum rather than the photosphere.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 2",
+    "quote": "Both TiO and ScO bands are also in emission."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports an optical echelle spectrum of VY CMa taken at CTIO in 2000 February. It shows emission bands of TiO and ScO from the low-temperature emission spectrum, and records were extracted for both molecules; no physical quantities are derived for them.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "CTIO 1.5 m bench-mounted echelle spectrograph",
+    "spectral_coverage": "5200 to 8800 Å",
+    "sensitivity": "S/N over 100 in the near-infrared",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "The spectra covered all wavelengths from 5200 to 8800 A˚ with gaps between orders near the long-wavelength end. The signalto-noise ratio is rather low at the short wavelengths but reaches to over 100 in the near-infrared."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "gR2 band head at 7705 Å"
+    ],
+    "region": "low-temperature emission spectrum",
+    "facility": "CTIO 1.5 m echelle",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "Both TiO and ScO bands are also in emission."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "ScO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "band head 6072.6 Å",
+     "band head 6079.3 Å"
+    ],
+    "region": "low-temperature emission spectrum",
+    "facility": "CTIO 1.5 m echelle",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "Figure 1b shows the ScO band heads at 6072.6 and 6079.3 A˚ in emission."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "near M5",
+    "unit": "",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Joy 1942",
+    "note": "Seen in high-resolution spectra from 1957; described as about the same as Joy (1942) reported."
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2001PASP..113..954W\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New high-resolution optical spectra of the red supergiant VY CMa show TiO and ScO molecular bands in emission, which the paper attributes to a very low-temperature emission spectrum rather than the photosphere.\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"Both TiO and ScO bands are also in emission.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports an optical echelle spectrum of VY CMa taken at CTIO in 2000 February. It shows emission bands of TiO and ScO from the low-temperature emission spectrum, and records were extracted for both molecules; no physical quantities are derived for them.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"CTIO 1.5 m bench-mounted echelle spectrograph\",\"spectral_coverage\":\"5200 to 8800 Å\",\"sensitivity\":\"S/N over 100 in the near-infrared\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"The spectra covered all wavelengths from 5200 to 8800 A˚ with gaps between orders near the long-wavelength end. The signalto-noise ratio is rather low at the short wavelengths but reaches to over 100 in the near-infrared.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"TiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"gR2 band head at 7705 Å\"],\"region\":\"low-temperature emission spectrum\",\"facility\":\"CTIO 1.5 m echelle\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"Both TiO and ScO bands are also in emission.\"}},{\"target\":\"VY CMa\",\"species\":\"ScO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"band head 6072.6 Å\",\"band head 6079.3 Å\"],\"region\":\"low-temperature emission spectrum\",\"facility\":\"CTIO 1.5 m echelle\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"Figure 1b shows the ScO band heads at 6072.6 and 6079.3 A˚ in emission.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"near M5\",\"unit\":\"\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Joy 1942\",\"note\":\"Seen in high-resolution spectra from 1957; described as about the same as Joy (1942) reported.\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2001PASP..113..954W",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "New high-resolution optical spectra of the red supergiant VY CMa show TiO and ScO molecular bands in emission, which the paper attributes to a very low-temperature emission spectrum rather than the photosphere.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 2",
+    "quote": "Both TiO and ScO bands are also in emission."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports an optical echelle spectrum of VY CMa taken at CTIO in 2000 February. It shows emission bands of TiO and ScO from the low-temperature emission spectrum, and records were extracted for both molecules; no physical quantities are derived for them.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "CTIO 1.5 m bench-mounted echelle spectrograph",
+    "spectral_coverage": "5200 to 8800 Å",
+    "sensitivity": "S/N over 100 in the near-infrared",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "The spectra covered all wavelengths from 5200 to 8800 A˚ with gaps between orders near the long-wavelength end. The signalto-noise ratio is rather low at the short wavelengths but reaches to over 100 in the near-infrared."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "TiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "gR2 band head at 7705 Å"
+    ],
+    "region": "low-temperature emission spectrum",
+    "facility": "CTIO 1.5 m echelle",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "Both TiO and ScO bands are also in emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "ScO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "band head 6072.6 Å",
+     "band head 6079.3 Å"
+    ],
+    "region": "low-temperature emission spectrum",
+    "facility": "CTIO 1.5 m echelle",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "Figure 1b shows the ScO band heads at 6072.6 and 6079.3 A˚ in emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "near M5",
+    "unit": "",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Joy 1942",
+    "note": "Seen in high-resolution spectra from 1957; described as about the same as Joy (1942) reported.",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Described in the abstract as the irregularly variable M supergiant VY CMa.",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2001,
+ "audit_summary": {
+  "exact": 2
+ }
+}

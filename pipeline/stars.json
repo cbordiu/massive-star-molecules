@@ -1014,6 +1014,7 @@
   ],
   "found_in": [
    "1977A&A....54..593B",
+   "1986A&A...159..166G",
    "2008ApJ...681.1574C",
    "2013A&A...554A..76A",
    "2018A&A...609A..25B",
@@ -1101,7 +1102,8 @@
    "Betelgeuse",
    "a Ori",
    "α Ori",
-   "α Orionis"
+   "α Orionis",
+   "αOri"
   ],
   "found_in": [
    "1978ApJ...221..854L",
@@ -1113,6 +1115,7 @@
    "1994A&A...285..247B",
    "1994AJ....107..747G",
    "1994ApJ...428..329C",
+   "1999A&A...347L..35R",
    "2000ApJ...538..801T",
    "2000ApJ...540L..99T",
    "2003A&A...407..609K",
@@ -1124,6 +1127,7 @@
    "2009A&A...503..183O",
    "2009A&A...504..115K",
    "2009AJ....137.3558S",
+   "2009ApJ...690..837M",
    "2010A&A...523A..18D",
    "2011A&A...529A.163O",
    "2012A&A...545A..99T",
@@ -1131,6 +1135,7 @@
    "2014A&A...572A..17M",
    "2018A&A...609A..67K",
    "2018A&A...618A.143N",
+   "2018ApJ...869..157C",
    "2024A&A...681A..17D",
    "2024MNRAS.527L..88D",
    "2026A&A...714A.203D",
@@ -1169,6 +1174,10 @@
    "a Ori": {
     "simbad_query": "alf Ori",
     "reason": "The PDF text layer reads the Greek alpha as 'a': 1994A&A...285..247B writes 'a Ori (Betelgeuse)', 2000ApJ...538..801T 'Betelgeuse (a Ori)'."
+   },
+   "αOri": {
+    "simbad_query": "alf Ori",
+    "reason": "2018ApJ...869..157C writes 'αOri' without a space, which SIMBAD does not parse."
    }
   }
  },
@@ -1793,24 +1802,6 @@
   "ascii": "BU Per"
  },
  {
-  "id": "car",
-  "status": "queued",
-  "names_seen": [
-   "𝜂 Car"
-  ],
-  "found_in": [
-   "2022MNRAS.517...47A"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "𝜂 Car",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "sesame": "vizier.cfa.harvard.edu",
-  "ascii": "𝜂 Car"
- },
- {
   "id": "case-176",
   "status": "queued",
   "names_seen": [
@@ -1975,9 +1966,11 @@
   "id": "ci-cam",
   "status": "queued",
   "names_seen": [
+   "CI Cam",
    "MWC 84"
   ],
   "found_in": [
+   "1999A&A...348..888C",
    "2014MNRAS.443..947L"
   ],
   "summary": "",
@@ -2225,9 +2218,11 @@
   "status": "queued",
   "names_seen": [
    "LHA 115-S 65",
+   "R50",
    "S 65"
   ],
   "found_in": [
+   "1989A&A...223..237M",
    "2012MNRAS.426L..56O",
    "2013A&A...558A..17O"
   ],
@@ -2266,6 +2261,11 @@
     "type": "B[e] supergiant",
     "reason": "The extraction shortened the name; the paper's title has 'LHA 115-S 65'. 2012MNRAS.426L..56O: 'we report on the detection of CO band head emission in the B[e] supergiant LHA 115-S 65'; SIMBAD lists a blue supergiant. Name: the paper's own (title), not SIMBAD's main identifier CPD-75 116.",
     "name": "LHA 115-S 65"
+   },
+   "R50": {
+    "simbad_query": "RMC 50",
+    "type": "B[e] supergiant",
+    "reason": "Radcliffe designation; SIMBAD resolves RMC 50 to CPD-75 116, at 01h44m -74d41m in the SMC Wing. 1989A&A...223..237M: 'Spectra in the 2um region are presented for the SMC Ble] supergiants R4, R50, and Hen S18'; SIMBAD lists a blue supergiant."
    }
   }
  },
@@ -2347,13 +2347,18 @@
   "status": "queued",
   "names_seen": [
    "Eta Carinae",
+   "h Carinae",
    "η Car",
-   "η Carinae"
+   "η Carinae",
+   "𝜂 Car"
   ],
   "found_in": [
+   "1994ApJ...422..626H",
+   "2001ApJ...551L.101S",
    "2002MNRAS.337.1252S",
    "2004MNRAS.351L..15S",
    "2005ApJ...629.1034V",
+   "2005ApJS..157..138N",
    "2006ApJ...644.1151S",
    "2006ApJ...645L..41S",
    "2011AJ....141..202A",
@@ -2368,7 +2373,8 @@
    "2020MNRAS.499.5269G",
    "2022ApJ...933..175G",
    "2022ApJ...935...76Z",
-   "2022ApJ...939L..30B"
+   "2022ApJ...939L..30B",
+   "2022MNRAS.517...47A"
   ],
   "summary": "",
   "distance_kpc": null,
@@ -2398,7 +2404,17 @@
    "1eRASS J104503.4-594103",
    "2E 2318"
   ],
-  "ascii": "eta Car"
+  "ascii": "eta Car",
+  "overrides": {
+   "h Carinae": {
+    "simbad_query": "eta Car",
+    "reason": "The text layer of 2001ApJ...551L.101S reads the Symbol-font eta as 'h': 'Near-infrared long-slit spectra of the Homunculus Nebula surrounding h Carinae'. The Homunculus surrounds eta Car; h Car (HD 83183) is a different star."
+   },
+   "𝜂 Car": {
+    "simbad_query": "eta Car",
+    "reason": "2022MNRAS.517...47A writes the Greek eta as the mathematical italic '𝜂' (U+1D702), which SIMBAD does not parse."
+   }
+  }
  },
  {
   "id": "eta-per",
@@ -3367,6 +3383,7 @@
    "HD 179821"
   ],
   "found_in": [
+   "2001A&A...367..826J",
    "2001A&A...377..868B",
    "2001ApJ...556..408J",
    "2001MNRAS.328..301G",
@@ -3412,6 +3429,84 @@
     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
    }
   }
+ },
+ {
+  "id": "hd-193576",
+  "status": "queued",
+  "names_seen": [
+   "WR 139"
+  ],
+  "found_in": [
+   "1988PAZh...14..240L"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD 193576",
+  "resolved_by": "WR 139",
+  "name": "HD 193576",
+  "otype": "WR*",
+  "type": "Wolf-Rayet star",
+  "ra": "20 19 32.42",
+  "dec": "+38 43 53.9",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20193576",
+  "aliases": [
+   "2E 4358",
+   "2E 2017.7+3834",
+   "2MASS J20193242+3843541",
+   "2XMM J201932.4+384354",
+   "AG+38 2015",
+   "ALS 11163",
+   "BD+38 4010",
+   "CMC 208226",
+   "GCRV 12693",
+   "GEN# +1.00193576",
+   "GOS G076.60+01.43 01",
+   "GSC 03151-01250",
+   "Gaia DR1 2061291591475062912",
+   "Gaia DR2 2061291595788070656",
+   "Gaia DR3 2061291595788070656"
+  ],
+  "ascii": "HD 193576"
+ },
+ {
+  "id": "hd-195177",
+  "status": "queued",
+  "names_seen": [
+   "WR 143"
+  ],
+  "found_in": [
+   "1988PAZh...14..240L"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "HD 195177",
+  "resolved_by": "WR 143",
+  "name": "HD 195177",
+  "otype": "WR*",
+  "type": "Wolf-Rayet star",
+  "ra": "20 28 22.66",
+  "dec": "+38 37 18.9",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20195177",
+  "aliases": [
+   "2MASS J20282266+3837188",
+   "ALS 11371",
+   "AP J20282266+3837188",
+   "CSI+38-20265",
+   "GEN# +1.00195177",
+   "GSC 03152-01081",
+   "Gaia DR1 2064136921403778816",
+   "Gaia DR2 2064136921403778816",
+   "Gaia DR3 2064136925704910080",
+   "HBHA 3704-13",
+   "HD 195177",
+   "Hen 3-1901",
+   "JP11 3242",
+   "LS II +38 90",
+   "MR 109"
+  ],
+  "ascii": "HD 195177"
  },
  {
   "id": "hd-211564",
@@ -5051,19 +5146,25 @@
    "1979ApJ...229L..87B",
    "1980ApJ...240L.159M",
    "1982ApJ...263..153C",
+   "1983A&A...124L...4D",
    "1984ApJ...279..350B",
    "1986ApJ...302L..23L",
    "1987ApJ...312..290F",
+   "1989A&A...210..225N",
+   "1992A&A...262..491L",
    "1992ApJ...392..249N",
    "1992ApJ...394..320S",
    "1994A&A...285..247B",
    "1995ApJ...448..416M",
    "1996MNRAS.280.1062O",
+   "1997Ap&SS.251..271S",
    "1997MNRAS.291L..42S",
+   "2001A&A...368L..34C",
    "2001A&A...377..868B",
    "2003A&A...407..609K",
    "2007A&A...465..457C",
    "2007A&A...471..551Q",
+   "2009ApJ...690..837M",
    "2009ApJ...697..409D",
    "2010A&A...521L...7M",
    "2010A&A...523A..18D",
@@ -5111,11 +5212,15 @@
   "status": "queued",
   "names_seen": [
    "GL 2139",
-   "IRC-10414"
+   "IRC NUL10414",
+   "IRC-10414",
+   "IRCNUL10414"
   ],
   "found_in": [
    "1984A&A...138..194U",
    "2006A&AT...25..399P",
+   "2008PASJ...60.1051U",
+   "2008PASJ...60.1057M",
    "2014MNRAS.437..843G"
   ],
   "summary": "",
@@ -5151,6 +5256,14 @@
    "GL 2139": {
     "simbad_query": "AFGL 2139",
     "reason": "1984A&A...138..194U: 'GL2139 (IRC -10414), (l=17.55, b= -0.13)'; SIMBAD resolves AFGL 2139 and IRC -10414 to the same object (M7 I)."
+   },
+   "IRCNUL10414": {
+    "simbad_query": "IRC -10414",
+    "reason": "2008PASJ...60.1051U: 'IRCNUL10414 [RA(J2000.0) = 18h23m17:s866, Dec(J2000.0) = NUL13 ı 42 0 47: 00 67]'; Dec -13 deg puts the star in the IRC -10 zone, so 'NUL' is the minus sign lost from the text layer (IRC -10414, M7 I in SIMBAD)."
+   },
+   "IRC NUL10414": {
+    "simbad_query": "IRC -10414",
+    "reason": "2008PASJ...60.1051U gives 'IRCNUL10414 [RA(J2000.0) = 18h23m17:s866, Dec(J2000.0) = NUL13 ı 42 0 47: 00 67]'; Dec -13 deg puts the star in the IRC -10 zone, so 'NUL' is the minus sign lost from the text layer (IRC -10414, M7 I in SIMBAD)."
    }
   }
  },
@@ -5506,10 +5619,12 @@
   "id": "lha-115-s-18",
   "status": "queued",
   "names_seen": [
+   "Hen S18",
    "LHA 115-S 18",
    "S18"
   ],
   "found_in": [
+   "1989A&A...223..237M",
    "1996ApJ...470..597M",
    "2012MNRAS.427L..80T",
    "2013A&A...558A..17O",
@@ -5549,6 +5664,11 @@
     "simbad_query": "LHA 115-S 18",
     "type": "B[e] supergiant",
     "reason": "Henize's designation, which SIMBAD lists as LHA 115-S 18 (SMC; LHA 120-S 18 is in the LMC). 2026ApJ..1000L..49A: 'High-resolution Near-Infrared Spectroscopy of the B[e] Supergiant LHA 115-S 18' (title); 1996ApJ...470..597M: 'the SMC B[e] star S18'; SIMBAD lists a blue supergiant."
+   },
+   "Hen S18": {
+    "simbad_query": "LHA 115-S 18",
+    "type": "B[e] supergiant",
+    "reason": "Henize's designation, which SIMBAD lists as LHA 115-S 18 (SMC; LHA 120-S 18 is in the LMC). 1989A&A...223..237M: 'Spectra in the 2um region are presented for the SMC Ble] supergiants R4, R50, and Hen S18'; SIMBAD lists a blue supergiant."
    }
   }
  },
@@ -5556,9 +5676,11 @@
   "id": "lha-115-s-6",
   "status": "queued",
   "names_seen": [
-   "LHA 115-S 6"
+   "LHA 115-S 6",
+   "R4"
   ],
   "found_in": [
+   "1989A&A...223..237M",
    "2013A&A...558A..17O"
   ],
   "summary": "",
@@ -5568,7 +5690,7 @@
   "resolved_by": "LHA 115-S 6",
   "name": "LHA 115-S 6",
   "otype": "s*b",
-  "type": "Blue supergiant",
+  "type": "B[e] supergiant",
   "ra": "00 46 55.02",
   "dec": "-73 08 34.1",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=LHA%20115-S%20%20%206",
@@ -5589,7 +5711,14 @@
    "SK 11",
    "SSTISAGE1C J004654.98-730833.6"
   ],
-  "ascii": "LHA 115-S 6"
+  "ascii": "LHA 115-S 6",
+  "overrides": {
+   "R4": {
+    "simbad_query": "RMC 4",
+    "type": "B[e] supergiant",
+    "reason": "Radcliffe designation; SIMBAD resolves RMC 4 to LHA 115-S 6 (AzV 16), in the SMC. 1989A&A...223..237M: 'Spectra in the 2um region are presented for the SMC Ble] supergiants R4, R50, and Hen S18'; SIMBAD lists a blue supergiant."
+   }
+  }
  },
  {
   "id": "lha-120-s-12",
@@ -6301,12 +6430,19 @@
   "names_seen": [
    "Mu Cep",
    "k Cep",
+   "mu Cephei",
+   "u Cep",
+   "uCep",
    "µ Cep",
    "µ Cephei"
   ],
   "found_in": [
+   "1992PASJ...44L.259M",
+   "1994JKAS...27..133L",
+   "1995A&A...293..594B",
    "2000ApJ...538..801T",
    "2000ApJ...540L..99T",
+   "2001PASJ...53..259I",
    "2003A&A...407..609K",
    "2005A&A...436..317P",
    "2006ApJ...645.1448T",
@@ -6348,6 +6484,14 @@
    "k Cep": {
     "simbad_query": "mu. Cep",
     "reason": "2000ApJ...538..801T: 'the M supergiant k Cep (M2 Ia)', observed by Stratoscope II with a Ori; kappa Cep is B9 III, mu Cep is M2 Ia. Identified by spectral type: the text layer misreads Greek letters (alpha as 'a')."
+   },
+   "uCep": {
+    "simbad_query": "mu. Cep",
+    "reason": "OCR of the scanned 1994JKAS...27..133L drops the Greek mu; its source table lists the star as 'pe Cep | 21 4159 | +58 3300 | ... | M2ela' (B1950), which is mu Cep (M2 Ia)."
+   },
+   "u Cep": {
+    "simbad_query": "mu. Cep",
+    "reason": "The text layer of 1995A&A...293..594B reads the Greek mu as 'u'; its Table 2 gives the position '21 | 43 | 30446 | 58 | 46 | 48.40' (J2000), which is mu Cep, not u Cep (HD 5679)."
    }
   }
  },
@@ -6684,16 +6828,21 @@
    "1978ApJ...220L.113D",
    "1978ApJ...224..512S",
    "1979ApJ...233..119B",
+   "1981A&A....95..386C",
+   "1981ChA&A...5..139Z",
    "1983ApJ...264L..65D",
    "1984MNRAS.207..611D",
    "1985ApJ...290..660J",
    "1986AJ.....92..416S",
    "1987ApJ...323..749J",
    "1987MNRAS.225..491C",
+   "1989A&A...210..225N",
    "1989ApJ...341L..91M",
    "1991ApJ...377..647M",
+   "1992A&A...262..491L",
    "1994A&A...285..247B",
    "1994MNRAS.270..958Y",
+   "1995A&A...293..594B",
    "1995ApJ...448..416M",
    "1995ApJ...450L..67M",
    "1996A&A...315L.217J",
@@ -6702,6 +6851,7 @@
    "1997Ap&SS.251...55R",
    "1998IrAJ...25....7R",
    "2000ApJ...545L.149B",
+   "2001PASJ...53..259I",
    "2002A&A...394..975D",
    "2003A&A...407..609K",
    "2004ApJ...608..480B",
@@ -6709,6 +6859,7 @@
    "2004MNRAS.348...34E",
    "2007ApJ...666L.101S",
    "2008PASJ...60.1069N",
+   "2009ApJ...690..837M",
    "2009ApJ...695.1604Z",
    "2010A&A...523A..18D",
    "2012A&A...544A..42Z",
@@ -6952,24 +7103,6 @@
    }
   },
   "ascii": "omi01 CMa"
- },
- {
-  "id": "ori",
-  "status": "queued",
-  "names_seen": [
-   "αOri"
-  ],
-  "found_in": [
-   "2018ApJ...869..157C"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "αOri",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "sesame": "vizier.cfa.harvard.edu",
-  "ascii": "αOri"
  },
  {
   "id": "p-cas",
@@ -7277,22 +7410,29 @@
   "id": "s-per",
   "status": "queued",
   "names_seen": [
-   "S Per"
+   "S Per",
+   "S Persei"
   ],
   "found_in": [
    "1975ApJ...197L..69J",
    "1977A&A....54..593B",
    "1977PASP...89..391W",
    "1978MNRAS.183..111C",
+   "1987A&A...174...95D",
    "1989ApJ...340..479B",
+   "1991A&A...249..465L",
    "1994MNRAS.270..958Y",
+   "1995A&A...293..594B",
    "1997A&A...317L..67I",
    "1997Ap&SS.251...55R",
    "1998Ap&SS.255..293T",
    "1998IrAJ...25....7R",
    "1999MNRAS.306..954R",
+   "1999NewAR..43..563M",
    "2001A&A...375L...1V",
+   "2001PASJ...53..259I",
    "2002A&A...394..975D",
+   "2005A&A...437..127L",
    "2010ApJ...721..267A",
    "2011A&A...525A..56R",
    "2012A&A...541A..36V",
@@ -8820,6 +8960,7 @@
    "V838 Mon"
   ],
   "found_in": [
+   "2004ApJ...607..460L",
    "2005MNRAS.359..624R",
    "2005PASJ...57L..25D",
    "2011A&A...532A.138T",
@@ -8925,7 +9066,8 @@
   "names_seen": [
    "VX Sagittarii",
    "VX Sagittarius",
-   "VX Sgr"
+   "VX Sgr",
+   "VXSgr"
   ],
   "found_in": [
    "1977ApJ...211..160M",
@@ -8936,16 +9078,26 @@
    "1979ApJ...231L..67M",
    "1980AJ.....85....9A",
    "1980ApJ...240L.159M",
+   "1981AJ.....86..410W",
    "1982ApJ...256L..55S",
+   "1986A&A...159..166G",
    "1986AJ.....92..416S",
    "1986ApJ...310..838A",
    "1986MNRAS.220..513C",
    "1987ApJ...323..749J",
    "1987MNRAS.225..491C",
+   "1989A&A...210..225N",
+   "1989A&A...215L...9B",
    "1989ApJ...336..822K",
+   "1989ChA&A..13...46Z",
    "1990AJ.....99.1299W",
+   "1992Ap&SS.192...53Y",
    "1993AJ....105..284B",
+   "1994A&A...281..451L",
    "1994A&A...285..247B",
+   "1995A&A...293..594B",
+   "1995Ap&SS.224..469G",
+   "1995ApJ...449..365G",
    "1995ApJ...450L..67M",
    "1996AJ....112..252Z",
    "1997A&A...317L..67I",
@@ -8953,9 +9105,14 @@
    "1997MNRAS.288..945S",
    "1998ApJ...494..400D",
    "1998IrAJ...25....7R",
+   "1998MNRAS.297..497T",
+   "1999A&AT...18...77B",
+   "1999NewAR..43..563M",
+   "2001A&A...371.1012S",
    "2003A&A...407..609K",
    "2003MNRAS.344....1M",
    "2005A&A...434.1029V",
+   "2005PASJ...57..341K",
    "2006A&AT...25..399P",
    "2006ApJ...640..982C",
    "2007ChJAA...7..531C",
@@ -9006,7 +9163,13 @@
    "IRAS 18050-2213",
    "IRC -20431"
   ],
-  "ascii": "VX Sgr"
+  "ascii": "VX Sgr",
+  "overrides": {
+   "VXSgr": {
+    "simbad_query": "VX Sgr",
+    "reason": "The text layer of 2001A&A...371.1012S drops the space: 'the supergiant star VXSgr'."
+   }
+  }
  },
  {
   "id": "vy-cma",
@@ -9033,23 +9196,37 @@
    "1979MNRAS.186..197C",
    "1980AJ.....85..724M",
    "1980ApJ...240L.159M",
+   "1981A&A....95..386C",
+   "1981AJ.....86..897R",
    "1982ApJ...253..199B",
    "1982ApJ...256L..55S",
    "1983ApJ...264L..65D",
+   "1984A&A...138..359Z",
+   "1986A&A...159..166G",
+   "1986A&A...164..101W",
    "1986AJ.....92..416S",
    "1986ApJ...304..394Z",
+   "1986PAZh...12..361Y",
    "1987ApJ...323..749J",
    "1987MNRAS.225..491C",
    "1987PASP...99..839P",
    "1988ApJ...329..511O",
    "1988ApJ...330..374N",
+   "1989A&A...210..225N",
+   "1989A&A...215L...9B",
    "1989ApJ...341L..91M",
+   "1989ChA&A..13...46Z",
    "1990AJ.....99.1299W",
    "1990ApJ...350L..41M",
    "1991ApJ...377..647M",
+   "1991JRASC..85..191F",
+   "1992A&A...262..491L",
    "1992ApJ...394..320S",
+   "1992ApJ...401L.109C",
    "1993AJ....105..284B",
+   "1993ApJ...407L..33C",
    "1994A&A...285..247B",
+   "1994ApJ...428L..29M",
    "1994MNRAS.270..958Y",
    "1995ApJ...448..416M",
    "1995ApJ...450L..67M",
@@ -9058,19 +9235,32 @@
    "1997MNRAS.287..663H",
    "1998ApJ...507..384Z",
    "1998IrAJ...25....7R",
+   "1998MNRAS.299..319R",
+   "1999ApJ...517L.147N",
    "2000ApJ...543..868M",
    "2001ApJ...557..844H",
+   "2001ChPhL..18..458J",
+   "2001PASJ...53..259I",
+   "2001PASP..113..954W",
    "2002A&A...394..975D",
    "2003A&A...407..609K",
    "2004ApJ...610..427Z",
    "2004ApJ...616L..47S",
+   "2004PASJ...56..475S",
    "2006A&A...454L.107M",
    "2006A&A...456..549D",
+   "2006ApJS..165..360K",
    "2007ApJ...656.1109M",
+   "2007ApJ...666L..29T",
+   "2007ApJ...668L.131M",
    "2007Natur.447.1094Z",
    "2008A&A...477..185M",
+   "2008ApJ...684..618M",
    "2008PASJ...60.1007C",
    "2009AJ....137.3558S",
+   "2009ApJ...690..837M",
+   "2009ApJ...692..154M",
+   "2009ApJ...694L..59T",
    "2009ApJ...695.1604Z",
    "2010A&A...510A..80P",
    "2010A&A...518L.145R",

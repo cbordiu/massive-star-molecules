@@ -1,0 +1,277 @@
+{
+ "bibcode": "1991JRASC..85..191F",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "883842671177543c3d5a08b88817aa9bff4ac7d51c0552ba2e813d7273da31aa",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 2696,
+    "sha256": "2a1090f6bd5119613c5c80d00f43219baa39b497bd8d0fd280fe8e9fb8b8e87c"
+   }
+  },
+  "source_sha256": "2a1090f6bd5119613c5c80d00f43219baa39b497bd8d0fd280fe8e9fb8b8e87c",
+  "started": "2026-11-11T20:30:52+00:00",
+  "finished": "2026-11-11T20:31:14+00:00",
+  "conversation_id": "22d83e4b-d0f7-4484-9ea4-db804e232145",
+  "usage": {
+   "input_tokens": 10659,
+   "output_tokens": 1713,
+   "thinking_tokens": 574,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 5870,
+   "total_tokens": 12372,
+   "cost_usd": 0.08218539999999999
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:31:07+00:00",
+    "seconds": 15.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "22d83e4b-d0f7-4484-9ea4-db804e232145",
+    "usage": {
+     "input_tokens": 10659,
+     "output_tokens": 1713,
+     "thinking_tokens": 574,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 5870,
+     "total_tokens": 12372,
+     "cost_usd": 0.08218539999999999
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b47779910b2d8659a09bbf2174566f28778556172e796c233aeef14e93bc8fbe",
+   "notes": "Added the transition label as printed in the Fig. 1 caption ('17413 - 16739') to the existing H2O record; nothing else missing.",
+   "added": [
+    "transition VY CMa H2O 17413 - 16739"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:31:14+00:00",
+     "seconds": 7.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "0e1b2aef-4b99-4f49-9895-a8faae2d9d2d",
+     "usage": {
+      "input_tokens": 12186,
+      "output_tokens": 718,
+      "thinking_tokens": 193,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 8877,
+      "total_tokens": 12904,
+      "cost_usd": 0.0860454
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1991JRASC..85..191F",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The authors report their own JCMT detection of a submillimetre H2O maser line in the circumstellar envelope of the supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "In February 1991 we used the James Clerk Maxwell Telescope with Rx B3i to detect the 17413 - 167,10 line of ortho-water at 355 GHz in the circumstellar envelope of the oxygen-rich supergiant star VY CMa."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "This is a CASCA meeting abstract reporting a JCMT detection of a new 355 GHz ortho-H2O maser transition in the circumstellar envelope of VY CMa. One maser record is extracted, with no quantities. The second abstract on the page (IC 342) is unrelated.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "JCMT Rx B3i",
+    "spectral_coverage": "355 GHz (ortho-H2O 17(4,13)-16(7,10))",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "In February 1991 we used the James Clerk Maxwell Telescope with Rx B3i to detect the 17413 - 167,10 line of ortho-water at 355 GHz"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "17413 - 167,10"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT Rx B3i",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "In February 1991 we used the James Clerk Maxwell Telescope with Rx B3i to detect the 17413 - 167,10 line of ortho-water at 355 GHz in the circumstellar envelope of the oxygen-rich supergiant star VY CMa."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "18.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR velocity of the star"
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "oxygen-rich supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1991JRASC..85..191F\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The authors report their own JCMT detection of a submillimetre H2O maser line in the circumstellar envelope of the supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"In February 1991 we used the James Clerk Maxwell Telescope with Rx B3i to detect the 17413 - 167,10 line of ortho-water at 355 GHz in the circumstellar envelope of the oxygen-rich supergiant star VY CMa.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"This is a CASCA meeting abstract reporting a JCMT detection of a new 355 GHz ortho-H2O maser transition in the circumstellar envelope of VY CMa. One maser record is extracted, with no quantities. The second abstract on the page (IC 342) is unrelated.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"JCMT Rx B3i\",\"spectral_coverage\":\"355 GHz (ortho-H2O 17(4,13)-16(7,10))\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"In February 1991 we used the James Clerk Maxwell Telescope with Rx B3i to detect the 17413 - 167,10 line of ortho-water at 355 GHz\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"17413 - 167,10\"],\"region\":\"circumstellar envelope\",\"facility\":\"JCMT Rx B3i\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"In February 1991 we used the James Clerk Maxwell Telescope with Rx B3i to detect the 17413 - 167,10 line of ortho-water at 355 GHz in the circumstellar envelope of the oxygen-rich supergiant star VY CMa.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"18.7\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18.7,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR velocity of the star\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"oxygen-rich supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1991JRASC..85..191F",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The authors report their own JCMT detection of a submillimetre H2O maser line in the circumstellar envelope of the supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "In February 1991 we used the James Clerk Maxwell Telescope with Rx B3i to detect the 17413 - 167,10 line of ortho-water at 355 GHz in the circumstellar envelope of the oxygen-rich supergiant star VY CMa."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "This is a CASCA meeting abstract reporting a JCMT detection of a new 355 GHz ortho-H2O maser transition in the circumstellar envelope of VY CMa. One maser record is extracted, with no quantities. The second abstract on the page (IC 342) is unrelated.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "JCMT Rx B3i",
+    "spectral_coverage": "355 GHz (ortho-H2O 17(4,13)-16(7,10))",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "In February 1991 we used the James Clerk Maxwell Telescope with Rx B3i to detect the 17413 - 167,10 line of ortho-water at 355 GHz"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "17413 - 167,10",
+     "17413 - 16739"
+    ],
+    "region": "circumstellar envelope",
+    "facility": "JCMT Rx B3i",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "In February 1991 we used the James Clerk Maxwell Telescope with Rx B3i to detect the 17413 - 167,10 line of ortho-water at 355 GHz in the circumstellar envelope of the oxygen-rich supergiant star VY CMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "18.7",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR velocity of the star",
+    "audit": {
+     "tokens": [
+      "18.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "oxygen-rich supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1991,
+ "audit_summary": {
+  "exact": 1
+ }
+}

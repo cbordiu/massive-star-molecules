@@ -1,0 +1,206 @@
+{
+ "bibcode": "1994A&A...281..451L",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "89046d38dd62fe6636ac6595cf0f3f47ec69b1cb73ffe1dafe4d9ec462cae87b",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 50570,
+    "sha256": "e988d72add2e706d5a342abbfe5d2264d61118c28910beab7c55b96018c585d2"
+   }
+  },
+  "source_sha256": "e988d72add2e706d5a342abbfe5d2264d61118c28910beab7c55b96018c585d2",
+  "started": "2026-11-11T20:36:21+00:00",
+  "finished": "2026-11-11T20:36:52+00:00",
+  "conversation_id": "db9a5060-3b88-4f02-b1b1-03d31ea96dea",
+  "usage": {
+   "input_tokens": 28781,
+   "output_tokens": 2322,
+   "thinking_tokens": 801,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 23992,
+   "total_tokens": 31103,
+   "cost_usd": 0.23934139999999998
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:36:42+00:00",
+    "seconds": 20.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "db9a5060-3b88-4f02-b1b1-03d31ea96dea",
+    "usage": {
+     "input_tokens": 28781,
+     "output_tokens": 2322,
+     "thinking_tokens": 801,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 23992,
+     "total_tokens": 31103,
+     "cost_usd": 0.23934139999999998
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "b5621bb9bb71def7e6d93bc3cf162aa0e42ddc9b3ef51f82a7cb028bc09cb679",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:36:52+00:00",
+     "seconds": 10.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "cd7e212e-d615-476d-b901-2160e9ac15bf",
+     "usage": {
+      "input_tokens": 48568,
+      "output_tokens": 854,
+      "thinking_tokens": 355,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 45259,
+      "total_tokens": 49422,
+      "cost_usd": 0.37982140000000003
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1994A&A...281..451L\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"Besides the silicate-carbon stars, the paper reports its own IRAM 30 m detection of CO (and an SiO maser line in Table 4) from the M4 supergiant VX Sgr, an evolved massive star.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.6\",\"quote\":\"Only CO was detected from the M4 supergiant VX Sgr.\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"The paper searches silicate-carbon stars (low-mass carbon stars, not eligible) for SiO, OH, CO and HCN, and lists other observed sources in Table 4, including the M4 supergiant VX Sgr. VX Sgr was detected in CO J=1-0 and in the SiO v=1 J=2-1 maser line (Table 4), and only these records were extracted.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"IRAM 30m (CO, SiO, HCN at 3 mm)\",\"spectral_coverage\":\"CO J=1-0 115271.204 MHz; SiO v=0 J=2-1 86846.891 MHz; SiO v=1 J=2-1 86243.350 MHz; HCN 88632.602 MHz\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"The CO (J=1-0 115271.204 MHz), SiO (v=0, J=2-1 (thermal) 86846891 MHz; v=1, J=2-1 (maser) 86243.350 MHz) and HCN (88632.602 MHz) observations were obtained with the IRAM 30 m telescope\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=1-0\"],\"region\":\"\",\"facility\":\"IRAM 30m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.6\",\"quote\":\"Only CO was detected from the M4 supergiant VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1 J=2-1\"],\"region\":\"\",\"facility\":\"IRAM 30m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Table 4\",\"quote\":\"| VX Ser                    | M4I       | 180503)              | -221355                 | - -                            | 41 +10                   |\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M4I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 4; text calls it M4 supergiant\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1994A&A...281..451L",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "Besides the silicate-carbon stars, the paper reports its own IRAM 30 m detection of CO (and an SiO maser line in Table 4) from the M4 supergiant VX Sgr, an evolved massive star.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.6",
+    "quote": "Only CO was detected from the M4 supergiant VX Sgr."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper searches silicate-carbon stars (low-mass carbon stars, not eligible) for SiO, OH, CO and HCN, and lists other observed sources in Table 4, including the M4 supergiant VX Sgr. VX Sgr was detected in CO J=1-0 and in the SiO v=1 J=2-1 maser line (Table 4), and only these records were extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "IRAM 30m (CO, SiO, HCN at 3 mm)",
+    "spectral_coverage": "CO J=1-0 115271.204 MHz; SiO v=0 J=2-1 86846.891 MHz; SiO v=1 J=2-1 86243.350 MHz; HCN 88632.602 MHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The CO (J=1-0 115271.204 MHz), SiO (v=0, J=2-1 (thermal) 86846891 MHz; v=1, J=2-1 (maser) 86243.350 MHz) and HCN (88632.602 MHz) observations were obtained with the IRAM 30 m telescope"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=1-0"
+    ],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.6",
+     "quote": "Only CO was detected from the M4 supergiant VX Sgr."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=2-1"
+    ],
+    "region": "",
+    "facility": "IRAM 30m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Table 4",
+     "quote": "| VX Ser                    | M4I       | 180503)              | -221355                 | - -                            | 41 +10                   |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 4; text calls it M4 supergiant",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1994,
+ "audit_summary": {
+  "exact": 2
+ }
+}

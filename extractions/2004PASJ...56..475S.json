@@ -1,0 +1,367 @@
+{
+ "bibcode": "2004PASJ...56..475S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "f57793a8b3bb309fd417a07c9a327c7b80b20f4185e3a228cdb45857697f3045",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 29423,
+    "sha256": "c06330a2562c2a1a6ca1cbb606feabac1268e338f47a35ab45f2ea5a2b1f7d45"
+   }
+  },
+  "source_sha256": "c06330a2562c2a1a6ca1cbb606feabac1268e338f47a35ab45f2ea5a2b1f7d45",
+  "started": "2026-11-13T20:31:20+00:00",
+  "finished": "2026-11-13T20:31:46+00:00",
+  "conversation_id": "ca0db13b-f0ae-4a44-9498-30244442c169",
+  "usage": {
+   "input_tokens": 21409,
+   "output_tokens": 1847,
+   "thinking_tokens": 431,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 16620,
+   "total_tokens": 23256,
+   "cost_usd": 0.1708654
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-13T20:31:36+00:00",
+    "seconds": 15.6,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "ca0db13b-f0ae-4a44-9498-30244442c169",
+    "usage": {
+     "input_tokens": 21409,
+     "output_tokens": 1847,
+     "thinking_tokens": 431,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 16620,
+     "total_tokens": 23256,
+     "cost_usd": 0.1708654
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "e3f7e9ddfe521ffdbeb4134132baf9c2978933a7ca23cc5255b3d19bb44375d6",
+   "notes": "Added two stellar parameters for VY CMa: the spectral type (red supergiant) and the 50 mas inner radius of the dust shell (Monnier et al. 2000); no molecular records were missing.",
+   "added": [
+    "parameter VY CMa spectral_type=red supergiant",
+    "parameter VY CMa shell_size=50"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-13T20:31:46+00:00",
+     "seconds": 10.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "c13e9825-96ff-48c4-bbfb-7f42278d0309",
+     "usage": {
+      "input_tokens": 34150,
+      "output_tokens": 913,
+      "thinking_tokens": 229,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 30841,
+      "total_tokens": 35063,
+      "cost_usd": 0.2656574
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2004PASJ...56..475S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own 86 GHz VLBI detection and mapping of SiO v=1 J=2-1 maser emission in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3.1",
+    "quote": "We successfully obtained fringes from SiO v = 1, J = 2-1 maser emission at 86.24344GHz in VY CMa and Orion KL, and from 86-GHz continuum emission in 0420-014 for the observations at epoch 0."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports the first mm-VLBI observations on the TRAO 14-m–NRO 45-m baseline, which detected and mapped SiO v=1 J=2-1 maser emission in VY CMa. The masers lie at 2–4 stellar radii, inside the dust shell. Only one maser record was extracted, with no quantities. Orion KL and the 12 undetected AGB stars are not evolved massive stars, so they are excluded.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "TRAO 14-m – NRO 45-m VLBI, 86 GHz",
+    "spectral_coverage": "SiO v = 1, J = 2-1 at 86.24344GHz (32-MHz bandwidth)",
+    "sensitivity": "detection limit 11 Jy (SNR 7) for 0.5 km s-1 velocity resolution, assuming Tsys 300 K",
+    "beam": "1.70mas×0.26mas (epoch 1); 1.73mas×0.25mas (epoch 2)",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "0.5kms-1 and a bandwidth of 32MHz are 11 Jy and 0.8 Jy, respectively, assuming a system temperature of 300K in both telescopes."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 2-1"
+    ],
+    "region": "ring-like distribution at 2-4 stellar radii, within the inner radius of the dust shell (50 mas)",
+    "facility": "TRAO 14-m – NRO 45-m VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "We successfully obtained fringes from SiO v = 1, J = 2-1 maser emission at 86.24344GHz in VY CMa and Orion KL, and from 86-GHz continuum emission in 0420-014 for the observations at epoch 0."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Lada, Reid 1978",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada, Reid 1978",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "10",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2000",
+    "note": "angular stellar radius; dust shell inner radius 50 mas"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2004PASJ...56..475S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own 86 GHz VLBI detection and mapping of SiO v=1 J=2-1 maser emission in the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"We successfully obtained fringes from SiO v = 1, J = 2-1 maser emission at 86.24344GHz in VY CMa and Orion KL, and from 86-GHz continuum emission in 0420-014 for the observations at epoch 0.\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports the first mm-VLBI observations on the TRAO 14-m–NRO 45-m baseline, which detected and mapped SiO v=1 J=2-1 maser emission in VY CMa. The masers lie at 2–4 stellar radii, inside the dust shell. Only one maser record was extracted, with no quantities. Orion KL and the 12 undetected AGB stars are not evolved massive stars, so they are excluded.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"TRAO 14-m – NRO 45-m VLBI, 86 GHz\",\"spectral_coverage\":\"SiO v = 1, J = 2-1 at 86.24344GHz (32-MHz bandwidth)\",\"sensitivity\":\"detection limit 11 Jy (SNR 7) for 0.5 km s-1 velocity resolution, assuming Tsys 300 K\",\"beam\":\"1.70mas×0.26mas (epoch 1); 1.73mas×0.25mas (epoch 2)\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"0.5kms-1 and a bandwidth of 32MHz are 11 Jy and 0.8 Jy, respectively, assuming a system temperature of 300K in both telescopes.\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v = 1, J = 2-1\"],\"region\":\"ring-like distribution at 2-4 stellar radii, within the inner radius of the dust shell (50 mas)\",\"facility\":\"TRAO 14-m – NRO 45-m VLBI\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3.1\",\"quote\":\"We successfully obtained fringes from SiO v = 1, J = 2-1 maser emission at 86.24344GHz in VY CMa and Orion KL, and from 86-GHz continuum emission in 0420-014 for the observations at epoch 0.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"luminosity\",\"value\":\"5e5\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":5.7,\"origin\":\"adopted\",\"cited\":\"Lada, Reid 1978\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.5,\"origin\":\"adopted\",\"cited\":\"Lada, Reid 1978\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"3e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.0003,\"origin\":\"adopted\",\"cited\":\"Danchi et al. 1994\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"10\",\"unit\":\"mas\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Monnier et al. 2000\",\"note\":\"angular stellar radius; dust shell inner radius 50 mas\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2004PASJ...56..475S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own 86 GHz VLBI detection and mapping of SiO v=1 J=2-1 maser emission in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3.1",
+    "quote": "We successfully obtained fringes from SiO v = 1, J = 2-1 maser emission at 86.24344GHz in VY CMa and Orion KL, and from 86-GHz continuum emission in 0420-014 for the observations at epoch 0."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports the first mm-VLBI observations on the TRAO 14-m–NRO 45-m baseline, which detected and mapped SiO v=1 J=2-1 maser emission in VY CMa. The masers lie at 2–4 stellar radii, inside the dust shell. Only one maser record was extracted, with no quantities. Orion KL and the 12 undetected AGB stars are not evolved massive stars, so they are excluded.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "TRAO 14-m – NRO 45-m VLBI, 86 GHz",
+    "spectral_coverage": "SiO v = 1, J = 2-1 at 86.24344GHz (32-MHz bandwidth)",
+    "sensitivity": "detection limit 11 Jy (SNR 7) for 0.5 km s-1 velocity resolution, assuming Tsys 300 K",
+    "beam": "1.70mas×0.26mas (epoch 1); 1.73mas×0.25mas (epoch 2)",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3.1",
+     "quote": "0.5kms-1 and a bandwidth of 32MHz are 11 Jy and 0.8 Jy, respectively, assuming a system temperature of 300K in both telescopes."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v = 1, J = 2-1"
+    ],
+    "region": "ring-like distribution at 2-4 stellar radii, within the inner radius of the dust shell (50 mas)",
+    "facility": "TRAO 14-m – NRO 45-m VLBI",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3.1",
+     "quote": "We successfully obtained fringes from SiO v = 1, J = 2-1 maser emission at 86.24344GHz in VY CMa and Orion KL, and from 86-GHz continuum emission in 0420-014 for the observations at epoch 0."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "luminosity",
+    "value": "5e5",
+    "unit": "L_sun",
+    "limit": "none",
+    "numeric": 5.7,
+    "origin": "adopted",
+    "cited": "Lada, Reid 1978",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.5,
+    "origin": "adopted",
+    "cited": "Lada, Reid 1978",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "3e-4",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "10",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2000",
+    "note": "angular stellar radius; dust shell inner radius 50 mas",
+    "audit": {
+     "tokens": [
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "described as 'The red supergiant VY CMa' (Sect. 3.2); not a formal spectral classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "shell_size",
+    "value": "50",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. (2000)",
+    "note": "inner radius of the dust shell, from mid-infrared observations",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2004,
+ "audit_summary": {
+  "exact": 1
+ }
+}

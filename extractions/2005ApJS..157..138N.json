@@ -1,0 +1,415 @@
+{
+ "bibcode": "2005ApJS..157..138N",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "32f53cd7e6a4ef4678dfa1502422d26849798ebf2fdddcd1191dcc40b6091021",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 66079,
+    "sha256": "6cdb36e4024af8f75c88c2f903afbce87a0aa46326a2c5655c8027abd321d1ab"
+   }
+  },
+  "source_sha256": "6cdb36e4024af8f75c88c2f903afbce87a0aa46326a2c5655c8027abd321d1ab",
+  "started": "2026-11-13T20:33:49+00:00",
+  "finished": "2026-11-13T20:34:23+00:00",
+  "conversation_id": "d709cbb2-c268-4f34-b68d-09e6971a88da",
+  "usage": {
+   "input_tokens": 32871,
+   "output_tokens": 2364,
+   "thinking_tokens": 660,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 28082,
+   "total_tokens": 35235,
+   "cost_usd": 0.2729014
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-13T20:34:10+00:00",
+    "seconds": 20.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d709cbb2-c268-4f34-b68d-09e6971a88da",
+    "usage": {
+     "input_tokens": 32871,
+     "output_tokens": 2364,
+     "thinking_tokens": 660,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 28082,
+     "total_tokens": 35235,
+     "cost_usd": 0.2729014
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "ff1b6ac2b29089e03c3b299fae94710457ea095625cd97fe75aa84d3140f866f",
+   "notes": "Added two missing η Car stellar parameters: the 550 km/s wind terminal velocity derived in this paper (Summary) and the 650–1250 km/s variable terminal velocity adopted from Smith et al. (2004b); no molecular records or quantities were missing.",
+   "added": [
+    "parameter η Carinae expansion_velocity=550",
+    "parameter η Carinae expansion_velocity=650-1250"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-13T20:34:23+00:00",
+     "seconds": 13.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "79bad8bb-72a3-4845-8ed6-084a77a4fc23",
+     "usage": {
+      "input_tokens": 57415,
+      "output_tokens": 1076,
+      "thinking_tokens": 382,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 54106,
+      "total_tokens": 58491,
+      "cost_usd": 0.45503740000000004
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2005ApJS..157..138N",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own HST/STIS UV detection of H2 Lyman-band absorption from the −513 km/s ejecta component of the LBV η Carinae.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.2",
+    "quote": "Over 800 H2 lines from the Lyman bands are identified in the spectrum corresponding transitions from up to the 10th excited vibrational level (30,000 cm  1 ) of the ground electronic state."
+   }
+  },
+  "targets": [
+   "η Carinae"
+  ],
+  "paper_notes": "The paper presents HST/STIS E140M and E230M UV echelle spectra of η Car, with more than 800 H2 Lyman-band absorption lines in the −513 km/s ejecta and no conclusive CO in the ejecta (CO is seen only as interstellar). CH and OH are only cited from Verner et al. 2005b, so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "HST STIS E140M",
+    "spectral_coverage": "1150-1700 8",
+    "sensitivity": "",
+    "beam": "0B03",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1)."
+    }
+   },
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "HST STIS E230M",
+    "spectral_coverage": "1650-2360 8",
+    "sensitivity": "",
+    "beam": "0B03",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1)."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Carinae",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "Lyman bands, >800 lines (Table 2, e.g. 1-4 P(3), 2-4 R(8), 3-2 R(19), 3-2 P(18), 2-4 P(7), 1-3 R(12), 0-2 R(15), 0-3 R(10), 1-4 R(5), 3-5 R(0), 3-5 R(1), 1-4 P(4), 2-8 R(10), 1-7 R(13), 1-8 R(4), 3-9 R(6), 1-9 P(3), 3-10 R(10), 3-10 R(13))"
+    ],
+    "region": "foreground ejecta absorption at −513 km/s within the Homunculus (≈10,000 AU from the central source)",
+    "facility": "HST STIS E140M",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "Over 800 H2 lines from the Lyman bands are identified in the spectrum corresponding transitions from up to the 10th excited vibrational level (30,000 cm  1 ) of the ground electronic state."
+    }
+   },
+   {
+    "target": "η Carinae",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "−513 km/s ejecta (CO is seen only as interstellar components)",
+    "facility": "HST STIS E140M",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "CO is present as interstellar components in the spectrum, but no conclusive evidence has been established for its presence in the  513 km s  1 ejecta."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Carinae",
+    "param": "binarity",
+    "value": "binary system of two massive stars; companion with 3000 km s-1 wind in highly elliptical orbit",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2003; Smith et al. 2004a; Verner et al. 2005a",
+    "note": ""
+   },
+   {
+    "target": "η Carinae",
+    "param": "expansion_velocity",
+    "value": "650",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 650,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal velocity of the stellar wind absorption profile"
+   },
+   {
+    "target": "η Carinae",
+    "param": "spectral_type",
+    "value": "B supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2003",
+    "note": "extended primary atmosphere"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2005ApJS..157..138N\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own HST/STIS UV detection of H2 Lyman-band absorption from the −513 km/s ejecta component of the LBV η Carinae.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"Over 800 H2 lines from the Lyman bands are identified in the spectrum corresponding transitions from up to the 10th excited vibrational level (30,000 cm  1 ) of the ground electronic state.\"}},\"targets\":[\"η Carinae\"],\"paper_notes\":\"The paper presents HST/STIS E140M and E230M UV echelle spectra of η Car, with more than 800 H2 Lyman-band absorption lines in the −513 km/s ejecta and no conclusive CO in the ejecta (CO is seen only as interstellar). CH and OH are only cited from Verner et al. 2005b, so they are not extracted.\",\"observations\":[{\"targets\":[\"η Carinae\"],\"facility\":\"HST STIS E140M\",\"spectral_coverage\":\"1150-1700 8\",\"sensitivity\":\"\",\"beam\":\"0B03\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1).\"}},{\"targets\":[\"η Carinae\"],\"facility\":\"HST STIS E230M\",\"spectral_coverage\":\"1650-2360 8\",\"sensitivity\":\"\",\"beam\":\"0B03\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1).\"}}],\"records\":[{\"target\":\"η Carinae\",\"species\":\"H2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"Lyman bands, >800 lines (Table 2, e.g. 1-4 P(3), 2-4 R(8), 3-2 R(19), 3-2 P(18), 2-4 P(7), 1-3 R(12), 0-2 R(15), 0-3 R(10), 1-4 R(5), 3-5 R(0), 3-5 R(1), 1-4 P(4), 2-8 R(10), 1-7 R(13), 1-8 R(4), 3-9 R(6), 1-9 P(3), 3-10 R(10), 3-10 R(13))\"],\"region\":\"foreground ejecta absorption at −513 km/s within the Homunculus (≈10,000 AU from the central source)\",\"facility\":\"HST STIS E140M\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"Over 800 H2 lines from the Lyman bands are identified in the spectrum corresponding transitions from up to the 10th excited vibrational level (30,000 cm  1 ) of the ground electronic state.\"}},{\"target\":\"η Carinae\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"−513 km/s ejecta (CO is seen only as interstellar components)\",\"facility\":\"HST STIS E140M\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3.2\",\"quote\":\"CO is present as interstellar components in the spectrum, but no conclusive evidence has been established for its presence in the  513 km s  1 ejecta.\"}}],\"stellar_parameters\":[{\"target\":\"η Carinae\",\"param\":\"binarity\",\"value\":\"binary system of two massive stars; companion with 3000 km s-1 wind in highly elliptical orbit\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Pittard & Corcoran 2003; Smith et al. 2004a; Verner et al. 2005a\",\"note\":\"\"},{\"target\":\"η Carinae\",\"param\":\"expansion_velocity\",\"value\":\"650\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":650,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity of the stellar wind absorption profile\"},{\"target\":\"η Carinae\",\"param\":\"spectral_type\",\"value\":\"B supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Pittard & Corcoran 2003\",\"note\":\"extended primary atmosphere\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2005ApJS..157..138N",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own HST/STIS UV detection of H2 Lyman-band absorption from the −513 km/s ejecta component of the LBV η Carinae.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.2",
+    "quote": "Over 800 H2 lines from the Lyman bands are identified in the spectrum corresponding transitions from up to the 10th excited vibrational level (30,000 cm  1 ) of the ground electronic state."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "η Carinae"
+  ],
+  "paper_notes": "The paper presents HST/STIS E140M and E230M UV echelle spectra of η Car, with more than 800 H2 Lyman-band absorption lines in the −513 km/s ejecta and no conclusive CO in the ejecta (CO is seen only as interstellar). CH and OH are only cited from Verner et al. 2005b, so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "HST STIS E140M",
+    "spectral_coverage": "1150-1700 8",
+    "sensitivity": "",
+    "beam": "0B03",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "η Carinae"
+    ],
+    "facility": "HST STIS E230M",
+    "spectral_coverage": "1650-2360 8",
+    "sensitivity": "",
+    "beam": "0B03",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "η Carinae",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "Lyman bands, >800 lines (Table 2, e.g. 1-4 P(3), 2-4 R(8), 3-2 R(19), 3-2 P(18), 2-4 P(7), 1-3 R(12), 0-2 R(15), 0-3 R(10), 1-4 R(5), 3-5 R(0), 3-5 R(1), 1-4 P(4), 2-8 R(10), 1-7 R(13), 1-8 R(4), 3-9 R(6), 1-9 P(3), 3-10 R(10), 3-10 R(13))"
+    ],
+    "region": "foreground ejecta absorption at −513 km/s within the Homunculus (≈10,000 AU from the central source)",
+    "facility": "HST STIS E140M",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "Over 800 H2 lines from the Lyman bands are identified in the spectrum corresponding transitions from up to the 10th excited vibrational level (30,000 cm  1 ) of the ground electronic state."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "η Carinae",
+    "species": "CO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "−513 km/s ejecta (CO is seen only as interstellar components)",
+    "facility": "HST STIS E140M",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.2",
+     "quote": "CO is present as interstellar components in the spectrum, but no conclusive evidence has been established for its presence in the  513 km s  1 ejecta."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "η Carinae",
+    "param": "binarity",
+    "value": "binary system of two massive stars; companion with 3000 km s-1 wind in highly elliptical orbit",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2003; Smith et al. 2004a; Verner et al. 2005a",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "expansion_velocity",
+    "value": "650",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 650,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "terminal velocity of the stellar wind absorption profile",
+    "audit": {
+     "tokens": [
+      "650"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "spectral_type",
+    "value": "B supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Pittard & Corcoran 2003",
+    "note": "extended primary atmosphere",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "expansion_velocity",
+    "value": "550",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 550,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "stellar wind terminal velocity suggested from width of Fe iii and Mn iii wind lines (Summary)",
+    "audit": {
+     "tokens": [
+      "550"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "η Carinae",
+    "param": "expansion_velocity",
+    "value": "650-1250",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 950,
+    "origin": "adopted",
+    "cited": "Smith et al. (2004b)",
+    "note": "variable terminal velocity, 650 km s-1 at spectroscopic minimum to 1250 km s-1 at peak of broad maximum (polar dust-scattered spectra)",
+    "audit": {
+     "tokens": [
+      "650",
+      "1250"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2005,
+ "audit_summary": {
+  "exact": 2
+ }
+}

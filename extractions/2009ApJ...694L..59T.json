@@ -1,0 +1,858 @@
+{
+ "bibcode": "2009ApJ...694L..59T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6b702b519fadd3329b83329ad8404c6f6d570b98cb88e84c58bcfaa97fc6616b",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 29531,
+    "sha256": "405ce7b4e6d3df9455fd473bbd0cef9a34feea70926265b58d2c868103503631"
+   }
+  },
+  "source_sha256": "405ce7b4e6d3df9455fd473bbd0cef9a34feea70926265b58d2c868103503631",
+  "started": "2026-11-13T20:41:43+00:00",
+  "finished": "2026-11-13T20:42:26+00:00",
+  "conversation_id": "03b3b5dd-96fe-4039-877e-55562beb2f34",
+  "usage": {
+   "input_tokens": 22163,
+   "output_tokens": 3461,
+   "thinking_tokens": 609,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 17374,
+   "total_tokens": 25624,
+   "cost_usd": 0.2091774
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-13T20:42:09+00:00",
+    "seconds": 26.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "03b3b5dd-96fe-4039-877e-55562beb2f34",
+    "usage": {
+     "input_tokens": 22163,
+     "output_tokens": 3461,
+     "thinking_tokens": 609,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 17374,
+     "total_tokens": 25624,
+     "cost_usd": 0.2091774
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "345ca6ac541cc67dfd8dc199b6275e5953037614ce044c549007f191f5921761",
+   "notes": "Added an H2O record for VY CMa, taken only from a line label inside Fig. 1 (marked tentative; assigning it to observation 0 is a guess), and the AlO ratio of ~0.2% of total aluminum.",
+   "added": [
+    "quantity VY CMa AlO abundance_ratio=0.2%",
+    "record VY CMa H2O (tentative, 0 quantities)"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-13T20:42:26+00:00",
+     "seconds": 16.5,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "45a1fa45-ac00-4e8d-8bb0-aa3c635a7eb2",
+     "usage": {
+      "input_tokens": 37569,
+      "output_tokens": 1509,
+      "thinking_tokens": 644,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 34260,
+      "total_tokens": 39078,
+      "cost_usd": 0.3049294
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2009ApJ...694L..59T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ARO millimeter detections of AlO in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "A new circumstellar molecule, the radical AlO (X 2Σ+ ), has been detected toward the envelope of the oxygenrich supergiant star VY Canis Majoris (VY CMa) using the Arizona Radio Observatory (ARO)."
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports ARO SMT (1 mm) and ARO 12 m (2 mm) observations of VY CMa. AlO is detected in three rotational transitions and its column density, Trot and abundance are derived. AlOH and CaCl were searched for but not detected; the paper gives upper limits.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 10 m, 1 mm (ALMA Band 6 sideband-separating receiver)",
+    "spectral_coverage": "211-275 GHz",
+    "sensitivity": "",
+    "beam": "28-33\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "At the SMT, the 1 mm observations were conducted using a dual-channel, sideband-separating receiver featuring mixers developed for ALMA Band 6 (211-275 GHz)."
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO 12 m, 2 mm",
+    "spectral_coverage": "153,124 MHz (AlO N = 4 → 3)",
+    "sensitivity": "",
+    "beam": "41\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| N = 4 → 3    |             153,124 |  0.74 |          41 |"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N = 7 → 6",
+     "N = 6 → 5",
+     "N = 4 → 3"
+    ],
+    "region": "dust-forming region of the spherical outflow, accelerating gas, r ~ 0.25\" (~20 R*)",
+    "facility": "ARO SMT; ARO 12 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram, optically thin LTE, source radius 0.25\"",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "then the column density of this molecule is Ntot ∼ 2 × 10 15 cm -2 , and Trot ∼ 230 K, using the rotational diagram method (Turner 1991b)."
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "then the column density of this molecule is Ntot ∼ 2 × 10 15 cm -2 , and Trot ∼ 230 K, using the rotational diagram method (Turner 1991b)."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "d = 1.14 kpc, Mdot = 2.6e-4 Msun/yr",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "the AlO fractional abundance relative to H2 is ∼10 -8 -roughly two orders of magnitude less than the cosmic abundance of aluminum (Lodders 2003)."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 1",
+     "quote": "Here we report the detection of AlO in the circumstellar shell of VY CMa."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlOH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "1 mm transitions"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "9",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (TA*), 3σ noise level",
+      "method": "3σ noise level",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "observations of the 1 mm AlOH transition frequencies show no emission from this molecule down to a 3σ noise level of 9 mK."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4.2",
+     "quote": "observations of the 1 mm AlOH transition frequencies show no emission from this molecule down to a 3σ noise level of 9 mK."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Ca35Cl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "236.5 GHz lines"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "3",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (line intensity upper limit)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "our observations of the Ca 35 Cl lines at 236.5 GHz give an upper limit to the intensity of 3 mK."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Not only has CaCl never been detected, but our observations of the Ca 35 Cl lines at 236.5 GHz give an upper limit to the intensity of 3 mK."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Ca37Cl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "N = 26 → 25"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (line intensity upper limit)",
+      "method": "scaled from the Ca35Cl limit",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "This sensitivity translates to a 1 mK upper limit for the Ca 37 Cl contaminating doublet"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "This sensitivity translates to a 1 mK upper limit for the Ca 37 Cl contaminating doublet, which is significantly less than the observed ∼7 mK line of the AlO feature."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00026,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Monnier et al. 2000",
+    "note": "spherical flow, adjusted for updated distance"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Richards et al. 1998",
+    "note": "terminal expansion velocity"
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2000",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR velocity of AlO line centres"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2009ApJ...694L..59T\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ARO millimeter detections of AlO in the circumstellar envelope of the red supergiant VY CMa.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"A new circumstellar molecule, the radical AlO (X 2Σ+ ), has been detected toward the envelope of the oxygenrich supergiant star VY Canis Majoris (VY CMa) using the Arizona Radio Observatory (ARO).\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports ARO SMT (1 mm) and ARO 12 m (2 mm) observations of VY CMa. AlO is detected in three rotational transitions and its column density, Trot and abundance are derived. AlOH and CaCl were searched for but not detected; the paper gives upper limits.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ARO SMT 10 m, 1 mm (ALMA Band 6 sideband-separating receiver)\",\"spectral_coverage\":\"211-275 GHz\",\"sensitivity\":\"\",\"beam\":\"28-33\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"At the SMT, the 1 mm observations were conducted using a dual-channel, sideband-separating receiver featuring mixers developed for ALMA Band 6 (211-275 GHz).\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ARO 12 m, 2 mm\",\"spectral_coverage\":\"153,124 MHz (AlO N = 4 → 3)\",\"sensitivity\":\"\",\"beam\":\"41\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 1\",\"quote\":\"| N = 4 → 3    |             153,124 |  0.74 |          41 |\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"AlO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"N = 7 → 6\",\"N = 6 → 5\",\"N = 4 → 3\"],\"region\":\"dust-forming region of the spherical outflow, accelerating gas, r ~ 0.25\\\" (~20 R*)\",\"facility\":\"ARO SMT; ARO 12 m\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"2e15\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"rotational diagram, optically thin LTE, source radius 0.25\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.1\",\"quote\":\"then the column density of this molecule is Ntot ∼ 2 × 10 15 cm -2 , and Trot ∼ 230 K, using the rotational diagram method (Turner 1991b).\"}},{\"kind\":\"rotational_temperature\",\"value\":\"230\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"rotational diagram\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.1\",\"quote\":\"then the column density of this molecule is Ntot ∼ 2 × 10 15 cm -2 , and Trot ∼ 230 K, using the rotational diagram method (Turner 1991b).\"}},{\"kind\":\"abundance\",\"value\":\"1e-8\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"d = 1.14 kpc, Mdot = 2.6e-4 Msun/yr\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.1\",\"quote\":\"the AlO fractional abundance relative to H2 is ∼10 -8 -roughly two orders of magnitude less than the cosmic abundance of aluminum (Lodders 2003).\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Sect. 1\",\"quote\":\"Here we report the detection of AlO in the circumstellar shell of VY CMa.\"}},{\"target\":\"VY CMa\",\"species\":\"AlOH\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"1 mm transitions\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"9\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mK (TA*), 3σ noise level\",\"method\":\"3σ noise level\",\"evidence\":{\"page\":3,\"location\":\"Sect. 4.2\",\"quote\":\"observations of the 1 mm AlOH transition frequencies show no emission from this molecule down to a 3σ noise level of 9 mK.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 4.2\",\"quote\":\"observations of the 1 mm AlOH transition frequencies show no emission from this molecule down to a 3σ noise level of 9 mK.\"}},{\"target\":\"VY CMa\",\"species\":\"Ca35Cl\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"236.5 GHz lines\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"3\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mK (line intensity upper limit)\",\"method\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"our observations of the Ca 35 Cl lines at 236.5 GHz give an upper limit to the intensity of 3 mK.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Not only has CaCl never been detected, but our observations of the Ca 35 Cl lines at 236.5 GHz give an upper limit to the intensity of 3 mK.\"}},{\"target\":\"VY CMa\",\"species\":\"Ca37Cl\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"N = 26 → 25\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"1\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mK (line intensity upper limit)\",\"method\":\"scaled from the Ca35Cl limit\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"This sensitivity translates to a 1 mK upper limit for the Ca 37 Cl contaminating doublet\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"This sensitivity translates to a 1 mK upper limit for the Ca 37 Cl contaminating doublet, which is significantly less than the observed ∼7 mK line of the AlO feature.\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1.14\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.14,\"origin\":\"adopted\",\"cited\":\"Choi et al. 2008\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"2.6e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00026,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2005; Monnier et al. 2000\",\"note\":\"spherical flow, adjusted for updated distance\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"30\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":30,\"origin\":\"adopted\",\"cited\":\"Richards et al. 1998\",\"note\":\"terminal expansion velocity\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"2e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Monnier et al. 2000\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"25\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"LSR velocity of AlO line centres\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2009ApJ...694L..59T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new ARO millimeter detections of AlO in the circumstellar envelope of the red supergiant VY CMa.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "A new circumstellar molecule, the radical AlO (X 2Σ+ ), has been detected toward the envelope of the oxygenrich supergiant star VY Canis Majoris (VY CMa) using the Arizona Radio Observatory (ARO)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports ARO SMT (1 mm) and ARO 12 m (2 mm) observations of VY CMa. AlO is detected in three rotational transitions and its column density, Trot and abundance are derived. AlOH and CaCl were searched for but not detected; the paper gives upper limits.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 10 m, 1 mm (ALMA Band 6 sideband-separating receiver)",
+    "spectral_coverage": "211-275 GHz",
+    "sensitivity": "",
+    "beam": "28-33\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "At the SMT, the 1 mm observations were conducted using a dual-channel, sideband-separating receiver featuring mixers developed for ALMA Band 6 (211-275 GHz)."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO 12 m, 2 mm",
+    "spectral_coverage": "153,124 MHz (AlO N = 4 → 3)",
+    "sensitivity": "",
+    "beam": "41\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 1",
+     "quote": "| N = 4 → 3    |             153,124 |  0.74 |          41 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "AlO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "N = 7 → 6",
+     "N = 6 → 5",
+     "N = 4 → 3"
+    ],
+    "region": "dust-forming region of the spherical outflow, accelerating gas, r ~ 0.25\" (~20 R*)",
+    "facility": "ARO SMT; ARO 12 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "2e15",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "rotational diagram, optically thin LTE, source radius 0.25\"",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "then the column density of this molecule is Ntot ∼ 2 × 10 15 cm -2 , and Trot ∼ 230 K, using the rotational diagram method (Turner 1991b)."
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "rotational diagram",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "then the column density of this molecule is Ntot ∼ 2 × 10 15 cm -2 , and Trot ∼ 230 K, using the rotational diagram method (Turner 1991b)."
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "1e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "d = 1.14 kpc, Mdot = 2.6e-4 Msun/yr",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.1",
+       "quote": "the AlO fractional abundance relative to H2 is ∼10 -8 -roughly two orders of magnitude less than the cosmic abundance of aluminum (Lodders 2003)."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.2%",
+      "error": "",
+      "limit": "none",
+      "unit": "fraction of total aluminum in AlO (relative to cosmic Al)",
+      "method": "assuming cosmic Al/H ~ 3e-6 (Lodders 2003)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.3",
+       "quote": "In VY CMa, only ∼0.2% of aluminum is in the form of AlO."
+      }
+     }
+    ],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 1",
+     "quote": "Here we report the detection of AlO in the circumstellar shell of VY CMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "2e15",
+       "tokens": [
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "230",
+       "tokens": [
+        "230"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e-8",
+       "tokens": [
+        "10-8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": false
+      },
+      {
+       "value": "0.2%",
+       "tokens": [
+        "0.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "AlOH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "1 mm transitions"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "9",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (TA*), 3σ noise level",
+      "method": "3σ noise level",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 4.2",
+       "quote": "observations of the 1 mm AlOH transition frequencies show no emission from this molecule down to a 3σ noise level of 9 mK."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 4.2",
+     "quote": "observations of the 1 mm AlOH transition frequencies show no emission from this molecule down to a 3σ noise level of 9 mK."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "9",
+       "tokens": [
+        "9"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Ca35Cl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "236.5 GHz lines"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "3",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (line intensity upper limit)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "our observations of the Ca 35 Cl lines at 236.5 GHz give an upper limit to the intensity of 3 mK."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "Not only has CaCl never been detected, but our observations of the Ca 35 Cl lines at 236.5 GHz give an upper limit to the intensity of 3 mK."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "3",
+       "tokens": [
+        "3"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "Ca37Cl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "N = 26 → 25"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "1",
+      "error": "",
+      "limit": "upper",
+      "unit": "mK (line intensity upper limit)",
+      "method": "scaled from the Ca35Cl limit",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "This sensitivity translates to a 1 mK upper limit for the Ca 37 Cl contaminating doublet"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "This sensitivity translates to a 1 mK upper limit for the Ca 37 Cl contaminating doublet, which is significantly less than the observed ∼7 mK line of the AlO feature."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "1",
+       "tokens": [
+        "1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "H2O",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Fig. 1, line labels",
+     "quote": "H2O\nfit\nTA* (mK)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1.14",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.14"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2.6e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00026,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 2005; Monnier et al. 2000",
+    "note": "spherical flow, adjusted for updated distance",
+    "audit": {
+     "tokens": [
+      "2.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Richards et al. 1998",
+    "note": "terminal expansion velocity",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "2e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. 2000",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "25",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "LSR velocity of AlO line centres",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2009,
+ "audit_summary": {
+  "exact": 5
+ }
+}

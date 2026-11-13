@@ -1,0 +1,322 @@
+{
+ "bibcode": "1998MNRAS.297..497T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b64c0cc82a5b6c83c7db34b1c65a3c0ac2de0f1f6cd039e0224b6075b030dfbc",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 31999,
+    "sha256": "846eaaae1cf535ed3f832de7697a76aa53231b8268b02c6837df6bcf33673956"
+   }
+  },
+  "source_sha256": "846eaaae1cf535ed3f832de7697a76aa53231b8268b02c6837df6bcf33673956",
+  "started": "2026-11-11T20:41:30+00:00",
+  "finished": "2026-11-11T20:41:55+00:00",
+  "conversation_id": "ba7a9391-3360-4814-97fc-18b23faec429",
+  "usage": {
+   "input_tokens": 19733,
+   "output_tokens": 1689,
+   "thinking_tokens": 477,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 14944,
+   "total_tokens": 21422,
+   "cost_usd": 0.1542974
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:41:45+00:00",
+    "seconds": 14.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "ba7a9391-3360-4814-97fc-18b23faec429",
+    "usage": {
+     "input_tokens": 19733,
+     "output_tokens": 1689,
+     "thinking_tokens": 477,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 14944,
+     "total_tokens": 21422,
+     "cost_usd": 0.1542974
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8c9d7476ce51fac464dbea5df7ff7a0d989823527dba4208b2ae0dd08b5bd251",
+   "notes": "Added the OH 1612-MHz maser shell size (1000-1900 au from the star) as a stellar parameter; no species or quantities were missing.",
+   "added": [
+    "parameter VX Sgr shell_size=1000-1900"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:41:55+00:00",
+     "seconds": 10.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "86f61028-8d22-43e8-8d44-6d9a869de4db",
+     "usage": {
+      "input_tokens": 30558,
+      "output_tokens": 825,
+      "thinking_tokens": 299,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 27249,
+      "total_tokens": 31383,
+      "cost_usd": 0.2351614
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1998MNRAS.297..497T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of OH 1612-MHz maser emission from the circumstellar envelope of the M supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "OH maser emission from the circumstellar envelope of the M-type supergiant VX Sagittarii has been mapped at 1612 MHz in both hands of circular polarization using MERLIN, with an angular resolution of 0.4 arcsec and a velocity resolution of 0.3 km s¹1 ."
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper reports MERLIN observations of the redshifted OH 1612-MHz maser peak of the red supergiant VX Sgr in both circular polarizations, and identifies Zeeman pairs that give a field of about -1 mG. Only maser lines were observed, so the single OH record has no quantities: magnetic field strengths are not an atlas quantity kind.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "MERLIN 1612 MHz",
+    "spectral_coverage": "OH 1612-MHz line, redshifted emission peak (78.125 kHz bandwidth, 14.4 km/s velocity range)",
+    "sensitivity": "0.15 Jy/beam per channel (RHC), 0.10 Jy/beam per channel (LHC)",
+    "beam": "0.36 x 0.25 arcsec",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "Typical rms noise fluctuations in the channel maps were 0.15 Jy beam¹1 per channel in RHC maps and 0.10 Jy beam¹1 per channel in LHC maps."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "redshifted (far side) part of the circumstellar envelope, masers at 1000-1900 au from the star",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Fig. 1 shows MERLIN spectra of the redshifted 1612-MHz emission peak, obtained by integrating spatially over each channel map."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4eIa to M9.5",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "variable spectral classification"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 2e-05,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed distance"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1998MNRAS.297..497T\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new MERLIN maps of OH 1612-MHz maser emission from the circumstellar envelope of the M supergiant VX Sgr.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"OH maser emission from the circumstellar envelope of the M-type supergiant VX Sagittarii has been mapped at 1612 MHz in both hands of circular polarization using MERLIN, with an angular resolution of 0.4 arcsec and a velocity resolution of 0.3 km s¹1 .\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"The paper reports MERLIN observations of the redshifted OH 1612-MHz maser peak of the red supergiant VX Sgr in both circular polarizations, and identifies Zeeman pairs that give a field of about -1 mG. Only maser lines were observed, so the single OH record has no quantities: magnetic field strengths are not an atlas quantity kind.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"MERLIN 1612 MHz\",\"spectral_coverage\":\"OH 1612-MHz line, redshifted emission peak (78.125 kHz bandwidth, 14.4 km/s velocity range)\",\"sensitivity\":\"0.15 Jy/beam per channel (RHC), 0.10 Jy/beam per channel (LHC)\",\"beam\":\"0.36 x 0.25 arcsec\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"Typical rms noise fluctuations in the channel maps were 0.15 Jy beam¹1 per channel in RHC maps and 0.10 Jy beam¹1 per channel in LHC maps.\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"redshifted (far side) part of the circumstellar envelope, masers at 1000-1900 au from the star\",\"facility\":\"MERLIN\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"Fig. 1 shows MERLIN spectra of the redshifted 1612-MHz emission peak, obtained by integrating spatially over each channel map.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M4eIa to M9.5\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"variable spectral classification\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"2e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00002,\"origin\":\"adopted\",\"cited\":\"Danchi et al. 1994\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"assumed distance\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1998MNRAS.297..497T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new MERLIN maps of OH 1612-MHz maser emission from the circumstellar envelope of the M supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "OH maser emission from the circumstellar envelope of the M-type supergiant VX Sagittarii has been mapped at 1612 MHz in both hands of circular polarization using MERLIN, with an angular resolution of 0.4 arcsec and a velocity resolution of 0.3 km s¹1 ."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper reports MERLIN observations of the redshifted OH 1612-MHz maser peak of the red supergiant VX Sgr in both circular polarizations, and identifies Zeeman pairs that give a field of about -1 mG. Only maser lines were observed, so the single OH record has no quantities: magnetic field strengths are not an atlas quantity kind.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "MERLIN 1612 MHz",
+    "spectral_coverage": "OH 1612-MHz line, redshifted emission peak (78.125 kHz bandwidth, 14.4 km/s velocity range)",
+    "sensitivity": "0.15 Jy/beam per channel (RHC), 0.10 Jy/beam per channel (LHC)",
+    "beam": "0.36 x 0.25 arcsec",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. 2",
+     "quote": "Typical rms noise fluctuations in the channel maps were 0.15 Jy beam¹1 per channel in RHC maps and 0.10 Jy beam¹1 per channel in LHC maps."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "redshifted (far side) part of the circumstellar envelope, masers at 1000-1900 au from the star",
+    "facility": "MERLIN",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "Fig. 1 shows MERLIN spectra of the redshifted 1612-MHz emission peak, obtained by integrating spatially over each channel map."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4eIa to M9.5",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "variable spectral classification",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "2e-5",
+    "unit": "M_sun yr-1",
+    "limit": "approx",
+    "numeric": 2e-05,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "assumed distance",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "1000-1900",
+    "unit": "au",
+    "limit": "range",
+    "numeric": 1450,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "radial distance range of the OH 1612-MHz maser components from the star (Zeeman components ~1400 au)",
+    "audit": {
+     "tokens": [
+      "1000",
+      "1900"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1998,
+ "audit_summary": {
+  "exact": 1
+ }
+}

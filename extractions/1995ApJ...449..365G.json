@@ -1,0 +1,511 @@
+{
+ "bibcode": "1995ApJ...449..365G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "0479994ed5a7e535c86c7c10c834055bfb1d9d3e26ce6fa56c484db6cf4d8e57",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 61208,
+    "sha256": "071365538ffa0ab1366f288ff35a52e04858f1ea24e3b85c95375a6b494654cc"
+   }
+  },
+  "source_sha256": "071365538ffa0ab1366f288ff35a52e04858f1ea24e3b85c95375a6b494654cc",
+  "started": "2026-11-11T20:40:01+00:00",
+  "finished": "2026-11-11T20:40:37+00:00",
+  "conversation_id": "b80b0006-d3b3-435c-89e2-8580b42b13bc",
+  "usage": {
+   "input_tokens": 32981,
+   "output_tokens": 2336,
+   "thinking_tokens": 700,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 28192,
+   "total_tokens": 35317,
+   "cost_usd": 0.2732214
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-11T20:40:21+00:00",
+    "seconds": 19.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "b80b0006-d3b3-435c-89e2-8580b42b13bc",
+    "usage": {
+     "input_tokens": 32981,
+     "output_tokens": 2336,
+     "thinking_tokens": 700,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 28192,
+     "total_tokens": 35317,
+     "cost_usd": 0.2732214
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "a6484a5fe8638d86ac1f5ec771cb3a2ef51c2152bac45a92d03126fc8f26563c",
+   "notes": "Added the 3 mm SiO J=2-1 v=1 VLBI transition and five stellar parameters: the mass-loss rate, the dust shell inner radius at minimum and at maximum, the shell mass lower limit from Danchi et al., and the stellar radius in mas.",
+   "added": [
+    "transition VX Sgr SiO J = 2-1, v = 1",
+    "parameter VX Sgr mass_loss_rate=10°* - 10°°",
+    "parameter VX Sgr shell_size=4.6",
+    "parameter VX Sgr shell_size=6.0",
+    "parameter VX Sgr shell_mass=0.02",
+    "parameter VX Sgr radius=13 + 2"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-11T20:40:37+00:00",
+     "seconds": 15.9,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "ef70da54-f0cc-4506-bd9e-d4461b7b3dc5",
+     "usage": {
+      "input_tokens": 57598,
+      "output_tokens": 1646,
+      "thinking_tokens": 492,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 54289,
+      "total_tokens": 59244,
+      "cost_usd": 0.46790139999999997
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1995ApJ...449..365G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLBA observations of SiO v=1 J=1-0 maser emission in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the results of VLBI observations at 7 mm wavelength of the SiO maser emission (J = 1 > 0, v = 1) in the circumstellar envelope of the late-type variable star VX Sagittarii."
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper presents VLBA 7 mm images of the SiO v=1 J=1-0 masers around the M supergiant VX Sgr, together with mid-infrared ISI interferometry of its dust shell. It yields one maser-only SiO record with no quantities; the 3 mm J=2-1 VLBI observations are only mentioned in passing and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBA 7 mm (SiO v=1 J=1-0)",
+    "spectral_coverage": "SiO J = 1-0, v = 1; 4 MHz (27.8 km/s) band centred at 10 km/s LSR",
+    "sensitivity": "0.4 Jy/beam (1 sigma) per image channel",
+    "beam": "2.6 x 0.5 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4.1",
+     "quote": "The 1 o noise level in these images was 0.4 Jy beamTM'. The primary beam had a width of 2.6 x 0.5 mas in half-power (FWHM) at a position angle of - 17°."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1"
+    ],
+    "region": "ringlike maser shell of radius ~1.3 R* in the extended atmosphere, inside the dust shell; strongest emission from a redshifted southern cluster",
+    "facility": "VLBA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4.1",
+     "quote": "The positions of the 36 SiO maser features we detected are listed in Table 2 and plotted in Figure 3."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4 eIa - M9.5",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. 1987",
+    "note": "semiregular variable, mean period 732 days"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Humphreys, Stecker, & Ney (1972)",
+    "note": "assumed; Sgr OB6 membership"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "4.2 x 10°",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.62,
+    "origin": "adopted",
+    "cited": "Humphreys 1974",
+    "note": "exponent garbled in the text; read as 4.2e5 L_sun at 1.7 kpc"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen (1986)",
+    "note": "LSR"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "22 + 3",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "13 +/- 2 mas at stellar minimum, from ISI"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "18.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18.6,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal velocity from the 1612 MHz OH maser velocity extent at 64 R*"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_mass",
+    "value": "0.017",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.017,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dust shell model mass within the 2.5\" IR interferometer beam"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1995ApJ...449..365G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new VLBA observations of SiO v=1 J=1-0 maser emission in the circumstellar envelope of the red supergiant VX Sgr.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We report the results of VLBI observations at 7 mm wavelength of the SiO maser emission (J = 1 > 0, v = 1) in the circumstellar envelope of the late-type variable star VX Sagittarii.\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"The paper presents VLBA 7 mm images of the SiO v=1 J=1-0 masers around the M supergiant VX Sgr, together with mid-infrared ISI interferometry of its dust shell. It yields one maser-only SiO record with no quantities; the 3 mm J=2-1 VLBI observations are only mentioned in passing and were not extracted.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"VLBA 7 mm (SiO v=1 J=1-0)\",\"spectral_coverage\":\"SiO J = 1-0, v = 1; 4 MHz (27.8 km/s) band centred at 10 km/s LSR\",\"sensitivity\":\"0.4 Jy/beam (1 sigma) per image channel\",\"beam\":\"2.6 x 0.5 mas\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.1\",\"quote\":\"The 1 o noise level in these images was 0.4 Jy beamTM'. The primary beam had a width of 2.6 x 0.5 mas in half-power (FWHM) at a position angle of - 17°.\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\"],\"region\":\"ringlike maser shell of radius ~1.3 R* in the extended atmosphere, inside the dust shell; strongest emission from a redshifted southern cluster\",\"facility\":\"VLBA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4.1\",\"quote\":\"The positions of the 36 SiO maser features we detected are listed in Table 2 and plotted in Figure 3.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M4 eIa - M9.5\",\"unit\":\"\",\"limit\":\"range\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kholopov et al. 1987\",\"note\":\"semiregular variable, mean period 732 days\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1.7\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"Humphreys, Stecker, & Ney (1972)\",\"note\":\"assumed; Sgr OB6 membership\"},{\"target\":\"VX Sgr\",\"param\":\"luminosity\",\"value\":\"4.2 x 10°\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":5.62,\"origin\":\"adopted\",\"cited\":\"Humphreys 1974\",\"note\":\"exponent garbled in the text; read as 4.2e5 L_sun at 1.7 kpc\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Chapman & Cohen (1986)\",\"note\":\"LSR\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"22 + 3\",\"unit\":\"AU\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"13 +/- 2 mas at stellar minimum, from ISI\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"18.6\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18.6,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"terminal velocity from the 1612 MHz OH maser velocity extent at 64 R*\"},{\"target\":\"VX Sgr\",\"param\":\"shell_mass\",\"value\":\"0.017\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":0.017,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"dust shell model mass within the 2.5\\\" IR interferometer beam\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1995ApJ...449..365G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new VLBA observations of SiO v=1 J=1-0 maser emission in the circumstellar envelope of the red supergiant VX Sgr.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "We report the results of VLBI observations at 7 mm wavelength of the SiO maser emission (J = 1 > 0, v = 1) in the circumstellar envelope of the late-type variable star VX Sagittarii."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "The paper presents VLBA 7 mm images of the SiO v=1 J=1-0 masers around the M supergiant VX Sgr, together with mid-infrared ISI interferometry of its dust shell. It yields one maser-only SiO record with no quantities; the 3 mm J=2-1 VLBI observations are only mentioned in passing and were not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBA 7 mm (SiO v=1 J=1-0)",
+    "spectral_coverage": "SiO J = 1-0, v = 1; 4 MHz (27.8 km/s) band centred at 10 km/s LSR",
+    "sensitivity": "0.4 Jy/beam (1 sigma) per image channel",
+    "beam": "2.6 x 0.5 mas",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4.1",
+     "quote": "The 1 o noise level in these images was 0.4 Jy beamTM'. The primary beam had a width of 2.6 x 0.5 mas in half-power (FWHM) at a position angle of - 17°."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 2-1, v = 1"
+    ],
+    "region": "ringlike maser shell of radius ~1.3 R* in the extended atmosphere, inside the dust shell; strongest emission from a redshifted southern cluster",
+    "facility": "VLBA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 4.1",
+     "quote": "The positions of the 36 SiO maser features we detected are listed in Table 2 and plotted in Figure 3."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M4 eIa - M9.5",
+    "unit": "",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. 1987",
+    "note": "semiregular variable, mean period 732 days",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1.7",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "Humphreys, Stecker, & Ney (1972)",
+    "note": "assumed; Sgr OB6 membership",
+    "audit": {
+     "tokens": [
+      "1.7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "luminosity",
+    "value": "4.2 x 10°",
+    "unit": "L_sun",
+    "limit": "approx",
+    "numeric": 5.62,
+    "origin": "adopted",
+    "cited": "Humphreys 1974",
+    "note": "exponent garbled in the text; read as 4.2e5 L_sun at 1.7 kpc",
+    "audit": {
+     "tokens": [
+      "4.2",
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen (1986)",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "22 + 3",
+    "unit": "AU",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "13 +/- 2 mas at stellar minimum, from ISI",
+    "audit": {
+     "tokens": [
+      "22",
+      "3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "expansion_velocity",
+    "value": "18.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18.6,
+    "origin": "adopted",
+    "cited": "",
+    "note": "terminal velocity from the 1612 MHz OH maser velocity extent at 64 R*",
+    "audit": {
+     "tokens": [
+      "18.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_mass",
+    "value": "0.017",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 0.017,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "dust shell model mass within the 2.5\" IR interferometer beam",
+    "audit": {
+     "tokens": [
+      "0.017"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "10°* - 10°°",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994; Pijpers 1990",
+    "note": "exponents garbled in the text",
+    "audit": {
+     "tokens": [
+      "10",
+      "10"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "4.6",
+    "unit": "R*",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner radius of the dust shell near stellar minimum (phase 0.4), from ISI",
+    "audit": {
+     "tokens": [
+      "4.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "6.0",
+    "unit": "R*",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "inner radius of the dust shell near optical maximum (phase 0.9), 1993",
+    "audit": {
+     "tokens": [
+      "6.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_mass",
+    "value": "0.02",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 0.02,
+    "origin": "adopted",
+    "cited": "Danchi et al. (1994)",
+    "note": "total mass in the circumstellar shell",
+    "audit": {
+     "tokens": [
+      "0.02"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "13 + 2",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "angular stellar radius at stellar minimum, from ISI",
+    "audit": {
+     "tokens": [
+      "13",
+      "2"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1995,
+ "audit_summary": {
+  "exact": 1
+ }
+}
