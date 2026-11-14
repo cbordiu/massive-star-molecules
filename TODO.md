@@ -59,8 +59,8 @@ Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios
 
 ## Later
 
-- [ ] Phase 2 (`docs/protocol.md`): name queries for every discovered star and reference lists of
-  included papers. Q2 is set (query version 5, protocol v9: name rule, maser terms; probe of 2026-11-04:
+- [ ] Phase 2 (`docs/protocol.md`): name queries for every discovered star (reference lists dropped,
+  protocol v10, 2026-11-14). Q2 is set (query version 5, protocol v9: name rule, maser terms; probe of 2026-11-04:
   533 new hits, no year limit). Open: the year range of Q2, the Q2 runner in `search.py` (names and their
   hit counts recorded per star), and the 1966–1974 searches (uncommitted, outside phase 1's stop year).
 - [ ] **Review the red supergiant candidates** (type `Red supergiant candidate` in

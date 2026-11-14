@@ -109,7 +109,7 @@ reasons are in `docs/status-review-2026-09-30.md`.
    measures recall and meaning.
 6. **Stars** are resolved in SIMBAD after extraction (`pipeline/promote.py`).
 7. **Completion (phase 2, after all years):** a name query for every
-   discovered star, and a check of the reference lists of all included papers.
+   discovered star. Reference lists are not checked (protocol v10).
 
 Each year's `corpus/years/<Y>/summary.md` gives the flow counts, the
 exclusions by code, the recall check and the cost. Every model decision

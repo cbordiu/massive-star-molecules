@@ -1,10 +1,26 @@
 # Literature search and screening protocol
 
-Version 9, 2026-11-06. Any change to this document is dated and versioned
+Version 10, 2026-11-14. Any change to this document is dated and versioned
 here; each year's records name the protocol and query version they were made
 under.
 
 Changes:
+- **v10 (2026-11-14):** phase 2 is the name query Q2 alone; the reference
+  lists of included papers are not checked, and the *citation* source is not
+  used. Query versions are unchanged. Reasons: (1) PRISMA 2020 lists citation
+  searching as an optional other method, not a required step; the final report
+  states that it was not done. (2) Q2 already targets what citation searching
+  mostly recovers, papers that name a star but not its class: it found 496
+  hits phase 1 had not, and all 7 prototype papers Q1 missed. (3) With 410
+  included papers and some tens of references each, it would bring several
+  thousand candidates, each needing two screener calls and a human check, for
+  few papers the two queries do not already reach. (4) ADS has no reference
+  list for many scanned papers from before about 1980, so the check could not
+  cover every included paper alike. Known limit: papers on samples or clusters
+  that name neither a class nor each star in the abstract are missed by both
+  queries (v9: Q2 recalls about half the star–paper pairs of phase 1); the
+  recall check reports them as *known* misses where the prototype corpus
+  shows them.
 - **v9 (2026-11-06):** query version 5, Q2 only (Q1 is unchanged, so no
   phase-1 year is searched again). Q2 takes Q1's molecule terms plus `maser`
   and `masers`, in place of its own molecule, band and facility terms
@@ -154,10 +170,10 @@ inclusion. It runs in two phases:
    (gate)** → full-text extraction → audit → star resolution. A year is **done** when its human check has passed
    and every paper that passed screening has a full-text outcome.
 2. **Completion.** Once discovery is done for every year, every star studied by
-   an included paper gets a name query Q2 over the whole year range, and the
-   reference lists of all included papers are checked. New hits go through the
-   same screening and full-text stages, recorded in their year's folder as
-   phase-2 papers.
+   an included paper gets a name query Q2 over the whole year range. New hits
+   go through the same screening and full-text stages, recorded in their
+   year's folder as phase-2 papers. Reference lists of included papers are
+   not checked (v10).
 
 No star gets a search of its own before it has been discovered, so every star
 in the corpus entered the same way. `pipeline/stars.json` is the site's display
@@ -263,8 +279,8 @@ Phase 2 is what recovers papers like these, for every discovered star alike.
 
 **Other sources**, recorded separately with how each paper was found (never
 merged silently into the query hits):
-- *citation* (phase 2): papers found in the reference lists of included papers
-  (`source: citation:<bibcode>`), checked for every included paper alike.
+- *citation*: not used from v10 (reference lists of included papers are not
+  checked; see Changes).
 - *known*: papers already in the corpus that neither phase found. They are
   listed for the record but enter the corpus only if they pass screening like
   any other paper.
