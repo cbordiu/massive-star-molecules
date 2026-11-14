@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-11-14T13:39:21+00:00",
+ "generated": "2026-11-14T13:41:12+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -1875,47 +1875,6 @@ window.ATLAS = {
    },
    "simbad_type": "Yellow hypergiant",
    "sp_class": "A"
-  },
-  {
-   "id": "a-her",
-   "status": "curated",
-   "names_seen": [
-    "a Her"
-   ],
-   "found_in": [
-    "1986ApJ...304..394Z"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "a Her",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "a Her",
-   "params": [
-    {
-     "target": "a Her",
-     "param": "spectral_type",
-     "value": "M",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "supergiant",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1986ApJ...304..394Z"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
   },
   {
    "id": "ad-per",
@@ -4152,9 +4111,11 @@ window.ATLAS = {
    "id": "alf-her",
    "status": "curated",
    "names_seen": [
+    "a Her",
     "α Her"
    ],
    "found_in": [
+    "1986ApJ...304..394Z",
     "2004A&A...421.1149O",
     "2014A&A...561A..47O"
    ],
@@ -4187,7 +4148,29 @@ window.ATLAS = {
     "TD1 20143"
    ],
    "ascii": "alf Her",
+   "overrides": {
+    "a Her": {
+     "simbad_query": "alf Her",
+     "reason": "The text layer of 1986ApJ...304..394Z reads the Greek alpha as 'a' (it also writes 'IRC +10420, and a Ori'): 'to detect, a Her, BC Cyg, and PZ Cas (Table 2)'."
+    }
+   },
    "params": [
+    {
+     "target": "a Her",
+     "param": "spectral_type",
+     "value": "M",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "supergiant",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1986ApJ...304..394Z"
+    },
     {
      "target": "α Her",
      "param": "spectral_type",
@@ -36412,6 +36395,7 @@ window.ATLAS = {
    "names_seen": [
     "IRC +10 420",
     "IRC +10420",
+    "IRC 10420",
     "IRC+10420"
    ],
    "found_in": [
@@ -36425,6 +36409,7 @@ window.ATLAS = {
     "1984ApJ...279..350B",
     "1986ApJ...302L..23L",
     "1987ApJ...312..290F",
+    "1987MNRAS.225..491C",
     "1989A&A...210..225N",
     "1992A&A...262..491L",
     "1992ApJ...392..249N",
@@ -36481,6 +36466,12 @@ window.ATLAS = {
     "TIC 375106780"
    ],
    "ascii": "IRC +10420",
+   "overrides": {
+    "IRC 10420": {
+     "simbad_query": "IRC +10420",
+     "reason": "The text layer of 1987MNRAS.225..491C drops the sign: 'the supergiant OH-IR sources VY CMa, VX Sgr, IRC 10420 and NML Cyg'; the IRC catalogue has no zone without a sign, and IRC +10420 is the known OH/IR supergiant."
+    }
+   },
    "params": [
     {
      "target": "IRC +10 420",
@@ -37727,6 +37718,76 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "1987ApJ...312..290F"
+    },
+    {
+     "target": "IRC 10420",
+     "param": "distance",
+     "value": "3.4",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 3.4,
+     "origin": "adopted",
+     "cited": "Bowers (1984); Mutel et al. (1979)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1987MNRAS.225..491C"
+    },
+    {
+     "target": "IRC 10420",
+     "param": "shell_size",
+     "value": "4.5e16",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": 45000000000000000,
+     "origin": "adopted",
+     "cited": "Bowers (1984); Mutel et al. (1979)",
+     "note": "1612-MHz OH shell radius, inner shell",
+     "audit": {
+      "tokens": [
+       "4.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1987MNRAS.225..491C"
+    },
+    {
+     "target": "IRC 10420",
+     "param": "shell_size",
+     "value": "16.5e16",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": 165000000000000000,
+     "origin": "adopted",
+     "cited": "Bowers (1984); Mutel et al. (1979)",
+     "note": "1612-MHz OH shell radius, outer shell",
+     "audit": {
+      "tokens": [
+       "16.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1987MNRAS.225..491C"
+    },
+    {
+     "target": "IRC 10420",
+     "param": "spectral_type",
+     "value": "F supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1987MNRAS.225..491C"
     },
     {
      "target": "IRC+10420",
@@ -42986,101 +43047,6 @@ window.ATLAS = {
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
-  },
-  {
-   "id": "irc-10420",
-   "status": "curated",
-   "names_seen": [
-    "IRC 10420"
-   ],
-   "found_in": [
-    "1987MNRAS.225..491C"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "IRC 10420",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "IRC 10420",
-   "params": [
-    {
-     "target": "IRC 10420",
-     "param": "distance",
-     "value": "3.4",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 3.4,
-     "origin": "adopted",
-     "cited": "Bowers (1984); Mutel et al. (1979)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "3.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1987MNRAS.225..491C"
-    },
-    {
-     "target": "IRC 10420",
-     "param": "shell_size",
-     "value": "4.5e16",
-     "unit": "cm",
-     "limit": "none",
-     "numeric": 45000000000000000,
-     "origin": "adopted",
-     "cited": "Bowers (1984); Mutel et al. (1979)",
-     "note": "1612-MHz OH shell radius, inner shell",
-     "audit": {
-      "tokens": [
-       "4.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1987MNRAS.225..491C"
-    },
-    {
-     "target": "IRC 10420",
-     "param": "shell_size",
-     "value": "16.5e16",
-     "unit": "cm",
-     "limit": "none",
-     "numeric": 165000000000000000,
-     "origin": "adopted",
-     "cited": "Bowers (1984); Mutel et al. (1979)",
-     "note": "1612-MHz OH shell radius, outer shell",
-     "audit": {
-      "tokens": [
-       "16.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1987MNRAS.225..491C"
-    },
-    {
-     "target": "IRC 10420",
-     "param": "spectral_type",
-     "value": "F supergiant",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1987MNRAS.225..491C"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "F"
   },
   {
    "id": "irc-10447",
@@ -52127,10 +52093,12 @@ window.ATLAS = {
    "id": "nml-cyg",
    "status": "curated",
    "names_seen": [
-    "NML Cyg"
+    "NML Cyg",
+    "NML Cygni"
    ],
    "found_in": [
     "1975ApJ...196L..35R",
+    "1975ApJ...197L..69J",
     "1977ApJ...211..160M",
     "1978ApJ...220L.113D",
     "1978ApJ...224..512S",
@@ -52209,6 +52177,12 @@ window.ATLAS = {
     "[PCC93] 428"
    ],
    "ascii": "NML Cyg",
+   "overrides": {
+    "NML Cygni": {
+     "simbad_query": "NML Cyg",
+     "reason": "1975ApJ...197L..69J spells out the constellation; SIMBAD resolves 'NML Cyg' but not 'NML Cygni'."
+    }
+   },
    "params": [
     {
      "target": "NML Cyg",
@@ -57680,30 +57654,6 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
-   "id": "nml-cygni",
-   "status": "curated",
-   "names_seen": [
-    "NML Cygni"
-   ],
-   "found_in": [
-    "1975ApJ...197L..69J"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "NML Cygni",
-   "type": "Evolved massive star",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "NML Cygni",
-   "params": [],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
    "id": "oh-025-284-00-156",
    "status": "curated",
    "names_seen": [
@@ -58764,284 +58714,6 @@ window.ATLAS = {
    "sp_class": "K"
   },
   {
-   "id": "p-cas",
-   "status": "curated",
-   "names_seen": [
-    "p Cas"
-   ],
-   "found_in": [
-    "1981ApJ...248..638L"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": false,
-   "name": "p Cas",
-   "type": "Yellow supergiant",
-   "aliases": [],
-   "sesame": "vizier.cfa.harvard.edu",
-   "ascii": "p Cas",
-   "params": [
-    {
-     "target": "p Cas",
-     "param": "spectral_type",
-     "value": "F8 Ia",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "radius",
-     "value": "600",
-     "unit": "R_sun",
-     "limit": "approx",
-     "numeric": 600,
-     "origin": "adopted",
-     "cited": "Humphreys (1978)",
-     "note": "from MBOL and Teff",
-     "audit": {
-      "tokens": [
-       "600"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "luminosity",
-     "value": "4e5",
-     "unit": "L_sun",
-     "limit": "none",
-     "numeric": 5.6,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "current_mass",
-     "value": "30",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 30,
-     "origin": "adopted",
-     "cited": "",
-     "note": "assumed for escape velocity",
-     "audit": {
-      "tokens": [
-       "30"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "mass_loss_rate",
-     "value": "7e-4",
-     "unit": "M_sun yr-1",
-     "limit": "lower",
-     "numeric": 0.0007,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "early 1979",
-     "audit": {
-      "tokens": [
-       "7"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "expansion_velocity",
-     "value": "20",
-     "unit": "km s-1",
-     "limit": "approx",
-     "numeric": 20,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "20"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "systemic_velocity",
-     "value": "-48",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": -48,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "photospheric heliocentric velocity, ±2",
-     "audit": {
-      "tokens": [
-       "48"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "shell_size",
-     "value": "2.7",
-     "unit": "R*",
-     "limit": "lower",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Rsh/R*",
-     "audit": {
-      "tokens": [
-       "2.7"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "teff",
-     "value": "6000",
-     "unit": "K",
-     "limit": "approx",
-     "numeric": 6000,
-     "origin": "adopted",
-     "cited": "",
-     "note": "T* used in shell flux ratio",
-     "audit": {
-      "tokens": [
-       "6000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "systemic_velocity",
-     "value": "-54",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": -54,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "photospheric velocity from Mg I 7691.5 A line, 1979 September",
-     "audit": {
-      "tokens": [
-       "54"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "expansion_velocity",
-     "value": "-68",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": -68,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "heliocentric shell velocity from atomic shell lines, 1979 July",
-     "audit": {
-      "tokens": [
-       "68"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "shell_size",
-     "value": "2-3",
-     "unit": "R*",
-     "limit": "range",
-     "numeric": 2.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "shell radius from CO and Ca I lines",
-     "audit": {
-      "tokens": [
-       "2",
-       "3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "initial_mass",
-     "value": "50",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 50,
-     "origin": "adopted",
-     "cited": "Chiosi, Nasi and Sreenivasan 1978",
-     "note": "location in H-R diagram vs evolutionary models",
-     "audit": {
-      "tokens": [
-       "50"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
-     "param": "binarity",
-     "value": "probably single star (IUE shows no B companion; white dwarf not excluded)",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L",
-     "multiplicity": "binary",
-     "key_number": null
-    }
-   ],
-   "type_source": {
-    "from": "spectral_type",
-    "value": "F8 Ia",
-    "bibcode": "1981ApJ...248..638L"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "F"
-  },
-  {
    "id": "pmmr-41",
    "status": "curated",
    "names_seen": [
@@ -59646,9 +59318,11 @@ window.ATLAS = {
    "status": "curated",
    "names_seen": [
     "SUB Cas",
+    "p Cas",
     "ρ Cas"
    ],
    "found_in": [
+    "1981ApJ...248..638L",
     "2003ApJ...583..923L",
     "2006ApJ...651.1130G",
     "2007PASJ...59..973Y",
@@ -59688,9 +59362,264 @@ window.ATLAS = {
      "simbad_query": "rho Cas",
      "reason": "2007PASJ...59..973Y: the text layer writes rho as 'SUB'; its table lists 'HR 9045 (SUB Cas)', and HR 9045 is rho Cas.",
      "type": "Yellow hypergiant"
+    },
+    "p Cas": {
+     "simbad_query": "rho Cas",
+     "reason": "The text layer of 1981ApJ...248..638L reads the Greek rho as 'p': 'spectra have been obtained of the 2.3 um CO dv = 2 region in two F Ia supergiants, HR 8752 and p Cas'; rho Cas is the F Ia hypergiant, p Cas is not a designation SIMBAD knows."
     }
    },
    "params": [
+    {
+     "target": "p Cas",
+     "param": "spectral_type",
+     "value": "F8 Ia",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "radius",
+     "value": "600",
+     "unit": "R_sun",
+     "limit": "approx",
+     "numeric": 600,
+     "origin": "adopted",
+     "cited": "Humphreys (1978)",
+     "note": "from MBOL and Teff",
+     "audit": {
+      "tokens": [
+       "600"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "luminosity",
+     "value": "4e5",
+     "unit": "L_sun",
+     "limit": "none",
+     "numeric": 5.6,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "current_mass",
+     "value": "30",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 30,
+     "origin": "adopted",
+     "cited": "",
+     "note": "assumed for escape velocity",
+     "audit": {
+      "tokens": [
+       "30"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "mass_loss_rate",
+     "value": "7e-4",
+     "unit": "M_sun yr-1",
+     "limit": "lower",
+     "numeric": 0.0007,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "early 1979",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "expansion_velocity",
+     "value": "20",
+     "unit": "km s-1",
+     "limit": "approx",
+     "numeric": 20,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "20"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "systemic_velocity",
+     "value": "-48",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -48,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "photospheric heliocentric velocity, ±2",
+     "audit": {
+      "tokens": [
+       "48"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "shell_size",
+     "value": "2.7",
+     "unit": "R*",
+     "limit": "lower",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Rsh/R*",
+     "audit": {
+      "tokens": [
+       "2.7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "teff",
+     "value": "6000",
+     "unit": "K",
+     "limit": "approx",
+     "numeric": 6000,
+     "origin": "adopted",
+     "cited": "",
+     "note": "T* used in shell flux ratio",
+     "audit": {
+      "tokens": [
+       "6000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "systemic_velocity",
+     "value": "-54",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -54,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "photospheric velocity from Mg I 7691.5 A line, 1979 September",
+     "audit": {
+      "tokens": [
+       "54"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "expansion_velocity",
+     "value": "-68",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -68,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "heliocentric shell velocity from atomic shell lines, 1979 July",
+     "audit": {
+      "tokens": [
+       "68"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "shell_size",
+     "value": "2-3",
+     "unit": "R*",
+     "limit": "range",
+     "numeric": 2.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "shell radius from CO and Ca I lines",
+     "audit": {
+      "tokens": [
+       "2",
+       "3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "initial_mass",
+     "value": "50",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 50,
+     "origin": "adopted",
+     "cited": "Chiosi, Nasi and Sreenivasan 1978",
+     "note": "location in H-R diagram vs evolutionary models",
+     "audit": {
+      "tokens": [
+       "50"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L"
+    },
+    {
+     "target": "p Cas",
+     "param": "binarity",
+     "value": "probably single star (IUE shows no B companion; white dwarf not excluded)",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1981ApJ...248..638L",
+     "multiplicity": "binary",
+     "key_number": null
+    },
     {
      "target": "ρ Cas",
      "param": "spectral_type",
@@ -98703,11 +98632,11 @@ window.ATLAS = {
    "arxiv": null,
    "citations": 9,
    "stars": [
-    "nml-cygni",
+    "nml-cyg",
     "s-per"
    ],
    "target_ids": {
-    "NML Cygni": "nml-cygni",
+    "NML Cygni": "nml-cyg",
     "S Per": "s-per"
    },
    "search_year": 1975,
@@ -98717,7 +98646,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "scan_ocr",
    "by_star": {
-    "nml-cygni": {
+    "nml-cyg": {
      "status": "done",
      "observations": [
       {
@@ -103160,11 +103089,11 @@ window.ATLAS = {
    "arxiv": null,
    "citations": 64,
    "stars": [
-    "p-cas",
+    "rho-cas",
     "v509-cas"
    ],
    "target_ids": {
-    "p Cas": "p-cas",
+    "p Cas": "rho-cas",
     "HR 8752": "v509-cas"
    },
    "search_year": 1981,
@@ -103174,7 +103103,7 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "scan_ocr",
    "by_star": {
-    "p-cas": {
+    "rho-cas": {
      "status": "done",
      "observations": [
       {
@@ -105522,13 +105451,13 @@ window.ATLAS = {
    "citations": 167,
    "stars": [
     "vy-cma",
-    "a-her",
+    "alf-her",
     "bc-cyg",
     "pz-cas"
    ],
    "target_ids": {
     "VY CMa": "vy-cma",
-    "a Her": "a-her",
+    "a Her": "alf-her",
     "BC Cyg": "bc-cyg",
     "PZ Cas": "pz-cas"
    },
@@ -105592,7 +105521,7 @@ window.ATLAS = {
       "conversation_id": "7f691636-e607-4328-aa42-03dc6a50a4c9"
      }
     },
-    "a-her": {
+    "alf-her": {
      "status": "done",
      "observations": [
       {
@@ -106921,13 +106850,13 @@ window.ATLAS = {
    "stars": [
     "vy-cma",
     "vx-sgr",
-    "irc-10420",
+    "irc-+10420",
     "nml-cyg"
    ],
    "target_ids": {
     "VY CMa": "vy-cma",
     "VX Sgr": "vx-sgr",
-    "IRC 10420": "irc-10420",
+    "IRC 10420": "irc-+10420",
     "NML Cyg": "nml-cyg"
    },
    "search_year": 1987,
@@ -107039,7 +106968,7 @@ window.ATLAS = {
       "conversation_id": "13e3a021-fe65-4f4f-ba1d-0ffe4b71ab3e"
      }
     },
-    "irc-10420": {
+    "irc-+10420": {
      "status": "done",
      "observations": [
       {
@@ -177357,8 +177286,8 @@ window.ATLAS = {
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1975ApJ...197L..69J#nml-cygni#1",
-   "star": "nml-cygni",
+   "id": "1975ApJ...197L..69J#nml-cyg#1",
+   "star": "nml-cyg",
    "bibcode": "1975ApJ...197L..69J",
    "year": 1975,
    "species": "SiO",
@@ -181494,8 +181423,8 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1981ApJ...248..638L#p-cas#1",
-   "star": "p-cas",
+   "id": "1981ApJ...248..638L#rho-cas#1",
+   "star": "rho-cas",
    "bibcode": "1981ApJ...248..638L",
    "year": 1981,
    "species": "CO",
@@ -181678,8 +181607,8 @@ window.ATLAS = {
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1981ApJ...248..638L#p-cas#2",
-   "star": "p-cas",
+   "id": "1981ApJ...248..638L#rho-cas#2",
+   "star": "rho-cas",
    "bibcode": "1981ApJ...248..638L",
    "year": 1981,
    "species": "13CO",
@@ -183520,8 +183449,8 @@ window.ATLAS = {
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1986ApJ...304..394Z#a-her#1",
-   "star": "a-her",
+   "id": "1986ApJ...304..394Z#alf-her#1",
+   "star": "alf-her",
    "bibcode": "1986ApJ...304..394Z",
    "year": 1986,
    "species": "CO",
@@ -184674,8 +184603,8 @@ window.ATLAS = {
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1987MNRAS.225..491C#irc-10420#1",
-   "star": "irc-10420",
+   "id": "1987MNRAS.225..491C#irc-+10420#1",
+   "star": "irc-+10420",
    "bibcode": "1987MNRAS.225..491C",
    "year": 1987,
    "species": "OH",

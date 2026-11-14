@@ -518,5 +518,21 @@
   "λVel": {
     "simbad_query": "lam Vel",
     "reason": "2014ApJ...794...41C writes 'the K4 Ib-II supergiant λVel' without a space, which SIMBAD does not parse."
+  },
+  "p Cas": {
+    "simbad_query": "rho Cas",
+    "reason": "The text layer of 1981ApJ...248..638L reads the Greek rho as 'p': 'spectra have been obtained of the 2.3 um CO dv = 2 region in two F Ia supergiants, HR 8752 and p Cas'; rho Cas is the F Ia hypergiant, p Cas is not a designation SIMBAD knows."
+  },
+  "a Her": {
+    "simbad_query": "alf Her",
+    "reason": "The text layer of 1986ApJ...304..394Z reads the Greek alpha as 'a' (it also writes 'IRC +10420, and a Ori'): 'to detect, a Her, BC Cyg, and PZ Cas (Table 2)'."
+  },
+  "IRC 10420": {
+    "simbad_query": "IRC +10420",
+    "reason": "The text layer of 1987MNRAS.225..491C drops the sign: 'the supergiant OH-IR sources VY CMa, VX Sgr, IRC 10420 and NML Cyg'; the IRC catalogue has no zone without a sign, and IRC +10420 is the known OH/IR supergiant."
+  },
+  "NML Cygni": {
+    "simbad_query": "NML Cyg",
+    "reason": "1975ApJ...197L..69J spells out the constellation; SIMBAD resolves 'NML Cyg' but not 'NML Cygni'."
   }
 }

@@ -35,11 +35,11 @@
   "arxiv": null,
   "citations": 9,
   "stars": [
-   "nml-cygni",
+   "nml-cyg",
    "s-per"
   ],
   "target_ids": {
-   "NML Cygni": "nml-cygni",
+   "NML Cygni": "nml-cyg",
    "S Per": "s-per"
   },
   "search_year": 1975,
@@ -871,11 +871,11 @@
   "arxiv": null,
   "citations": 64,
   "stars": [
-   "p-cas",
+   "rho-cas",
    "v509-cas"
   ],
   "target_ids": {
-   "p Cas": "p-cas",
+   "p Cas": "rho-cas",
    "HR 8752": "v509-cas"
   },
   "search_year": 1981,
@@ -1286,13 +1286,13 @@
   "citations": 167,
   "stars": [
    "vy-cma",
-   "a-her",
+   "alf-her",
    "bc-cyg",
    "pz-cas"
   ],
   "target_ids": {
    "VY CMa": "vy-cma",
-   "a Her": "a-her",
+   "a Her": "alf-her",
    "BC Cyg": "bc-cyg",
    "PZ Cas": "pz-cas"
   },
@@ -1495,13 +1495,13 @@
   "stars": [
    "vy-cma",
    "vx-sgr",
-   "irc-10420",
+   "irc-+10420",
    "nml-cyg"
   ],
   "target_ids": {
    "VY CMa": "vy-cma",
    "VX Sgr": "vx-sgr",
-   "IRC 10420": "irc-10420",
+   "IRC 10420": "irc-+10420",
    "NML Cyg": "nml-cyg"
   },
   "search_year": 1987,
