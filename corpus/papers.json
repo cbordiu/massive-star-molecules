@@ -8082,6 +8082,52 @@
   "control": false
  },
  {
+  "bibcode": "2018ApJ...853...42S",
+  "title": "Dynamics of SiO Masers around VX Sgr",
+  "year": 2018,
+  "first_author": "Su, J. B.",
+  "second_author": "Shen, Z.-Q.",
+  "n_authors": 4,
+  "journal": "The Astrophysical Journal",
+  "volume": "853",
+  "page": "42",
+  "doi": "10.3847/1538-4357/aaa12b",
+  "arxiv": null,
+  "citations": 6,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2018,
+  "control": false
+ },
+ {
+  "bibcode": "2018ApJ...856..169Z",
+  "title": "New Circumstellar Sources of PO and PN: The Increasing Role of Phosphorus Chemistry in Oxygen-rich Stars",
+  "year": 2018,
+  "first_author": "Ziurys, L. M.",
+  "second_author": "Schmidt, D. R.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "856",
+  "page": "169",
+  "doi": "10.3847/1538-4357/aaafc6",
+  "arxiv": null,
+  "citations": 60,
+  "stars": [
+   "nml-cyg",
+   "vy-cma"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg",
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2018,
+  "control": false
+ },
+ {
   "bibcode": "2018ApJ...859...14X",
   "title": "The Parallax of the Red Hypergiant VX Sgr with Accurate Tropospheric Delay Calibration",
   "year": 2018,
@@ -8563,6 +8609,28 @@
   ],
   "target_ids": {
    "η Car": "eta-car"
+  },
+  "search_year": 2020,
+  "control": false
+ },
+ {
+  "bibcode": "2020RAA....20..192S",
+  "title": "Observational characteristics of SiO masers around VX Sgr",
+  "year": 2020,
+  "first_author": "Su, Jiang-Bo",
+  "second_author": "Shen, Zhi-Qiang",
+  "n_authors": 6,
+  "journal": "Research in Astronomy and Astrophysics",
+  "volume": "20",
+  "page": "192",
+  "doi": "10.1088/1674-4527/20/12/192",
+  "arxiv": null,
+  "citations": 0,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
   },
   "search_year": 2020,
   "control": false

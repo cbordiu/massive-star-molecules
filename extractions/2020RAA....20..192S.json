@@ -1,0 +1,380 @@
+{
+ "bibcode": "2020RAA....20..192S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b8e853099a52879491d37f7b771313539e61deebd006960cc3ffdafa24c2bee9",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 35202,
+    "sha256": "8d5c4f7ae5271ab455def01f58b4268cce9dd34baad5068d1640693f14102450"
+   }
+  },
+  "source_sha256": "8d5c4f7ae5271ab455def01f58b4268cce9dd34baad5068d1640693f14102450",
+  "started": "2026-11-14T13:36:08+00:00",
+  "finished": "2026-11-14T13:36:38+00:00",
+  "conversation_id": "21e0acf9-d113-461f-b507-4868f47587d2",
+  "usage": {
+   "input_tokens": 23287,
+   "output_tokens": 2240,
+   "thinking_tokens": 379,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 18498,
+   "total_tokens": 25527,
+   "cost_usd": 0.1937494
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-14T13:36:28+00:00",
+    "seconds": 20.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "21e0acf9-d113-461f-b507-4868f47587d2",
+    "usage": {
+     "input_tokens": 23287,
+     "output_tokens": 2240,
+     "thinking_tokens": 379,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 18498,
+     "total_tokens": 25527,
+     "cost_usd": 0.1937494
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "ce040fa6f42aaecffc23d45a7df3e484c60db2d4844366b4fa933f8f7c48d773",
+   "notes": "Added the adopted dust-shell inner radius (~60 mas, thickness ~30 mas) as a shell_size stellar parameter; no molecular species or quantities were missing.",
+   "added": [
+    "parameter VX Sgr shell_size=60"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-14T13:36:38+00:00",
+     "seconds": 9.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "e5c51262-8d83-4ca7-80f6-f5da81d4c7e5",
+     "usage": {
+      "input_tokens": 37933,
+      "output_tokens": 627,
+      "thinking_tokens": 212,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 34624,
+      "total_tokens": 38560,
+      "cost_usd": 0.2902014
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2020RAA....20..192S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own multi-epoch VLBA observations of SiO v=1 and v=2 J=1-0 masers in the circumstellar envelope of VX Sgr.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 2",
+    "quote": "We performed VLBA observations of SiO masers (v = 1, v = 2, J=1-0) toward VX Sgr at five epochs, which covered one complete cycle with an interval of ∼6 months."
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "Five-epoch VLBA imaging (2006–2008) of SiO v=1 and v=2 J=1-0 masers toward VX Sgr, with a statistical analysis of maser spot sizes, velocity dispersions, FWHM and fluxes. The paper reports only maser lines, so the single SiO record has no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBA (43 GHz, SiO J=1-0)",
+    "spectral_coverage": "SiO v = 1, v = 2, J=1-0",
+    "sensitivity": "map rms 0.41, 0.47, 1.11, 0.44 and 0.87 Jy beam-1 (v=1); 0.35, 0.26, 0.46, 0.73 and 1.30 Jy beam-1 (v=2); 0.22 km s-1 spectral resolution",
+    "beam": "∼ 0.5mas × 0.15mas",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2",
+     "quote": "We performed VLBA observations of SiO masers (v = 1, v = 2, J=1-0) toward VX Sgr at five epochs, which covered one complete cycle with an interval of ∼6 months."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=1-0",
+     "v=2 J=1-0"
+    ],
+    "region": "ring-like maser shell between the photosphere and the dust shell",
+    "facility": "VLBA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2",
+     "quote": "The SiO masers present a ring structure except for v = 2 masers at the first two epochs."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M-type semi-regular variable",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. 1987",
+    "note": "period 732 days"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "0.3-1.8",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 1.05,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 1972; Pourbaix et al. 2003; Murakawa et al. 2003",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "4.41",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chiavassa et al. 2010",
+    "note": "photospheric radius, angular"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "1.3e-5",
+    "unit": "M⊙",
+    "limit": "none",
+    "numeric": 1.3e-05,
+    "origin": "adopted",
+    "cited": "Knapp et al. 1989",
+    "note": "unit printed without per year"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2020RAA....20..192S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own multi-epoch VLBA observations of SiO v=1 and v=2 J=1-0 masers in the circumstellar envelope of VX Sgr.\",\"evidence\":{\"page\":5,\"location\":\"Sect. 2\",\"quote\":\"We performed VLBA observations of SiO masers (v = 1, v = 2, J=1-0) toward VX Sgr at five epochs, which covered one complete cycle with an interval of ∼6 months.\"}},\"targets\":[\"VX Sgr\"],\"paper_notes\":\"Five-epoch VLBA imaging (2006–2008) of SiO v=1 and v=2 J=1-0 masers toward VX Sgr, with a statistical analysis of maser spot sizes, velocity dispersions, FWHM and fluxes. The paper reports only maser lines, so the single SiO record has no quantities.\",\"observations\":[{\"targets\":[\"VX Sgr\"],\"facility\":\"VLBA (43 GHz, SiO J=1-0)\",\"spectral_coverage\":\"SiO v = 1, v = 2, J=1-0\",\"sensitivity\":\"map rms 0.41, 0.47, 1.11, 0.44 and 0.87 Jy beam-1 (v=1); 0.35, 0.26, 0.46, 0.73 and 1.30 Jy beam-1 (v=2); 0.22 km s-1 spectral resolution\",\"beam\":\"∼ 0.5mas × 0.15mas\",\"evidence\":{\"page\":5,\"location\":\"Sect. 2\",\"quote\":\"We performed VLBA observations of SiO masers (v = 1, v = 2, J=1-0) toward VX Sgr at five epochs, which covered one complete cycle with an interval of ∼6 months.\"}}],\"records\":[{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"v=1 J=1-0\",\"v=2 J=1-0\"],\"region\":\"ring-like maser shell between the photosphere and the dust shell\",\"facility\":\"VLBA\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 2\",\"quote\":\"The SiO masers present a ring structure except for v = 2 masers at the first two epochs.\"}}],\"stellar_parameters\":[{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M-type semi-regular variable\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Kholopov et al. 1987\",\"note\":\"period 732 days\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"0.3-1.8\",\"unit\":\"kpc\",\"limit\":\"range\",\"numeric\":1.05,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 1972; Pourbaix et al. 2003; Murakawa et al. 2003\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"4.41\",\"unit\":\"mas\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Chiavassa et al. 2010\",\"note\":\"photospheric radius, angular\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"1.3e-5\",\"unit\":\"M⊙\",\"limit\":\"none\",\"numeric\":0.000013,\"origin\":\"adopted\",\"cited\":\"Knapp et al. 1989\",\"note\":\"unit printed without per year\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"5.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.3,\"origin\":\"adopted\",\"cited\":\"Chapman & Cohen 1986\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2020RAA....20..192S",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own multi-epoch VLBA observations of SiO v=1 and v=2 J=1-0 masers in the circumstellar envelope of VX Sgr.",
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 2",
+    "quote": "We performed VLBA observations of SiO masers (v = 1, v = 2, J=1-0) toward VX Sgr at five epochs, which covered one complete cycle with an interval of ∼6 months."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 5
+   }
+  },
+  "targets": [
+   "VX Sgr"
+  ],
+  "paper_notes": "Five-epoch VLBA imaging (2006–2008) of SiO v=1 and v=2 J=1-0 masers toward VX Sgr, with a statistical analysis of maser spot sizes, velocity dispersions, FWHM and fluxes. The paper reports only maser lines, so the single SiO record has no quantities.",
+  "observations": [
+   {
+    "targets": [
+     "VX Sgr"
+    ],
+    "facility": "VLBA (43 GHz, SiO J=1-0)",
+    "spectral_coverage": "SiO v = 1, v = 2, J=1-0",
+    "sensitivity": "map rms 0.41, 0.47, 1.11, 0.44 and 0.87 Jy beam-1 (v=1); 0.35, 0.26, 0.46, 0.73 and 1.30 Jy beam-1 (v=2); 0.22 km s-1 spectral resolution",
+    "beam": "∼ 0.5mas × 0.15mas",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2",
+     "quote": "We performed VLBA observations of SiO masers (v = 1, v = 2, J=1-0) toward VX Sgr at five epochs, which covered one complete cycle with an interval of ∼6 months."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "v=1 J=1-0",
+     "v=2 J=1-0"
+    ],
+    "region": "ring-like maser shell between the photosphere and the dust shell",
+    "facility": "VLBA",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 2",
+     "quote": "The SiO masers present a ring structure except for v = 2 masers at the first two epochs."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M-type semi-regular variable",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Kholopov et al. 1987",
+    "note": "period 732 days",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "0.3-1.8",
+    "unit": "kpc",
+    "limit": "range",
+    "numeric": 1.05,
+    "origin": "adopted",
+    "cited": "Humphreys et al. 1972; Pourbaix et al. 2003; Murakawa et al. 2003",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "0.3",
+      "1.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "radius",
+    "value": "4.41",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Chiavassa et al. 2010",
+    "note": "photospheric radius, angular",
+    "audit": {
+     "tokens": [
+      "4.41"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "mass_loss_rate",
+    "value": "1.3e-5",
+    "unit": "M⊙",
+    "limit": "none",
+    "numeric": 1.3e-05,
+    "origin": "adopted",
+    "cited": "Knapp et al. 1989",
+    "note": "unit printed without per year",
+    "audit": {
+     "tokens": [
+      "1.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "5.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.3,
+    "origin": "adopted",
+    "cited": "Chapman & Cohen 1986",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "60",
+    "unit": "mas",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Danchi et al. 1994; Schuster et al. 2006",
+    "note": "dust shell inner radius; shell thickness about 30 mas",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2020,
+ "audit_summary": {
+  "exact": 1
+ }
+}

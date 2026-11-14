@@ -336,6 +336,8 @@
 2018A&A...612A..48W  vy-cma,irc-+10420                        # Circumstellar ammonia in oxygen-rich evolved stars
 2018A&A...612A.113T  lha-120-s-35                             # Resolving the clumpy circumstellar environment of the B[e] supergiant 
 2018A&A...618A.143N  alf-ori,vy-cma,nml-cyg                   # PACS and SPIRE range spectroscopy of cool, evolved stars
+2018ApJ...853...42S  vx-sgr                                   # Dynamics of SiO Masers around VX Sgr
+2018ApJ...856..169Z  nml-cyg,vy-cma                           # New Circumstellar Sources of PO and PN: The Increasing Role of Phospho
 2018ApJ...859...14X  vx-sgr                                   # The Parallax of the Red Hypergiant VX Sgr with Accurate Tropospheric D
 2018ApJ...869..157C  alf-ori                                  # The Advanced Spectral Library (ASTRAL): Reference Spectra for Evolved 
 2018MNRAS.474.4988S  eta-car                                  # A disrupted molecular torus around Eta Carinae as seen in <SUP>12</SUP
@@ -357,6 +359,7 @@
 2020MNRAS.493.4308K  mwc-349a                                 # Evidence of an evolved nature of MWC 349A
 2020MNRAS.495..417C  hd-86161                                 # The ISM local to the runaway star WR16
 2020MNRAS.499.5269G  eta-car                                  # Eta carinae and the homunculus: far infrared/submillimetre spectral li
+2020RAA....20..192S  vx-sgr                                   # Observational characteristics of SiO masers around VX Sgr
 2021A&A...651A..37G  gcirs-7                                  # MOLsphere and pulsations of the Galactic Center's red supergiant GCIRS
 2021A&A...655A..32K  v838-mon                                 # V838 Monocerotis as seen by ALMA: A remnant of a binary merger in a tr
 2021ApJ...907...42N  vy-cma                                   # Terahertz Water Masers. II. Further SOFIA/GREAT Detections Toward Circ

@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-11-14T13:20:42+00:00",
+ "generated": "2026-11-14T13:39:21+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -52174,6 +52174,7 @@ window.ATLAS = {
     "2012A&A...545A..99T",
     "2016A&A...589A..74D",
     "2018A&A...618A.143N",
+    "2018ApJ...856..169Z",
     "2021ApJ...920L..38S",
     "2022AJ....164..230S",
     "2022MNRAS.510..383A",
@@ -56694,6 +56695,114 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2018A&A...618A.143N"
+    },
+    {
+     "target": "NML Cyg",
+     "param": "radius",
+     "value": "2.6×10 -14",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": 260000000000000,
+     "origin": "adopted",
+     "cited": "Ziurys et al. (2009)",
+     "note": "printed with a negative exponent in Table 1 (likely a typo for 10^14)",
+     "audit": {
+      "tokens": [
+       "2.6",
+       "10",
+       "14"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
+    },
+    {
+     "target": "NML Cyg",
+     "param": "teff",
+     "value": "2500",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 2500,
+     "origin": "adopted",
+     "cited": "Monnier et al. (1997)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "2500"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
+    },
+    {
+     "target": "NML Cyg",
+     "param": "distance",
+     "value": "1740",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 1.74,
+     "origin": "adopted",
+     "cited": "Massey & Thompson (1991)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1740"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
+    },
+    {
+     "target": "NML Cyg",
+     "param": "mass_loss_rate",
+     "value": "2e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0002,
+     "origin": "adopted",
+     "cited": "Justtanont et al. (1996)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
+    },
+    {
+     "target": "NML Cyg",
+     "param": "expansion_velocity",
+     "value": "24.0",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 24,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "estimated from the measured line profiles",
+     "audit": {
+      "tokens": [
+       "24.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
+    },
+    {
+     "target": "NML Cyg",
+     "param": "spectral_type",
+     "value": "O-rich supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
     },
     {
      "target": "NML Cyg",
@@ -70499,9 +70608,11 @@ window.ATLAS = {
     "2014JApA...35..539S",
     "2016A&A...589A..74D",
     "2017A&A...603A..77H",
+    "2018ApJ...853...42S",
     "2018ApJ...859...14X",
     "2018NatCo...9.2534Y",
     "2020A&A...638A..19B",
+    "2020RAA....20..192S",
     "2022A&A...660A..94G",
     "2023A&A...674A.125B",
     "2023ApJS..265...10Y",
@@ -75654,6 +75765,280 @@ window.ATLAS = {
     {
      "target": "VX Sgr",
      "param": "distance",
+     "value": "1.10±0.11",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.1,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "statistical parallax of SiO masers",
+     "audit": {
+      "tokens": [
+       "1.10",
+       "0.11"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "distance",
+     "value": "1.7",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.7,
+     "origin": "adopted",
+     "cited": "Humphreys et al. 1972",
+     "note": "assumed for proper motions and model",
+     "audit": {
+      "tokens": [
+       "1.7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "mass_loss_rate",
+     "value": "1.35e-5",
+     "unit": "Me yr-1",
+     "limit": "none",
+     "numeric": 1.35e-05,
+     "origin": "adopted",
+     "cited": "Knapp et al. 1989",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.35"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "radius",
+     "value": "4.3",
+     "unit": "mas",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Monnier et al. 2004",
+     "note": "angular radius",
+     "audit": {
+      "tokens": [
+       "4.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "current_mass",
+     "value": "10",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 10,
+     "origin": "adopted",
+     "cited": "Chapman & Cohen 1986",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "10"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "systemic_velocity",
+     "value": "5.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 5.3,
+     "origin": "adopted",
+     "cited": "Chapman & Cohen 1986",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "5.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "expansion_velocity",
+     "value": "10",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 10,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO maser shell model, epoch A",
+     "audit": {
+      "tokens": [
+       "10"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "shell_size",
+     "value": "13",
+     "unit": "mas",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "SiO maser shell radius",
+     "audit": {
+      "tokens": [
+       "13"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "distance",
+     "value": "0.8",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 0.8,
+     "origin": "adopted",
+     "cited": "Humphreys (1974)",
+     "note": "literature value from photometry, quoted for comparison",
+     "audit": {
+      "tokens": [
+       "0.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "distance",
+     "value": "1.8±0.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.8,
+     "origin": "adopted",
+     "cited": "Murakawa et al. (2003)",
+     "note": "literature value from water maser proper motions, quoted for comparison",
+     "audit": {
+      "tokens": [
+       "1.8",
+       "0.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "distance",
+     "value": "0.3-0.5",
+     "unit": "kpc",
+     "limit": "range",
+     "numeric": 0.4,
+     "origin": "adopted",
+     "cited": "Pourbaix et al. (2003)",
+     "note": "literature trigonometric parallax, quoted for comparison",
+     "audit": {
+      "tokens": [
+       "0.3",
+       "0.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "distance",
+     "value": "1.57±0.27",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.57,
+     "origin": "adopted",
+     "cited": "Chen et al. (2007)",
+     "note": "literature statistical parallax of SiO masers, quoted for comparison",
+     "audit": {
+      "tokens": [
+       "1.57",
+       "0.27"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "shell_size",
+     "value": "60-90",
+     "unit": "mas",
+     "limit": "range",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Danchi et al. 1994; Schuster et al. 2006",
+     "note": "inner and external radius of the dust envelope",
+     "audit": {
+      "tokens": [
+       "60",
+       "90"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "expansion_velocity",
+     "value": "1.11-3.05",
+     "unit": "km s-1",
+     "limit": "range",
+     "numeric": 2.08,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "average radial projections of SiO maser proper motions across four epoch pairs (assumed distance 1.7 kpc)",
+     "audit": {
+      "tokens": [
+       "1.11",
+       "3.05"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "spectral_type",
+     "value": "semi-regular variable and supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "classification as stated in the text",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...853...42S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "distance",
      "value": "1.56+0.11-0.10",
      "unit": "kpc",
      "limit": "none",
@@ -76065,6 +76450,113 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2020A&A...638A..19B"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "spectral_type",
+     "value": "M-type semi-regular variable",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Kholopov et al. 1987",
+     "note": "period 732 days",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2020RAA....20..192S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "distance",
+     "value": "0.3-1.8",
+     "unit": "kpc",
+     "limit": "range",
+     "numeric": 1.05,
+     "origin": "adopted",
+     "cited": "Humphreys et al. 1972; Pourbaix et al. 2003; Murakawa et al. 2003",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "0.3",
+       "1.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2020RAA....20..192S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "radius",
+     "value": "4.41",
+     "unit": "mas",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Chiavassa et al. 2010",
+     "note": "photospheric radius, angular",
+     "audit": {
+      "tokens": [
+       "4.41"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2020RAA....20..192S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "mass_loss_rate",
+     "value": "1.3e-5",
+     "unit": "M⊙",
+     "limit": "none",
+     "numeric": 1.3e-05,
+     "origin": "adopted",
+     "cited": "Knapp et al. 1989",
+     "note": "unit printed without per year",
+     "audit": {
+      "tokens": [
+       "1.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2020RAA....20..192S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "systemic_velocity",
+     "value": "5.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 5.3,
+     "origin": "adopted",
+     "cited": "Chapman & Cohen 1986",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "5.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2020RAA....20..192S"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "shell_size",
+     "value": "60",
+     "unit": "mas",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Danchi et al. 1994; Schuster et al. 2006",
+     "note": "dust shell inner radius; shell thickness about 30 mas",
+     "audit": {
+      "tokens": [
+       "60"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2020RAA....20..192S"
     },
     {
      "target": "VX Sgr",
@@ -77382,6 +77874,7 @@ window.ATLAS = {
     "2018A&A...609A..25B",
     "2018A&A...612A..48W",
     "2018A&A...618A.143N",
+    "2018ApJ...856..169Z",
     "2019A&A...627A.114K",
     "2019ApJ...874L..26H",
     "2020ApJ...901...22S",
@@ -88679,6 +89172,112 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2018A&A...618A.143N"
+    },
+    {
+     "target": "VY CMa",
+     "param": "radius",
+     "value": "1.4e14",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": 140000000000000,
+     "origin": "adopted",
+     "cited": "Matsuura et al. (2014)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
+    },
+    {
+     "target": "VY CMa",
+     "param": "teff",
+     "value": "2800",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 2800,
+     "origin": "adopted",
+     "cited": "Matsuura et al. (2014)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "2800"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
+    },
+    {
+     "target": "VY CMa",
+     "param": "distance",
+     "value": "1140",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 1.14,
+     "origin": "adopted",
+     "cited": "Choi et al. (2008)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1140"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "1.85e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.000185,
+     "origin": "adopted",
+     "cited": "Matsuura et al. (2014)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.85"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
+    },
+    {
+     "target": "VY CMa",
+     "param": "expansion_velocity",
+     "value": "20.0",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 20,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "estimated from the measured line profiles",
+     "audit": {
+      "tokens": [
+       "20.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
+    },
+    {
+     "target": "VY CMa",
+     "param": "spectral_type",
+     "value": "oxygen-rich supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2018ApJ...856..169Z"
     },
     {
      "target": "VY CMa",
@@ -164431,6 +165030,275 @@ window.ATLAS = {
    "n_records": 3
   },
   {
+   "bibcode": "2018ApJ...853...42S",
+   "title": "Dynamics of SiO Masers around VX Sgr",
+   "year": 2018,
+   "first_author": "Su, J. B.",
+   "second_author": "Shen, Z.-Q.",
+   "n_authors": 4,
+   "journal": "The Astrophysical Journal",
+   "volume": "853",
+   "page": "42",
+   "doi": "10.3847/1538-4357/aaa12b",
+   "arxiv": null,
+   "citations": 6,
+   "stars": [
+    "vx-sgr"
+   ],
+   "target_ids": {
+    "VX Sgr": "vx-sgr"
+   },
+   "search_year": 2018,
+   "control": false,
+   "label": "Su et al. 2018",
+   "pdf_url": null,
+   "fulltext": false,
+   "text_source": "text_layer",
+   "by_star": {
+    "vx-sgr": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VX Sgr"
+       ],
+       "facility": "VLBA (SiO v=1, v=2 J=1-0, 43 GHz)",
+       "spectral_coverage": "SiO v=1 and v=2 J=1-0",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. 2",
+        "quote": "We made SiO maser (v v J 1, 2, 1 0 = = =  ) observations toward VX Sgr with VLBA at five epochs during two years (2006 July to 2008 August)."
+       },
+       "audit": {
+        "verdict": "fuzzy",
+        "page": 1,
+        "similarity": 1.0
+       },
+       "ghz": [
+        [
+         43.424,
+         43.424
+        ]
+       ],
+       "ghz_from": "lines",
+       "telescopes": [
+        "VLBA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "Five-epoch VLBA (2006-2008) monitoring of SiO v=1 and v=2 J=1-0 masers toward the supergiant VX Sgr, used to study proper motions, shell kinematics and a statistical-parallax distance. One maser-only SiO record without quantities.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "provenance": {
+      "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "4fe8ef5c524b1d11b9c5d10c2e7a2cec7ff881c3096a03cc4797fd1c242bea7e",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "4989aca44206af1aa45bc766c1ae0d68ac9304c57195384da6250634744a1abb",
+      "finished": "2026-11-14T13:39:05+00:00",
+      "conversation_id": "664da777-96b2-47cc-b53a-94de4e3a21c9"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 1
+  },
+  {
+   "bibcode": "2018ApJ...856..169Z",
+   "title": "New Circumstellar Sources of PO and PN: The Increasing Role of Phosphorus Chemistry in Oxygen-rich Stars",
+   "year": 2018,
+   "first_author": "Ziurys, L. M.",
+   "second_author": "Schmidt, D. R.",
+   "n_authors": 3,
+   "journal": "The Astrophysical Journal",
+   "volume": "856",
+   "page": "169",
+   "doi": "10.3847/1538-4357/aaafc6",
+   "arxiv": null,
+   "citations": 60,
+   "stars": [
+    "nml-cyg",
+    "vy-cma"
+   ],
+   "target_ids": {
+    "NML Cyg": "nml-cyg",
+    "VY CMa": "vy-cma"
+   },
+   "search_year": 2018,
+   "control": false,
+   "label": "Ziurys et al. 2018",
+   "pdf_url": null,
+   "fulltext": false,
+   "text_source": "text_layer",
+   "by_star": {
+    "nml-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "NML Cyg",
+        "VY CMa"
+       ],
+       "facility": "ARO SMT 1 mm (ALMA Band 6 sideband-separating receiver)",
+       "spectral_coverage": "PN J=5→4 (234935.7 MHz), J=6→5 (281914.1 MHz); PO J=5.5→4.5 (~240 GHz), J=6.5→5.5 (~284 GHz)",
+       "sensitivity": "rms 0.1-1 mK",
+       "beam": "26-32\"",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "Typical system temperatures were in the range 200-400K, single sideband (SSB), and the rms noise levels achieved were 0.1-1mK (see Table 3)."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         234.936,
+         234.936
+        ],
+        [
+         281.914,
+         281.914
+        ],
+        [
+         240.0,
+         240.0
+        ],
+        [
+         284.0,
+         284.0
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA",
+        "ARO SMT / 12 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 4,
+     "notes": "The paper reports ARO SMT 1 mm observations of PN and PO toward O-rich AGB stars and the supergiant NML Cyg, and remodels archival PN and PO spectra of VY CMa with the ESCAPADE non-LTE code. Records were extracted only for the two supergiants (NML Cyg and VY CMa); the AGB stars are not massive stars.",
+     "audit_summary": {
+      "exact": 4
+     },
+     "skipped_species": [],
+     "provenance": {
+      "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "422e870be7123956e653fdedcbae0d555b430cc4f43ef62d67c0528bfeb124b6",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "ef696c78d2e520ebecbfe56615c517a88c168003581ec04e9b528946a711a1a6",
+      "finished": "2026-11-14T13:38:25+00:00",
+      "conversation_id": "459a5cc6-be17-4b4c-98da-37e8d17a98bc"
+     }
+    },
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "NML Cyg",
+        "VY CMa"
+       ],
+       "facility": "ARO SMT 1 mm (ALMA Band 6 sideband-separating receiver)",
+       "spectral_coverage": "PN J=5→4 (234935.7 MHz), J=6→5 (281914.1 MHz); PO J=5.5→4.5 (~240 GHz), J=6.5→5.5 (~284 GHz)",
+       "sensitivity": "rms 0.1-1 mK",
+       "beam": "26-32\"",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "Typical system temperatures were in the range 200-400K, single sideband (SSB), and the rms noise levels achieved were 0.1-1mK (see Table 3)."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         234.936,
+         234.936
+        ],
+        [
+         281.914,
+         281.914
+        ],
+        [
+         240.0,
+         240.0
+        ],
+        [
+         284.0,
+         284.0
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA",
+        "ARO SMT / 12 m"
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ARO 12 m",
+       "spectral_coverage": "PN J=3→2 near 140 GHz",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 4,
+        "location": "Fig. 2 caption",
+        "quote": "Also included for VY CMa is the J=3→2 line of PN near 140 GHz, observed with the ARO 12 m (see Milam et al. 2008)."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "ghz": [
+        [
+         140.0,
+         140.0
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT / 12 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 4,
+     "notes": "The paper reports ARO SMT 1 mm observations of PN and PO toward O-rich AGB stars and the supergiant NML Cyg, and remodels archival PN and PO spectra of VY CMa with the ESCAPADE non-LTE code. Records were extracted only for the two supergiants (NML Cyg and VY CMa); the AGB stars are not massive stars.",
+     "audit_summary": {
+      "exact": 4
+     },
+     "skipped_species": [],
+     "provenance": {
+      "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "422e870be7123956e653fdedcbae0d555b430cc4f43ef62d67c0528bfeb124b6",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "ef696c78d2e520ebecbfe56615c517a88c168003581ec04e9b528946a711a1a6",
+      "finished": "2026-11-14T13:38:25+00:00",
+      "conversation_id": "459a5cc6-be17-4b4c-98da-37e8d17a98bc"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 8
+  },
+  {
    "bibcode": "2018ApJ...859...14X",
    "title": "The Parallax of the Red Hypergiant VX Sgr with Accurate Tropospheric Delay Calibration",
    "year": 2018,
@@ -167814,6 +168682,86 @@ window.ATLAS = {
    },
    "extraction_status": "done",
    "n_records": 25
+  },
+  {
+   "bibcode": "2020RAA....20..192S",
+   "title": "Observational characteristics of SiO masers around VX Sgr",
+   "year": 2020,
+   "first_author": "Su, Jiang-Bo",
+   "second_author": "Shen, Zhi-Qiang",
+   "n_authors": 6,
+   "journal": "Research in Astronomy and Astrophysics",
+   "volume": "20",
+   "page": "192",
+   "doi": "10.1088/1674-4527/20/12/192",
+   "arxiv": null,
+   "citations": 0,
+   "stars": [
+    "vx-sgr"
+   ],
+   "target_ids": {
+    "VX Sgr": "vx-sgr"
+   },
+   "search_year": 2020,
+   "control": false,
+   "label": "Su et al. 2020",
+   "pdf_url": null,
+   "fulltext": false,
+   "text_source": "text_layer",
+   "by_star": {
+    "vx-sgr": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VX Sgr"
+       ],
+       "facility": "VLBA (43 GHz, SiO J=1-0)",
+       "spectral_coverage": "SiO v = 1, v = 2, J=1-0",
+       "sensitivity": "map rms 0.41, 0.47, 1.11, 0.44 and 0.87 Jy beam-1 (v=1); 0.35, 0.26, 0.46, 0.73 and 1.30 Jy beam-1 (v=2); 0.22 km s-1 spectral resolution",
+       "beam": "∼ 0.5mas × 0.15mas",
+       "evidence": {
+        "page": 5,
+        "location": "Sect. 2",
+        "quote": "We performed VLBA observations of SiO masers (v = 1, v = 2, J=1-0) toward VX Sgr at five epochs, which covered one complete cycle with an interval of ∼6 months."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "ghz": [
+        [
+         43.424,
+         43.424
+        ]
+       ],
+       "ghz_from": "lines",
+       "telescopes": [
+        "VLBA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "Five-epoch VLBA imaging (2006–2008) of SiO v=1 and v=2 J=1-0 masers toward VX Sgr, with a statistical analysis of maser spot sizes, velocity dispersions, FWHM and fluxes. The paper reports only maser lines, so the single SiO record has no quantities.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "provenance": {
+      "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "b8e853099a52879491d37f7b771313539e61deebd006960cc3ffdafa24c2bee9",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "8d5c4f7ae5271ab455def01f58b4268cce9dd34baad5068d1640693f14102450",
+      "finished": "2026-11-14T13:36:38+00:00",
+      "conversation_id": "21e0acf9-d113-461f-b507-4868f47587d2"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 1
   },
   {
    "bibcode": "2021A&A...651A..37G",
@@ -260539,6 +261487,604 @@ window.ATLAS = {
    "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default"
   },
   {
+   "id": "2018ApJ...853...42S#vx-sgr#1",
+   "star": "vx-sgr",
+   "bibcode": "2018ApJ...853...42S",
+   "year": 2018,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=1 J=1-0",
+    "v=2 J=1-0"
+   ],
+   "region": "ring-like maser shell ~12-13 mas radius, between photosphere and dust shell",
+   "facility": "VLBA",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 2",
+    "quote": "The data reduction is performed using the Astronomical Image Processing System (AIPS; Diamond 1995), and the v=1 and v=2 maser maps are obtained."
+   },
+   "emission": "maser",
+   "telescopes": [
+    "VLBA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018ApJ...856..169Z#nml-cyg#1",
+   "star": "nml-cyg",
+   "bibcode": "2018ApJ...856..169Z",
+   "year": 2018,
+   "species": "PN",
+   "species_raw": "PN",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=6→5"
+   ],
+   "region": "spherical distribution in the envelope (r_outer ~500 R*)",
+   "facility": "ARO SMT",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "3e-9",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2 (peak f0, approximate)",
+     "method": "ESCAPADE non-LTE radiative transfer, spherical model",
+     "evidence": {
+      "page": 9,
+      "location": "Sect. 5.2",
+      "quote": "object studied here, with f0 [PN]/[H2]∼3×10 -9 ."
+     }
+    },
+    {
+     "kind": "kinetic_temperature",
+     "value": "270",
+     "error": "",
+     "limit": "none",
+     "unit": "K",
+     "method": "adopted Tprofile at rprofile = 1.0e16 cm, power-law Tkin profile (gamma = 0.50) for ESCAPADE modelling",
+     "evidence": {
+      "page": 7,
+      "location": "Table 4",
+      "quote": "| NML Cyg  |              24.0 | 5.0×10 15h  | 580 i       | 1.0×10 16g    |            270 | 0.50 |"
+     }
+    }
+   ],
+   "first_detection_claim": true,
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "PN and PO were detected for the first time toward R Cas, TX Cam, and NML Cyg."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "values": [
+     {
+      "value": "3e-9",
+      "tokens": [
+       "3"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
+     },
+     {
+      "value": "270",
+      "tokens": [
+       "270"
+      ],
+      "quote": {
+       "verdict": "fuzzy",
+       "page": 7,
+       "similarity": 1.0
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018ApJ...856..169Z#nml-cyg#2",
+   "star": "nml-cyg",
+   "bibcode": "2018ApJ...856..169Z",
+   "year": 2018,
+   "species": "PO",
+   "species_raw": "PO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=5.5→4.5 e",
+    "J=5.5→4.5 f",
+    "J=6.5→5.5 e",
+    "J=6.5→5.5 f"
+   ],
+   "region": "shell (r_shell ~40 R*, r_outer ~50 R*)",
+   "facility": "ARO SMT",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "7e-8",
+     "error": "3e-8",
+     "limit": "none",
+     "unit": "relative to H2 (peak f0)",
+     "method": "ESCAPADE non-LTE radiative transfer, shell model",
+     "evidence": {
+      "page": 8,
+      "location": "Table 5",
+      "quote": "| NML Cyg               | 0.3±0.1          | 500±300          | L                   | 7±3              | 40±20            | 50±20              |"
+     }
+    },
+    {
+     "kind": "abundance_ratio",
+     "value": "20",
+     "error": "",
+     "limit": "none",
+     "unit": "PO relative to PN (approximate)",
+     "method": "ESCAPADE peak abundances",
+     "evidence": {
+      "page": 9,
+      "location": "Sect. 5.2",
+      "quote": "In the shell of NML Cyg, PO is more abundant that PN by a factor of ∼20"
+     }
+    },
+    {
+     "kind": "kinetic_temperature",
+     "value": "270",
+     "error": "",
+     "limit": "none",
+     "unit": "K",
+     "method": "adopted Tprofile at rprofile = 1.0e16 cm, power-law Tkin profile (gamma = 0.50) for ESCAPADE modelling",
+     "evidence": {
+      "page": 7,
+      "location": "Table 4",
+      "quote": "| NML Cyg  |              24.0 | 5.0×10 15h  | 580 i       | 1.0×10 16g    |            270 | 0.50 |"
+     }
+    }
+   ],
+   "first_detection_claim": true,
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 1",
+    "quote": "PN and PO were detected for the first time toward R Cas, TX Cam, and NML Cyg."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "values": [
+     {
+      "value": "7e-8",
+      "tokens": [
+       "7"
+      ],
+      "quote": {
+       "verdict": "fuzzy",
+       "page": 8,
+       "similarity": 1.0
+      },
+      "in_quote": true
+     },
+     {
+      "value": "20",
+      "tokens": [
+       "20"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
+     },
+     {
+      "value": "270",
+      "tokens": [
+       "270"
+      ],
+      "quote": {
+       "verdict": "fuzzy",
+       "page": 7,
+       "similarity": 1.0
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018ApJ...856..169Z#nml-cyg#3",
+   "star": "nml-cyg",
+   "bibcode": "2018ApJ...856..169Z",
+   "year": 2018,
+   "species": "SO2",
+   "species_raw": "SO2",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "envelope (lines in the PN/PO spectra; not analysed)",
+   "facility": "ARO SMT",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "As was also found for the AGB stars, SO2 lines are common in the spectra."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018ApJ...856..169Z#nml-cyg#4",
+   "star": "nml-cyg",
+   "bibcode": "2018ApJ...856..169Z",
+   "year": 2018,
+   "species": "SiS",
+   "species_raw": "SiS",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "envelope (lines in some of the Fig. 2 supergiant spectra; which star not specified)",
+   "facility": "ARO SMT",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 4,
+    "location": "Fig. 2 caption",
+    "quote": "SO2 and SiS lines also appear in some of the spectra."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018ApJ...856..169Z#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "2018ApJ...856..169Z",
+   "year": 2018,
+   "species": "PN",
+   "species_raw": "PN",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=3→2",
+    "J=5→4",
+    "J=6→5"
+   ],
+   "region": "spherical wind (~200 R*) plus collimated blue- and redshifted outflows (r_peak ~400 R*)",
+   "facility": "ARO SMT; ARO 12 m",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "7e-9",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2 (peak f0, spherical wind, approximate)",
+     "method": "ESCAPADE non-LTE radiative transfer, three-component model",
+     "evidence": {
+      "page": 9,
+      "location": "Sect. 5.2",
+      "quote": "In VY CMa, the overall abundance of PN is slightly less than in the AGB stars ( f0∼7×10 -9 )."
+     }
+    },
+    {
+     "kind": "kinetic_temperature",
+     "value": "230",
+     "error": "",
+     "limit": "none",
+     "unit": "K",
+     "method": "adopted Tprofile at rprofile = 1.0e16 cm, power-law Tkin profile (gamma = 0.62) for ESCAPADE modelling",
+     "evidence": {
+      "page": 7,
+      "location": "Table 4",
+      "quote": "| VY CMa   |              20.0 | 2.5×10 15e  | 670 f       | 1.0×10 16g    |            230 | 0.62 |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "Both PO and PN were discovered several years ago in VY CMa by Tenenbaum et al. (2007) and Ziurys et al. (2007), but are shown here because of new modeling results."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": [
+     {
+      "value": "7e-9",
+      "tokens": [
+       "7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
+     },
+     {
+      "value": "230",
+      "tokens": [
+       "230"
+      ],
+      "quote": {
+       "verdict": "fuzzy",
+       "page": 7,
+       "similarity": 1.0
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018ApJ...856..169Z#vy-cma#2",
+   "star": "vy-cma",
+   "bibcode": "2018ApJ...856..169Z",
+   "year": 2018,
+   "species": "PO",
+   "species_raw": "PO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J=5.5→4.5 e",
+    "J=5.5→4.5 f",
+    "J=6.5→5.5 e",
+    "J=6.5→5.5 f"
+   ],
+   "region": "spherical wind (r_outer ~50 R*)",
+   "facility": "ARO SMT",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "5e-8",
+     "error": "3e-8",
+     "limit": "none",
+     "unit": "relative to H2 (peak f0)",
+     "method": "ESCAPADE non-LTE radiative transfer, spherical model",
+     "evidence": {
+      "page": 8,
+      "location": "Table 5",
+      "quote": "| VY CMa Spherical Wind | 0.7±0.3          | 200±50           | L                   | 5±3              | L                  | 50±20              |"
+     }
+    },
+    {
+     "kind": "abundance_ratio",
+     "value": "7",
+     "error": "",
+     "limit": "none",
+     "unit": "PO relative to PN (approximate)",
+     "method": "ESCAPADE peak abundances",
+     "evidence": {
+      "page": 9,
+      "location": "Sect. 5.2",
+      "quote": "in VY CMa, PN is roughly a factor of 7 less prevalent than PO"
+     }
+    },
+    {
+     "kind": "kinetic_temperature",
+     "value": "230",
+     "error": "",
+     "limit": "none",
+     "unit": "K",
+     "method": "adopted Tprofile at rprofile = 1.0e16 cm, power-law Tkin profile (gamma = 0.62) for ESCAPADE modelling",
+     "evidence": {
+      "page": 7,
+      "location": "Table 4",
+      "quote": "| VY CMa   |              20.0 | 2.5×10 15e  | 670 f       | 1.0×10 16g    |            230 | 0.62 |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "Both PO and PN were discovered several years ago in VY CMa by Tenenbaum et al. (2007) and Ziurys et al. (2007), but are shown here because of new modeling results."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": [
+     {
+      "value": "5e-8",
+      "tokens": [
+       "5"
+      ],
+      "quote": {
+       "verdict": "fuzzy",
+       "page": 8,
+       "similarity": 1.0
+      },
+      "in_quote": true
+     },
+     {
+      "value": "7",
+      "tokens": [
+       "7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
+     },
+     {
+      "value": "230",
+      "tokens": [
+       "230"
+      ],
+      "quote": {
+       "verdict": "fuzzy",
+       "page": 7,
+       "similarity": 1.0
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018ApJ...856..169Z#vy-cma#3",
+   "star": "vy-cma",
+   "bibcode": "2018ApJ...856..169Z",
+   "year": 2018,
+   "species": "SO2",
+   "species_raw": "SO2",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "envelope (lines in the PN/PO spectra; not analysed)",
+   "facility": "ARO SMT",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "As was also found for the AGB stars, SO2 lines are common in the spectra."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018ApJ...856..169Z#vy-cma#4",
+   "star": "vy-cma",
+   "bibcode": "2018ApJ...856..169Z",
+   "year": 2018,
+   "species": "SiS",
+   "species_raw": "SiS",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "envelope (lines in some of the Fig. 2 supergiant spectra; which star not specified)",
+   "facility": "ARO SMT",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 4,
+    "location": "Fig. 2 caption",
+    "quote": "SO2 and SiS lines also appear in some of the spectra."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ARO SMT / 12 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default"
+  },
+  {
    "id": "2018ApJ...859...14X#vx-sgr#1",
    "star": "vx-sgr",
    "bibcode": "2018ApJ...859...14X",
@@ -269189,6 +270735,45 @@ window.ATLAS = {
    },
    "model": "claude-opus-5-5",
    "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2020RAA....20..192S#vx-sgr#1",
+   "star": "vx-sgr",
+   "bibcode": "2020RAA....20..192S",
+   "year": 2020,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=1 J=1-0",
+    "v=2 J=1-0"
+   ],
+   "region": "ring-like maser shell between the photosphere and the dust shell",
+   "facility": "VLBA",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 2",
+    "quote": "The SiO masers present a ring structure except for v = 2 masers at the first two epochs."
+   },
+   "emission": "maser",
+   "telescopes": [
+    "VLBA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2021A&A...651A..37G#gcirs-7#1",
@@ -295231,9 +296816,10 @@ window.ATLAS = {
     "overturned_exclusions": 0,
     "sampled": 10,
     "to_fulltext": 11,
-    "no_fulltext": 1,
-    "excluded_fulltext": 1,
+    "no_fulltext": 0,
+    "excluded_fulltext": 2,
     "fulltext_codes": {
+     "EX-PHOT": 1,
      "EX-CITED": 1
     },
     "included": 9,
@@ -295243,8 +296829,8 @@ window.ATLAS = {
     "joint": 46,
     "outcomes": {
      "included": 9,
-     "excluded": 1,
-     "no_fulltext": 1
+     "excluded": 2,
+     "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 4,
@@ -295365,20 +296951,20 @@ window.ATLAS = {
     "overturned_exclusions": 0,
     "sampled": 10,
     "to_fulltext": 10,
-    "no_fulltext": 1,
+    "no_fulltext": 0,
     "excluded_fulltext": 1,
     "fulltext_codes": {
      "EX-CITED": 1
     },
-    "included": 8,
+    "included": 9,
     "pending": 0,
     "done": true,
     "either": 11,
     "joint": 37,
     "outcomes": {
-     "included": 8,
+     "included": 9,
      "excluded": 1,
-     "no_fulltext": 1
+     "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 1,
@@ -295491,18 +297077,18 @@ window.ATLAS = {
     "overturned_exclusions": 0,
     "sampled": 10,
     "to_fulltext": 13,
-    "no_fulltext": 2,
+    "no_fulltext": 0,
     "excluded_fulltext": 0,
     "fulltext_codes": {},
-    "included": 11,
+    "included": 13,
     "pending": 0,
     "done": true,
     "either": 16,
     "joint": 35,
     "outcomes": {
-     "included": 11,
+     "included": 13,
      "excluded": 0,
-     "no_fulltext": 2
+     "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 3,
