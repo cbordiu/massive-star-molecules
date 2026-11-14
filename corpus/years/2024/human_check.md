@@ -67,4 +67,4 @@ Rows this check did not list before: papers a later screener passed, maser paper
 
 | # | Bibcode | Title | Screening | Quote | Verdict | Note |
 |---|---|---|---|---|---|---|
-| 23 | 2024A&A...683A.155P | Hyperfine excitation of NH and ND by molecular hydrogen. Rate coefficients and a | A maybe MAYBE; B include IN | simple radiative transfer models of the NH emission seen toward the Orion Bar and the ejecta of the η Carinae binary star | agree |  |
+| 23 | 2024A&A...683A.155P | Hyperfine excitation of NH and ND by molecular hydrogen. Rate coefficients and a | A maybe MAYBE; B include IN | simple radiative transfer models of the NH emission seen toward the Orion Bar and the ejecta of the η Carinae binary star | overturn | theory paper |
