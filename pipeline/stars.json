@@ -2180,6 +2180,7 @@
   ],
   "found_in": [
    "1988ApJ...324.1071M",
+   "2012A&A...548A..72C",
    "2015ApJ...800L..20K",
    "2018MNRAS.480..320M"
   ],
@@ -2361,6 +2362,8 @@
    "2005ApJS..157..138N",
    "2006ApJ...644.1151S",
    "2006ApJ...645L..41S",
+   "2009ApJS..181..473N",
+   "2009PhST..134a4002N",
    "2011AJ....141..202A",
    "2012ApJ...749L...4L",
    "2014ApJ...787L...8P",
@@ -5463,10 +5466,12 @@
   "id": "lam-vel",
   "status": "queued",
   "names_seen": [
-   "A Vel"
+   "A Vel",
+   "λVel"
   ],
   "found_in": [
-   "1994AJ....107..747G"
+   "1994AJ....107..747G",
+   "2014ApJ...794...41C"
   ],
   "summary": "",
   "distance_kpc": null,
@@ -5501,6 +5506,10 @@
    "A Vel": {
     "simbad_query": "lam Vel",
     "reason": "1994AJ....107..747G, Table 1: 'AVel' listed as K5 Ib among the supergiants; a Vel is A0 II, lambda Vel is K4 Ib. The text layer misreads Greek letters (alpha as 'a')."
+   },
+   "λVel": {
+    "simbad_query": "lam Vel",
+    "reason": "2014ApJ...794...41C writes 'the K4 Ib-II supergiant λVel' without a space, which SIMBAD does not parse."
    }
   },
   "ascii": "lam Vel"
@@ -6862,6 +6871,7 @@
    "2009ApJ...690..837M",
    "2009ApJ...695.1604Z",
    "2010A&A...523A..18D",
+   "2011ApJ...743...36P",
    "2012A&A...544A..42Z",
    "2012A&A...545A..99T",
    "2016A&A...589A..74D",
@@ -7433,6 +7443,7 @@
    "2001PASJ...53..259I",
    "2002A&A...394..975D",
    "2005A&A...437..127L",
+   "2010A&A...524A..99S",
    "2010ApJ...721..267A",
    "2011A&A...525A..56R",
    "2012A&A...541A..36V",
@@ -9118,10 +9129,13 @@
    "2007ChJAA...7..531C",
    "2010A&A...511A..51C",
    "2010A&A...523A..18D",
+   "2010A&A...524A..99S",
    "2011ApJ...728..149V",
+   "2011JApA...32..261S",
    "2012A&A...546A..16R",
    "2012ApJ...754...47S",
    "2014A&A...561A..47O",
+   "2014JApA...35..539S",
    "2016A&A...589A..74D",
    "2017A&A...603A..77H",
    "2018ApJ...859...14X",
@@ -9277,6 +9291,7 @@
    "2013A&A...551A.113K",
    "2013A&A...559A..93A",
    "2013A&A...559L...8P",
+   "2013ApJ...778...22A",
    "2013ApJS..209...38K",
    "2013MNRAS.436.1708R",
    "2014A&A...561A..47O",

@@ -514,5 +514,9 @@
   "αOri": {
     "simbad_query": "alf Ori",
     "reason": "2018ApJ...869..157C writes 'αOri' without a space, which SIMBAD does not parse."
+  },
+  "λVel": {
+    "simbad_query": "lam Vel",
+    "reason": "2014ApJ...794...41C writes 'the K4 Ib-II supergiant λVel' without a space, which SIMBAD does not parse."
   }
 }

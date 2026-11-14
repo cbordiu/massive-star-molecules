@@ -1,0 +1,993 @@
+{
+ "bibcode": "2013ApJ...778...22A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "ebefaa70933b5f10595bab5e5f7107c8b7ce13d260b4ce58c64569d91641aa0e",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 61773,
+    "sha256": "05a073ed8fc8cb955e7657f9f3fc91bbc77b5121e81624d872740efcf25d265a"
+   }
+  },
+  "source_sha256": "05a073ed8fc8cb955e7657f9f3fc91bbc77b5121e81624d872740efcf25d265a",
+  "started": "2026-11-14T13:17:28+00:00",
+  "finished": "2026-11-14T13:18:38+00:00",
+  "conversation_id": "510e16a3-7095-4022-980d-3057f164026e",
+  "usage": {
+   "input_tokens": 34910,
+   "output_tokens": 6227,
+   "thinking_tokens": 2375,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 30121,
+   "total_tokens": 41137,
+   "cost_usd": 0.36647339999999995
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-14T13:18:18+00:00",
+    "seconds": 50.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "510e16a3-7095-4022-980d-3057f164026e",
+    "usage": {
+     "input_tokens": 34910,
+     "output_tokens": 6227,
+     "thinking_tokens": 2375,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 30121,
+     "total_tokens": 41137,
+     "cost_usd": 0.36647339999999995
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "f03b07fc43b95ead6206a7455186810fffabc2067b523f47c98c84787fc79c00",
+   "notes": "Added an HCO+ record (seen as a blend with an SO2 line in the paper's own SMT data), the SO2 inner-region kinetic temperature of 1000-2000 K, the 2-4e-4 mass-loss rate range and the 24-45 km/s outflow expansion velocities.",
+   "added": [
+    "quantity VY CMa SO2 kinetic_temperature=1000-2000",
+    "record VY CMa HCO+ (detected, 0 quantities)",
+    "parameter VY CMa mass_loss_rate=2-4e-4",
+    "parameter VY CMa expansion_velocity=24-45"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-14T13:18:38+00:00",
+     "seconds": 19.7,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "b0585b1d-0e83-4173-88b8-5b2b9186e8db",
+     "usage": {
+      "input_tokens": 64177,
+      "output_tokens": 2146,
+      "thinking_tokens": 709,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 60868,
+      "total_tokens": 66323,
+      "cost_usd": 0.5305333999999999
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2013ApJ...778...22A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own ARO SMT and 12 m observations of SO and SO2 lines from the circumstellar envelope of the red supergiant VY CMa and models them.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "A total of 7 transitions were measured for SO and 28 transitions for SO2, including one rotational transition in the first vibrationally excited bending mode (v2 = 1) of sulfur dioxide"
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports ARO SMT 1 mm and ARO 12 m 2 and 3 mm spectra of SO and SO2 (including vibrationally excited SO2 v2=1) toward VY CMa. It models them with the non-LTE code ESCAPADE using five outflow components. The H2S spectrum in Fig. 1 is taken from Tenenbaum et al. (2010b), and HCO+ is mentioned only as a blend, so neither was extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 1 mm (ALMA-type Band 6 receiver)",
+    "spectral_coverage": "1 mm spectral line survey",
+    "sensitivity": "<10 mK, peak-to-peak",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 1",
+     "quote": "The majority of the spectra were measured as part of the high sensitivity (<10 mK, peak-to-peak) 1 mm spectral line survey of VY CMa, conducted with the Sub-millimeter Telescope (SMT) of the Arizona Radio Observatory (ARO)"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO 12 m 3 mm",
+    "spectral_coverage": "3 mm High (88-115 GHz), 3 mm Low (65-88 GHz)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "three separate dual-polarization single-sideband receivers were initially used: 3 mm High (88-115 GHz), 3 mm Low (65-88 GHz), and a 2 mm system (130-180 GHz)"
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO 12 m 2 mm",
+    "spectral_coverage": "130-180 GHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "three separate dual-polarization single-sideband receivers were initially used: 3 mm High (88-115 GHz), 3 mm Low (65-88 GHz), and a 2 mm system (130-180 GHz)"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "42,2 → 31,3",
+     "51,5 → 40,4",
+     "52,4 → 41,3",
+     "33,1 → 32,2",
+     "43,1 → 42,2",
+     "72,6 → 61,5",
+     "53,3 → 52,4",
+     "63,3 → 62,4",
+     "81,7 → 80,8",
+     "73,5 → 72,6",
+     "93,7 → 92,8",
+     "103,7 → 102,8",
+     "113,9 → 112,10",
+     "132,12 → 131,13",
+     "140,14 → 131,13",
+     "123,9 → 122,10",
+     "133,11 → 132,12",
+     "151,15 → 140,14",
+     "143,11 → 142,12",
+     "152,14 → 151,15",
+     "160,16 → 151,15",
+     "161,15 → 152,14",
+     "153,13 → 152,14",
+     "172,16 → 171,17",
+     "163,13 → 162,14",
+     "181,17 → 180,18",
+     "201,19 → 200,20",
+     "v2 = 1; 163,13 → 162,14"
+    ],
+    "region": "Five outflows: spherical wind, one blue-shifted outflow and three red-shifted collimated outflows (abundance peaks at 200-600 R*); the v2=1 line comes from the inner shell (r < 20 R*)",
+    "facility": "ARO SMT; ARO 12 m",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "5.0e-8 - 2.5e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE radiative transfer (Sobolev/escape probability), peak abundance",
+      "components": "5 outflows, Table 3 (Red Outflow 2 minimum, spherical wind maximum); inner shell from v2=1 ~1e-6-1e-7",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5.1",
+       "quote": "The corresponding SO and SO2 abundances are 3.0 × 10 -8 and 5.0 × 10 -8 in this wind."
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "The spherical wind appears to have the highest SO and SO2 abundances of the five modeled velocity components, with f(SO/H2) ∼ f(SO2/H2) ∼ 2.5 × 10 -7 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.2e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE from v2=1 line, Trot = 400 K, Tvib ~ 400 K, summed over v=0 and v2=1",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "Assuming Tvib ∼ 400 K, the total SO2 column density, summed over the v = 0 and v2 = 1 states, is Ntot ∼ 2.2 × 10 18 cm -2 ."
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "400",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed upper bound for v2=1 manifold",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "Using Sμ 2 = 28.02 D and Trot = 400 K, the SO2 column density in the v2 mode is estimated to be Ntot ∼ 3.0 × 10 17 cm -2 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted power-law temperature profile, value at r ~ 1e16 cm",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.1",
+       "quote": "The number \"230\" corresponds to the gas kinetic temperature at a radius from the star of r ∼ 10 16 cm."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1.5 - 4",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to SO",
+      "method": "ESCAPADE model, high-velocity outflows",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.2",
+       "quote": "In the high-velocity outflows, SO2 is more abundant than SO by a factor of ∼1.5-4."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "A total of 7 transitions were measured for SO and 28 transitions for SO2, including one rotational transition in the first vibrationally excited bending mode (v2 = 1) of sulfur dioxide"
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "23 → 12",
+     "32 → 21",
+     "56 → 45",
+     "55 → 44",
+     "65 → 54",
+     "67 → 56",
+     "66 → 55"
+    ],
+    "region": "Five outflows: spherical wind, one blue-shifted outflow and three red-shifted collimated outflows (abundance peaks at 200-600 R*)",
+    "facility": "ARO SMT; ARO 12 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.0e-8 - 2.5e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE radiative transfer (Sobolev/escape probability), peak abundance",
+      "components": "5 outflows, Table 3 (Red Outflows 2/3 minimum, spherical wind maximum)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5.1",
+       "quote": "The corresponding SO and SO2 abundances are 3.0 × 10 -8 and 5.0 × 10 -8 in this wind."
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "The spherical wind appears to have the highest SO and SO2 abundances of the five modeled velocity components, with f(SO/H2) ∼ f(SO2/H2) ∼ 2.5 × 10 -7 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted power-law temperature profile, value at r ~ 1e16 cm",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.1",
+       "quote": "The number \"230\" corresponds to the gas kinetic temperature at a radius from the star of r ∼ 10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "A total of 7 transitions were measured for SO and 28 transitions for SO2, including one rotational transition in the first vibrationally excited bending mode (v2 = 1) of sulfur dioxide"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1140",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0004,
+    "origin": "adopted",
+    "cited": "Smith et al. 2009",
+    "note": "intro also quotes ~2-4e-4"
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.0e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "19",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 19,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR"
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Smith et al. 2009",
+    "note": "estimated mass"
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "spherical wind in model; collimated outflows 24-45 km/s"
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "O-rich"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2013ApJ...778...22A\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents its own ARO SMT and 12 m observations of SO and SO2 lines from the circumstellar envelope of the red supergiant VY CMa and models them.\",\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"A total of 7 transitions were measured for SO and 28 transitions for SO2, including one rotational transition in the first vibrationally excited bending mode (v2 = 1) of sulfur dioxide\"}},\"targets\":[\"VY CMa\"],\"paper_notes\":\"The paper reports ARO SMT 1 mm and ARO 12 m 2 and 3 mm spectra of SO and SO2 (including vibrationally excited SO2 v2=1) toward VY CMa. It models them with the non-LTE code ESCAPADE using five outflow components. The H2S spectrum in Fig. 1 is taken from Tenenbaum et al. (2010b), and HCO+ is mentioned only as a blend, so neither was extracted.\",\"observations\":[{\"targets\":[\"VY CMa\"],\"facility\":\"ARO SMT 1 mm (ALMA-type Band 6 receiver)\",\"spectral_coverage\":\"1 mm spectral line survey\",\"sensitivity\":\"<10 mK, peak-to-peak\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 1\",\"quote\":\"The majority of the spectra were measured as part of the high sensitivity (<10 mK, peak-to-peak) 1 mm spectral line survey of VY CMa, conducted with the Sub-millimeter Telescope (SMT) of the Arizona Radio Observatory (ARO)\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ARO 12 m 3 mm\",\"spectral_coverage\":\"3 mm High (88-115 GHz), 3 mm Low (65-88 GHz)\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"three separate dual-polarization single-sideband receivers were initially used: 3 mm High (88-115 GHz), 3 mm Low (65-88 GHz), and a 2 mm system (130-180 GHz)\"}},{\"targets\":[\"VY CMa\"],\"facility\":\"ARO 12 m 2 mm\",\"spectral_coverage\":\"130-180 GHz\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"three separate dual-polarization single-sideband receivers were initially used: 3 mm High (88-115 GHz), 3 mm Low (65-88 GHz), and a 2 mm system (130-180 GHz)\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"42,2 → 31,3\",\"51,5 → 40,4\",\"52,4 → 41,3\",\"33,1 → 32,2\",\"43,1 → 42,2\",\"72,6 → 61,5\",\"53,3 → 52,4\",\"63,3 → 62,4\",\"81,7 → 80,8\",\"73,5 → 72,6\",\"93,7 → 92,8\",\"103,7 → 102,8\",\"113,9 → 112,10\",\"132,12 → 131,13\",\"140,14 → 131,13\",\"123,9 → 122,10\",\"133,11 → 132,12\",\"151,15 → 140,14\",\"143,11 → 142,12\",\"152,14 → 151,15\",\"160,16 → 151,15\",\"161,15 → 152,14\",\"153,13 → 152,14\",\"172,16 → 171,17\",\"163,13 → 162,14\",\"181,17 → 180,18\",\"201,19 → 200,20\",\"v2 = 1; 163,13 → 162,14\"],\"region\":\"Five outflows: spherical wind, one blue-shifted outflow and three red-shifted collimated outflows (abundance peaks at 200-600 R*); the v2=1 line comes from the inner shell (r < 20 R*)\",\"facility\":\"ARO SMT; ARO 12 m\",\"observations\":[0,1,2],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"5.0e-8 - 2.5e-7\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE radiative transfer (Sobolev/escape probability), peak abundance\",\"components\":\"5 outflows, Table 3 (Red Outflow 2 minimum, spherical wind maximum); inner shell from v2=1 ~1e-6-1e-7\",\"evidence\":{\"page\":8,\"location\":\"Sect. 5.1\",\"quote\":\"The corresponding SO and SO2 abundances are 3.0 × 10 -8 and 5.0 × 10 -8 in this wind.\"},\"evidence_max\":{\"page\":7,\"location\":\"Sect. 5.1\",\"quote\":\"The spherical wind appears to have the highest SO and SO2 abundances of the five modeled velocity components, with f(SO/H2) ∼ f(SO2/H2) ∼ 2.5 × 10 -7 .\"}},{\"kind\":\"column_density\",\"value\":\"2.2e18\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE from v2=1 line, Trot = 400 K, Tvib ~ 400 K, summed over v=0 and v2=1\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"Assuming Tvib ∼ 400 K, the total SO2 column density, summed over the v = 0 and v2 = 1 states, is Ntot ∼ 2.2 × 10 18 cm -2 .\"}},{\"kind\":\"rotational_temperature\",\"value\":\"400\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"assumed upper bound for v2=1 manifold\",\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"Using Sμ 2 = 28.02 D and Trot = 400 K, the SO2 column density in the v2 mode is estimated to be Ntot ∼ 3.0 × 10 17 cm -2 .\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"230\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted power-law temperature profile, value at r ~ 1e16 cm\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.1\",\"quote\":\"The number \\\"230\\\" corresponds to the gas kinetic temperature at a radius from the star of r ∼ 10 16 cm.\"}},{\"kind\":\"abundance_ratio\",\"value\":\"1.5 - 4\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to SO\",\"method\":\"ESCAPADE model, high-velocity outflows\",\"evidence\":{\"page\":10,\"location\":\"Sect. 5.2\",\"quote\":\"In the high-velocity outflows, SO2 is more abundant than SO by a factor of ∼1.5-4.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"A total of 7 transitions were measured for SO and 28 transitions for SO2, including one rotational transition in the first vibrationally excited bending mode (v2 = 1) of sulfur dioxide\"}},{\"target\":\"VY CMa\",\"species\":\"SO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"23 → 12\",\"32 → 21\",\"56 → 45\",\"55 → 44\",\"65 → 54\",\"67 → 56\",\"66 → 55\"],\"region\":\"Five outflows: spherical wind, one blue-shifted outflow and three red-shifted collimated outflows (abundance peaks at 200-600 R*)\",\"facility\":\"ARO SMT; ARO 12 m\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"3.0e-8 - 2.5e-7\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"ESCAPADE non-LTE radiative transfer (Sobolev/escape probability), peak abundance\",\"components\":\"5 outflows, Table 3 (Red Outflows 2/3 minimum, spherical wind maximum)\",\"evidence\":{\"page\":8,\"location\":\"Sect. 5.1\",\"quote\":\"The corresponding SO and SO2 abundances are 3.0 × 10 -8 and 5.0 × 10 -8 in this wind.\"},\"evidence_max\":{\"page\":7,\"location\":\"Sect. 5.1\",\"quote\":\"The spherical wind appears to have the highest SO and SO2 abundances of the five modeled velocity components, with f(SO/H2) ∼ f(SO2/H2) ∼ 2.5 × 10 -7 .\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"230\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted power-law temperature profile, value at r ~ 1e16 cm\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4.1\",\"quote\":\"The number \\\"230\\\" corresponds to the gas kinetic temperature at a radius from the star of r ∼ 10 16 cm.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3\",\"quote\":\"A total of 7 transitions were measured for SO and 28 transitions for SO2, including one rotational transition in the first vibrationally excited bending mode (v2 = 1) of sulfur dioxide\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"distance\",\"value\":\"1140\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.14,\"origin\":\"adopted\",\"cited\":\"Choi et al. 2008\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"mass_loss_rate\",\"value\":\"4e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0004,\"origin\":\"adopted\",\"cited\":\"Smith et al. 2009\",\"note\":\"intro also quotes ~2-4e-4\"},{\"target\":\"VY CMa\",\"param\":\"radius\",\"value\":\"1.0e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Wittkowski et al. 2012\",\"note\":\"\"},{\"target\":\"VY CMa\",\"param\":\"systemic_velocity\",\"value\":\"19\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":19,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR\"},{\"target\":\"VY CMa\",\"param\":\"current_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Smith et al. 2009\",\"note\":\"estimated mass\"},{\"target\":\"VY CMa\",\"param\":\"expansion_velocity\",\"value\":\"18\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":18,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"spherical wind in model; collimated outflows 24-45 km/s\"},{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"O-rich\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2013ApJ...778...22A",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents its own ARO SMT and 12 m observations of SO and SO2 lines from the circumstellar envelope of the red supergiant VY CMa and models them.",
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "A total of 7 transitions were measured for SO and 28 transitions for SO2, including one rotational transition in the first vibrationally excited bending mode (v2 = 1) of sulfur dioxide"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 2
+   }
+  },
+  "targets": [
+   "VY CMa"
+  ],
+  "paper_notes": "The paper reports ARO SMT 1 mm and ARO 12 m 2 and 3 mm spectra of SO and SO2 (including vibrationally excited SO2 v2=1) toward VY CMa. It models them with the non-LTE code ESCAPADE using five outflow components. The H2S spectrum in Fig. 1 is taken from Tenenbaum et al. (2010b), and HCO+ is mentioned only as a blend, so neither was extracted.",
+  "observations": [
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO SMT 1 mm (ALMA-type Band 6 receiver)",
+    "spectral_coverage": "1 mm spectral line survey",
+    "sensitivity": "<10 mK, peak-to-peak",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 1",
+     "quote": "The majority of the spectra were measured as part of the high sensitivity (<10 mK, peak-to-peak) 1 mm spectral line survey of VY CMa, conducted with the Sub-millimeter Telescope (SMT) of the Arizona Radio Observatory (ARO)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO 12 m 3 mm",
+    "spectral_coverage": "3 mm High (88-115 GHz), 3 mm Low (65-88 GHz)",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "three separate dual-polarization single-sideband receivers were initially used: 3 mm High (88-115 GHz), 3 mm Low (65-88 GHz), and a 2 mm system (130-180 GHz)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "VY CMa"
+    ],
+    "facility": "ARO 12 m 2 mm",
+    "spectral_coverage": "130-180 GHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "three separate dual-polarization single-sideband receivers were initially used: 3 mm High (88-115 GHz), 3 mm Low (65-88 GHz), and a 2 mm system (130-180 GHz)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "42,2 → 31,3",
+     "51,5 → 40,4",
+     "52,4 → 41,3",
+     "33,1 → 32,2",
+     "43,1 → 42,2",
+     "72,6 → 61,5",
+     "53,3 → 52,4",
+     "63,3 → 62,4",
+     "81,7 → 80,8",
+     "73,5 → 72,6",
+     "93,7 → 92,8",
+     "103,7 → 102,8",
+     "113,9 → 112,10",
+     "132,12 → 131,13",
+     "140,14 → 131,13",
+     "123,9 → 122,10",
+     "133,11 → 132,12",
+     "151,15 → 140,14",
+     "143,11 → 142,12",
+     "152,14 → 151,15",
+     "160,16 → 151,15",
+     "161,15 → 152,14",
+     "153,13 → 152,14",
+     "172,16 → 171,17",
+     "163,13 → 162,14",
+     "181,17 → 180,18",
+     "201,19 → 200,20",
+     "v2 = 1; 163,13 → 162,14"
+    ],
+    "region": "Five outflows: spherical wind, one blue-shifted outflow and three red-shifted collimated outflows (abundance peaks at 200-600 R*); the v2=1 line comes from the inner shell (r < 20 R*)",
+    "facility": "ARO SMT; ARO 12 m",
+    "observations": [
+     0,
+     1,
+     2
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "5.0e-8 - 2.5e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE radiative transfer (Sobolev/escape probability), peak abundance",
+      "components": "5 outflows, Table 3 (Red Outflow 2 minimum, spherical wind maximum); inner shell from v2=1 ~1e-6-1e-7",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5.1",
+       "quote": "The corresponding SO and SO2 abundances are 3.0 × 10 -8 and 5.0 × 10 -8 in this wind."
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "The spherical wind appears to have the highest SO and SO2 abundances of the five modeled velocity components, with f(SO/H2) ∼ f(SO2/H2) ∼ 2.5 × 10 -7 ."
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "2.2e18",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "LTE from v2=1 line, Trot = 400 K, Tvib ~ 400 K, summed over v=0 and v2=1",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "Assuming Tvib ∼ 400 K, the total SO2 column density, summed over the v = 0 and v2 = 1 states, is Ntot ∼ 2.2 × 10 18 cm -2 ."
+      }
+     },
+     {
+      "kind": "rotational_temperature",
+      "value": "400",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "assumed upper bound for v2=1 manifold",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "Using Sμ 2 = 28.02 D and Trot = 400 K, the SO2 column density in the v2 mode is estimated to be Ntot ∼ 3.0 × 10 17 cm -2 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted power-law temperature profile, value at r ~ 1e16 cm",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.1",
+       "quote": "The number \"230\" corresponds to the gas kinetic temperature at a radius from the star of r ∼ 10 16 cm."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "1.5 - 4",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to SO",
+      "method": "ESCAPADE model, high-velocity outflows",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.2",
+       "quote": "In the high-velocity outflows, SO2 is more abundant than SO by a factor of ∼1.5-4."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "1000-2000",
+      "error": "",
+      "limit": "range",
+      "unit": "K",
+      "method": "assumed typical kinetic temperature near photosphere for v2=1 LTE analysis",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 4.2",
+       "quote": "The excitation conditions should consequently be very close to LTE, with typical gas kinetic temperatures in the range TK ∼ 1000-2000 K."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "A total of 7 transitions were measured for SO and 28 transitions for SO2, including one rotational transition in the first vibrationally excited bending mode (v2 = 1) of sulfur dioxide"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "5.0e-8 - 2.5e-7",
+       "tokens": [
+        "5.0",
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 7
+       }
+      },
+      {
+       "value": "2.2e18",
+       "tokens": [
+        "2.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "400",
+       "tokens": [
+        "400"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "230",
+       "tokens": [
+        "230"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1.5 - 4",
+       "tokens": [
+        "1.5",
+        "4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 10
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1000-2000",
+       "tokens": [
+        "1000",
+        "2000"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "23 → 12",
+     "32 → 21",
+     "56 → 45",
+     "55 → 44",
+     "65 → 54",
+     "67 → 56",
+     "66 → 55"
+    ],
+    "region": "Five outflows: spherical wind, one blue-shifted outflow and three red-shifted collimated outflows (abundance peaks at 200-600 R*)",
+    "facility": "ARO SMT; ARO 12 m",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "3.0e-8 - 2.5e-7",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "ESCAPADE non-LTE radiative transfer (Sobolev/escape probability), peak abundance",
+      "components": "5 outflows, Table 3 (Red Outflows 2/3 minimum, spherical wind maximum)",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 5.1",
+       "quote": "The corresponding SO and SO2 abundances are 3.0 × 10 -8 and 5.0 × 10 -8 in this wind."
+      },
+      "evidence_max": {
+       "page": 7,
+       "location": "Sect. 5.1",
+       "quote": "The spherical wind appears to have the highest SO and SO2 abundances of the five modeled velocity components, with f(SO/H2) ∼ f(SO2/H2) ∼ 2.5 × 10 -7 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "230",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted power-law temperature profile, value at r ~ 1e16 cm",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4.1",
+       "quote": "The number \"230\" corresponds to the gas kinetic temperature at a radius from the star of r ∼ 10 16 cm."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "A total of 7 transitions were measured for SO and 28 transitions for SO2, including one rotational transition in the first vibrationally excited bending mode (v2 = 1) of sulfur dioxide"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": [
+      {
+       "value": "3.0e-8 - 2.5e-7",
+       "tokens": [
+        "3.0",
+        "2.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 7
+       }
+      },
+      {
+       "value": "230",
+       "tokens": [
+        "230"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 3 → 2"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 3",
+     "quote": "the only transition that is appreciably blended is the JKa,Kc = 133,11 → 132,12 line of SO2, which is ∼20 MHz away from the J = 3 → 2 line of HCO + at 267, 557 MHz"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 2
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "distance",
+    "value": "1140",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.14,
+    "origin": "adopted",
+    "cited": "Choi et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1140"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0004,
+    "origin": "adopted",
+    "cited": "Smith et al. 2009",
+    "note": "intro also quotes ~2-4e-4",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "radius",
+    "value": "1.0e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Wittkowski et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1014"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "systemic_velocity",
+    "value": "19",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 19,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "19"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "current_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Smith et al. 2009",
+    "note": "estimated mass",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "18",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 18,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "spherical wind in model; collimated outflows 24-45 km/s",
+    "audit": {
+     "tokens": [
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "O-rich",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "mass_loss_rate",
+    "value": "2-4e-4",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 0.0003,
+    "origin": "adopted",
+    "cited": "Smith et al. 2009",
+    "note": "introduction value",
+    "audit": {
+     "tokens": [
+      "2",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VY CMa",
+    "param": "expansion_velocity",
+    "value": "24-45",
+    "unit": "km s-1",
+    "limit": "range",
+    "numeric": 35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "collimated blue (35) and red outflows 1-3 (35, 45, 24), Table 3",
+    "audit": {
+     "tokens": [
+      "24",
+      "45"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2013,
+ "audit_summary": {
+  "exact": 3
+ }
+}

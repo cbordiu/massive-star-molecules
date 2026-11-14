@@ -1,0 +1,643 @@
+{
+ "bibcode": "2014ApJ...794...41C",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "5e986a14f4054958eddc2886ba21a6c7a995a5d7bc6cd30c7d1150f2f099161c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 77135,
+    "sha256": "8e3a23adb3abf037cf6ae17531f61f2f5b77abc17ed09729e937707423d3e6b7"
+   }
+  },
+  "source_sha256": "8e3a23adb3abf037cf6ae17531f61f2f5b77abc17ed09729e937707423d3e6b7",
+  "started": "2026-11-14T13:19:14+00:00",
+  "finished": "2026-11-14T13:19:58+00:00",
+  "conversation_id": "ad01840b-ef9f-4dc0-b8c1-14bdbb5acbf8",
+  "usage": {
+   "input_tokens": 38047,
+   "output_tokens": 4232,
+   "thinking_tokens": 1352,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 33258,
+   "total_tokens": 42279,
+   "cost_usd": 0.3516694
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-14T13:19:48+00:00",
+    "seconds": 34.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "ad01840b-ef9f-4dc0-b8c1-14bdbb5acbf8",
+    "usage": {
+     "input_tokens": 38047,
+     "output_tokens": 4232,
+     "thinking_tokens": 1352,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 33258,
+     "total_tokens": 42279,
+     "cost_usd": 0.3516694
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "d5a3679d58e502c75086011da9c641a9d382b9072232c0981b5747086ae2bd8b",
+   "notes": "Added the binarity statement for λVel (single star). No molecular species or quantities were missing.",
+   "added": [
+    "parameter λVel binarity=single (free of the effects of binarity)"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-14T13:19:58+00:00",
+     "seconds": 10.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "d12b0524-dee0-4fad-9b08-c2f8d1aedf96",
+     "usage": {
+      "input_tokens": 68731,
+      "output_tokens": 889,
+      "thinking_tokens": 306,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 65422,
+      "total_tokens": 69620,
+      "cost_usd": 0.5418253999999999
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2014ApJ...794...41C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own HST COS detection of fluorescent CO and H2 emission from the K supergiant λ Vel, which it places in the lowest levels of the outflowing wind.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.2",
+    "quote": "Atomic fluorescence is identified in Oi, S i, Cl i, Cr ii, and especially Fe ii, while molecular fluorescence is detected in CO and H2."
+   }
+  },
+  "targets": [
+   "λVel"
+  ],
+  "paper_notes": "The paper presents an HST COS G130M far-UV spectrum (1326–1467 Å) of the K4 Ib-II supergiant λ Vel. It detects fluorescent CO (A-X) and H2 (Lyman band) emission lines, which it places near the base of the wind, and finds no circumstellar CO (A-X) absorption bands. Only per-line fluxes and velocities are given, so no quantities were extracted; α Boo and α Ori are comparison stars only.",
+  "observations": [
+   {
+    "targets": [
+     "λVel"
+    ],
+    "facility": "HST COS G130M (FUV, segment A only)",
+    "spectral_coverage": "1326.0-1467.0Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The COS observation of λVel was a single detector segment, 1350.38 s exposure covering 140Å (1326.0-1467.0Å) of the far-ultraviolet spectrum with the PSA/G130M aperture/ grating."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "λVel",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "11-2 R21",
+     "11-2 Q19",
+     "9-1 Q8",
+     "9-1 Q9",
+     "9-1 Q12",
+     "13-3 Q26",
+     "9-1 P14",
+     "11-2 Q25",
+     "11-2 P25",
+     "9-1 Q22",
+     "9-1 P23",
+     "9-1 P24",
+     "11-3 R21",
+     "11-3 Q19",
+     "9-2 R4",
+     "11-3 R23",
+     "9-2 Q8",
+     "9-2 Q9",
+     "9-2 Q12",
+     "9-2 P13",
+     "11-3 P23",
+     "9-2 Q19",
+     "9-2 Q22",
+     "9-2 P20",
+     "9-2 P24",
+     "9-2 P27",
+     "11-4 R21",
+     "11-4 R23",
+     "9-3 R4",
+     "9-3 R11",
+     "9-3 Q8",
+     "9-3 Q9",
+     "9-3 R18",
+     "9-3 P13",
+     "9-3 Q19",
+     "9-3 Q22",
+     "9-3 P24",
+     "11-5 R21"
+    ],
+    "region": "Fluorescent (A-X) emission pumped by O i 1300 triplet. It forms slightly above the chromosphere, in the lowest levels of the outflowing wind (blueshifted 3.3 km/s relative to the atomic emission lines). No circumstellar CO (A-X) absorption bands are seen.",
+    "facility": "HST COS G130M",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "Atomic fluorescence is identified in Oi, S i, Cl i, Cr ii, and especially Fe ii, while molecular fluorescence is detected in CO and H2."
+    }
+   },
+   {
+    "target": "λVel",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "0-4 R1",
+     "0-4 P2",
+     "0-4 P3",
+     "4-6 R3",
+     "3-4 R16",
+     "1-4 P11",
+     "1-5 P5",
+     "0-4 R11",
+     "0-5 P3",
+     "1-5 P8",
+     "1-6 R3",
+     "3-7 R2",
+     "1-6 P5",
+     "0-6 P1",
+     "0-6 P2",
+     "0-6 P3",
+     "1-6 P8"
+    ],
+    "region": "Fluorescent Lyman-band emission pumped by H i Lyα. It forms near the base of the wind acceleration (blueshifted 3.3 km/s relative to the atomic emission lines).",
+    "facility": "HST COS G130M",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "By a similar process as for Fe ii and Cr ii, molecular hydrogen is pumped from an excited vibrational level in its ground electronic state, producing the Lyman band emission spectrum shortward of 1650 Å."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "λVel",
+    "param": "spectral_type",
+    "value": "K4 Ib-II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "λVel",
+    "param": "teff",
+    "value": "3800-4000",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 3900,
+    "origin": "adopted",
+    "cited": "Carpenter et al. (1994)",
+    "note": "from VJK colors"
+   },
+   {
+    "target": "λVel",
+    "param": "teff",
+    "value": "3820",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3820,
+    "origin": "adopted",
+    "cited": "Blackwell & Shallis (1977)",
+    "note": "Table 1 value"
+   },
+   {
+    "target": "λVel",
+    "param": "current_mass",
+    "value": "7",
+    "unit": "M⊙",
+    "limit": "none",
+    "numeric": 7,
+    "origin": "adopted",
+    "cited": "Carpenter et al. (1994)",
+    "note": ""
+   },
+   {
+    "target": "λVel",
+    "param": "radius",
+    "value": "210",
+    "unit": "R⊙",
+    "limit": "none",
+    "numeric": 210,
+    "origin": "adopted",
+    "cited": "Carpenter et al. (1994)",
+    "note": ""
+   },
+   {
+    "target": "λVel",
+    "param": "luminosity",
+    "value": "3.9",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 3.9,
+    "origin": "adopted",
+    "cited": "Carpenter et al. (1994)",
+    "note": "implied by mass and radius"
+   },
+   {
+    "target": "λVel",
+    "param": "systemic_velocity",
+    "value": "17.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.6,
+    "origin": "adopted",
+    "cited": "Gontcharov 2006",
+    "note": "± 0.3 km/s"
+   },
+   {
+    "target": "λVel",
+    "param": "expansion_velocity",
+    "value": "45",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "wind terminal velocity from SEI fit to C ii 1334 (2010 epoch)"
+   },
+   {
+    "target": "λVel",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Carpenter et al. 1999",
+    "note": "terminal wind speed from 1994 GHRS data"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2014ApJ...794...41C\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own HST COS detection of fluorescent CO and H2 emission from the K supergiant λ Vel, which it places in the lowest levels of the outflowing wind.\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.2\",\"quote\":\"Atomic fluorescence is identified in Oi, S i, Cl i, Cr ii, and especially Fe ii, while molecular fluorescence is detected in CO and H2.\"}},\"targets\":[\"λVel\"],\"paper_notes\":\"The paper presents an HST COS G130M far-UV spectrum (1326–1467 Å) of the K4 Ib-II supergiant λ Vel. It detects fluorescent CO (A-X) and H2 (Lyman band) emission lines, which it places near the base of the wind, and finds no circumstellar CO (A-X) absorption bands. Only per-line fluxes and velocities are given, so no quantities were extracted; α Boo and α Ori are comparison stars only.\",\"observations\":[{\"targets\":[\"λVel\"],\"facility\":\"HST COS G130M (FUV, segment A only)\",\"spectral_coverage\":\"1326.0-1467.0Å\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"The COS observation of λVel was a single detector segment, 1350.38 s exposure covering 140Å (1326.0-1467.0Å) of the far-ultraviolet spectrum with the PSA/G130M aperture/ grating.\"}}],\"records\":[{\"target\":\"λVel\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"11-2 R21\",\"11-2 Q19\",\"9-1 Q8\",\"9-1 Q9\",\"9-1 Q12\",\"13-3 Q26\",\"9-1 P14\",\"11-2 Q25\",\"11-2 P25\",\"9-1 Q22\",\"9-1 P23\",\"9-1 P24\",\"11-3 R21\",\"11-3 Q19\",\"9-2 R4\",\"11-3 R23\",\"9-2 Q8\",\"9-2 Q9\",\"9-2 Q12\",\"9-2 P13\",\"11-3 P23\",\"9-2 Q19\",\"9-2 Q22\",\"9-2 P20\",\"9-2 P24\",\"9-2 P27\",\"11-4 R21\",\"11-4 R23\",\"9-3 R4\",\"9-3 R11\",\"9-3 Q8\",\"9-3 Q9\",\"9-3 R18\",\"9-3 P13\",\"9-3 Q19\",\"9-3 Q22\",\"9-3 P24\",\"11-5 R21\"],\"region\":\"Fluorescent (A-X) emission pumped by O i 1300 triplet. It forms slightly above the chromosphere, in the lowest levels of the outflowing wind (blueshifted 3.3 km/s relative to the atomic emission lines). No circumstellar CO (A-X) absorption bands are seen.\",\"facility\":\"HST COS G130M\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.2\",\"quote\":\"Atomic fluorescence is identified in Oi, S i, Cl i, Cr ii, and especially Fe ii, while molecular fluorescence is detected in CO and H2.\"}},{\"target\":\"λVel\",\"species\":\"H2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"0-4 R1\",\"0-4 P2\",\"0-4 P3\",\"4-6 R3\",\"3-4 R16\",\"1-4 P11\",\"1-5 P5\",\"0-4 R11\",\"0-5 P3\",\"1-5 P8\",\"1-6 R3\",\"3-7 R2\",\"1-6 P5\",\"0-6 P1\",\"0-6 P2\",\"0-6 P3\",\"1-6 P8\"],\"region\":\"Fluorescent Lyman-band emission pumped by H i Lyα. It forms near the base of the wind acceleration (blueshifted 3.3 km/s relative to the atomic emission lines).\",\"facility\":\"HST COS G130M\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.2\",\"quote\":\"By a similar process as for Fe ii and Cr ii, molecular hydrogen is pumped from an excited vibrational level in its ground electronic state, producing the Lyman band emission spectrum shortward of 1650 Å.\"}}],\"stellar_parameters\":[{\"target\":\"λVel\",\"param\":\"spectral_type\",\"value\":\"K4 Ib-II\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"λVel\",\"param\":\"teff\",\"value\":\"3800-4000\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":3900,\"origin\":\"adopted\",\"cited\":\"Carpenter et al. (1994)\",\"note\":\"from VJK colors\"},{\"target\":\"λVel\",\"param\":\"teff\",\"value\":\"3820\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3820,\"origin\":\"adopted\",\"cited\":\"Blackwell & Shallis (1977)\",\"note\":\"Table 1 value\"},{\"target\":\"λVel\",\"param\":\"current_mass\",\"value\":\"7\",\"unit\":\"M⊙\",\"limit\":\"none\",\"numeric\":7,\"origin\":\"adopted\",\"cited\":\"Carpenter et al. (1994)\",\"note\":\"\"},{\"target\":\"λVel\",\"param\":\"radius\",\"value\":\"210\",\"unit\":\"R⊙\",\"limit\":\"none\",\"numeric\":210,\"origin\":\"adopted\",\"cited\":\"Carpenter et al. (1994)\",\"note\":\"\"},{\"target\":\"λVel\",\"param\":\"luminosity\",\"value\":\"3.9\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":3.9,\"origin\":\"adopted\",\"cited\":\"Carpenter et al. (1994)\",\"note\":\"implied by mass and radius\"},{\"target\":\"λVel\",\"param\":\"systemic_velocity\",\"value\":\"17.6\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":17.6,\"origin\":\"adopted\",\"cited\":\"Gontcharov 2006\",\"note\":\"± 0.3 km/s\"},{\"target\":\"λVel\",\"param\":\"expansion_velocity\",\"value\":\"45\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":45,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"wind terminal velocity from SEI fit to C ii 1334 (2010 epoch)\"},{\"target\":\"λVel\",\"param\":\"expansion_velocity\",\"value\":\"30\",\"unit\":\"km s-1\",\"limit\":\"approx\",\"numeric\":30,\"origin\":\"adopted\",\"cited\":\"Carpenter et al. 1999\",\"note\":\"terminal wind speed from 1994 GHRS data\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2014ApJ...794...41C",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own HST COS detection of fluorescent CO and H2 emission from the K supergiant λ Vel, which it places in the lowest levels of the outflowing wind.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.2",
+    "quote": "Atomic fluorescence is identified in Oi, S i, Cl i, Cr ii, and especially Fe ii, while molecular fluorescence is detected in CO and H2."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 7
+   }
+  },
+  "targets": [
+   "λVel"
+  ],
+  "paper_notes": "The paper presents an HST COS G130M far-UV spectrum (1326–1467 Å) of the K4 Ib-II supergiant λ Vel. It detects fluorescent CO (A-X) and H2 (Lyman band) emission lines, which it places near the base of the wind, and finds no circumstellar CO (A-X) absorption bands. Only per-line fluxes and velocities are given, so no quantities were extracted; α Boo and α Ori are comparison stars only.",
+  "observations": [
+   {
+    "targets": [
+     "λVel"
+    ],
+    "facility": "HST COS G130M (FUV, segment A only)",
+    "spectral_coverage": "1326.0-1467.0Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "The COS observation of λVel was a single detector segment, 1350.38 s exposure covering 140Å (1326.0-1467.0Å) of the far-ultraviolet spectrum with the PSA/G130M aperture/ grating."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "λVel",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "11-2 R21",
+     "11-2 Q19",
+     "9-1 Q8",
+     "9-1 Q9",
+     "9-1 Q12",
+     "13-3 Q26",
+     "9-1 P14",
+     "11-2 Q25",
+     "11-2 P25",
+     "9-1 Q22",
+     "9-1 P23",
+     "9-1 P24",
+     "11-3 R21",
+     "11-3 Q19",
+     "9-2 R4",
+     "11-3 R23",
+     "9-2 Q8",
+     "9-2 Q9",
+     "9-2 Q12",
+     "9-2 P13",
+     "11-3 P23",
+     "9-2 Q19",
+     "9-2 Q22",
+     "9-2 P20",
+     "9-2 P24",
+     "9-2 P27",
+     "11-4 R21",
+     "11-4 R23",
+     "9-3 R4",
+     "9-3 R11",
+     "9-3 Q8",
+     "9-3 Q9",
+     "9-3 R18",
+     "9-3 P13",
+     "9-3 Q19",
+     "9-3 Q22",
+     "9-3 P24",
+     "11-5 R21"
+    ],
+    "region": "Fluorescent (A-X) emission pumped by O i 1300 triplet. It forms slightly above the chromosphere, in the lowest levels of the outflowing wind (blueshifted 3.3 km/s relative to the atomic emission lines). No circumstellar CO (A-X) absorption bands are seen.",
+    "facility": "HST COS G130M",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "Atomic fluorescence is identified in Oi, S i, Cl i, Cr ii, and especially Fe ii, while molecular fluorescence is detected in CO and H2."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "λVel",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "0-4 R1",
+     "0-4 P2",
+     "0-4 P3",
+     "4-6 R3",
+     "3-4 R16",
+     "1-4 P11",
+     "1-5 P5",
+     "0-4 R11",
+     "0-5 P3",
+     "1-5 P8",
+     "1-6 R3",
+     "3-7 R2",
+     "1-6 P5",
+     "0-6 P1",
+     "0-6 P2",
+     "0-6 P3",
+     "1-6 P8"
+    ],
+    "region": "Fluorescent Lyman-band emission pumped by H i Lyα. It forms near the base of the wind acceleration (blueshifted 3.3 km/s relative to the atomic emission lines).",
+    "facility": "HST COS G130M",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.2",
+     "quote": "By a similar process as for Fe ii and Cr ii, molecular hydrogen is pumped from an excited vibrational level in its ground electronic state, producing the Lyman band emission spectrum shortward of 1650 Å."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "λVel",
+    "param": "spectral_type",
+    "value": "K4 Ib-II",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "λVel",
+    "param": "teff",
+    "value": "3800-4000",
+    "unit": "K",
+    "limit": "range",
+    "numeric": 3900,
+    "origin": "adopted",
+    "cited": "Carpenter et al. (1994)",
+    "note": "from VJK colors",
+    "audit": {
+     "tokens": [
+      "3800",
+      "4000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "λVel",
+    "param": "teff",
+    "value": "3820",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3820,
+    "origin": "adopted",
+    "cited": "Blackwell & Shallis (1977)",
+    "note": "Table 1 value",
+    "audit": {
+     "tokens": [
+      "3820"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "λVel",
+    "param": "current_mass",
+    "value": "7",
+    "unit": "M⊙",
+    "limit": "none",
+    "numeric": 7,
+    "origin": "adopted",
+    "cited": "Carpenter et al. (1994)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "λVel",
+    "param": "radius",
+    "value": "210",
+    "unit": "R⊙",
+    "limit": "none",
+    "numeric": 210,
+    "origin": "adopted",
+    "cited": "Carpenter et al. (1994)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "210"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "λVel",
+    "param": "luminosity",
+    "value": "3.9",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 3.9,
+    "origin": "adopted",
+    "cited": "Carpenter et al. (1994)",
+    "note": "implied by mass and radius",
+    "audit": {
+     "tokens": [
+      "3.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "λVel",
+    "param": "systemic_velocity",
+    "value": "17.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 17.6,
+    "origin": "adopted",
+    "cited": "Gontcharov 2006",
+    "note": "± 0.3 km/s",
+    "audit": {
+     "tokens": [
+      "17.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "λVel",
+    "param": "expansion_velocity",
+    "value": "45",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 45,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "wind terminal velocity from SEI fit to C ii 1334 (2010 epoch)",
+    "audit": {
+     "tokens": [
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "λVel",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "approx",
+    "numeric": 30,
+    "origin": "adopted",
+    "cited": "Carpenter et al. 1999",
+    "note": "terminal wind speed from 1994 GHRS data",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "λVel",
+    "param": "binarity",
+    "value": "single (free of the effects of binarity)",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Contrasted with the binary ζ Aur A",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2014,
+ "audit_summary": {
+  "exact": 2
+ }
+}

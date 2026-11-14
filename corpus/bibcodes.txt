@@ -225,14 +225,17 @@
 2009ApJ...694L..59T  vy-cma                                   # Millimeter Detection of AlO (X <SUP>2</SUP>Σ<SUP>+</SUP>): Metal Oxide
 2009ApJ...695.1604Z  vy-cma,nml-cyg                           # Carbon Chemistry in the Envelope of VY Canis Majoris: Implications for
 2009ApJ...697..409D  irc-+10420                               # Probing the Mass-Loss History of the Yellow Hypergiant IRC+10420
+2009ApJS..181..473N  eta-car                                  # Eta Carinae Across the 2003.5 Minimum: Analysis in the Visible and Nea
 2009BAAA...52..139D  hd-86161                                 # Gas molecular en la nebulosa anillo alrededor de WR 16
 2009MNRAS.395.2045V  hd-219460b                               # Multifrequency study of the ring nebula SG13
+2009PhST..134a4002N  eta-car                                  # Eta Carinae: an Astrophysical Laboratory
 2010A&A...510A..80P  vy-cma                                   # The ISO Long Wavelength Spectrometer line spectrum of VY Canis Majoris
 2010A&A...511A..51C  vx-sgr                                   # VLTI/AMBER spectro-interferometric imaging of VX Sagittarii's inhomoge
 2010A&A...518L.145R  vy-cma                                   # PACS and SPIRE spectroscopy of the red supergiant VY CMa
 2010A&A...521L...7M  vy-cma,irc-+10420                        # Herschel/HIFI deepens the circumstellar NH<SUB>3</SUB> enigma
 2010A&A...521L..51H  vy-cma                                   # Polarisation observations of VY Canis Majoris H<SUB>2</SUB>O 5<SUB>32<
 2010A&A...523A..18D  nml-cyg,alf-ori,vy-cma,vx-sgr,mu-cep,irc-+10420,hd-179821,alf-sco # Probing the mass-loss history of AGB and red supergiant stars from CO 
+2010A&A...524A..99S  s-per,vx-sgr                             # Outburst OH maser activity in the envelopes of S Persei and VX Sagitta
 2010AJ....139.1553V  iras-f00486-7308                         # A Spitzer Space Telescope Far-infrared Spectral Atlas of Compact Sourc
 2010ApJ...712L..93T  vy-cma                                   # Exotic Metal Molecules in Oxygen-rich Envelopes: Detection of AlOH (X<
 2010ApJ...713..429J  iras-20298+4011                          # Multiple Shells Around G79.29+0.46 Revealed from Near-IR to Millimeter
@@ -249,6 +252,8 @@
 2011A&A...532A.138T  v838-mon                                 # High-resolution optical spectroscopy of V838 Monocerotis in 2009
 2011AJ....141..202A  eta-car                                  # Penetrating the Homunculus—Near-Infrared Adaptive Optics Images of Eta
 2011ApJ...728..149V  vx-sgr                                   # Magnetic Fields in Evolved Stars: Imaging the Polarized Emission of Hi
+2011ApJ...743...36P  nml-cyg                                  # Circumstellar Ion-Molecule Chemistry: Observations of HCO<SUP>+</SUP> 
+2011JApA...32..261S  vx-sgr                                   # Pumping Mechanisms for SiO Masers around VX Sgr
 2012A&A...538A...6W  hd-327083                                # VLTI/AMBER observations of the binary B[e] supergiant HD 327083
 2012A&A...538A..14P  v481-sct                                 # The molecular gas around the luminous blue variable star G24.73+0.69
 2012A&A...540A.121D  hd-117688                                # NANTEN <SUP>12</SUP>CO (J = 1 → 0) observations around the star WR 55
@@ -260,6 +265,7 @@
 2012A&A...545A..89V  hd-168206                                # Molecular gas toward G18.8+1.8
 2012A&A...545A..99T  nml-cyg,alf-ori,irc-+10420,hd-179821     # Herschel/HIFI observations of red supergiants and yellow hypergiants. 
 2012A&A...546A..16R  vx-sgr,s-per                             # Evolved star water maser cloud size determined by star size
+2012A&A...548A..72C  cpd-52-9243                              # Observational constraints for the circumstellar disk of the B[e] star 
 2012AJ....144...36O  alf-ori                                  # CARMA CO(J = 2 - 1) Observations of the Circumstellar Envelope of Bete
 2012ApJ...744...23Z  vy-cma                                   # Distance and Kinematics of the Red Hypergiant VY CMa: Very Long Baseli
 2012ApJ...746...42F  vy-cma                                   # Arcsecond Resolution Mapping of Sulfur Dioxide Emission in the Circums
@@ -281,6 +287,7 @@
 2013A&A...559L...8P  vy-cma                                   # Silicon isotopic abundance toward evolved stars and its application fo
 2013A&A...560L...2Q  irc-+10420                               # Detection of circumstellar nitric oxide. Enhanced nitrogen abundance i
 2013ApJ...774..107K  pz-cas                                   # Distance and Proper Motion Measurement of the Red Supergiant, PZ Cas, 
+2013ApJ...778...22A  vy-cma                                   # Sulfur Chemistry in the Envelope of VY Canis Majoris: Detailed Analysi
 2013ApJS..209...38K  vy-cma                                   # An Interferometric Spectral Line and Imaging Survey of VY Canis Majori
 2013MNRAS.436.1708R  vy-cma                                   # Simultaneous VLBA polarimetric observations of the v = {1,2} J = 1-0 a
 2014A&A...561A..47O  vy-cma,vx-sgr,alf-her                    # High spectral resolution spectroscopy of the SiO fundamental lines in 
@@ -291,6 +298,8 @@
 2014ApJ...780L..10K  ba-1-47,amb2011-hii-3520,ba-1-425,basw-19 # Discovery of the First B[e] Supergiants in M 31
 2014ApJ...784L..21P  iras-20298+4011                          # A Luminous Blue Variable Star Interacting with a Nearby Infrared Dark 
 2014ApJ...787L...8P  eta-car                                  # Light Echoes from η Carinae's Great Eruption: Spectrophotometric Evolu
+2014ApJ...794...41C  lam-vel                                  # An HST COS "SNAPshot" Spectrum of the K Supergiant λ Vel (K4Ib-II)
+2014JApA...35..539S  vx-sgr                                   # Outward Motions of SiO Masers around VX Sgr
 2014MNRAS.437..532M  vy-cma                                   # Herschel SPIRE and PACS observations of the red supergiant VY CMa: ana
 2014MNRAS.437..843G  irc-10414                                # IRC -10414: a bow-shock-producing red supergiant star
 2014MNRAS.442.3316S  eta-car                                  # The three-dimensional structure of the Eta Carinae Homunculus

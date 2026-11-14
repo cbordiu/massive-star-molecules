@@ -4969,7 +4969,7 @@
   "page": "618",
   "doi": "10.1086/589135",
   "arxiv": null,
-  "citations": 103,
+  "citations": 104,
   "stars": [
    "vy-cma"
   ],
@@ -5298,6 +5298,28 @@
   "control": false
  },
  {
+  "bibcode": "2009ApJS..181..473N",
+  "title": "Eta Carinae Across the 2003.5 Minimum: Analysis in the Visible and Near-Infrared Spectral Region",
+  "year": 2009,
+  "first_author": "Nielsen, K. E.",
+  "second_author": "Kober, G. Vieira",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal Supplement Series",
+  "volume": "181",
+  "page": "473",
+  "doi": "10.1088/0067-0049/181/2/473",
+  "arxiv": "0901.0707",
+  "citations": 8,
+  "stars": [
+   "eta-car"
+  ],
+  "target_ids": {
+   "η Car": "eta-car"
+  },
+  "search_year": 2009,
+  "control": false
+ },
+ {
   "bibcode": "2009BAAA...52..139D",
   "title": "Gas molecular en la nebulosa anillo alrededor de WR 16",
   "year": 2009,
@@ -5337,6 +5359,28 @@
   ],
   "target_ids": {
    "WR157": "hd-219460b"
+  },
+  "search_year": 2009,
+  "control": false
+ },
+ {
+  "bibcode": "2009PhST..134a4002N",
+  "title": "Eta Carinae: an Astrophysical Laboratory",
+  "year": 2009,
+  "first_author": "Nielsen, Krister E.",
+  "second_author": "Gull, Theodore R.",
+  "n_authors": 2,
+  "journal": "Physica Scripta Volume T",
+  "volume": "134",
+  "page": "014002",
+  "doi": "10.1088/0031-8949/2009/T134/014002",
+  "arxiv": null,
+  "citations": 1,
+  "stars": [
+   "eta-car"
+  ],
+  "target_ids": {
+   "Eta Carinae": "eta-car"
   },
   "search_year": 2009,
   "control": false
@@ -5485,6 +5529,30 @@
    "IRC +10420": "irc-+10420",
    "AFGL 2343": "hd-179821",
    "Alpha Sco": "alf-sco"
+  },
+  "search_year": 2010,
+  "control": false
+ },
+ {
+  "bibcode": "2010A&A...524A..99S",
+  "title": "Outburst OH maser activity in the envelopes of S Persei and VX Sagittarii *",
+  "year": 2010,
+  "first_author": "Szymczak, M.",
+  "second_author": "Wolak, P.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "524",
+  "page": "A99",
+  "doi": "10.1051/0004-6361/201014810",
+  "arxiv": null,
+  "citations": 2,
+  "stars": [
+   "s-per",
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "S Per": "s-per",
+   "VX Sgr": "vx-sgr"
   },
   "search_year": 2010,
   "control": false
@@ -5866,6 +5934,50 @@
   "doi": "10.1088/0004-637X/728/2/149",
   "arxiv": "1101.1960",
   "citations": 49,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
+  },
+  "search_year": 2011,
+  "control": false
+ },
+ {
+  "bibcode": "2011ApJ...743...36P",
+  "title": "Circumstellar Ion-Molecule Chemistry: Observations of HCO<SUP>+</SUP> in the Envelopes of O-rich Stars and IRC+10216",
+  "year": 2011,
+  "first_author": "Pulliam, R. L.",
+  "second_author": "Edwards, J. L.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "743",
+  "page": "36",
+  "doi": "10.1088/0004-637X/743/1/36",
+  "arxiv": null,
+  "citations": 38,
+  "stars": [
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 2011,
+  "control": false
+ },
+ {
+  "bibcode": "2011JApA...32..261S",
+  "title": "Pumping Mechanisms for SiO Masers around VX Sgr",
+  "year": 2011,
+  "first_author": "Su, J. B.",
+  "second_author": "Shen, Z.-Q.",
+  "n_authors": 6,
+  "journal": "Journal of Astrophysics and Astronomy",
+  "volume": "32",
+  "page": "261",
+  "doi": "10.1007/s12036-011-9002-y",
+  "arxiv": null,
+  "citations": 0,
   "stars": [
    "vx-sgr"
   ],
@@ -6293,6 +6405,28 @@
   "target_ids": {
    "VX Sgr": "vx-sgr",
    "S Per": "s-per"
+  },
+  "search_year": 2012,
+  "control": false
+ },
+ {
+  "bibcode": "2012A&A...548A..72C",
+  "title": "Observational constraints for the circumstellar disk of the B[e] star CPD-52 9243",
+  "year": 2012,
+  "first_author": "Cidale, L. S.",
+  "second_author": "Borges Fernandes, M.",
+  "n_authors": 10,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "548",
+  "page": "A72",
+  "doi": "10.1051/0004-6361/201220120",
+  "arxiv": null,
+  "citations": 40,
+  "stars": [
+   "cpd-52-9243"
+  ],
+  "target_ids": {
+   "CPD-52 9243": "cpd-52-9243"
   },
   "search_year": 2012,
   "control": false
@@ -6818,6 +6952,28 @@
   "control": false
  },
  {
+  "bibcode": "2013ApJ...778...22A",
+  "title": "Sulfur Chemistry in the Envelope of VY Canis Majoris: Detailed Analysis of SO and SO<SUB>2</SUB> Emission",
+  "year": 2013,
+  "first_author": "Adande, G. R.",
+  "second_author": "Edwards, J. L.",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal",
+  "volume": "778",
+  "page": "22",
+  "doi": "10.1088/0004-637X/778/1/22",
+  "arxiv": null,
+  "citations": 24,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2013,
+  "control": false
+ },
+ {
   "bibcode": "2013ApJS..209...38K",
   "title": "An Interferometric Spectral Line and Imaging Survey of VY Canis Majoris in the 345 GHz Band",
   "year": 2013,
@@ -7043,6 +7199,50 @@
   ],
   "target_ids": {
    "η Carinae": "eta-car"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014ApJ...794...41C",
+  "title": "An HST COS \"SNAPshot\" Spectrum of the K Supergiant λ Vel (K4Ib-II)",
+  "year": 2014,
+  "first_author": "Carpenter, Kenneth G.",
+  "second_author": "Ayres, Thomas R.",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "794",
+  "page": "41",
+  "doi": "10.1088/0004-637X/794/1/41",
+  "arxiv": null,
+  "citations": 9,
+  "stars": [
+   "lam-vel"
+  ],
+  "target_ids": {
+   "λVel": "lam-vel"
+  },
+  "search_year": 2014,
+  "control": false
+ },
+ {
+  "bibcode": "2014JApA...35..539S",
+  "title": "Outward Motions of SiO Masers around VX Sgr",
+  "year": 2014,
+  "first_author": "Su, J. B.",
+  "second_author": "Shen, Z.-Q.",
+  "n_authors": 4,
+  "journal": "Journal of Astrophysics and Astronomy",
+  "volume": "35",
+  "page": "539",
+  "doi": "10.1007/s12036-014-9280-2",
+  "arxiv": null,
+  "citations": 0,
+  "stars": [
+   "vx-sgr"
+  ],
+  "target_ids": {
+   "VX Sgr": "vx-sgr"
   },
   "search_year": 2014,
   "control": false
@@ -8401,7 +8601,7 @@
   "page": "A32",
   "doi": "10.1051/0004-6361/202141526",
   "arxiv": "2106.07427",
-  "citations": 40,
+  "citations": 41,
   "stars": [
    "v838-mon"
   ],
@@ -8513,7 +8713,7 @@
   "page": "A94",
   "doi": "10.1051/0004-6361/202140431",
   "arxiv": "2112.04399",
-  "citations": 53,
+  "citations": 52,
   "stars": [
    "ah-sco",
    "kw-sgr",
@@ -8833,7 +9033,7 @@
   "page": "L1",
   "doi": "10.3847/2041-8213/ace7cb",
   "arxiv": null,
-  "citations": 20,
+  "citations": 19,
   "stars": [
    "vy-cma"
   ],
@@ -8909,7 +9109,7 @@
   "page": "A17",
   "doi": "10.1051/0004-6361/202244635",
   "arxiv": "2303.09385",
-  "citations": 49,
+  "citations": 48,
   "stars": [
    "fmr2006-1",
    "fmr2006-2",
@@ -9153,7 +9353,7 @@
   "page": "A179",
   "doi": "10.1051/0004-6361/202554748",
   "arxiv": "2505.02643",
-  "citations": 10,
+  "citations": 9,
   "stars": [
    "nml-cyg"
   ],
@@ -9515,7 +9715,7 @@
   "page": "stag012",
   "doi": "10.1093/mnras/stag012",
   "arxiv": "2601.02057",
-  "citations": 8,
+  "citations": 7,
   "stars": [
    "woh-g-64"
   ],

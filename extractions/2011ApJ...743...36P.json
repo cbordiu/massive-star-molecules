@@ -1,0 +1,877 @@
+{
+ "bibcode": "2011ApJ...743...36P",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d03dfdb60570bfdbc5976902100b2ce461062019554ea4cc32c85660f14a9891",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 46855,
+    "sha256": "cda82e8a10e7c546c5282aee7ab9404aecedcb7a0a975b13ecdbe59cb93ea3f1"
+   }
+  },
+  "source_sha256": "cda82e8a10e7c546c5282aee7ab9404aecedcb7a0a975b13ecdbe59cb93ea3f1",
+  "started": "2026-11-14T13:15:16+00:00",
+  "finished": "2026-11-14T13:16:13+00:00",
+  "conversation_id": "ed406ac1-fffe-4c81-a229-edd6d0fce1d1",
+  "usage": {
+   "input_tokens": 29579,
+   "output_tokens": 4889,
+   "thinking_tokens": 1729,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 24790,
+   "total_tokens": 34468,
+   "cost_usd": 0.2970654
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-14T13:15:54+00:00",
+    "seconds": 38.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "ed406ac1-fffe-4c81-a229-edd6d0fce1d1",
+    "usage": {
+     "input_tokens": 29579,
+     "output_tokens": 4889,
+     "thinking_tokens": 1729,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 24790,
+     "total_tokens": 34468,
+     "cost_usd": 0.2970654
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8bb5a142e1dcf54a439ba66760e1568b614510795614ea32ea5c53271eb4dd61",
+   "notes": "Added the modelled HCO+ distribution radius (9.5e16 cm, Table 5) for NML Cyg; no other species, quantities or stellar parameters were missing.",
+   "added": [
+    "quantity NML Cyg HCO+ other=9.5e16"
+   ],
+   "attempts": [
+    {
+     "at": "2026-11-14T13:16:13+00:00",
+     "seconds": 18.4,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "3f0243f2-9f52-4635-bfb8-6144a774869f",
+     "usage": {
+      "input_tokens": 52788,
+      "output_tokens": 1556,
+      "thinking_tokens": 746,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 49479,
+      "total_tokens": 54344,
+      "cost_usd": 0.42762140000000004
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2011ApJ...743...36P",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own ARO detections of HCO+, SO2 and CO toward the red supergiant NML Cyg's envelope; the other targets are AGB stars and are not eligible.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "HCO + was conclusively detected in the envelopes of all four oxygen-rich stars observed (NML Cyg, IK Tau, TX Cam, and W Hya), as well as IRC + 10216."
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper uses ARO 12 m and SMT millimetre observations of HCO+ toward O-rich envelopes and IRC+10216, with non-LTE modelling of abundances. Only the red supergiant NML Cyg is eligible, so records were extracted for HCO+ and for the SO2 and CO lines this paper observes toward it. The AGB stars (IK Tau, TX Cam, W Hya, IRC+10216) were excluded.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO 12 m 3 mm",
+    "spectral_coverage": "3 mm HI: 82-115 GHz",
+    "sensitivity": "",
+    "beam": "70\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "one at 2 mm and the other at 3 mm (3 mm HI: 82-115 GHz)"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO 12 m 2 mm",
+    "spectral_coverage": "HCO+ J=2-1 at 178375.0 MHz",
+    "sensitivity": "",
+    "beam": "35\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 2",
+     "quote": "| J = 2→1      |          178375.0 |       0.68 |          35 |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 1 mm (ALMA Band 6 SBS)",
+    "spectral_coverage": "HCO+ J=3-2 at 267557.6 MHz; SO2 at 244 and 267 GHz",
+    "sensitivity": "",
+    "beam": "28\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 2",
+     "quote": "| J = 3→2 f    |          267557.6 |       0.78 |          28 |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 0.8 mm",
+    "spectral_coverage": "HCO+ J=4-3 at 356734.2 MHz",
+    "sensitivity": "",
+    "beam": "21\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 2",
+     "quote": "| J = 4→3 g    |          356734.2 |       0.70 |          21 |"
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 691 GHz",
+    "spectral_coverage": "CO J=6-5 at 691 GHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 3 caption",
+     "quote": "observed with the ARO SMT at 244 GHz, 267 GHz, and 691 GHz, respectively"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 1→0",
+     "J = 2→1",
+     "J = 3→2",
+     "J = 4→3"
+    ],
+    "region": "bipolar red- and blueshifted outflows in the outer envelope",
+    "facility": "ARO 12 m and ARO SMT",
+    "observations": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.5e-8 - 2.8e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer (Bieging & Tafalla 1993), bipolar cone model; average 2.2e-8",
+      "components": "red- and blueshifted flows",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.1",
+       "quote": "In the supergiant NML Cyg, the abundance of HCO + is f0 ∼ 1.5-2.8 × 10 -8 , considering both red- and blueshifted flows, with an average value of 2.2 × 10 -8 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile Tgas = 270 (1e16/r)^0.5 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "|         400 | 270 ("
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "HCO + was conclusively detected in the envelopes of all four oxygen-rich stars observed (NML Cyg, IK Tau, TX Cam, and W Hya), as well as IRC + 10216."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc = 140,14 →131,13",
+     "JKa,Kc = 133,11 → 132,12",
+     "JKa,Kc = 104,6 → 103,7"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     2,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Here the JKa,Kc = 140,14 →131,13 line of SO2 at 244,254.2 MHz (lower panel) and the J = 6 → 5 transition of CO at 691,473.1 MHz (upper panel) are displayed."
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 6 → 5"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Here the JKa,Kc = 140,14 →131,13 line of SO2 at 244,254.2 MHz (lower panel) and the J = 6 → 5 transition of CO at 691,473.1 MHz (upper panel) are displayed."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "Oxygen-rich red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "2.6e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 260000000000000,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": "T*"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1700",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "modelling parameter (Table 4); ~1.7 kpc in text"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "2.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "",
+    "note": "modelling parameter, Table 4"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "0.6-7e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00038,
+    "origin": "adopted",
+    "cited": "Schuster et al. 2009; Zubko et al. 2004",
+    "note": ""
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "31",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 31,
+    "origin": "adopted",
+    "cited": "",
+    "note": "modelling parameter, Table 4"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "26",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fit blueshifted HCO+ flow"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fit redshifted HCO+ flow"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR"
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2011ApJ...743...36P\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own ARO detections of HCO+, SO2 and CO toward the red supergiant NML Cyg's envelope; the other targets are AGB stars and are not eligible.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"HCO + was conclusively detected in the envelopes of all four oxygen-rich stars observed (NML Cyg, IK Tau, TX Cam, and W Hya), as well as IRC + 10216.\"}},\"targets\":[\"NML Cyg\"],\"paper_notes\":\"The paper uses ARO 12 m and SMT millimetre observations of HCO+ toward O-rich envelopes and IRC+10216, with non-LTE modelling of abundances. Only the red supergiant NML Cyg is eligible, so records were extracted for HCO+ and for the SO2 and CO lines this paper observes toward it. The AGB stars (IK Tau, TX Cam, W Hya, IRC+10216) were excluded.\",\"observations\":[{\"targets\":[\"NML Cyg\"],\"facility\":\"ARO 12 m 3 mm\",\"spectral_coverage\":\"3 mm HI: 82-115 GHz\",\"sensitivity\":\"\",\"beam\":\"70\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"one at 2 mm and the other at 3 mm (3 mm HI: 82-115 GHz)\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"ARO 12 m 2 mm\",\"spectral_coverage\":\"HCO+ J=2-1 at 178375.0 MHz\",\"sensitivity\":\"\",\"beam\":\"35\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 2\",\"quote\":\"| J = 2→1      |          178375.0 |       0.68 |          35 |\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"ARO SMT 1 mm (ALMA Band 6 SBS)\",\"spectral_coverage\":\"HCO+ J=3-2 at 267557.6 MHz; SO2 at 244 and 267 GHz\",\"sensitivity\":\"\",\"beam\":\"28\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 2\",\"quote\":\"| J = 3→2 f    |          267557.6 |       0.78 |          28 |\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"ARO SMT 0.8 mm\",\"spectral_coverage\":\"HCO+ J=4-3 at 356734.2 MHz\",\"sensitivity\":\"\",\"beam\":\"21\\\"\",\"evidence\":{\"page\":2,\"location\":\"Table 2\",\"quote\":\"| J = 4→3 g    |          356734.2 |       0.70 |          21 |\"}},{\"targets\":[\"NML Cyg\"],\"facility\":\"ARO SMT 691 GHz\",\"spectral_coverage\":\"CO J=6-5 at 691 GHz\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":4,\"location\":\"Fig. 3 caption\",\"quote\":\"observed with the ARO SMT at 244 GHz, 267 GHz, and 691 GHz, respectively\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"HCO+\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 1→0\",\"J = 2→1\",\"J = 3→2\",\"J = 4→3\"],\"region\":\"bipolar red- and blueshifted outflows in the outer envelope\",\"facility\":\"ARO 12 m and ARO SMT\",\"observations\":[0,1,2,3],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"1.5e-8 - 2.8e-8\",\"error\":\"\",\"limit\":\"range\",\"unit\":\"relative to H2\",\"method\":\"non-LTE radiative transfer (Bieging & Tafalla 1993), bipolar cone model; average 2.2e-8\",\"components\":\"red- and blueshifted flows\",\"evidence\":{\"page\":6,\"location\":\"Sect. 5.1\",\"quote\":\"In the supergiant NML Cyg, the abundance of HCO + is f0 ∼ 1.5-2.8 × 10 -8 , considering both red- and blueshifted flows, with an average value of 2.2 × 10 -8 .\"}},{\"kind\":\"kinetic_temperature\",\"value\":\"270\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"adopted gas temperature profile Tgas = 270 (1e16/r)^0.5 (Zubko et al. 2004)\",\"evidence\":{\"page\":6,\"location\":\"Table 4\",\"quote\":\"|         400 | 270 (\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"HCO + was conclusively detected in the envelopes of all four oxygen-rich stars observed (NML Cyg, IK Tau, TX Cam, and W Hya), as well as IRC + 10216.\"}},{\"target\":\"NML Cyg\",\"species\":\"SO2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"JKa,Kc = 140,14 →131,13\",\"JKa,Kc = 133,11 → 132,12\",\"JKa,Kc = 104,6 → 103,7\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[2,3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Here the JKa,Kc = 140,14 →131,13 line of SO2 at 244,254.2 MHz (lower panel) and the J = 6 → 5 transition of CO at 691,473.1 MHz (upper panel) are displayed.\"}},{\"target\":\"NML Cyg\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 6 → 5\"],\"region\":\"\",\"facility\":\"ARO SMT\",\"observations\":[4],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Here the JKa,Kc = 140,14 →131,13 line of SO2 at 244,254.2 MHz (lower panel) and the J = 6 → 5 transition of CO at 691,473.1 MHz (upper panel) are displayed.\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"Oxygen-rich red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (1997)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"radius\",\"value\":\"2.6e14\",\"unit\":\"cm\",\"limit\":\"none\",\"numeric\":260000000000000,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (1997)\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"teff\",\"value\":\"2500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2500,\"origin\":\"adopted\",\"cited\":\"Monnier et al. (1997)\",\"note\":\"T*\"},{\"target\":\"NML Cyg\",\"param\":\"distance\",\"value\":\"1700\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.7,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"modelling parameter (Table 4); ~1.7 kpc in text\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"2.0e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0002,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"modelling parameter, Table 4\"},{\"target\":\"NML Cyg\",\"param\":\"mass_loss_rate\",\"value\":\"0.6-7e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.00038,\"origin\":\"adopted\",\"cited\":\"Schuster et al. 2009; Zubko et al. 2004\",\"note\":\"\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"31\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":31,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"modelling parameter, Table 4\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"26\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":26,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best-fit blueshifted HCO+ flow\"},{\"target\":\"NML Cyg\",\"param\":\"expansion_velocity\",\"value\":\"30\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":30,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best-fit redshifted HCO+ flow\"},{\"target\":\"NML Cyg\",\"param\":\"systemic_velocity\",\"value\":\"-5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-5,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"LSR\"},{\"target\":\"NML Cyg\",\"param\":\"current_mass\",\"value\":\"40\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":40,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2011ApJ...743...36P",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own ARO detections of HCO+, SO2 and CO toward the red supergiant NML Cyg's envelope; the other targets are AGB stars and are not eligible.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "HCO + was conclusively detected in the envelopes of all four oxygen-rich stars observed (NML Cyg, IK Tau, TX Cam, and W Hya), as well as IRC + 10216."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 3
+   }
+  },
+  "targets": [
+   "NML Cyg"
+  ],
+  "paper_notes": "The paper uses ARO 12 m and SMT millimetre observations of HCO+ toward O-rich envelopes and IRC+10216, with non-LTE modelling of abundances. Only the red supergiant NML Cyg is eligible, so records were extracted for HCO+ and for the SO2 and CO lines this paper observes toward it. The AGB stars (IK Tau, TX Cam, W Hya, IRC+10216) were excluded.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO 12 m 3 mm",
+    "spectral_coverage": "3 mm HI: 82-115 GHz",
+    "sensitivity": "",
+    "beam": "70\"",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "one at 2 mm and the other at 3 mm (3 mm HI: 82-115 GHz)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO 12 m 2 mm",
+    "spectral_coverage": "HCO+ J=2-1 at 178375.0 MHz",
+    "sensitivity": "",
+    "beam": "35\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 2",
+     "quote": "| J = 2→1      |          178375.0 |       0.68 |          35 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 1 mm (ALMA Band 6 SBS)",
+    "spectral_coverage": "HCO+ J=3-2 at 267557.6 MHz; SO2 at 244 and 267 GHz",
+    "sensitivity": "",
+    "beam": "28\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 2",
+     "quote": "| J = 3→2 f    |          267557.6 |       0.78 |          28 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 0.8 mm",
+    "spectral_coverage": "HCO+ J=4-3 at 356734.2 MHz",
+    "sensitivity": "",
+    "beam": "21\"",
+    "evidence": {
+     "page": 2,
+     "location": "Table 2",
+     "quote": "| J = 4→3 g    |          356734.2 |       0.70 |          21 |"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   },
+   {
+    "targets": [
+     "NML Cyg"
+    ],
+    "facility": "ARO SMT 691 GHz",
+    "spectral_coverage": "CO J=6-5 at 691 GHz",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 4,
+     "location": "Fig. 3 caption",
+     "quote": "observed with the ARO SMT at 244 GHz, 267 GHz, and 691 GHz, respectively"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "HCO+",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 1→0",
+     "J = 2→1",
+     "J = 3→2",
+     "J = 4→3"
+    ],
+    "region": "bipolar red- and blueshifted outflows in the outer envelope",
+    "facility": "ARO 12 m and ARO SMT",
+    "observations": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.5e-8 - 2.8e-8",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to H2",
+      "method": "non-LTE radiative transfer (Bieging & Tafalla 1993), bipolar cone model; average 2.2e-8",
+      "components": "red- and blueshifted flows",
+      "evidence": {
+       "page": 6,
+       "location": "Sect. 5.1",
+       "quote": "In the supergiant NML Cyg, the abundance of HCO + is f0 ∼ 1.5-2.8 × 10 -8 , considering both red- and blueshifted flows, with an average value of 2.2 × 10 -8 ."
+      }
+     },
+     {
+      "kind": "kinetic_temperature",
+      "value": "270",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted gas temperature profile Tgas = 270 (1e16/r)^0.5 (Zubko et al. 2004)",
+      "evidence": {
+       "page": 6,
+       "location": "Table 4",
+       "quote": "|         400 | 270 ("
+      }
+     },
+     {
+      "kind": "other",
+      "value": "9.5e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm (radius of HCO+ distribution at peak abundance, rshell)",
+      "method": "non-LTE radiative transfer (Bieging & Tafalla 1993), bipolar cone model; red and blueshifted flows",
+      "evidence": {
+       "page": 7,
+       "location": "Table 5",
+       "quote": "| NML Cyg     | 1.5-2.8 × 10 -8 b              | 9.5 × 10 16"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "HCO + was conclusively detected in the envelopes of all four oxygen-rich stars observed (NML Cyg, IK Tau, TX Cam, and W Hya), as well as IRC + 10216."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": [
+      {
+       "value": "1.5e-8 - 2.8e-8",
+       "tokens": [
+        "1.5",
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "270",
+       "tokens": [
+        "270"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 6
+       },
+       "in_quote": true
+      },
+      {
+       "value": "9.5e16",
+       "tokens": [
+        "9.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "JKa,Kc = 140,14 →131,13",
+     "JKa,Kc = 133,11 → 132,12",
+     "JKa,Kc = 104,6 → 103,7"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     2,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Here the JKa,Kc = 140,14 →131,13 line of SO2 at 244,254.2 MHz (lower panel) and the J = 6 → 5 transition of CO at 691,473.1 MHz (upper panel) are displayed."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "J = 6 → 5"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     4
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "Here the JKa,Kc = 140,14 →131,13 line of SO2 at 244,254.2 MHz (lower panel) and the J = 6 → 5 transition of CO at 691,473.1 MHz (upper panel) are displayed."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "Oxygen-rich red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "radius",
+    "value": "2.6e14",
+    "unit": "cm",
+    "limit": "none",
+    "numeric": 260000000000000,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "2.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "teff",
+    "value": "2500",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2500,
+    "origin": "adopted",
+    "cited": "Monnier et al. (1997)",
+    "note": "T*",
+    "audit": {
+     "tokens": [
+      "2500"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "distance",
+    "value": "1700",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.7,
+    "origin": "adopted",
+    "cited": "",
+    "note": "modelling parameter (Table 4); ~1.7 kpc in text",
+    "audit": {
+     "tokens": [
+      "1700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "2.0e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.0002,
+    "origin": "adopted",
+    "cited": "",
+    "note": "modelling parameter, Table 4",
+    "audit": {
+     "tokens": [
+      "2.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "mass_loss_rate",
+    "value": "0.6-7e-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.00038,
+    "origin": "adopted",
+    "cited": "Schuster et al. 2009; Zubko et al. 2004",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "0.6",
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "31",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 31,
+    "origin": "adopted",
+    "cited": "",
+    "note": "modelling parameter, Table 4",
+    "audit": {
+     "tokens": [
+      "31"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "26",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 26,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fit blueshifted HCO+ flow",
+    "audit": {
+     "tokens": [
+      "26"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "expansion_velocity",
+    "value": "30",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 30,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "best-fit redshifted HCO+ flow",
+    "audit": {
+     "tokens": [
+      "30"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "systemic_velocity",
+    "value": "-5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -5,
+    "origin": "adopted",
+    "cited": "",
+    "note": "LSR",
+    "audit": {
+     "tokens": [
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "current_mass",
+    "value": "40",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 40,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "40"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2011,
+ "audit_summary": {
+  "exact": 3
+ }
+}
