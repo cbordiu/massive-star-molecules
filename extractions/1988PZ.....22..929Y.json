@@ -1,0 +1,82 @@
+{
+ "bibcode": "1988PZ.....22..929Y",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.330 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "1aaff6388410ae31616c18bf074bd6a94df837eee0e136321efa61f44d7e589c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 2838,
+    "sha256": "941ef4128d10a08ed87e696d21e58f8f607bf984414bb3cc053686d432443644"
+   }
+  },
+  "source_sha256": "941ef4128d10a08ed87e696d21e58f8f607bf984414bb3cc053686d432443644",
+  "started": "2026-11-23T15:30:40+00:00",
+  "finished": "2026-11-23T15:30:48+00:00",
+  "conversation_id": "2b003cc5-89aa-4369-93e1-7e2bb868b026",
+  "usage": {
+   "input_tokens": 11453,
+   "output_tokens": 759,
+   "thinking_tokens": 295,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 11451,
+   "total_tokens": 12212,
+   "cost_usd": 0.106796
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-11-23T15:30:48+00:00",
+    "seconds": 8.3,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "2b003cc5-89aa-4369-93e1-7e2bb868b026",
+    "usage": {
+     "input_tokens": 11453,
+     "output_tokens": 759,
+     "thinking_tokens": 295,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 11451,
+     "total_tokens": 12212,
+     "cost_usd": 0.106796
+    },
+    "events": {},
+    "models": [
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1988PZ.....22..929Y\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-TYPE\",\"reason\":\"This is a garbled meeting-abstract listing that gives only the title of a talk on an OH maser flare in VY CMa, says the work was published elsewhere, and contains no molecular data of its own.\",\"evidence\":{\"page\":1,\"location\":\"Abstract listing\",\"quote\":\"Unusual flare of OH maser emission in VY CMa, Life after the flare, by N.A, Yudaeva,\"}},\"targets\":[],\"paper_notes\":\"The source is a set of short meeting abstracts in garbled Cyrillic OCR. One title mentions an unusual OH maser flare in the red supergiant VY CMa, but the text gives no observations, lines or values. It also notes that the work was published in Pis'ma v AZh, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1988PZ.....22..929Y",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-TYPE",
+   "reason": "This is a garbled meeting-abstract listing that gives only the title of a talk on an OH maser flare in VY CMa, says the work was published elsewhere, and contains no molecular data of its own.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract listing",
+    "quote": "Unusual flare of OH maser emission in VY CMa, Life after the flare, by N.A, Yudaeva,"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [],
+  "paper_notes": "The source is a set of short meeting abstracts in garbled Cyrillic OCR. One title mentions an unusual OH maser flare in the red supergiant VY CMa, but the text gives no observations, lines or values. It also notes that the work was published in Pis'ma v AZh, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1988,
+ "audit_summary": {}
+}

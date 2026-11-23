@@ -660,10 +660,14 @@
   }
  },
  "1988PZ.....22..929Y": {
-  "source": "scan_no_text",
+  "source": "scan_ocr_local",
   "pages": 2,
   "scanned_pages": 2,
-  "scanned_without_text": 2
+  "scanned_without_text": 2,
+  "ocr": {
+   "sha256": "81df2cc06bb057480990e68ec17d6b48183703a626b6eadcccaabe1c8785807b",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1989A&A...210..225N": {
   "source": "scan_ocr_local",
