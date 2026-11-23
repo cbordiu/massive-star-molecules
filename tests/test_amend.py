@@ -72,6 +72,41 @@ class Amend(unittest.TestCase):
         log = json.loads((root / "log.jsonl").read_text())
         self.assertEqual((log["species"], log["field"], log["old"], log["new"]), ("CO", "species", "CO", "13CO"))
 
+    def test_added_record_is_checked_against_the_contract_and_its_targets(self):
+        new = {"target": "Star A", "species": "C2H", "status": "not_detected", "emission": "thermal",
+               "transitions": ["1-0"], "region": "", "facility": "NRAO 12 m", "observations": [], "quantities": [],
+               "first_detection_claim": False, "evidence": {"page": 3, "location": "Table 2", "quote": "<0.20"}}
+        ext = {"targets": ["Star A"], "records": [record()]}
+        entry = amend.add_record(ext, new, "me", "landscape table garbled")
+        self.assertEqual((entry["record"], ext["records"][1]), (1, {**new, "added": {"by": "me", "reason": "landscape table garbled"}}))
+        with self.assertRaises(ValueError):
+            amend.add_record(ext, {**new, "target": "Star B"}, "me", "r")
+        with self.assertRaises(jsonschema.ValidationError):
+            amend.add_record(ext, {k: v for k, v in new.items() if k != "emission"}, "me", "r")
+
+    def test_eligibility_keeps_the_extractors_decision_and_codes_match_decisions(self):
+        ev = {"page": 2, "location": "Sect. 4", "quote": "voids in the CO distribution"}
+        ext = {"eligibility": {"decision": "include", "code": "IN", "reason": "CO", "evidence": ev, "audit": {}}}
+        amend.set_eligibility(ext, {"decision": "exclude", "code": "EX-ISM", "reason": "ambient CO", "evidence": ev}, "me", "ISM")
+        self.assertEqual((ext["eligibility"]["code"], ext["eligibility"]["amended"]["original"]["code"]), ("EX-ISM", "IN"))
+        self.assertNotIn("audit", ext["eligibility"]["amended"]["original"])
+        with self.assertRaises(ValueError):
+            amend.set_eligibility(ext, {"decision": "exclude", "code": "IN", "reason": "r", "evidence": ev}, "me", "r")
+
+    def test_main_adds_a_record_without_a_record_index_and_logs_it(self):
+        root = F.tempdir()
+        path = root / f"{F.BIB}.json"
+        path.write_text(json.dumps({"extraction": {"targets": ["Star A"], "records": [record()]}}))
+        new = {"target": "Star A", "species": "C3N", "status": "not_detected", "emission": "thermal", "transitions": [],
+               "region": "", "facility": "", "observations": [], "quantities": [], "first_detection_claim": False,
+               "evidence": {"page": 3, "location": "Table 2", "quote": "<0.23"}}
+        argv = ["amend.py", str(path), "--add-record", json.dumps(new), "--reason", "garbled", "--by", "me"]
+        with mock.patch.object(amend, "LOG", root / "log.jsonl"), mock.patch.object(sys, "argv", argv):
+            amend.main()
+        self.assertEqual(json.loads(path.read_text())["extraction"]["records"][1]["species"], "C3N")
+        log = json.loads((root / "log.jsonl").read_text())
+        self.assertEqual((log["record"], log["species"], log["field"]), (1, "C3N", "record"))
+
 
 if __name__ == "__main__":
     unittest.main()

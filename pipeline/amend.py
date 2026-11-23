@@ -11,7 +11,11 @@ always shows what the extractor said and what the integrator changed:
 - a quantity replaced (e.g. a single value that should be the paper's range): the extractor's
   quantity is preserved in the new one's `replaced.original`;
 - a quantity dropped (e.g. a model assumption read as a measurement): it moves, with the reason, to
-  the record's `dropped_quantities`.
+  the record's `dropped_quantities`;
+- a record added (e.g. a species in a table the OCR text garbled): it is checked against the
+  contract's record schema, appended and marked `added`;
+- the eligibility decision changed (e.g. gas the paper does not tie to the star, EX-ISM): checked
+  against the contract, with the extractor's decision kept in `eligibility.amended.original`.
 
 Usage:
     python pipeline/amend.py FILE RECORD_INDEX [QUANTITY_INDEX] [--max] --quote "..." --reason "..." [--by NAME]
@@ -19,6 +23,8 @@ Usage:
     python pipeline/amend.py FILE RECORD_INDEX --add-quantity '{"kind": ...}' --reason "..." [--by NAME]
     python pipeline/amend.py FILE RECORD_INDEX QUANTITY_INDEX --replace-quantity '{"kind": ...}' --reason "..."
     python pipeline/amend.py FILE RECORD_INDEX QUANTITY_INDEX --drop-quantity --reason "..."
+    python pipeline/amend.py FILE --add-record '{"target": ...}' --reason "..."
+    python pipeline/amend.py FILE --set-eligibility '{"decision": "exclude", ...}' --reason "..."
 --set transitions takes a JSON list, e.g. --set 'transitions=["616-523"]'.
 Indices are 0-based; omit QUANTITY_INDEX to amend the record's own evidence.
 --max amends the quantity's `evidence_max` (the maximum of a range) instead of its `evidence`.
@@ -84,10 +90,32 @@ def drop_quantity(rec: dict, index: int, by: str, reason: str) -> dict:
     return {"quantity": index, "field": "quantity", "old": old, "new": None}
 
 
+def record_schema() -> dict:
+    return json.loads(SCHEMA.read_text())["properties"]["records"]["items"]
+
+
+def add_record(ext: dict, record: dict, by: str, reason: str) -> dict:
+    jsonschema.validate(record, record_schema())
+    if record["target"] not in ext.get("targets", []):
+        raise ValueError(f"target {record['target']!r} is not one of the paper's targets {ext.get('targets')}")
+    ext["records"].append({**record, "added": {"by": by, "reason": reason}})
+    return {"record": len(ext["records"]) - 1, "species": record["species"], "field": "record", "old": None, "new": record}
+
+
+def set_eligibility(ext: dict, elig: dict, by: str, reason: str) -> dict:
+    jsonschema.validate(elig, json.loads(SCHEMA.read_text())["properties"]["eligibility"])
+    if (elig["decision"] == "include") != (elig["code"] == "IN"):
+        raise ValueError("code IN goes with decision include, an EX- code with exclude")
+    old = {k: v for k, v in ext["eligibility"].items() if k not in ("amended", "audit")}
+    original = ext["eligibility"].get("amended", {}).get("original", old)
+    ext["eligibility"] = {**elig, "amended": {"original": original, "by": by, "reason": reason}}
+    return {"record": None, "species": None, "field": "eligibility", "old": old, "new": elig}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("file")
-    ap.add_argument("record", type=int)
+    ap.add_argument("record", type=int, nargs="?")
     ap.add_argument("quantity", type=int, nargs="?")
     ap.add_argument("--max", action="store_true", help="amend the quantity's evidence_max")
     what = ap.add_mutually_exclusive_group(required=True)
@@ -96,13 +124,27 @@ def main() -> None:
     what.add_argument("--add-quantity", metavar="JSON", help="add a quantity the extractor left out")
     what.add_argument("--replace-quantity", metavar="JSON", help="replace quantity QUANTITY_INDEX")
     what.add_argument("--drop-quantity", action="store_true", help="drop quantity QUANTITY_INDEX")
+    what.add_argument("--add-record", metavar="JSON", help="add a record the extractor left out (no RECORD_INDEX)")
+    what.add_argument("--set-eligibility", metavar="JSON", help="change the eligibility decision (no RECORD_INDEX)")
     ap.add_argument("--reason", required=True)
     ap.add_argument("--by", default="claude-opus-5-5 (integration)")
     args = ap.parse_args()
 
     path = Path(args.file)
     data = json.loads(path.read_text())
-    rec = data["extraction"]["records"][args.record]
+    ext = data["extraction"]
+    paper_level = bool(args.add_record or args.set_eligibility)
+    if paper_level != (args.record is None):
+        ap.error("--add-record and --set-eligibility take no RECORD_INDEX; every other amendment needs one")
+    if paper_level:
+        try:
+            entry = (add_record(ext, json.loads(args.add_record), args.by, args.reason) if args.add_record
+                     else set_eligibility(ext, json.loads(args.set_eligibility), args.by, args.reason))
+        except (ValueError, jsonschema.ValidationError) as e:
+            ap.error(str(e).splitlines()[0])
+        write(path, data, {"quantity": None, **entry}, args)
+        return
+    rec = ext["records"][args.record]
     if args.max and args.quantity is None:
         ap.error("--max needs QUANTITY_INDEX")
     if args.max and args.quote is None:
@@ -126,14 +168,17 @@ def main() -> None:
             entry = drop_quantity(rec, args.quantity, args.by, args.reason)
     except (ValueError, IndexError, jsonschema.ValidationError) as e:
         ap.error(str(e).splitlines()[0])
+    write(path, data, {"record": args.record, "quantity": None, "species": species, **entry}, args)
+
+
+def write(path: Path, data: dict, entry: dict, args) -> None:
     path.write_text(json.dumps(data, indent=1, ensure_ascii=False))
     with LOG.open("a") as log:
         log.write(json.dumps({
-            "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-            "file": path.name, "record": args.record, "quantity": None, "species": species,
+            "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "file": path.name,
             **entry, "reason": args.reason, "by": args.by,
         }, ensure_ascii=False) + "\n")
-    print(f"amended {path.name} record {args.record}: {entry['field']}")
+    print(f"amended {path.name} record {entry['record']}: {entry['field']}")
 
 
 if __name__ == "__main__":

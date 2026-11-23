@@ -1039,6 +1039,7 @@
               <blockquote class="quote">${esc(r.evidence.quote)}</blockquote>
               ${p.text_source === "scan_ocr" || p.text_source === "scan_ocr_local" ? `<div class="small amend">${esc(SCAN[p.text_source].tip)}</div>` : ""}
               ${r.evidence.amended ? `<div class="small amend">Quote amended during integration: ${esc(r.evidence.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(r.evidence.original_quote)}”</span></div>` : ""}
+              ${r.added ? `<div class="small amend">Record added during integration by ${esc(r.added.by)} (the extractor left it out): ${esc(r.added.reason)}</div>` : ""}
               ${Object.entries(r.amended_fields || {}).map(([f, a]) => `<div class="small amend">${{ species: "Species", status: "Status", transitions: "Transitions" }[f] || esc(f)} corrected during integration by ${esc(a.by)}: ${esc(a.reason)}<br><span class="muted">Extractor’s original: ${esc([].concat(a.original).join("; "))}</span></div>`).join("")}
               ${(r.dropped_quantities || []).map((x) => `<div class="small amend">Value removed during integration by ${esc(x.dropped.by)}: ${esc(x.dropped.reason)}<br><span class="muted">Extractor’s value: ${esc(x.kind.replace(/_/g, " "))} ${esc(x.value)} ${esc(x.unit)}</span></div>`).join("")}
               <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:13px">
