@@ -67,6 +67,9 @@ Tracked as GitHub issues: #6 (NML Cyg isotopologues), #7 (AG Car isotopic ratios
   `pipeline/star_overrides.json`, set 2026-10-28/29): the papers call them red supergiants
   (or candidates), SIMBAD lists AGB or Mira stars. GL 2103 = V5102 Sgr and GL 2999 = AS 501
   (1984A&A...138..194U), GM103 = IRAS F00486-7308 (2010AJ....139.1553V), and the Mercer
-  cluster stars Mc8-03, Mc8-05, Mc13-5 = IRC +00389 and Mc13-6 (2010PASJ...62..391D). Check
+  cluster stars Mc8-03, Mc8-05, Mc13-5 = IRC +00389 and Mc13-6 (2010PASJ...62..391D). Eight more
+  were added on 2026-11-23 from stars their own papers hedge on (docs/star-classes-2026-11-23.md):
+  MFD2010 6, 2MASS J18452254-0322261, St2-15, St2-26, IRAS 05346-6949, IRAS 04530-6916,
+  IRAS 05216-6753 (HD 269404) and TW Peg. Check
   each against later work (luminosity, distance, cluster membership); a star shown to be an
-  AGB star can be dropped from the atlas, with the decision and its reason recorded in `docs/`.
+  AGB star can be dropped from the atlas with a `drop` override, its reason recorded in `docs/`.

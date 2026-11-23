@@ -17,7 +17,8 @@ A name SIMBAD does not know is tried with catalogue prefixes (LGGS, 2MASS);
 if none resolves it, the star is kept with `resolved: false` and an id made
 from the name. Hand fixes (the SIMBAD query string for a name, or a class more
 specific than SIMBAD's) go in `pipeline/star_overrides.json`, each with a reason,
-and are copied into the star's entry.
+and are copied into the star's entry. A `drop` override takes a target out of the
+atlas (its paper stays included for its other targets).
 
 Usage:
     python pipeline/promote.py
@@ -120,12 +121,22 @@ def main() -> None:
             included[d["bibcode"]] = {"targets": ext["targets"], "year": d.get("year")}
 
     stars = {s["id"]: s for s in json.loads(STARS.read_text())}
+    # A `drop` override takes a target out of the atlas (e.g. a paper's RSG that is an AGB star): the name maps to
+    # no star, so its records are not shown, and a star already known under it is removed. The paper stays
+    # included for its other targets. Key the override by every name a paper writes for the star.
+    dropped = {n for n, ov in overrides.items() if isinstance(ov, dict) and ov.get("drop")}
+    for sid in [sid for sid, s in stars.items() if dropped & set(s.get("names_seen", []))]:
+        other = sorted(set(stars[sid]["names_seen"]) - dropped)
+        log("promote", f"{sid}: dropped by override" + (f"; also seen as {other}, which need one too" if other else ""))
+        del stars[sid]
     by_name = {n: s["id"] for s in stars.values() for n in s.get("names_seen", [])}
     paper_stars: dict[str, list[str]] = {}
     target_ids: dict[str, dict[str, str]] = {}
     for bib, r in sorted(included.items()):
         ids = []
         for name in r["targets"]:
+            if name in dropped:
+                continue
             sid = by_name.get(name)
             if sid is None:
                 ov = overrides.get(name, {})
@@ -164,7 +175,7 @@ def main() -> None:
             if sid not in ids:
                 ids.append(sid)
         paper_stars[bib] = ids
-        log("promote", f"{bib}: {', '.join(f'{n} -> {i}' for n, i in zip(r['targets'], ids)) or 'no targets'}")
+        log("promote", f"{bib}: {', '.join(f'{n} -> {target_ids.get(bib, {}).get(n, "dropped")}' for n in r['targets']) or 'no targets'}")
 
     # A type or name override applies on every run, under any name a star was seen by, not only to the name that
     # created it. Without a name override a resolved star shows SIMBAD's main identifier.

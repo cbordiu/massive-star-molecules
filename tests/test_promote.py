@@ -91,6 +91,17 @@ class Main(unittest.TestCase):
         star = {s["id"]: s for s in json.loads((self.root / "pipeline" / "stars.json").read_text())}["a-sta"]
         self.assertEqual((star["type"], star["overrides"]), ("Red supergiant", {"HD 1": ov}))
 
+    def test_drop_override_removes_the_star_and_keeps_the_paper_for_its_other_targets(self):
+        known = {"id": "star-b", "status": "queued", "names_seen": ["Star B"], "found_in": [F.BIB], "summary": "",
+                 "distance_kpc": None, "resolved": False, "name": "Star B", "type": "Evolved massive star", "aliases": []}
+        (self.root / "pipeline" / "stars.json").write_text(json.dumps([known]))
+        (self.root / "pipeline" / "star_overrides.json").write_text(json.dumps({"Star B": {"drop": True, "reason": "AGB"}}))
+        promote.main()
+        stars = {s["id"] for s in json.loads((self.root / "pipeline" / "stars.json").read_text())}
+        self.assertEqual(stars, {"a-sta"})
+        papers = json.loads((self.root / "corpus" / "papers.json").read_text())
+        self.assertEqual((papers[0]["stars"], papers[0]["target_ids"]), (["a-sta"], {"Star A": "a-sta"}))
+
     def test_name_override_replaces_the_simbad_main_identifier(self):
         ov = {"name": "Nebula A", "reason": "test"}
         (self.root / "pipeline" / "star_overrides.json").write_text(json.dumps({"Star A": ov}))
