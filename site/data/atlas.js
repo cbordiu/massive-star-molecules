@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-11-23T15:32:22+00:00",
+ "generated": "2026-11-23T17:04:56+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -681,7 +681,7 @@ window.ATLAS = {
    "resolved_by": "CTC2004 64",
    "name": "2MASS J18075072-2004092",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 07 50.71",
    "dec": "-20 04 09.1",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18075072-2004092",
@@ -692,11 +692,19 @@ window.ATLAS = {
     "[CTC2004] 64"
    ],
    "ascii": "2MASS J18075072-2004092",
+   "overrides": {
+    "CTC2004 64": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "CTC2004 64",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -715,7 +723,7 @@ window.ATLAS = {
    "resolved_by": "CTC2004 70",
    "name": "2MASS J18083734-1950053",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 08 37.35",
    "dec": "-19 50 05.3",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18083734-1950053",
@@ -726,11 +734,19 @@ window.ATLAS = {
     "[CTC2004] 70"
    ],
    "ascii": "2MASS J18083734-1950053",
+   "overrides": {
+    "CTC2004 70": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "CTC2004 70",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -749,7 +765,7 @@ window.ATLAS = {
    "resolved_by": "CTC2004 74",
    "name": "2MASS J18093749-1928271",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 09 37.50",
    "dec": "-19 28 27.0",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18093749-1928271",
@@ -760,11 +776,19 @@ window.ATLAS = {
     "[CTC2004] 74"
    ],
    "ascii": "2MASS J18093749-1928271",
+   "overrides": {
+    "CTC2004 74": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "CTC2004 74",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -783,7 +807,7 @@ window.ATLAS = {
    "resolved_by": "CTC2004 97",
    "name": "2MASS J18145309-1700513",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 14 53.10",
    "dec": "-17 00 51.3",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18145309-1700513",
@@ -795,11 +819,19 @@ window.ATLAS = {
     "[CTC2004] 97"
    ],
    "ascii": "2MASS J18145309-1700513",
+   "overrides": {
+    "CTC2004 97": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "CTC2004 97",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -818,7 +850,7 @@ window.ATLAS = {
    "resolved_by": "CTC2004 121",
    "name": "2MASS J18163818-1623339",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 16 38.17",
    "dec": "-16 23 34.0",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18163818-1623339",
@@ -829,11 +861,19 @@ window.ATLAS = {
     "[CTC2004] 121"
    ],
    "ascii": "2MASS J18163818-1623339",
+   "overrides": {
+    "CTC2004 121": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "CTC2004 121",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -852,7 +892,7 @@ window.ATLAS = {
    "resolved_by": "CTC2004 125",
    "name": "2MASS J18165596-1609543",
    "otype": "LP?",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 16 55.96",
    "dec": "-16 09 54.3",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18165596-1609543",
@@ -865,11 +905,19 @@ window.ATLAS = {
     "[CTC2004] 125"
    ],
    "ascii": "2MASS J18165596-1609543",
+   "overrides": {
+    "CTC2004 125": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "CTC2004 125",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -888,7 +936,7 @@ window.ATLAS = {
    "resolved_by": "CTC2004 152",
    "name": "2MASS J18180530-1557193",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 18 05.30",
    "dec": "-15 57 19.3",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18180530-1557193",
@@ -901,11 +949,19 @@ window.ATLAS = {
     "[CTC2004] 152"
    ],
    "ascii": "2MASS J18180530-1557193",
+   "overrides": {
+    "CTC2004 152": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "CTC2004 152",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -924,7 +980,7 @@ window.ATLAS = {
    "resolved_by": "CTC2004 184",
    "name": "2MASS J18251119-1228401",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 25 11.20",
    "dec": "-12 28 40.1",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18251119-1228401",
@@ -935,11 +991,19 @@ window.ATLAS = {
     "[CTC2004] 184"
    ],
    "ascii": "2MASS J18251119-1228401",
+   "overrides": {
+    "CTC2004 184": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "CTC2004 184",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -958,7 +1022,7 @@ window.ATLAS = {
    "resolved_by": "CTC2004 194",
    "name": "2MASS J18273907-1139230",
    "otype": "LP?",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 27 39.07",
    "dec": "-11 39 22.8",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18273907-1139230",
@@ -972,11 +1036,19 @@ window.ATLAS = {
     "[CTC2004] 194"
    ],
    "ascii": "2MASS J18273907-1139230",
+   "overrides": {
+    "CTC2004 194": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "CTC2004 194",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -995,7 +1067,7 @@ window.ATLAS = {
    "resolved_by": "FMR2006 16",
    "name": "2MASS J18380129-0652519",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 38 01.29",
    "dec": "-06 52 51.9",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18380129-0652519",
@@ -1006,11 +1078,19 @@ window.ATLAS = {
     "[FMR2006] 16"
    ],
    "ascii": "2MASS J18380129-0652519",
+   "overrides": {
+    "FMR2006 16": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Figer et al. (2006, RSGC1 cluster)'; Sect. 6.1: 'Figer et al. (2006) reported on a cluster containing 14 RSGs [...] High-resolution near-infrared spectroscopy confirmed their memberships'."
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "FMR2006 16",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Figer et al. (2006, RSGC1 cluster)'; Sect. 6.1: 'Figer et al. (2006) reported on a cluster containing 14 RSGs [...] High-resolution near-infrared spectroscopy confirmed their memberships'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -10931,143 +11011,6 @@ window.ATLAS = {
    "sp_class": "B"
   },
   {
-   "id": "bi-cru",
-   "status": "curated",
-   "names_seen": [
-    "BI Cru"
-   ],
-   "found_in": [
-    "1988ApJ...324.1071M"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "V* BI Cru",
-   "resolved_by": "BI Cru",
-   "name": "BI Cru",
-   "otype": "Sy*",
-   "type": "Evolved massive star",
-   "ra": "12 23 25.99",
-   "dec": "-62 38 15.9",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20BI%20Cru",
-   "sesame": "vizier.cfa.harvard.edu",
-   "aliases": [
-    "1eRASS J122326.6-623820",
-    "2MASS J12232601-6238159",
-    "AAVSO 1217-62",
-    "AKARI-IRC-V1 J1223260-623815",
-    "ALS 2662",
-    "ASAS J122326-6238.3",
-    "CSI-62-12207",
-    "CSV 1855",
-    "GEN# +6.10002662",
-    "GSC 08979-01266",
-    "Gaia DR1 6054612923274373248",
-    "Gaia DR2 6054612927609974656",
-    "Gaia DR3 6054612927609974656",
-    "Hen 3-782",
-    "IRAS 12206-6221"
-   ],
-   "ascii": "BI Cru",
-   "params": [
-    {
-     "target": "BI Cru",
-     "param": "teff",
-     "value": "25,000",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 25000,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "uncertain",
-     "audit": {
-      "tokens": [
-       "25000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...324.1071M"
-    },
-    {
-     "target": "BI Cru",
-     "param": "distance",
-     "value": "4.4",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 4.4,
-     "origin": "adopted",
-     "cited": "Whitelock et al. 1983b",
-     "note": "from Mira period",
-     "audit": {
-      "tokens": [
-       "4.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...324.1071M"
-    },
-    {
-     "target": "BI Cru",
-     "param": "binarity",
-     "value": "possibly symbiotic (Mira companion)",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...324.1071M",
-     "multiplicity": "binary",
-     "key_number": null
-    },
-    {
-     "target": "BI Cru",
-     "param": "teff",
-     "value": "16,000",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 16000,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "from UBV colours; not adopted",
-     "audit": {
-      "tokens": [
-       "16000"
-      ],
-      "in_paper": false
-     },
-     "bibcode": "1988ApJ...324.1071M"
-    },
-    {
-     "target": "BI Cru",
-     "param": "initial_mass",
-     "value": "15",
-     "unit": "M_sun",
-     "limit": "lower",
-     "numeric": 15,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "from HR diagram position",
-     "audit": {
-      "tokens": [
-       "15"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988ApJ...324.1071M"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
    "id": "bsd96-1",
    "status": "curated",
    "names_seen": [
@@ -11083,7 +11026,7 @@ window.ATLAS = {
    "resolved_by": "BSD96 1",
    "name": "[BSD96] 1",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "17 45 36.93",
    "dec": "-29 00 30.2",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BBSD96%5D%20%20%201",
@@ -11091,11 +11034,19 @@ window.ATLAS = {
     "[BSD96] 1"
    ],
    "ascii": "[BSD96] 1",
+   "overrides": {
+    "BSD96 1": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "BSD96 1",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -11114,7 +11065,7 @@ window.ATLAS = {
    "resolved_by": "BSD96 14",
    "name": "[BSD96] 14",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "17 45 38.52",
    "dec": "-28 59 56.7",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BBSD96%5D%20%2014",
@@ -11122,11 +11073,19 @@ window.ATLAS = {
     "[BSD96] 14"
    ],
    "ascii": "[BSD96] 14",
+   "overrides": {
+    "BSD96 14": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "BSD96 14",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -11145,7 +11104,7 @@ window.ATLAS = {
    "resolved_by": "BSD96 79",
    "name": "[BSD96] 79",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "17 45 40.09",
    "dec": "-28 59 40.2",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BBSD96%5D%20%2079",
@@ -11155,11 +11114,19 @@ window.ATLAS = {
     "[BSD96] 79"
    ],
    "ascii": "[BSD96] 79",
+   "overrides": {
+    "BSD96 79": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "BSD96 79",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -11556,305 +11523,6 @@ window.ATLAS = {
     "from": "spectral_type",
     "value": "RSG",
     "bibcode": "2019ApJ...876..116Q"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
-  },
-  {
-   "id": "case-181",
-   "status": "curated",
-   "names_seen": [
-    "IRC+10401"
-   ],
-   "found_in": [
-    "2019ApJ...876..116Q"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "Case  181",
-   "resolved_by": "IRC+10401",
-   "name": "Case 181",
-   "otype": "C*",
-   "type": "Evolved massive star",
-   "ra": "19 03 18.42",
-   "dec": "+07 30 45.3",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Case%20%20181",
-   "aliases": [
-    "2MASS J19031844+0730453",
-    "AKARI-IRC-V1 J1903184+073045",
-    "ATO J285.8268+07.5126",
-    "C* 2694",
-    "CGCS 4162",
-    "Case 181",
-    "Gaia DR2 4307024647892552576",
-    "Gaia DR3 4307024647892552576",
-    "IRAS 19008+0726",
-    "IRC +10401",
-    "Kiso C4-51",
-    "NSV 11689",
-    "RAFGL 2310",
-    "TIC 223292070",
-    "UCAC4 488-095127"
-   ],
-   "ascii": "Case 181",
-   "params": [
-    {
-     "target": "IRC+10401",
-     "param": "luminosity",
-     "value": "4.1",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 4.1,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "SED integration at 1.1 kpc",
-     "audit": {
-      "tokens": [
-       "4.1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "distance",
-     "value": "1.1",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 1.1,
-     "origin": "adopted",
-     "cited": "Gaia Collaboration et al. 2018",
-     "note": "Gaia DR2, ±0.3 kpc",
-     "audit": {
-      "tokens": [
-       "1.1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "systemic_velocity",
-     "value": "16.4",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 16.4,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "16.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "expansion_velocity",
-     "value": "28",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 28,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "28"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "mass_loss_rate",
-     "value": "1.5e-5",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 1.5e-05,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "average",
-     "audit": {
-      "tokens": [
-       "1.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "shell_mass",
-     "value": "0.044",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 0.044,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "total ejecta mass",
-     "audit": {
-      "tokens": [
-       "0.044"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "initial_mass",
-     "value": "5-9",
-     "unit": "M_sun",
-     "limit": "range",
-     "numeric": 7,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "5",
-       "9"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "luminosity",
-     "value": "5.1",
-     "unit": "log L/L_sun",
-     "limit": "approx",
-     "numeric": 5.1,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "first-approximation estimate from the vexp-luminosity relation, vexp ~28 km s-1",
-     "audit": {
-      "tokens": [
-       "5.1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "distance",
-     "value": "670",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": 0.67,
-     "origin": "adopted",
-     "cited": "Loup et al. (1993)",
-     "note": "assumes L=1e4 Lsun; not adopted by this paper",
-     "audit": {
-      "tokens": [
-       "670"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "distance",
-     "value": "2.49",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 2.49,
-     "origin": "adopted",
-     "cited": "Yuasa et al. (1999)",
-     "note": "derived from the galactic rotation model; not adopted by this paper",
-     "audit": {
-      "tokens": [
-       "2.49"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "mass_loss_rate",
-     "value": "1.2e-5",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 1.2e-05,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "best-fit single shell from the LVG model, Table 1",
-     "audit": {
-      "tokens": [
-       "1.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "shell_size",
-     "value": "3.2e17",
-     "unit": "cm",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "model outer radius Rout, Table 1",
-     "audit": {
-      "tokens": [
-       "3.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "radius",
-     "value": "1e15",
-     "unit": "cm",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "radius of the SED blackbody fit (TBB=800 K), used as the central source in the model",
-     "audit": {
-      "tokens": [
-       "1015"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    },
-    {
-     "target": "IRC+10401",
-     "param": "age",
-     "value": "3700",
-     "unit": "yr",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "duration of the single mass-loss episode",
-     "audit": {
-      "tokens": [
-       "3700"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2019ApJ...876..116Q"
-    }
-   ],
-   "type_source": {
-    "from": "none"
    },
    "simbad_type": "Evolved massive star",
    "sp_class": null
@@ -21003,7 +20671,7 @@ window.ATLAS = {
    "resolved_by": "BSD96 109",
    "name": "GCIRS 18",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "17 45 41.22",
    "dec": "-29 00 38.9",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=GCIRS%2018",
@@ -21018,11 +20686,19 @@ window.ATLAS = {
     "[GPE2000] 19.36"
    ],
    "ascii": "GCIRS 18",
+   "overrides": {
+    "BSD96 109": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "BSD96 109",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -21077,7 +20753,7 @@ window.ATLAS = {
    "resolved_by": "BSD96 48",
    "name": "GCIRS 22",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "17 45 39.82",
    "dec": "-29 00 53.8",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=GCIRS%2022",
@@ -21091,11 +20767,19 @@ window.ATLAS = {
     "[BSD96] 48"
    ],
    "ascii": "GCIRS 22",
+   "overrides": {
+    "BSD96 48": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "BSD96 48",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -27162,7 +26846,7 @@ window.ATLAS = {
    "resolved_by": "IRAS05216-6753",
    "name": "HD 269404",
    "otype": "PN",
-   "type": "Evolved massive star",
+   "type": "Red supergiant candidate",
    "ra": "05 21 29.71",
    "dec": "-67 51 06.8",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20269404",
@@ -27184,6 +26868,12 @@ window.ATLAS = {
     "WEB 4850"
    ],
    "ascii": "HD 269404",
+   "overrides": {
+    "IRAS05216-6753": {
+     "type": "Red supergiant candidate",
+     "reason": "2001A&A...368..950V, Table 2 type 'RSG ?'; Sect. 3.1.5: 'possibly an earlytype supergiant underlying its CSE (Zijlstra et al. 1996) [...] it may be a proto-PN or post-RSG object'."
+    }
+   },
    "params": [
     {
      "target": "IRAS05216-6753",
@@ -27205,9 +26895,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "IRAS05216-6753",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG ?'; Sect. 3.1.5: 'possibly an earlytype supergiant underlying its CSE (Zijlstra et al. 1996) [...] it may be a proto-PN or post-RSG object'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant candidate",
    "sp_class": null
   },
   {
@@ -27287,7 +26979,7 @@ window.ATLAS = {
    "resolved_by": "LHA 120-S 116",
    "name": "HD 269662",
    "otype": "sg*",
-   "type": "Evolved massive star",
+   "type": "LBV",
    "ra": "05 30 51.47",
    "dec": "-69 02 58.5",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20269662",
@@ -27309,6 +27001,12 @@ window.ATLAS = {
     "PPM 776008"
    ],
    "ascii": "HD 269662",
+   "overrides": {
+    "LHA 120-S 116": {
+     "type": "LBV",
+     "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 116 (HD 269662, R110), class 'LBV'."
+    }
+   },
    "params": [
     {
      "target": "LHA 120-S 116",
@@ -27403,9 +27101,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "LHA 120-S 116",
+    "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 116 (HD 269662, R110), class 'LBV'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "LBV",
    "sp_class": null
   },
   {
@@ -32051,7 +31751,7 @@ window.ATLAS = {
    "resolved_by": "HD 87643",
    "name": "HD 87643",
    "otype": "Or*",
-   "type": "Evolved massive star",
+   "type": "B[e] supergiant",
    "ra": "10 04 30.28",
    "dec": "-58 39 52.0",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20%2087643",
@@ -32073,6 +31773,12 @@ window.ATLAS = {
     "Hen 3-365"
    ],
    "ascii": "HD 87643",
+   "overrides": {
+    "HD 87643": {
+     "type": "B[e] supergiant",
+     "reason": "2026ApJ..1005L..34B: 'it is a B3I star (S. N. Shore et al. 1990)'; 2018MNRAS.480..320M title: 'Resolving the kinematics of the disks around Galactic B[e] supergiants'."
+    }
+   },
    "params": [
     {
      "target": "HD 87643",
@@ -32422,9 +32128,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "HD 87643",
+    "reason": "2026ApJ..1005L..34B: 'it is a B3I star (S. N. Shore et al. 1990)'; 2018MNRAS.480..320M title: 'Resolving the kinematics of the disks around Galactic B[e] supergiants'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "B[e] supergiant",
    "sp_class": "B"
   },
   {
@@ -34009,86 +33717,6 @@ window.ATLAS = {
    "sp_class": null
   },
   {
-   "id": "iras-00483-7347",
-   "status": "curated",
-   "names_seen": [
-    "IRAS 00483-7347"
-   ],
-   "found_in": [
-    "2008A&A...487.1055V"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "IRAS 00483-7347",
-   "resolved_by": "IRAS 00483-7347",
-   "name": "IRAS 00483-7347",
-   "otype": "Mi*",
-   "type": "Evolved massive star",
-   "ra": "00 50 07.18",
-   "dec": "-73 31 25.1",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2000483-7347",
-   "aliases": [
-    "2MASS J00500719-7331251",
-    "AKARI-IRC-V1 J0050071-733125",
-    "DCMC J005007.16-733124.9",
-    "EV* SMC V0635",
-    "Gaia DR3 4685875634246114816",
-    "IRAS 00483-7347",
-    "IRAS F00483-7347",
-    "LI-SMC 61",
-    "MSX SMC 055",
-    "OGLE J005007.19-733124.7",
-    "OGLE SMC-LPV-8137",
-    "OGLE SMC-SC5 162438",
-    "SSTISAGEMA J005007.19-733125.1",
-    "TIC 180794589",
-    "WISE J005007.18-733125.1"
-   ],
-   "ascii": "IRAS 00483-7347",
-   "params": [
-    {
-     "target": "IRAS 00483-7347",
-     "param": "spectral_type",
-     "value": "M8",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "Table 2",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2008A&A...487.1055V"
-    },
-    {
-     "target": "IRAS 00483-7347",
-     "param": "distance",
-     "value": "60",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 60,
-     "origin": "adopted",
-     "cited": "",
-     "note": "SMC distance",
-     "audit": {
-      "tokens": [
-       "60"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2008A&A...487.1055V"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "M"
-  },
-  {
    "id": "iras-04530-6916",
    "status": "curated",
    "names_seen": [
@@ -34104,7 +33732,7 @@ window.ATLAS = {
    "resolved_by": "IRAS04530-6916",
    "name": "IRAS 04530-6916",
    "otype": "LP*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant candidate",
    "ra": "04 52 45.66",
    "dec": "-69 11 49.4",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2004530-6916",
@@ -34123,6 +33751,12 @@ window.ATLAS = {
     "[VOG2010] 3"
    ],
    "ascii": "IRAS 04530-6916",
+   "overrides": {
+    "IRAS04530-6916": {
+     "type": "Red supergiant candidate",
+     "reason": "2001A&A...368..950V, Table 2 type 'RSG ?'; Sect. 3.1.1: 'This source may be interpreted as a luminous RSG or AGB star'."
+    }
+   },
    "params": [
     {
      "target": "IRAS04530-6916",
@@ -34144,9 +33778,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "IRAS04530-6916",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG ?'; Sect. 3.1.1: 'This source may be interpreted as a luminous RSG or AGB star'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant candidate",
    "sp_class": null
   },
   {
@@ -34165,7 +33801,7 @@ window.ATLAS = {
    "resolved_by": "IRAS05346-6949",
    "name": "IRAS 05346-6949",
    "otype": "LP*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant candidate",
    "ra": "05 34 14.48",
    "dec": "-69 47 20.5",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2005346-6949",
@@ -34182,11 +33818,19 @@ window.ATLAS = {
     "[WSI2008] 856"
    ],
    "ascii": "IRAS 05346-6949",
+   "overrides": {
+    "IRAS05346-6949": {
+     "type": "Red supergiant candidate",
+     "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.2.1: 'This is thought to be a very luminous and highly obscured RSG (Elias et al. 1986), but this is still uncertain.'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "IRAS05346-6949",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.2.1: 'This is thought to be a very luminous and highly obscured RSG (Elias et al. 1986), but this is still uncertain.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant candidate",
    "sp_class": null
   },
   {
@@ -46899,7 +46543,7 @@ window.ATLAS = {
    "resolved_by": "LHA 120-S 93",
    "name": "LHA 120-S 93",
    "otype": "LP*",
-   "type": "Evolved massive star",
+   "type": "B[e] supergiant",
    "ra": "05 16 31.79",
    "dec": "-68 22 09.2",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=LHA%20120-S%20%2093",
@@ -46921,6 +46565,12 @@ window.ATLAS = {
     "SOI 376"
    ],
    "ascii": "LHA 120-S 93",
+   "overrides": {
+    "LHA 120-S 93": {
+     "type": "B[e] supergiant",
+     "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 93, spectral type 'B9Ib', class 'B[e]SG'."
+    }
+   },
    "params": [
     {
      "target": "LHA 120-S 93",
@@ -47012,9 +46662,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "LHA 120-S 93",
+    "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 93, spectral type 'B9Ib', class 'B[e]SG'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "B[e] supergiant",
    "sp_class": "B"
   },
   {
@@ -47607,7 +47259,7 @@ window.ATLAS = {
    "resolved_by": "MFD2010 6",
    "name": "[MFD2010] 6",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant candidate",
    "ra": "18 34 10.36",
    "dec": "-09 13 48.9",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BMFD2010%5D%206",
@@ -47619,6 +47271,12 @@ window.ATLAS = {
     "[MFD2010] 6"
    ],
    "ascii": "[MFD2010] 6",
+   "overrides": {
+    "MFD2010 6": {
+     "type": "Red supergiant candidate",
+     "reason": "2012A&A...541A..36V, Sect. 6.7: 'We included in our target list all 4 late-type stars detected in the direction of the GLIMPSE9 cluster (3 RSGs and 1 giant).' The paper does not say which of the four is the giant."
+    }
+   },
    "params": [
     {
      "target": "MFD2010 6",
@@ -47659,9 +47317,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "MFD2010 6",
+    "reason": "2012A&A...541A..36V, Sect. 6.7: 'We included in our target list all 4 late-type stars detected in the direction of the GLIMPSE9 cluster (3 RSGs and 1 giant).' The paper does not say which of the four is the giant."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant candidate",
    "sp_class": null
   },
   {
@@ -48218,7 +47878,7 @@ window.ATLAS = {
    "resolved_by": "2MASS J18385699-0606459",
    "name": "MSX6C G026.0708-00.0208",
    "otype": "sg*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant candidate",
    "ra": "18 38 56.99",
    "dec": "-06 06 45.9",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MSX6C%20G026.0708-00.0208",
@@ -48232,7 +47892,8 @@ window.ATLAS = {
    "overrides": {
     "St2-26": {
      "simbad_query": "2MASS J18385699-0606459",
-     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-26 is 2MASS 18385699-0606459; the paper's short name is its own ('we assigned a short name to each star')."
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-26 is 2MASS 18385699-0606459; the paper's short name is its own ('we assigned a short name to each star'). Type: 2010PASJ...62..391D: 'Stephenson #2 SW includes St2-08, St2-11, St2-14, St218 and St2-26 [...] For convenience, we presume that Stephenson #2 SW is associated with Stephenson #2.'",
+     "type": "Red supergiant candidate"
     }
    },
    "ascii": "MSX6C G026.0708-00.0208",
@@ -48293,9 +47954,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "St2-26",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-26 is 2MASS 18385699-0606459; the paper's short name is its own ('we assigned a short name to each star'). Type: 2010PASJ...62..391D: 'Stephenson #2 SW includes St2-08, St2-11, St2-14, St218 and St2-26 [...] For convenience, we presume that Stephenson #2 SW is associated with Stephenson #2.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant candidate",
    "sp_class": null
   },
   {
@@ -60835,7 +60498,7 @@ window.ATLAS = {
    "resolved_by": "LHA 120-S 96",
    "name": "S Dor",
    "otype": "sg*",
-   "type": "Evolved massive star",
+   "type": "LBV",
    "ra": "05 18 14.35",
    "dec": "-69 15 01.1",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20S%20Dor",
@@ -60857,6 +60520,12 @@ window.ATLAS = {
     "Gaia DR3 4658193814095915776"
    ],
    "ascii": "S Dor",
+   "overrides": {
+    "LHA 120-S 96": {
+     "type": "LBV",
+     "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 96 (S Dor, HD 35343, R88), class 'LBV'; text: 'The LBVs S Dor and LHA 120-S 128'."
+    }
+   },
    "params": [
     {
      "target": "HD 35343",
@@ -60967,9 +60636,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "LHA 120-S 96",
+    "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 96 (S Dor, HD 35343, R88), class 'LBV'; text: 'The LBVs S Dor and LHA 120-S 128'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "LBV",
    "sp_class": null
   },
   {
@@ -64064,7 +63735,7 @@ window.ATLAS = {
    "resolved_by": "2MASS J18390238-0605106",
    "name": "Stephenson 2 DFK 1",
    "otype": "s?r",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 39 02.36",
    "dec": "-06 05 10.5",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%20%201",
@@ -64089,7 +63760,8 @@ window.ATLAS = {
     },
     "Stephenson 2 DFK 1": {
      "simbad_query": "Cl* Stephenson 2 DFK 1",
-     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 1 at 18:39:02.40 -06:05:10.6; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 1 at 18:39:02.40 -06:05:10.6; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's. Type: 2012A&A...541A..36V, Table 2 ('SiO v = 1; J = 2 - 1 detections toward red supergiants'), RSGC2; Sect. 6.2: 'a total of 26 cluster members are spectroscopically confirmed RSG stars (Davies et al. 2007)'.",
+     "type": "Red supergiant"
     }
    },
    "ascii": "Stephenson 2 DFK 1",
@@ -64204,9 +63876,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "Stephenson 2 DFK 1",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 1 at 18:39:02.40 -06:05:10.6; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's. Type: 2012A&A...541A..36V, Table 2 ('SiO v = 1; J = 2 - 1 detections toward red supergiants'), RSGC2; Sect. 6.2: 'a total of 26 cluster members are spectroscopically confirmed RSG stars (Davies et al. 2007)'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -64227,7 +63901,7 @@ window.ATLAS = {
    "resolved_by": "2MASS J18391470-0601366",
    "name": "Stephenson 2 DFK 10",
    "otype": "sg*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "18 39 14.69",
    "dec": "-06 01 36.6",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2010",
@@ -64249,7 +63923,8 @@ window.ATLAS = {
     },
     "Stephenson 2 DFK 10": {
      "simbad_query": "Cl* Stephenson 2 DFK 10",
-     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 10 at 18:39:14.70 -06:01:36.6; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's."
+     "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 10 at 18:39:14.70 -06:01:36.6; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's. Type: 2012A&A...541A..36V, Table 3 ('Red Supergiants without SiO v = 1; J = 2 - 1 detection'), group 'Davies et al. (2007, RSGC2 cluster)'.",
+     "type": "Red supergiant"
     }
    },
    "ascii": "Stephenson 2 DFK 10",
@@ -64290,9 +63965,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "Stephenson 2 DFK 10",
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 10 at 18:39:14.70 -06:01:36.6; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's. Type: 2012A&A...541A..36V, Table 3 ('Red Supergiants without SiO v = 1; J = 2 - 1 detection'), group 'Davies et al. (2007, RSGC2 cluster)'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": "M"
   },
   {
@@ -64786,7 +64463,7 @@ window.ATLAS = {
    "resolved_by": "2MASS J18392947-0557165",
    "name": "Stephenson 2 DFK 4",
    "otype": "sg*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant candidate",
    "ra": "18 39 29.46",
    "dec": "-05 57 16.6",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%20%204",
@@ -64804,15 +64481,18 @@ window.ATLAS = {
    "overrides": {
     "St2-15": {
      "simbad_query": "2MASS J18392947-0557165",
-     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-15 is 2MASS 18392947-0557165, D07 number 4 (Stephenson 2 DFK 4); SIMBAD resolves both to the same object."
+     "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-15 is 2MASS 18392947-0557165, D07 number 4 (Stephenson 2 DFK 4); SIMBAD resolves both to the same object. Type: 2010PASJ...62..391D: 'some stars at the northern part of Stephenson #2 (i.e, St2-15, St2-21, St2-23, St2-27, and St2-29), which are located far from the cluster center, are not physically associated with Stephenson #2.'",
+     "type": "Red supergiant candidate"
     }
    },
    "ascii": "Stephenson 2 DFK 4",
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "St2-15",
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-15 is 2MASS 18392947-0557165, D07 number 4 (Stephenson 2 DFK 4); SIMBAD resolves both to the same object. Type: 2010PASJ...62..391D: 'some stars at the northern part of Stephenson #2 (i.e, St2-15, St2-21, St2-23, St2-27, and St2-29), which are located far from the cluster center, are not physically associated with Stephenson #2.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant candidate",
    "sp_class": null
   },
   {
@@ -66015,7 +65695,7 @@ window.ATLAS = {
    "resolved_by": "IRAS04581-7013",
    "name": "SV* HV 2255",
    "otype": "LP*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "04 57 43.30",
    "dec": "-70 08 50.4",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=SV%2A%20HV%20%202255",
@@ -66037,6 +65717,12 @@ window.ATLAS = {
     "UCAC2 1554200"
    ],
    "ascii": "SV* HV 2255",
+   "overrides": {
+    "IRAS04581-7013": {
+     "type": "Red supergiant",
+     "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.1.4: 'This is a variable star (HV2255) of spectral type M4.'"
+    }
+   },
    "params": [
     {
      "target": "IRAS04581-7013",
@@ -66056,9 +65742,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "IRAS04581-7013",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.1.4: 'This is a variable star (HV2255) of spectral type M4.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": "M"
   },
   {
@@ -66123,7 +65811,7 @@ window.ATLAS = {
    "resolved_by": "TW Peg",
    "name": "TW Peg",
    "otype": "AB*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant candidate",
    "ra": "22 03 59.51",
    "dec": "+28 20 54.2",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20TW%20Peg",
@@ -66146,11 +65834,19 @@ window.ATLAS = {
     "IRAS 22017+2806"
    ],
    "ascii": "TW Peg",
+   "overrides": {
+    "TW Peg": {
+     "type": "Red supergiant candidate",
+     "reason": "1977A&A....54..593B, Table 1 ('OH survey of M supergiants'): TW Peg, spectral type 'M6-7I, SR' (read on the scan; the OCR text lost the cell). SIMBAD lists an AGB star."
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "TW Peg",
+    "reason": "1977A&A....54..593B, Table 1 ('OH survey of M supergiants'): TW Peg, spectral type 'M6-7I, SR' (read on the scan; the OCR text lost the cell). SIMBAD lists an AGB star."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant candidate",
    "sp_class": null
   },
   {
@@ -66413,80 +66109,6 @@ window.ATLAS = {
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
-  },
-  {
-   "id": "v4332-sgr",
-   "status": "curated",
-   "names_seen": [
-    "V4332 Sgr"
-   ],
-   "found_in": [
-    "2005PASJ...57L..25D"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "V* V4332 Sgr",
-   "resolved_by": "V4332 Sgr",
-   "name": "V4332 Sgr",
-   "otype": "CV*",
-   "type": "Evolved massive star",
-   "ra": "18 50 36.69",
-   "dec": "-21 23 28.9",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V4332%20Sgr",
-   "aliases": [
-    "2MASS J18503669-2123288",
-    "AAVSO 1844-21",
-    "DENIS J185036.6-212328",
-    "EPIC 216975626",
-    "Gaia DR2 4079029779340685440",
-    "Gaia DR3 4079029779340685440",
-    "NOVA Sgr 1994",
-    "TIC 224880311",
-    "V4332 Sgr",
-    "WISE J185036.69-212328.9",
-    "WISEA J185036.69-212329.0"
-   ],
-   "ascii": "V4332 Sgr",
-   "params": [
-    {
-     "target": "V4332 Sgr",
-     "param": "spectral_type",
-     "value": "early M-type",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Tylenda et al. 2005b",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2005PASJ...57L..25D"
-    },
-    {
-     "target": "V4332 Sgr",
-     "param": "distance",
-     "value": "a few",
-     "unit": "kpc",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "inferred distance",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2005PASJ...57L..25D"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": null
   },
   {
    "id": "v460-car",
@@ -67145,7 +66767,7 @@ window.ATLAS = {
    "resolved_by": "V500Cas",
    "name": "V500 Cas",
    "otype": "S*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "02 51 32.96",
    "dec": "+57 50 34.3",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V500%20Cas",
@@ -67167,11 +66789,19 @@ window.ATLAS = {
     "WISE J025132.96+575034.3"
    ],
    "ascii": "V500 Cas",
+   "overrides": {
+    "V500Cas": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Table 3 ('Red Supergiants without SiO v = 1; J = 2 - 1 detection'), group 'Pierce et al. (2000); Mermilliod et al. (2008, Per OB1)'."
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "V500Cas",
+    "reason": "2012A&A...541A..36V, Table 3 ('Red Supergiants without SiO v = 1; J = 2 - 1 detection'), group 'Pierce et al. (2000); Mermilliod et al. (2008, Per OB1)'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -70199,7 +69829,7 @@ window.ATLAS = {
    "resolved_by": "VLH96 A",
    "name": "[VLH96] A",
    "otype": "LP?",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "19 07 15.13",
    "dec": "+09 19 20.8",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BVLH96%5D%20A",
@@ -70210,6 +69840,12 @@ window.ATLAS = {
     "[VLH96] A"
    ],
    "ascii": "[VLH96] A",
+   "overrides": {
+    "VLH96 A": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Sect. 6.8: 'the two RSG stars that are members of the stellar cluster associated with the magnetar [...] The two M5I stars have an angular separation of just ~2\"'."
+    }
+   },
    "params": [
     {
      "target": "VLH96 A",
@@ -70265,9 +69901,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "VLH96 A",
+    "reason": "2012A&A...541A..36V, Sect. 6.8: 'the two RSG stars that are members of the stellar cluster associated with the magnetar [...] The two M5I stars have an angular separation of just ~2\"'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": "M"
   },
   {
@@ -70286,7 +69924,7 @@ window.ATLAS = {
    "resolved_by": "VLH96 B",
    "name": "[VLH96] B",
    "otype": "*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "19 07 15.35",
    "dec": "+09 19 21.4",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BVLH96%5D%20B",
@@ -70297,6 +69935,12 @@ window.ATLAS = {
     "[VLH96] B"
    ],
    "ascii": "[VLH96] B",
+   "overrides": {
+    "VLH96 B": {
+     "type": "Red supergiant",
+     "reason": "2012A&A...541A..36V, Sect. 6.8: 'the two RSG stars that are members of the stellar cluster associated with the magnetar [...] The two M5I stars have an angular separation of just ~2\"'."
+    }
+   },
    "params": [
     {
      "target": "VLH96 B",
@@ -70352,9 +69996,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "VLH96 B",
+    "reason": "2012A&A...541A..36V, Sect. 6.8: 'the two RSG stars that are members of the stellar cluster associated with the magnetar [...] The two M5I stars have an angular separation of just ~2\"'."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": "M"
   },
   {
@@ -92748,7 +92394,7 @@ window.ATLAS = {
    "resolved_by": "IRAS04553-6933",
    "name": "WOH S 71",
    "otype": "LP*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant",
    "ra": "04 55 03.08",
    "dec": "-69 29 12.6",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WOH%20S%20%2071",
@@ -92770,6 +92416,12 @@ window.ATLAS = {
     "UCAC4 103-005769"
    ],
    "ascii": "WOH S 71",
+   "overrides": {
+    "IRAS04553-6933": {
+     "type": "Red supergiant",
+     "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.1.2: 'This supergiant is of spectral type M2 (WOH S71: Westerlund et al. 1981).'"
+    }
+   },
    "params": [
     {
      "target": "IRAS04553-6933",
@@ -92789,9 +92441,11 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "IRAS04553-6933",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.1.2: 'This supergiant is of spectral type M2 (WOH S71: Westerlund et al. 1981).'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant",
    "sp_class": "M"
   },
   {
@@ -95502,7 +95156,7 @@ window.ATLAS = {
    "resolved_by": "Hen 3-298",
    "name": "WRAY 15-406",
    "otype": "s?b",
-   "type": "Evolved massive star",
+   "type": "B[e] supergiant",
    "ra": "09 36 44.21",
    "dec": "-53 28 01.3",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WRAY%2015-406",
@@ -95518,6 +95172,12 @@ window.ATLAS = {
     "WRAY 15-406"
    ],
    "ascii": "WRAY 15-406",
+   "overrides": {
+    "Hen 3-298": {
+     "type": "B[e] supergiant",
+     "reason": "2013A&A...558A..17O, Table 1: Hen 3-298, spectral type '< B3', class 'B[e]SG'; 2005A&A...436..653M title: 'Properties of galactic B[e] supergiants. IV. Hen3-298 and Hen3-303.'"
+    }
+   },
    "params": [
     {
      "target": "Hen3-298",
@@ -95736,140 +95396,12 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "Hen 3-298",
+    "reason": "2013A&A...558A..17O, Table 1: Hen 3-298, spectral type '< B3', class 'B[e]SG'; 2005A&A...436..653M title: 'Properties of galactic B[e] supergiants. IV. Hen3-298 and Hen3-303.'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "B[e] supergiant",
    "sp_class": null
-  },
-  {
-   "id": "wray-15-413",
-   "status": "curated",
-   "names_seen": [
-    "Hen3-303"
-   ],
-   "found_in": [
-    "2005A&A...436..653M"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "WRAY 15-413",
-   "resolved_by": "Hen3-303",
-   "name": "WRAY 15-413",
-   "otype": "LP?",
-   "type": "Evolved massive star",
-   "ra": "09 38 34.55",
-   "dec": "-54 20 14.5",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WRAY%2015-413",
-   "sesame": "vizier.cfa.harvard.edu",
-   "aliases": [
-    "2MASS J09383455-5420144",
-    "AKARI-IRC-V1 J0938345-542013",
-    "Gaia DR2 5308850371274904192",
-    "Gaia DR3 5308850371274904192",
-    "Hen 3-303",
-    "IRAS 09369-5406",
-    "TIC 440546363",
-    "WISE J093834.55-542014.7",
-    "WRAY 15-413"
-   ],
-   "ascii": "WRAY 15-413",
-   "params": [
-    {
-     "target": "Hen3-303",
-     "param": "luminosity",
-     "value": "4.3",
-     "unit": "log L/L_sun",
-     "limit": "approx",
-     "numeric": 4.3,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "4.3"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2005A&A...436..653M"
-    },
-    {
-     "target": "Hen3-303",
-     "param": "distance",
-     "value": "3-4.5",
-     "unit": "kpc",
-     "limit": "range",
-     "numeric": 3.75,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "assumed same spiral arm",
-     "audit": {
-      "tokens": [
-       "3",
-       "4.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2005A&A...436..653M"
-    },
-    {
-     "target": "Hen3-303",
-     "param": "binarity",
-     "value": "suspected (RV difference between optical and IR lines)",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2005A&A...436..653M",
-     "multiplicity": "suspected",
-     "key_number": null
-    },
-    {
-     "target": "Hen3-303",
-     "param": "teff",
-     "value": "20000",
-     "unit": "K",
-     "limit": "none",
-     "numeric": 20000,
-     "origin": "adopted",
-     "cited": "Kurucz 1994",
-     "note": "model atmosphere used for the SED (Fig. 5 panel b)",
-     "audit": {
-      "tokens": [
-       "20000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2005A&A...436..653M"
-    },
-    {
-     "target": "Hen3-303",
-     "param": "spectral_type",
-     "value": "B-type",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "spectral subtype not determined",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2005A&A...436..653M"
-    }
-   ],
-   "type_source": {
-    "from": "none"
-   },
-   "simbad_type": "Evolved massive star",
-   "sp_class": "B"
   },
   {
    "id": "wray-16-232",
@@ -96216,7 +95748,7 @@ window.ATLAS = {
    "resolved_by": "2MASS J18452254-0322261",
    "name": "ZTF J184522.53-032226.2",
    "otype": "LP*",
-   "type": "Evolved massive star",
+   "type": "Red supergiant candidate",
    "ra": "18 45 22.53",
    "dec": "-03 22 26.1",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=ZTF%20J184522.53-032226.2",
@@ -96233,11 +95765,19 @@ window.ATLAS = {
     "[AKC2009] 14"
    ],
    "ascii": "ZTF J184522.53-032226.2",
+   "overrides": {
+    "2MASS J18452254-0322261": {
+     "type": "Red supergiant candidate",
+     "reason": "2012A&A...541A..36V, Sect. 6.3 (RSGC3): 'Our list includes also 2MASS J18452254-0322261, which is not listed among the stellar members by Clark et al. (2009).'"
+    }
+   },
    "params": [],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "2MASS J18452254-0322261",
+    "reason": "2012A&A...541A..36V, Sect. 6.3 (RSGC3): 'Our list includes also 2MASS J18452254-0322261, which is not listed among the stellar members by Clark et al. (2009).'"
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Red supergiant candidate",
    "sp_class": null
   }
  ],
@@ -107090,7 +106630,6 @@ window.ATLAS = {
     "cd-57-3107",
     "hd-94878",
     "hd-327083",
-    "bi-cru",
     "ag-car"
    ],
    "target_ids": {
@@ -107099,7 +106638,6 @@ window.ATLAS = {
     "CPD -57°2874": "cd-57-3107",
     "GG Car": "hd-94878",
     "He 3-1359": "hd-327083",
-    "BI Cru": "bi-cru",
     "AG Car": "ag-car"
    },
    "search_year": 1988,
@@ -107475,60 +107013,6 @@ window.ATLAS = {
       "conversation_id": "a669f04f-36ef-4871-87aa-30af9721ff2f"
      }
     },
-    "bi-cru": {
-     "status": "done",
-     "observations": [
-      {
-       "targets": [
-        "HR Car",
-        "CPD -52°9243",
-        "CPD -57°2874",
-        "GG Car",
-        "He 3-1359",
-        "BI Cru",
-        "AG Car"
-       ],
-       "facility": "Mount Stromlo 74-inch telescope, cooled infrared grating spectrometer (CIGS), R~500",
-       "spectral_coverage": "1.0-2.5 µm",
-       "sensitivity": "",
-       "beam": "13\" x 13\" aperture",
-       "evidence": {
-        "page": 2,
-        "location": "Sect. II",
-        "quote": "Spectra of these stars in the wavelength range 1.0-2.5 ^m"
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 2
-       },
-       "ghz": [
-        [
-         119916.983,
-         299792.458
-        ]
-       ],
-       "ghz_from": "text",
-       "telescopes": []
-      }
-     ],
-     "has_coverage": true,
-     "n_records": 3,
-     "notes": "The paper presents 1.0-2.5 µm spectra (MSO CIGS and AAT FIGS) of 13 early-type emission-line stars. It detects CO first-overtone band-head emission in six of them, gives CO masses and temperatures, and reports a non-detection of H2 S(1) in the AG Car ring. CO upper limits that appear only in the garbled Table 3 for other stars (AG Car, HD 316285, η Car) were not extracted because the cells cannot be reliably assigned to a star.",
-     "audit_summary": {
-      "exact": 3
-     },
-     "skipped_species": [],
-     "provenance": {
-      "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
-      "model": "claude-opus-5-5",
-      "prompt_sha256": "a63c58876d898897615e93287732a8b7e02ecb95e2b47acb7e41ebc92389e9bc",
-      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
-      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
-      "source_sha256": "a50bd57b0e02ed6f12d7fe6a191e6731bdd40e00b4dc7fb1700a1dc5292b43a2",
-      "finished": "2026-10-26T15:08:00+00:00",
-      "conversation_id": "a669f04f-36ef-4871-87aa-30af9721ff2f"
-     }
-    },
     "ag-car": {
      "status": "done",
      "observations": [
@@ -107585,7 +107069,7 @@ window.ATLAS = {
     }
    },
    "extraction_status": "done",
-   "n_records": 14
+   "n_records": 11
   },
   {
    "bibcode": "1988ApJ...329..511O",
@@ -122510,7 +121994,7 @@ window.ATLAS = {
    "page": "923",
    "doi": "10.1086/345503",
    "arxiv": "astro-ph/0301238",
-   "citations": 95,
+   "citations": 96,
    "stars": [
     "rho-cas"
    ],
@@ -124055,12 +123539,10 @@ window.ATLAS = {
    "arxiv": "astro-ph/0503155",
    "citations": 18,
    "stars": [
-    "wray-15-406",
-    "wray-15-413"
+    "wray-15-406"
    ],
    "target_ids": {
-    "Hen3-298": "wray-15-406",
-    "Hen3-303": "wray-15-413"
+    "Hen3-298": "wray-15-406"
    },
    "search_year": 2005,
    "control": false,
@@ -124151,65 +123633,10 @@ window.ATLAS = {
       "finished": "2026-11-06T20:08:59+00:00",
       "conversation_id": "94e6e3a6-b49b-4a8f-b4f0-ffe151652717"
      }
-    },
-    "wray-15-413": {
-     "status": "done",
-     "observations": [
-      {
-       "targets": [
-        "Hen3-298",
-        "Hen3-303"
-       ],
-       "facility": "Gemini South Phoenix (K band, R~50000), Dec 2002",
-       "spectral_coverage": "2.330 and 2.347 µm (4260 and 4290 cm-1 )",
-       "sensitivity": "",
-       "beam": "",
-       "evidence": {
-        "page": 2,
-        "location": "Sect. 2",
-        "quote": "Spectra of both Hen3-298 and Hen3-303 were obtained on 3 December 2002 in the 2.330 and 2.347 µm (4260 and 4290 cm-1 ) region of the K band."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 2
-       },
-       "ghz": [
-        [
-         128666.291,
-         128666.291
-        ],
-        [
-         127734.324,
-         127734.324
-        ]
-       ],
-       "ghz_from": "text",
-       "telescopes": [
-        "Gemini"
-       ]
-      }
-     ],
-     "has_coverage": true,
-     "n_records": 1,
-     "notes": "The paper presents optical and Gemini/Phoenix high-resolution K-band spectra of the B[e] stars Hen3-298 and Hen3-303. Hen3-298 shows double-peaked circumstellar CO 2-0 and 3-1 emission lines with an excitation temperature of about 2000 K. No CO was detected in Hen3-303, which is a lower-luminosity B[e]WD object included here for its CO non-detection.",
-     "audit_summary": {
-      "exact": 1
-     },
-     "skipped_species": [],
-     "provenance": {
-      "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
-      "model": "claude-opus-5-5",
-      "prompt_sha256": "95bac2177b719cf7f0e9f3ea7cb7e0290b31a4cf3216bf7a16e5e18bbdb98a73",
-      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
-      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
-      "source_sha256": "f8b1f1c0f4e97077bdec48d783b85d3bc244066c67990e68cae96d155106883f",
-      "finished": "2026-11-06T20:08:59+00:00",
-      "conversation_id": "94e6e3a6-b49b-4a8f-b4f0-ffe151652717"
-     }
     }
    },
    "extraction_status": "done",
-   "n_records": 2
+   "n_records": 1
   },
   {
    "bibcode": "2005A&A...437..127L",
@@ -125053,12 +124480,10 @@ window.ATLAS = {
    "arxiv": "astro-ph/0507363",
    "citations": 41,
    "stars": [
-    "v838-mon",
-    "v4332-sgr"
+    "v838-mon"
    ],
    "target_ids": {
-    "V838 Mon": "v838-mon",
-    "V4332 Sgr": "v4332-sgr"
+    "V838 Mon": "v838-mon"
    },
    "search_year": 2005,
    "control": false,
@@ -125149,65 +124574,10 @@ window.ATLAS = {
       "finished": "2026-10-08T13:25:30+00:00",
       "conversation_id": "c48099f9-429c-4fb9-8a74-28ba59881d68"
      }
-    },
-    "v4332-sgr": {
-     "status": "done",
-     "observations": [
-      {
-       "targets": [
-        "V838 Mon",
-        "V4332 Sgr"
-       ],
-       "facility": "Nobeyama 45m SIS receiver, 43 GHz (AOS-H/AOS-W)",
-       "spectral_coverage": "SiO J = 1-0, v = 1 and 2 at 43.122 and 42.821 GHz",
-       "sensitivity": "rms 0.034-0.070 K (Ta*) (Table 1)",
-       "beam": "HPFBW about 40''",
-       "evidence": {
-        "page": 1,
-        "location": "Sect. 2",
-        "quote": "The first observation of V838 Mon with Nobeyama 45-m telescope was made on 2005 February 23 in the SiO maser lines (J = 1-0, v = 1 and 2) at 43.122 and 42.821 GHz, respectively. The half-power full beam width (HPFBW) was about 40′′ at 43 GHz."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 1
-       },
-       "ghz": [
-        [
-         43.122,
-         43.122
-        ],
-        [
-         42.821,
-         42.821
-        ]
-       ],
-       "ghz_from": "text",
-       "telescopes": [
-        "Nobeyama 45 m"
-       ]
-      }
-     ],
-     "has_coverage": true,
-     "n_records": 1,
-     "notes": "Nobeyama 45-m observations detected SiO J=1-0 v=1 and v=2 masers in the post-eruption M supergiant V838 Mon; the SiO J=2-1 v=1 line was not detected. SiO J=1-0 masers were also searched for in V4332 Sgr and not detected. These are maser lines only, so no quantities were extracted.",
-     "audit_summary": {
-      "exact": 1
-     },
-     "skipped_species": [],
-     "provenance": {
-      "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
-      "model": "claude-opus-5-5",
-      "prompt_sha256": "7e5684e0d512b42139750627c04a116f9fc016c91ceefe85883350c0930cb9fa",
-      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
-      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
-      "source_sha256": "01aa3465d4fc50a95966af7818b4f944b5380954d0f200fbfbcedcb723f8e14d",
-      "finished": "2026-10-08T13:25:30+00:00",
-      "conversation_id": "c48099f9-429c-4fb9-8a74-28ba59881d68"
-     }
     }
    },
    "extraction_status": "done",
-   "n_records": 2
+   "n_records": 1
   },
   {
    "bibcode": "2006A&A...447..311V",
@@ -125409,7 +124779,7 @@ window.ATLAS = {
    "page": "549",
    "doi": "10.1051/0004-6361:20065230",
    "arxiv": "astro-ph/0606299",
-   "citations": 150,
+   "citations": 151,
    "stars": [
     "vy-cma"
    ],
@@ -129603,14 +128973,12 @@ window.ATLAS = {
    "stars": [
     "pmmr-41",
     "sv-hv-2084",
-    "sv-hv-1652",
-    "iras-00483-7347"
+    "sv-hv-1652"
    ],
    "target_ids": {
     "PMMR 41": "pmmr-41",
     "HV 2084": "sv-hv-2084",
-    "HV 1652": "sv-hv-1652",
-    "IRAS 00483-7347": "iras-00483-7347"
+    "HV 1652": "sv-hv-1652"
    },
    "search_year": 2008,
    "control": false,
@@ -129777,63 +129145,10 @@ window.ATLAS = {
       "finished": "2026-10-13T07:22:14+00:00",
       "conversation_id": "8ca4d808-8dcc-4bc4-a601-b281b32b1b99"
      }
-    },
-    "iras-00483-7347": {
-     "status": "done",
-     "observations": [
-      {
-       "targets": [
-        "PMMR 41",
-        "HV 2084",
-        "HV 1652",
-        "IRAS 00483-7347"
-       ],
-       "facility": "VLT ISAAC L-band long-slit spectroscopy",
-       "spectral_coverage": "2.9-4.1 µm",
-       "sensitivity": "",
-       "beam": "slit width 2′′, R 200-400",
-       "evidence": {
-        "page": 2,
-        "location": "Sect. 2.2",
-        "quote": "was used on the nights of 19 to 22 September 2005 and 25 to 28 August 2006 to obtain lowresolution long-slit spectra between 2.9 and 4.1 µm. At a slit width of 2′′ the spectral resolving power was essentially determined by the seeing and was 200<∼R <∼ 400."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 2
-       },
-       "ghz": [
-        [
-         73120.112,
-         103376.71
-        ]
-       ],
-       "ghz_from": "text",
-       "telescopes": [
-        "VLT"
-       ]
-      }
-     ],
-     "has_coverage": true,
-     "n_records": 3,
-     "notes": "The paper presents VLT/ISAAC 2.9–4.1 µm spectra of SMC carbon stars, O-rich AGB stars and red supergiants. Records cover only the stars the paper explicitly names as red supergiants: SiO first-overtone emission or absorption, plus tentative H2O, OH and TiO in HV 1652, all attributed to the extended molecular atmosphere. The carbon stars, AGB stars, post-AGB objects and YSOs are not massive evolved stars and are left out.",
-     "audit_summary": {
-      "exact": 3
-     },
-     "skipped_species": [],
-     "provenance": {
-      "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
-      "model": "claude-opus-5-5",
-      "prompt_sha256": "153be8041900985a630481417016c8afcb3698e4ab08d73b95087afda2eb0bfd",
-      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
-      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
-      "source_sha256": "911050820097a2fd4adb33b3fedcc61f0aefd9218ace897c0a6360c7fc55f5db",
-      "finished": "2026-10-13T07:22:14+00:00",
-      "conversation_id": "8ca4d808-8dcc-4bc4-a601-b281b32b1b99"
-     }
     }
    },
    "extraction_status": "done",
-   "n_records": 10
+   "n_records": 7
   },
   {
    "bibcode": "2008A&A...488..203Q",
@@ -131408,7 +130723,7 @@ window.ATLAS = {
    "page": "837",
    "doi": "10.1088/0004-637X/690/1/837",
    "arxiv": null,
-   "citations": 87,
+   "citations": 88,
    "stars": [
     "irc-+10420",
     "alf-ori",
@@ -134770,7 +134085,7 @@ window.ATLAS = {
    "page": "1553",
    "doi": "10.1088/0004-6256/139/4/1553",
    "arxiv": "1001.4487",
-   "citations": 59,
+   "citations": 60,
    "stars": [
     "iras-f00486-7308"
    ],
@@ -138544,7 +137859,7 @@ window.ATLAS = {
    "page": "L12",
    "doi": "10.1051/0004-6361/201219126",
    "arxiv": "1203.5194",
-   "citations": 77,
+   "citations": 78,
    "stars": [
     "vy-cma"
    ],
@@ -152677,7 +151992,7 @@ window.ATLAS = {
    "page": "23",
    "doi": "10.1088/0004-637X/744/1/23",
    "arxiv": null,
-   "citations": 79,
+   "citations": 80,
    "stars": [
     "vy-cma"
    ],
@@ -157877,7 +157192,7 @@ window.ATLAS = {
    "page": "A47",
    "doi": "10.1051/0004-6361/201321581",
    "arxiv": "1310.7972",
-   "citations": 19,
+   "citations": 20,
    "stars": [
     "vy-cma",
     "vx-sgr",
@@ -159460,7 +158775,7 @@ window.ATLAS = {
    "page": "3316",
    "doi": "10.1093/mnras/stu1088",
    "arxiv": "1407.4096",
-   "citations": 33,
+   "citations": 34,
    "stars": [
     "eta-car"
    ],
@@ -159924,7 +159239,7 @@ window.ATLAS = {
    "page": "A50",
    "doi": "10.1051/0004-6361/201425212",
    "arxiv": "1501.01560",
-   "citations": 90,
+   "citations": 91,
    "stars": [
     "v602-car",
     "hd-95687"
@@ -163494,7 +162809,7 @@ window.ATLAS = {
    "page": "310",
    "doi": "10.1038/nature23445",
    "arxiv": "1708.06372",
-   "citations": 56,
+   "citations": 57,
    "stars": [
     "alf-sco"
    ],
@@ -166733,11 +166048,9 @@ window.ATLAS = {
    "arxiv": null,
    "citations": 2,
    "stars": [
-    "case-181",
     "case-176"
    ],
    "target_ids": {
-    "IRC+10401": "case-181",
     "AFGL 2233": "case-176"
    },
    "search_year": 2019,
@@ -166747,119 +166060,6 @@ window.ATLAS = {
    "fulltext": false,
    "text_source": "text_layer",
    "by_star": {
-    "case-181": {
-     "status": "done",
-     "observations": [
-      {
-       "targets": [
-        "IRC+10401"
-       ],
-       "facility": "PdBI 3 mm (merged with IRAM 30 m OTF)",
-       "spectral_coverage": "CO J=1-0",
-       "sensitivity": "σ=31 mJy beam -1",
-       "beam": "3 2×3 1",
-       "evidence": {
-        "page": 3,
-        "location": "Fig. 3 caption",
-        "quote": "The rms of the map is σ=31 mJy beam -1 ."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 3
-       },
-       "ghz": [
-        [
-         115.272,
-         115.272
-        ]
-       ],
-       "ghz_from": "lines",
-       "telescopes": [
-        "IRAM 30 m",
-        "NOEMA / PdBI"
-       ]
-      },
-      {
-       "targets": [
-        "IRC+10401"
-       ],
-       "facility": "PdBI 1 mm (merged with IRAM 30 m OTF)",
-       "spectral_coverage": "CO J=2-1",
-       "sensitivity": "σ=49 mJy beam -1",
-       "beam": "1 8×1 2",
-       "evidence": {
-        "page": 4,
-        "location": "Fig. 4 caption",
-        "quote": "The rms of the map is σ=49 mJy beam -1 ."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 4
-       },
-       "ghz": [
-        [
-         230.544,
-         230.544
-        ]
-       ],
-       "ghz_from": "lines",
-       "telescopes": [
-        "IRAM 30 m",
-        "NOEMA / PdBI"
-       ]
-      },
-      {
-       "targets": [
-        "IRC+10401",
-        "AFGL 2233"
-       ],
-       "facility": "IRAM 30 m single-dish",
-       "spectral_coverage": "CO J=1-0, CO J=2-1",
-       "sensitivity": "",
-       "beam": "",
-       "evidence": {
-        "page": 7,
-        "location": "Fig. 6 caption",
-        "quote": "Top left: CO J=1-0 line profile obtained with the IRAM 30 m telescope for IRC+10401. Top right: CO J=2-1 line profile obtained with the IRAM 30 m telescope for IRC+10401."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 7
-       },
-       "ghz": [
-        [
-         115.272,
-         115.272
-        ],
-        [
-         230.544,
-         230.544
-        ]
-       ],
-       "ghz_from": "lines",
-       "telescopes": [
-        "IRAM 30 m"
-       ]
-      }
-     ],
-     "has_coverage": true,
-     "n_records": 1,
-     "notes": "The paper maps CO J=1-0 and J=2-1 with PdBI, merged with IRAM 30 m OTF and single-dish data, toward two high-expansion-velocity C-rich evolved stars, and models the emission with LVG (MADEX) to get mass-loss histories and envelope masses. One CO record was extracted per target; the HCN, SiO and line-survey molecules are only cited or left for future papers, so they were not extracted.",
-     "audit_summary": {
-      "exact": 1
-     },
-     "skipped_species": [],
-     "provenance": {
-      "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
-      "model": "claude-opus-5-5",
-      "prompt_sha256": "2ac60f1a8a320d70b0c17cf74d1688143fb26d08f984e8fab95f4104020f9a3c",
-      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
-      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
-      "source_sha256": "1994682b81bea24e022a82853cec32160804b219b1223ff40f887b9e9e55996c",
-      "finished": "2026-10-02T10:47:27+00:00",
-      "conversation_id": "dd731f74-1403-47f7-81f3-cf604a76856b"
-     }
-    },
     "case-176": {
      "status": "done",
      "observations": [
@@ -166975,7 +166175,7 @@ window.ATLAS = {
     }
    },
    "extraction_status": "done",
-   "n_records": 2
+   "n_records": 1
   },
   {
    "bibcode": "2019MNRAS.482.1651B",
@@ -168008,7 +167208,7 @@ window.ATLAS = {
    "page": "4308",
    "doi": "10.1093/mnras/staa519",
    "arxiv": "2002.07780",
-   "citations": 17,
+   "citations": 18,
    "stars": [
     "mwc-349a"
    ],
@@ -168148,7 +167348,7 @@ window.ATLAS = {
    "page": "417",
    "doi": "10.1093/mnras/staa1153",
    "arxiv": null,
-   "citations": 8,
+   "citations": 9,
    "stars": [
     "hd-86161"
    ],
@@ -171022,7 +170222,7 @@ window.ATLAS = {
    "page": "L1",
    "doi": "10.3847/2041-8213/ace7cb",
    "arxiv": null,
-   "citations": 19,
+   "citations": 20,
    "stars": [
     "vy-cma"
    ],
@@ -171671,7 +170871,7 @@ window.ATLAS = {
    "page": "A17",
    "doi": "10.1051/0004-6361/202244635",
    "arxiv": "2303.09385",
-   "citations": 48,
+   "citations": 49,
    "stars": [
     "fmr2006-1",
     "fmr2006-2",
@@ -173565,7 +172765,7 @@ window.ATLAS = {
    "page": "A50",
    "doi": "10.1051/0004-6361/202347632",
    "arxiv": "2312.03467",
-   "citations": 25,
+   "citations": 26,
    "stars": [
     "kw-sgr",
     "ah-sco",
@@ -174459,7 +173659,7 @@ window.ATLAS = {
    "page": "94",
    "doi": "10.3847/1538-3881/ad1dd7",
    "arxiv": "2401.14467",
-   "citations": 16,
+   "citations": 17,
    "stars": [
     "vy-cma"
    ],
@@ -175252,7 +174452,7 @@ window.ATLAS = {
    "page": "230",
    "doi": "10.3847/1538-3881/adbbf1",
    "arxiv": "2503.01995",
-   "citations": 4,
+   "citations": 5,
    "stars": [
     "vy-cma"
    ],
@@ -175660,7 +174860,7 @@ window.ATLAS = {
    "page": "3214",
    "doi": "10.1093/mnras/staf1676",
    "arxiv": "2509.23264",
-   "citations": 1,
+   "citations": 2,
    "stars": [
     "wray-16-232"
    ],
@@ -176033,7 +175233,7 @@ window.ATLAS = {
    "page": "A83",
    "doi": "10.1051/0004-6361/202659501",
    "arxiv": "2603.12526",
-   "citations": 1,
+   "citations": 2,
    "stars": [
     "wray-15-1676",
     "irc-+10420"
@@ -176431,7 +175631,7 @@ window.ATLAS = {
    "page": "L25",
    "doi": "10.3847/2041-8213/ae468d",
    "arxiv": "2601.05774",
-   "citations": 3,
+   "citations": 4,
    "stars": [
     "2mass-j00451346+4132332"
    ],
@@ -176909,7 +176109,7 @@ window.ATLAS = {
    "page": "stag012",
    "doi": "10.1093/mnras/stag012",
    "arxiv": "2601.02057",
-   "citations": 7,
+   "citations": 10,
    "stars": [
     "woh-g-64"
    ],
@@ -185800,242 +185000,6 @@ window.ATLAS = {
     "quote": {
      "verdict": "exact",
      "page": 16
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "1988ApJ...324.1071M#bi-cru#1",
-   "star": "bi-cru",
-   "bibcode": "1988ApJ...324.1071M",
-   "year": 1988,
-   "species": "CO",
-   "species_raw": "CO",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "v=2-0",
-    "v=3-1",
-    "v=4-2",
-    "second overtone (1.6 um), not detected"
-   ],
-   "region": "circumstellar dense low-excitation region",
-   "facility": "MSO CIGS",
-   "quantities": [
-    {
-     "kind": "mass",
-     "value": "8.1e-9",
-     "error": "",
-     "limit": "none",
-     "unit": "M_sun",
-     "method": "optically thin LTE at T_CO = 3000 K",
-     "components": "single epoch, Table 11",
-     "evidence": {
-      "page": 21,
-      "location": "Table 11",
-      "quote": "8.1 x HT 9"
-     }
-    },
-    {
-     "kind": "rotational_temperature",
-     "value": "3000",
-     "error": "",
-     "limit": "lower",
-     "unit": "K",
-     "method": "optically thin lines, high-J population",
-     "evidence": {
-      "page": 15,
-      "location": "Sect. III c(iv)",
-      "quote": "roughly in excess of 7^ot = 3000 K are required to populate"
-     }
-    },
-    {
-     "kind": "other",
-     "value": "2000 - 5000",
-     "error": "",
-     "limit": "range",
-     "unit": "K (vibrational temperature)",
-     "method": "relative band strengths",
-     "evidence": {
-      "page": 15,
-      "location": "Sect. III c(iv)",
-      "quote": "tional temperatures in the range 2000 K < 7^ib < 5000 K."
-     }
-    },
-    {
-     "kind": "excitation_temperature",
-     "value": "3000",
-     "error": "",
-     "limit": "none",
-     "unit": "K",
-     "method": "adopted T_CO for optically thin LTE mass estimate",
-     "evidence": {
-      "page": 15,
-      "location": "Sect. III c(iv)",
-      "quote": "CO gas is optically thin and in LTE at Tco = 3000 K are listed"
-     }
-    },
-    {
-     "kind": "other",
-     "value": "1e-6",
-     "error": "",
-     "limit": "none",
-     "unit": "M_sun (gas mass associated with CO emission)",
-     "method": "solar C and O abundances",
-     "components": "single epoch, Table 11",
-     "evidence": {
-      "page": 21,
-      "location": "Table 11",
-      "quote": "1. x 10\" 6"
-     }
-    }
-   ],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 14,
-    "location": "Sect. III c(iv)",
-    "quote": "First-overtone CO emission is present in the spectra of\n\nHR Car, CPD -52°9243, CPD -57°2874, GG Car, He 3-\n\n1359, and BI Cru."
-   },
-   "emission": "thermal",
-   "telescopes": [],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 14
-    },
-    "values": [
-     {
-      "value": "8.1e-9",
-      "tokens": [
-       "8.1"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 21
-      },
-      "in_quote": true
-     },
-     {
-      "value": "3000",
-      "tokens": [
-       "3000"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 15
-      },
-      "in_quote": true
-     },
-     {
-      "value": "2000 - 5000",
-      "tokens": [
-       "2000",
-       "5000"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 15
-      },
-      "in_quote": true
-     },
-     {
-      "value": "3000",
-      "tokens": [
-       "3000"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 15
-      },
-      "in_quote": true
-     },
-     {
-      "value": "1e-6",
-      "tokens": [
-       "10-6"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 21
-      },
-      "in_quote": false
-     }
-    ]
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "1988ApJ...324.1071M#bi-cru#2",
-   "star": "bi-cru",
-   "bibcode": "1988ApJ...324.1071M",
-   "year": 1988,
-   "species": "H2",
-   "species_raw": "H2",
-   "variant": "",
-   "status": "not_detected",
-   "transitions": [
-    "S(1)"
-   ],
-   "region": "",
-   "facility": "MSO CIGS",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 16,
-    "location": "Sect. III c(vi)",
-    "quote": "This emission is not seen in any\n\nof our spectra."
-   },
-   "emission": "thermal",
-   "telescopes": [],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 16
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "1988ApJ...324.1071M#bi-cru#3",
-   "star": "bi-cru",
-   "bibcode": "1988ApJ...324.1071M",
-   "year": 1988,
-   "species": "H2O",
-   "species_raw": "H2O",
-   "variant": "",
-   "status": "not_detected",
-   "transitions": [
-    "near-IR absorption bands"
-   ],
-   "region": "putative late-type companion",
-   "facility": "MSO CIGS",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 26,
-    "location": "Appendix (BI Cru)",
-    "quote": "there is no evidence (such as H20 or CO absorption) for"
-   },
-   "emission": "thermal",
-   "telescopes": [],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 26
     },
     "values": []
    },
@@ -204146,42 +203110,6 @@ window.ATLAS = {
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2005A&A...436..653M#wray-15-413#1",
-   "star": "wray-15-413",
-   "bibcode": "2005A&A...436..653M",
-   "year": 2005,
-   "species": "CO",
-   "species_raw": "CO",
-   "variant": "",
-   "status": "not_detected",
-   "transitions": [],
-   "region": "",
-   "facility": "Gemini South Phoenix",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 5,
-    "location": "Sect. 3.1",
-    "quote": "No traces of CO bands were detected in the IR spectrum of Hen 3-303."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "Gemini"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 5
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
-  },
-  {
    "id": "2005A&A...437..127L#s-per#1",
    "star": "s-per",
    "bibcode": "2005A&A...437..127L",
@@ -205095,45 +204023,6 @@ window.ATLAS = {
    "observations": [
     0,
     1
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 2
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2005PASJ...57L..25D#v4332-sgr#1",
-   "star": "v4332-sgr",
-   "bibcode": "2005PASJ...57L..25D",
-   "year": 2005,
-   "species": "SiO",
-   "species_raw": "SiO",
-   "variant": "",
-   "status": "not_detected",
-   "transitions": [
-    "J=1-0 v=1",
-    "J=1-0 v=2"
-   ],
-   "region": "",
-   "facility": "Nobeyama 45m",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 2,
-    "location": "Sect. 2",
-    "quote": "No maser was detected in this star."
-   },
-   "emission": "maser",
-   "telescopes": [
-    "Nobeyama 45 m"
-   ],
-   "observations": [
-    0
    ],
    "audit": {
     "quote": {
@@ -213052,119 +211941,6 @@ window.ATLAS = {
     "quote": {
      "verdict": "exact",
      "page": 16
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2008A&A...487.1055V#iras-00483-7347#1",
-   "star": "iras-00483-7347",
-   "bibcode": "2008A&A...487.1055V",
-   "year": 2008,
-   "species": "SiO",
-   "species_raw": "SiO",
-   "variant": "",
-   "status": "tentative",
-   "transitions": [
-    "first overtone band (Δv=2)"
-   ],
-   "region": "molecular atmosphere (absorption)",
-   "facility": "VLT ISAAC",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 15,
-    "location": "Table 6",
-    "quote": "| IRAS 00483-7347        |   0.22 |  2.77 | A?    | M8     |"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "VLT"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 15
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2008A&A...487.1055V#iras-00483-7347#2",
-   "star": "iras-00483-7347",
-   "bibcode": "2008A&A...487.1055V",
-   "year": 2008,
-   "species": "OH",
-   "species_raw": "OH",
-   "variant": "",
-   "status": "tentative",
-   "transitions": [
-    "OH 1-0 P13-16",
-    "OH 2-1 P14 & P15"
-   ],
-   "region": "molecular atmosphere (absorption)",
-   "facility": "VLT ISAAC",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 15,
-    "location": "Table 6",
-    "quote": "| IRAS 00483-7347        |   0.22 |  2.77 | A?    | M8     |"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "VLT"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 15
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2008A&A...487.1055V#iras-00483-7347#3",
-   "star": "iras-00483-7347",
-   "bibcode": "2008A&A...487.1055V",
-   "year": 2008,
-   "species": "H2O",
-   "species_raw": "H2O",
-   "variant": "",
-   "status": "tentative",
-   "transitions": [],
-   "region": "extended molecular atmosphere (absorption)",
-   "facility": "VLT ISAAC",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 14,
-    "location": "Sect. 4.2",
-    "quote": "Indeed, all SMC stars with spectral types later than M2 show the molecular signature in their spectra (see Table 6)."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "VLT"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 14
     },
     "values": []
    },
@@ -264332,123 +263108,6 @@ window.ATLAS = {
       "quote": {
        "verdict": "exact",
        "page": 8
-      },
-      "in_quote": true
-     }
-    ]
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2019ApJ...876..116Q#case-181#1",
-   "star": "case-181",
-   "bibcode": "2019ApJ...876..116Q",
-   "year": 2019,
-   "species": "CO",
-   "species_raw": "CO",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "J=1-0",
-    "J=2-1"
-   ],
-   "region": "circumstellar envelope; spherical inner shell, elongated NE-SW outer layers; single shell in the model",
-   "facility": "PdBI + IRAM 30 m",
-   "quantities": [
-    {
-     "kind": "other",
-     "value": "1.5e-5",
-     "error": "",
-     "limit": "none",
-     "unit": "mass-loss rate, Msun yr-1",
-     "method": "LVG model (MADEX) of CO",
-     "evidence": {
-      "page": 6,
-      "location": "Sect. 6",
-      "quote": "The formation of the molecular envelope around IRC +10401 can be seen as a single mass-loss episode that lasted ∼3700 yr, with an average rate of 1.5×10 -5 Me yr -1 ."
-     }
-    },
-    {
-     "kind": "mass",
-     "value": "0.044",
-     "error": "",
-     "limit": "none",
-     "unit": "Msun (total ejecta mass, approximate)",
-     "method": "LVG model (MADEX) of CO",
-     "evidence": {
-      "page": 7,
-      "location": "Sect. 6",
-      "quote": "The total masses of the ejecta derived for these two objects are ∼0.044 Mefor IRC+10401 and ∼1.7 Mefor AFGL 2233."
-     }
-    },
-    {
-     "kind": "kinetic_temperature",
-     "value": "155",
-     "error": "",
-     "limit": "none",
-     "unit": "K",
-     "method": "LVG model, T16 = temperature at 1e16 cm in the power-law profile",
-     "evidence": {
-      "page": 6,
-      "location": "Table 1",
-      "quote": "|       1 | 1×10 14  | 3.2×10 17 | 1.2×10 -5      |                28 |       155 |  0.6 |       2.73 |"
-     }
-    }
-   ],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 2,
-    "location": "Sect. 3",
-    "quote": "The merged interferometric maps obtained for AFGL 2233 for the CO J=1-0 and J=2-1 transitions are presented in Figures 1 and 2, respectively, while those corresponding to IRC +10401 are shown in Figures 3 and 4."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "IRAM 30 m",
-    "NOEMA / PdBI"
-   ],
-   "observations": [
-    0,
-    1,
-    2
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 2
-    },
-    "values": [
-     {
-      "value": "1.5e-5",
-      "tokens": [
-       "1.5"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 6
-      },
-      "in_quote": true
-     },
-     {
-      "value": "0.044",
-      "tokens": [
-       "0.044"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 7
-      },
-      "in_quote": true
-     },
-     {
-      "value": "155",
-      "tokens": [
-       "155"
-      ],
-      "quote": {
-       "verdict": "fuzzy",
-       "page": 6,
-       "similarity": 1.0
       },
       "in_quote": true
      }

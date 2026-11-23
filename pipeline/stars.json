@@ -131,7 +131,7 @@
   "resolved_by": "CTC2004 64",
   "name": "2MASS J18075072-2004092",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 07 50.71",
   "dec": "-20 04 09.1",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18075072-2004092",
@@ -141,7 +141,13 @@
    "TIC 173220102",
    "[CTC2004] 64"
   ],
-  "ascii": "2MASS J18075072-2004092"
+  "ascii": "2MASS J18075072-2004092",
+  "overrides": {
+   "CTC2004 64": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+   }
+  }
  },
  {
   "id": "2mass-j18083734-1950053",
@@ -159,7 +165,7 @@
   "resolved_by": "CTC2004 70",
   "name": "2MASS J18083734-1950053",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 08 37.35",
   "dec": "-19 50 05.3",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18083734-1950053",
@@ -169,7 +175,13 @@
    "TIC 176564045",
    "[CTC2004] 70"
   ],
-  "ascii": "2MASS J18083734-1950053"
+  "ascii": "2MASS J18083734-1950053",
+  "overrides": {
+   "CTC2004 70": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+   }
+  }
  },
  {
   "id": "2mass-j18093749-1928271",
@@ -187,7 +199,7 @@
   "resolved_by": "CTC2004 74",
   "name": "2MASS J18093749-1928271",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 09 37.50",
   "dec": "-19 28 27.0",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18093749-1928271",
@@ -197,7 +209,13 @@
    "TIC 185582444",
    "[CTC2004] 74"
   ],
-  "ascii": "2MASS J18093749-1928271"
+  "ascii": "2MASS J18093749-1928271",
+  "overrides": {
+   "CTC2004 74": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+   }
+  }
  },
  {
   "id": "2mass-j18145309-1700513",
@@ -215,7 +233,7 @@
   "resolved_by": "CTC2004 97",
   "name": "2MASS J18145309-1700513",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 14 53.10",
   "dec": "-17 00 51.3",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18145309-1700513",
@@ -226,7 +244,13 @@
    "TIC 110660752",
    "[CTC2004] 97"
   ],
-  "ascii": "2MASS J18145309-1700513"
+  "ascii": "2MASS J18145309-1700513",
+  "overrides": {
+   "CTC2004 97": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+   }
+  }
  },
  {
   "id": "2mass-j18163818-1623339",
@@ -244,7 +268,7 @@
   "resolved_by": "CTC2004 121",
   "name": "2MASS J18163818-1623339",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 16 38.17",
   "dec": "-16 23 34.0",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18163818-1623339",
@@ -254,7 +278,13 @@
    "TIC 112429743",
    "[CTC2004] 121"
   ],
-  "ascii": "2MASS J18163818-1623339"
+  "ascii": "2MASS J18163818-1623339",
+  "overrides": {
+   "CTC2004 121": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+   }
+  }
  },
  {
   "id": "2mass-j18165596-1609543",
@@ -272,7 +302,7 @@
   "resolved_by": "CTC2004 125",
   "name": "2MASS J18165596-1609543",
   "otype": "LP?",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 16 55.96",
   "dec": "-16 09 54.3",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18165596-1609543",
@@ -284,7 +314,13 @@
    "TIC 112801811",
    "[CTC2004] 125"
   ],
-  "ascii": "2MASS J18165596-1609543"
+  "ascii": "2MASS J18165596-1609543",
+  "overrides": {
+   "CTC2004 125": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+   }
+  }
  },
  {
   "id": "2mass-j18180530-1557193",
@@ -302,7 +338,7 @@
   "resolved_by": "CTC2004 152",
   "name": "2MASS J18180530-1557193",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 18 05.30",
   "dec": "-15 57 19.3",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18180530-1557193",
@@ -314,7 +350,13 @@
    "TIC 113814911",
    "[CTC2004] 152"
   ],
-  "ascii": "2MASS J18180530-1557193"
+  "ascii": "2MASS J18180530-1557193",
+  "overrides": {
+   "CTC2004 152": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+   }
+  }
  },
  {
   "id": "2mass-j18251119-1228401",
@@ -332,7 +374,7 @@
   "resolved_by": "CTC2004 184",
   "name": "2MASS J18251119-1228401",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 25 11.20",
   "dec": "-12 28 40.1",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18251119-1228401",
@@ -342,7 +384,13 @@
    "TIC 333901877",
    "[CTC2004] 184"
   ],
-  "ascii": "2MASS J18251119-1228401"
+  "ascii": "2MASS J18251119-1228401",
+  "overrides": {
+   "CTC2004 184": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+   }
+  }
  },
  {
   "id": "2mass-j18273907-1139230",
@@ -360,7 +408,7 @@
   "resolved_by": "CTC2004 194",
   "name": "2MASS J18273907-1139230",
   "otype": "LP?",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 27 39.07",
   "dec": "-11 39 22.8",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18273907-1139230",
@@ -373,7 +421,13 @@
    "TIC 386452026",
    "[CTC2004] 194"
   ],
-  "ascii": "2MASS J18273907-1139230"
+  "ascii": "2MASS J18273907-1139230",
+  "overrides": {
+   "CTC2004 194": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+   }
+  }
  },
  {
   "id": "2mass-j18380129-0652519",
@@ -391,7 +445,7 @@
   "resolved_by": "FMR2006 16",
   "name": "2MASS J18380129-0652519",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 38 01.29",
   "dec": "-06 52 51.9",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18380129-0652519",
@@ -401,7 +455,13 @@
    "TIC 6841396",
    "[FMR2006] 16"
   ],
-  "ascii": "2MASS J18380129-0652519"
+  "ascii": "2MASS J18380129-0652519",
+  "overrides": {
+   "FMR2006 16": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Figer et al. (2006, RSGC1 cluster)'; Sect. 6.1: 'Figer et al. (2006) reported on a cluster containing 14 RSGs [...] High-resolution near-infrared spectroscopy confirmed their memberships'."
+   }
+  }
  },
  {
   "id": "2mass-j18391838-0600383",
@@ -1636,46 +1696,6 @@
   "ascii": "BD+14 3887"
  },
  {
-  "id": "bi-cru",
-  "status": "queued",
-  "names_seen": [
-   "BI Cru"
-  ],
-  "found_in": [
-   "1988ApJ...324.1071M"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "V* BI Cru",
-  "resolved_by": "BI Cru",
-  "name": "BI Cru",
-  "otype": "Sy*",
-  "type": "Evolved massive star",
-  "ra": "12 23 25.99",
-  "dec": "-62 38 15.9",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20BI%20Cru",
-  "sesame": "vizier.cfa.harvard.edu",
-  "aliases": [
-   "1eRASS J122326.6-623820",
-   "2MASS J12232601-6238159",
-   "AAVSO 1217-62",
-   "AKARI-IRC-V1 J1223260-623815",
-   "ALS 2662",
-   "ASAS J122326-6238.3",
-   "CSI-62-12207",
-   "CSV 1855",
-   "GEN# +6.10002662",
-   "GSC 08979-01266",
-   "Gaia DR1 6054612923274373248",
-   "Gaia DR2 6054612927609974656",
-   "Gaia DR3 6054612927609974656",
-   "Hen 3-782",
-   "IRAS 12206-6221"
-  ],
-  "ascii": "BI Cru"
- },
- {
   "id": "bsd96-1",
   "status": "queued",
   "names_seen": [
@@ -1691,14 +1711,20 @@
   "resolved_by": "BSD96 1",
   "name": "[BSD96] 1",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "17 45 36.93",
   "dec": "-29 00 30.2",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BBSD96%5D%20%20%201",
   "aliases": [
    "[BSD96] 1"
   ],
-  "ascii": "[BSD96] 1"
+  "ascii": "[BSD96] 1",
+  "overrides": {
+   "BSD96 1": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+   }
+  }
  },
  {
   "id": "bsd96-14",
@@ -1716,14 +1742,20 @@
   "resolved_by": "BSD96 14",
   "name": "[BSD96] 14",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "17 45 38.52",
   "dec": "-28 59 56.7",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BBSD96%5D%20%2014",
   "aliases": [
    "[BSD96] 14"
   ],
-  "ascii": "[BSD96] 14"
+  "ascii": "[BSD96] 14",
+  "overrides": {
+   "BSD96 14": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+   }
+  }
  },
  {
   "id": "bsd96-79",
@@ -1741,7 +1773,7 @@
   "resolved_by": "BSD96 79",
   "name": "[BSD96] 79",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "17 45 40.09",
   "dec": "-28 59 40.2",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BBSD96%5D%20%2079",
@@ -1750,7 +1782,13 @@
    "TIC 321993304",
    "[BSD96] 79"
   ],
-  "ascii": "[BSD96] 79"
+  "ascii": "[BSD96] 79",
+  "overrides": {
+   "BSD96 79": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+   }
+  }
  },
  {
   "id": "bu-per",
@@ -1829,45 +1867,6 @@
    "OGLE GD-LPV-20207"
   ],
   "ascii": "Case 176"
- },
- {
-  "id": "case-181",
-  "status": "queued",
-  "names_seen": [
-   "IRC+10401"
-  ],
-  "found_in": [
-   "2019ApJ...876..116Q"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "Case  181",
-  "resolved_by": "IRC+10401",
-  "name": "Case 181",
-  "otype": "C*",
-  "type": "Evolved massive star",
-  "ra": "19 03 18.42",
-  "dec": "+07 30 45.3",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Case%20%20181",
-  "aliases": [
-   "2MASS J19031844+0730453",
-   "AKARI-IRC-V1 J1903184+073045",
-   "ATO J285.8268+07.5126",
-   "C* 2694",
-   "CGCS 4162",
-   "Case 181",
-   "Gaia DR2 4307024647892552576",
-   "Gaia DR3 4307024647892552576",
-   "IRAS 19008+0726",
-   "IRC +10401",
-   "Kiso C4-51",
-   "NSV 11689",
-   "RAFGL 2310",
-   "TIC 223292070",
-   "UCAC4 488-095127"
-  ],
-  "ascii": "Case 181"
  },
  {
   "id": "cd-33-12241",
@@ -3050,7 +3049,7 @@
   "resolved_by": "BSD96 109",
   "name": "GCIRS 18",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "17 45 41.22",
   "dec": "-29 00 38.9",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=GCIRS%2018",
@@ -3064,7 +3063,13 @@
    "[BSD96] 109",
    "[GPE2000] 19.36"
   ],
-  "ascii": "GCIRS 18"
+  "ascii": "GCIRS 18",
+  "overrides": {
+   "BSD96 109": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+   }
+  }
  },
  {
   "id": "gcirs-19",
@@ -3111,7 +3116,7 @@
   "resolved_by": "BSD96 48",
   "name": "GCIRS 22",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "17 45 39.82",
   "dec": "-29 00 53.8",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=GCIRS%2022",
@@ -3124,7 +3129,13 @@
    "TIC 321993819",
    "[BSD96] 48"
   ],
-  "ascii": "GCIRS 22"
+  "ascii": "GCIRS 22",
+  "overrides": {
+   "BSD96 48": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+   }
+  }
  },
  {
   "id": "gcirs-7",
@@ -3758,7 +3769,7 @@
   "resolved_by": "IRAS05216-6753",
   "name": "HD 269404",
   "otype": "PN",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "05 21 29.71",
   "dec": "-67 51 06.8",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20269404",
@@ -3779,7 +3790,13 @@
    "TRM 11",
    "WEB 4850"
   ],
-  "ascii": "HD 269404"
+  "ascii": "HD 269404",
+  "overrides": {
+   "IRAS05216-6753": {
+    "type": "Red supergiant candidate",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG ?'; Sect. 3.1.5: 'possibly an earlytype supergiant underlying its CSE (Zijlstra et al. 1996) [...] it may be a proto-PN or post-RSG object'."
+   }
+  }
  },
  {
   "id": "hd-269599s",
@@ -3815,7 +3832,7 @@
   "resolved_by": "LHA 120-S 116",
   "name": "HD 269662",
   "otype": "sg*",
-  "type": "Evolved massive star",
+  "type": "LBV",
   "ra": "05 30 51.47",
   "dec": "-69 02 58.5",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20269662",
@@ -3836,7 +3853,13 @@
    "OGLE BRIGHT-LMC-MISC-268",
    "PPM 776008"
   ],
-  "ascii": "HD 269662"
+  "ascii": "HD 269662",
+  "overrides": {
+   "LHA 120-S 116": {
+    "type": "LBV",
+    "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 116 (HD 269662, R110), class 'LBV'."
+   }
+  }
  },
  {
   "id": "hd-269723",
@@ -4413,7 +4436,7 @@
   "resolved_by": "HD 87643",
   "name": "HD 87643",
   "otype": "Or*",
-  "type": "Evolved massive star",
+  "type": "B[e] supergiant",
   "ra": "10 04 30.28",
   "dec": "-58 39 52.0",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20%2087643",
@@ -4434,7 +4457,13 @@
    "HD 87643",
    "Hen 3-365"
   ],
-  "ascii": "HD 87643"
+  "ascii": "HD 87643",
+  "overrides": {
+   "HD 87643": {
+    "type": "B[e] supergiant",
+    "reason": "2026ApJ..1005L..34B: 'it is a B3I star (S. N. Shore et al. 1990)'; 2018MNRAS.480..320M title: 'Resolving the kinematics of the disks around Galactic B[e] supergiants'."
+   }
+  }
  },
  {
   "id": "hd-89358",
@@ -4717,45 +4746,6 @@
   "ascii": "[HS80] B416"
  },
  {
-  "id": "iras-00483-7347",
-  "status": "queued",
-  "names_seen": [
-   "IRAS 00483-7347"
-  ],
-  "found_in": [
-   "2008A&A...487.1055V"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "IRAS 00483-7347",
-  "resolved_by": "IRAS 00483-7347",
-  "name": "IRAS 00483-7347",
-  "otype": "Mi*",
-  "type": "Evolved massive star",
-  "ra": "00 50 07.18",
-  "dec": "-73 31 25.1",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2000483-7347",
-  "aliases": [
-   "2MASS J00500719-7331251",
-   "AKARI-IRC-V1 J0050071-733125",
-   "DCMC J005007.16-733124.9",
-   "EV* SMC V0635",
-   "Gaia DR3 4685875634246114816",
-   "IRAS 00483-7347",
-   "IRAS F00483-7347",
-   "LI-SMC 61",
-   "MSX SMC 055",
-   "OGLE J005007.19-733124.7",
-   "OGLE SMC-LPV-8137",
-   "OGLE SMC-SC5 162438",
-   "SSTISAGEMA J005007.19-733125.1",
-   "TIC 180794589",
-   "WISE J005007.18-733125.1"
-  ],
-  "ascii": "IRAS 00483-7347"
- },
- {
   "id": "iras-04530-6916",
   "status": "queued",
   "names_seen": [
@@ -4771,7 +4761,7 @@
   "resolved_by": "IRAS04530-6916",
   "name": "IRAS 04530-6916",
   "otype": "LP*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "04 52 45.66",
   "dec": "-69 11 49.4",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2004530-6916",
@@ -4789,7 +4779,13 @@
    "[GC2009] J045245.62-691149.5",
    "[VOG2010] 3"
   ],
-  "ascii": "IRAS 04530-6916"
+  "ascii": "IRAS 04530-6916",
+  "overrides": {
+   "IRAS04530-6916": {
+    "type": "Red supergiant candidate",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG ?'; Sect. 3.1.1: 'This source may be interpreted as a luminous RSG or AGB star'."
+   }
+  }
  },
  {
   "id": "iras-05346-6949",
@@ -4807,7 +4803,7 @@
   "resolved_by": "IRAS05346-6949",
   "name": "IRAS 05346-6949",
   "otype": "LP*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "05 34 14.48",
   "dec": "-69 47 20.5",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2005346-6949",
@@ -4823,7 +4819,13 @@
    "[GC2009] J053414.31-694720.7",
    "[WSI2008] 856"
   ],
-  "ascii": "IRAS 05346-6949"
+  "ascii": "IRAS 05346-6949",
+  "overrides": {
+   "IRAS05346-6949": {
+    "type": "Red supergiant candidate",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.2.1: 'This is thought to be a very luminous and highly obscured RSG (Elias et al. 1986), but this is still uncertain.'"
+   }
+  }
  },
  {
   "id": "iras-18104-1755",
@@ -5895,7 +5897,7 @@
   "resolved_by": "LHA 120-S 93",
   "name": "LHA 120-S 93",
   "otype": "LP*",
-  "type": "Evolved massive star",
+  "type": "B[e] supergiant",
   "ra": "05 16 31.79",
   "dec": "-68 22 09.2",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=LHA%20120-S%20%2093",
@@ -5916,7 +5918,13 @@
    "SK -68 66",
    "SOI 376"
   ],
-  "ascii": "LHA 120-S 93"
+  "ascii": "LHA 120-S 93",
+  "overrides": {
+   "LHA 120-S 93": {
+    "type": "B[e] supergiant",
+    "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 93, spectral type 'B9Ib', class 'B[e]SG'."
+   }
+  }
  },
  {
   "id": "ls-3982",
@@ -6043,7 +6051,7 @@
   "resolved_by": "MFD2010 6",
   "name": "[MFD2010] 6",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "18 34 10.36",
   "dec": "-09 13 48.9",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BMFD2010%5D%206",
@@ -6054,7 +6062,13 @@
    "TIC 218126028",
    "[MFD2010] 6"
   ],
-  "ascii": "[MFD2010] 6"
+  "ascii": "[MFD2010] 6",
+  "overrides": {
+   "MFD2010 6": {
+    "type": "Red supergiant candidate",
+    "reason": "2012A&A...541A..36V, Sect. 6.7: 'We included in our target list all 4 late-type stars detected in the direction of the GLIMPSE9 cluster (3 RSGs and 1 giant).' The paper does not say which of the four is the giant."
+   }
+  }
  },
  {
   "id": "mfd2010-8",
@@ -6262,7 +6276,7 @@
   "resolved_by": "2MASS J18385699-0606459",
   "name": "MSX6C G026.0708-00.0208",
   "otype": "sg*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "18 38 56.99",
   "dec": "-06 06 45.9",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MSX6C%20G026.0708-00.0208",
@@ -6276,7 +6290,8 @@
   "overrides": {
    "St2-26": {
     "simbad_query": "2MASS J18385699-0606459",
-    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-26 is 2MASS 18385699-0606459; the paper's short name is its own ('we assigned a short name to each star')."
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-26 is 2MASS 18385699-0606459; the paper's short name is its own ('we assigned a short name to each star'). Type: 2010PASJ...62..391D: 'Stephenson #2 SW includes St2-08, St2-11, St2-14, St218 and St2-26 [...] For convenience, we presume that Stephenson #2 SW is associated with Stephenson #2.'",
+    "type": "Red supergiant candidate"
    }
   },
   "ascii": "MSX6C G026.0708-00.0208"
@@ -7352,7 +7367,7 @@
   "resolved_by": "LHA 120-S 96",
   "name": "S Dor",
   "otype": "sg*",
-  "type": "Evolved massive star",
+  "type": "LBV",
   "ra": "05 18 14.35",
   "dec": "-69 15 01.1",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20S%20Dor",
@@ -7373,7 +7388,13 @@
    "Gaia DR2 4658193814095915776",
    "Gaia DR3 4658193814095915776"
   ],
-  "ascii": "S Dor"
+  "ascii": "S Dor",
+  "overrides": {
+   "LHA 120-S 96": {
+    "type": "LBV",
+    "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 96 (S Dor, HD 35343, R88), class 'LBV'; text: 'The LBVs S Dor and LHA 120-S 128'."
+   }
+  }
  },
  {
   "id": "s-per",
@@ -7503,7 +7524,7 @@
   "resolved_by": "2MASS J18390238-0605106",
   "name": "Stephenson 2 DFK 1",
   "otype": "s?r",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 39 02.36",
   "dec": "-06 05 10.5",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%20%201",
@@ -7528,7 +7549,8 @@
    },
    "Stephenson 2 DFK 1": {
     "simbad_query": "Cl* Stephenson 2 DFK 1",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 1 at 18:39:02.40 -06:05:10.6; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 1 at 18:39:02.40 -06:05:10.6; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's. Type: 2012A&A...541A..36V, Table 2 ('SiO v = 1; J = 2 - 1 detections toward red supergiants'), RSGC2; Sect. 6.2: 'a total of 26 cluster members are spectroscopically confirmed RSG stars (Davies et al. 2007)'.",
+    "type": "Red supergiant"
    }
   },
   "ascii": "Stephenson 2 DFK 1"
@@ -7551,7 +7573,7 @@
   "resolved_by": "2MASS J18391470-0601366",
   "name": "Stephenson 2 DFK 10",
   "otype": "sg*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "18 39 14.69",
   "dec": "-06 01 36.6",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%2010",
@@ -7573,7 +7595,8 @@
    },
    "Stephenson 2 DFK 10": {
     "simbad_query": "Cl* Stephenson 2 DFK 10",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 10 at 18:39:14.70 -06:01:36.6; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 10 at 18:39:14.70 -06:01:36.6; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's. Type: 2012A&A...541A..36V, Table 3 ('Red Supergiants without SiO v = 1; J = 2 - 1 detection'), group 'Davies et al. (2007, RSGC2 cluster)'.",
+    "type": "Red supergiant"
    }
   },
   "ascii": "Stephenson 2 DFK 10"
@@ -7964,7 +7987,7 @@
   "resolved_by": "2MASS J18392947-0557165",
   "name": "Stephenson 2 DFK 4",
   "otype": "sg*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "18 39 29.46",
   "dec": "-05 57 16.6",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20Stephenson%20%20%20%202%20%20%20%20DFK%20%20%20%20%20%20%204",
@@ -7982,7 +8005,8 @@
   "overrides": {
    "St2-15": {
     "simbad_query": "2MASS J18392947-0557165",
-    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-15 is 2MASS 18392947-0557165, D07 number 4 (Stephenson 2 DFK 4); SIMBAD resolves both to the same object."
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-15 is 2MASS 18392947-0557165, D07 number 4 (Stephenson 2 DFK 4); SIMBAD resolves both to the same object. Type: 2010PASJ...62..391D: 'some stars at the northern part of Stephenson #2 (i.e, St2-15, St2-21, St2-23, St2-27, and St2-29), which are located far from the cluster center, are not physically associated with Stephenson #2.'",
+    "type": "Red supergiant candidate"
    }
   },
   "ascii": "Stephenson 2 DFK 4"
@@ -8403,7 +8427,7 @@
   "resolved_by": "IRAS04581-7013",
   "name": "SV* HV 2255",
   "otype": "LP*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "04 57 43.30",
   "dec": "-70 08 50.4",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=SV%2A%20HV%20%202255",
@@ -8424,7 +8448,13 @@
    "TIC 30323112",
    "UCAC2 1554200"
   ],
-  "ascii": "SV* HV 2255"
+  "ascii": "SV* HV 2255",
+  "overrides": {
+   "IRAS04581-7013": {
+    "type": "Red supergiant",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.1.4: 'This is a variable star (HV2255) of spectral type M4.'"
+   }
+  }
  },
  {
   "id": "t-per",
@@ -8481,7 +8511,7 @@
   "resolved_by": "TW Peg",
   "name": "TW Peg",
   "otype": "AB*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "22 03 59.51",
   "dec": "+28 20 54.2",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20TW%20Peg",
@@ -8503,7 +8533,13 @@
    "HIP 108928",
    "IRAS 22017+2806"
   ],
-  "ascii": "TW Peg"
+  "ascii": "TW Peg",
+  "overrides": {
+   "TW Peg": {
+    "type": "Red supergiant candidate",
+    "reason": "1977A&A....54..593B, Table 1 ('OH survey of M supergiants'): TW Peg, spectral type 'M6-7I, SR' (read on the scan; the OCR text lost the cell). SIMBAD lists an AGB star."
+   }
+  }
  },
  {
   "id": "uy-sct",
@@ -8583,41 +8619,6 @@
    "Gaia DR3 458414989228047744"
   ],
   "ascii": "V403 Per"
- },
- {
-  "id": "v4332-sgr",
-  "status": "queued",
-  "names_seen": [
-   "V4332 Sgr"
-  ],
-  "found_in": [
-   "2005PASJ...57L..25D"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "V* V4332 Sgr",
-  "resolved_by": "V4332 Sgr",
-  "name": "V4332 Sgr",
-  "otype": "CV*",
-  "type": "Evolved massive star",
-  "ra": "18 50 36.69",
-  "dec": "-21 23 28.9",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V4332%20Sgr",
-  "aliases": [
-   "2MASS J18503669-2123288",
-   "AAVSO 1844-21",
-   "DENIS J185036.6-212328",
-   "EPIC 216975626",
-   "Gaia DR2 4079029779340685440",
-   "Gaia DR3 4079029779340685440",
-   "NOVA Sgr 1994",
-   "TIC 224880311",
-   "V4332 Sgr",
-   "WISE J185036.69-212328.9",
-   "WISEA J185036.69-212329.0"
-  ],
-  "ascii": "V4332 Sgr"
  },
  {
   "id": "v460-car",
@@ -8763,7 +8764,7 @@
   "resolved_by": "V500Cas",
   "name": "V500 Cas",
   "otype": "S*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "02 51 32.96",
   "dec": "+57 50 34.3",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V500%20Cas",
@@ -8784,7 +8785,13 @@
    "V500 Cas",
    "WISE J025132.96+575034.3"
   ],
-  "ascii": "V500 Cas"
+  "ascii": "V500 Cas",
+  "overrides": {
+   "V500Cas": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3 ('Red Supergiants without SiO v = 1; J = 2 - 1 detection'), group 'Pierce et al. (2000); Mermilliod et al. (2008, Per OB1)'."
+   }
+  }
  },
  {
   "id": "v509-cas",
@@ -8990,7 +8997,7 @@
   "resolved_by": "VLH96 A",
   "name": "[VLH96] A",
   "otype": "LP?",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "19 07 15.13",
   "dec": "+09 19 20.8",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BVLH96%5D%20A",
@@ -9000,7 +9007,13 @@
    "Gaia DR3 4307679441425724544",
    "[VLH96] A"
   ],
-  "ascii": "[VLH96] A"
+  "ascii": "[VLH96] A",
+  "overrides": {
+   "VLH96 A": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Sect. 6.8: 'the two RSG stars that are members of the stellar cluster associated with the magnetar [...] The two M5I stars have an angular separation of just ~2\"'."
+   }
+  }
  },
  {
   "id": "vlh96-b",
@@ -9018,7 +9031,7 @@
   "resolved_by": "VLH96 B",
   "name": "[VLH96] B",
   "otype": "*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "19 07 15.35",
   "dec": "+09 19 21.4",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%5BVLH96%5D%20B",
@@ -9028,7 +9041,13 @@
    "Gaia DR3 4307679441425724416",
    "[VLH96] B"
   ],
-  "ascii": "[VLH96] B"
+  "ascii": "[VLH96] B",
+  "overrides": {
+   "VLH96 B": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Sect. 6.8: 'the two RSG stars that are members of the stellar cluster associated with the magnetar [...] The two M5I stars have an angular separation of just ~2\"'."
+   }
+  }
  },
  {
   "id": "vx-sgr",
@@ -9583,7 +9602,7 @@
   "resolved_by": "IRAS04553-6933",
   "name": "WOH S 71",
   "otype": "LP*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant",
   "ra": "04 55 03.08",
   "dec": "-69 29 12.6",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WOH%20S%20%2071",
@@ -9604,7 +9623,13 @@
    "UCAC2 1796202",
    "UCAC4 103-005769"
   ],
-  "ascii": "WOH S 71"
+  "ascii": "WOH S 71",
+  "overrides": {
+   "IRAS04553-6933": {
+    "type": "Red supergiant",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.1.2: 'This supergiant is of spectral type M2 (WOH S71: Westerlund et al. 1981).'"
+   }
+  }
  },
  {
   "id": "wr-102c",
@@ -10000,7 +10025,7 @@
   "resolved_by": "Hen 3-298",
   "name": "WRAY 15-406",
   "otype": "s?b",
-  "type": "Evolved massive star",
+  "type": "B[e] supergiant",
   "ra": "09 36 44.21",
   "dec": "-53 28 01.3",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WRAY%2015-406",
@@ -10015,41 +10040,13 @@
    "WISE J093644.22-532801.5",
    "WRAY 15-406"
   ],
-  "ascii": "WRAY 15-406"
- },
- {
-  "id": "wray-15-413",
-  "status": "queued",
-  "names_seen": [
-   "Hen3-303"
-  ],
-  "found_in": [
-   "2005A&A...436..653M"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "WRAY 15-413",
-  "resolved_by": "Hen3-303",
-  "name": "WRAY 15-413",
-  "otype": "LP?",
-  "type": "Evolved massive star",
-  "ra": "09 38 34.55",
-  "dec": "-54 20 14.5",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=WRAY%2015-413",
-  "sesame": "vizier.cfa.harvard.edu",
-  "aliases": [
-   "2MASS J09383455-5420144",
-   "AKARI-IRC-V1 J0938345-542013",
-   "Gaia DR2 5308850371274904192",
-   "Gaia DR3 5308850371274904192",
-   "Hen 3-303",
-   "IRAS 09369-5406",
-   "TIC 440546363",
-   "WISE J093834.55-542014.7",
-   "WRAY 15-413"
-  ],
-  "ascii": "WRAY 15-413"
+  "ascii": "WRAY 15-406",
+  "overrides": {
+   "Hen 3-298": {
+    "type": "B[e] supergiant",
+    "reason": "2013A&A...558A..17O, Table 1: Hen 3-298, spectral type '< B3', class 'B[e]SG'; 2005A&A...436..653M title: 'Properties of galactic B[e] supergiants. IV. Hen3-298 and Hen3-303.'"
+   }
+  }
  },
  {
   "id": "wray-16-232",
@@ -10190,7 +10187,7 @@
   "resolved_by": "2MASS J18452254-0322261",
   "name": "ZTF J184522.53-032226.2",
   "otype": "LP*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "18 45 22.53",
   "dec": "-03 22 26.1",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=ZTF%20J184522.53-032226.2",
@@ -10206,6 +10203,12 @@
    "ZTF J184522.53-032226.2",
    "[AKC2009] 14"
   ],
-  "ascii": "ZTF J184522.53-032226.2"
+  "ascii": "ZTF J184522.53-032226.2",
+  "overrides": {
+   "2MASS J18452254-0322261": {
+    "type": "Red supergiant candidate",
+    "reason": "2012A&A...541A..36V, Sect. 6.3 (RSGC3): 'Our list includes also 2MASS J18452254-0322261, which is not listed among the stellar members by Clark et al. (2009).'"
+   }
+  }
  }
 ]

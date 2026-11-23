@@ -1,5 +1,5 @@
 {
-  "_doc": "Hand fixes for pipeline/promote.py, keyed by the target name as written in a paper. simbad_query: the string that resolves the name in SIMBAD. type: the class to show, when the paper is more specific than SIMBAD's object type. name: the name to show, when SIMBAD's main identifier is not the one the papers use. Every entry gives its reason.",
+  "_doc": "Hand fixes for pipeline/promote.py, keyed by the target name as written in a paper. simbad_query: the string that resolves the name in SIMBAD. type: the class to show, when the paper is more specific than SIMBAD's object type. name: the name to show, when SIMBAD's main identifier is not the one the papers use. drop: true takes the target out of the atlas (its paper stays included for its other targets). Every entry gives its reason.",
   "6 Cas": {
     "type": "Yellow hypergiant",
     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
@@ -222,7 +222,8 @@
   },
   "Stephenson 2 DFK 1": {
     "simbad_query": "Cl* Stephenson 2 DFK 1",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 1 at 18:39:02.40 -06:05:10.6; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 1 at 18:39:02.40 -06:05:10.6; SIMBAD needs the cluster prefix, and its position is 0.5\" from the table's. Type: 2012A&A...541A..36V, Table 2 ('SiO v = 1; J = 2 - 1 detections toward red supergiants'), RSGC2; Sect. 6.2: 'a total of 26 cluster members are spectroscopically confirmed RSG stars (Davies et al. 2007)'.",
+    "type": "Red supergiant"
   },
   "Stephenson 2 DFK 2": {
     "simbad_query": "Cl* Stephenson 2 DFK 2",
@@ -254,7 +255,8 @@
   },
   "Stephenson 2 DFK 10": {
     "simbad_query": "Cl* Stephenson 2 DFK 10",
-    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 10 at 18:39:14.70 -06:01:36.6; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's."
+    "reason": "2012A&A...541A..36V, Table 3 (Davies et al. 2007, RSGC2 cluster): Stephenson 2 DFK 10 at 18:39:14.70 -06:01:36.6; SIMBAD needs the cluster prefix, and its position is 0.0\" from the table's. Type: 2012A&A...541A..36V, Table 3 ('Red Supergiants without SiO v = 1; J = 2 - 1 detection'), group 'Davies et al. (2007, RSGC2 cluster)'.",
+    "type": "Red supergiant"
   },
   "Stephenson 2 DFK 11": {
     "simbad_query": "Cl* Stephenson 2 DFK 11",
@@ -368,7 +370,8 @@
   },
   "St2-15": {
     "simbad_query": "2MASS J18392947-0557165",
-    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-15 is 2MASS 18392947-0557165, D07 number 4 (Stephenson 2 DFK 4); SIMBAD resolves both to the same object."
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-15 is 2MASS 18392947-0557165, D07 number 4 (Stephenson 2 DFK 4); SIMBAD resolves both to the same object. Type: 2010PASJ...62..391D: 'some stars at the northern part of Stephenson #2 (i.e, St2-15, St2-21, St2-23, St2-27, and St2-29), which are located far from the cluster center, are not physically associated with Stephenson #2.'",
+    "type": "Red supergiant candidate"
   },
   "St2-18": {
     "simbad_query": "2MASS J18390238-0605106",
@@ -376,7 +379,8 @@
   },
   "St2-26": {
     "simbad_query": "2MASS J18385699-0606459",
-    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-26 is 2MASS 18385699-0606459; the paper's short name is its own ('we assigned a short name to each star')."
+    "reason": "2010PASJ...62..391D, Table 4 ('Other names for observed objects'): St2-26 is 2MASS 18385699-0606459; the paper's short name is its own ('we assigned a short name to each star'). Type: 2010PASJ...62..391D: 'Stephenson #2 SW includes St2-08, St2-11, St2-14, St218 and St2-26 [...] For convenience, we presume that Stephenson #2 SW is associated with Stephenson #2.'",
+    "type": "Red supergiant candidate"
   },
   "Mc8-03": {
     "simbad_query": "2MASS J18285207-1057576",
@@ -534,5 +538,149 @@
   "NML Cygni": {
     "simbad_query": "NML Cyg",
     "reason": "1975ApJ...197L..69J spells out the constellation; SIMBAD resolves 'NML Cyg' but not 'NML Cygni'."
+  },
+  "CTC2004 64": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+  },
+  "CTC2004 70": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+  },
+  "CTC2004 74": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+  },
+  "CTC2004 97": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+  },
+  "CTC2004 121": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+  },
+  "CTC2004 125": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+  },
+  "CTC2004 152": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+  },
+  "CTC2004 184": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+  },
+  "CTC2004 194": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
+  },
+  "BSD96 1": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+  },
+  "BSD96 14": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+  },
+  "BSD96 48": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+  },
+  "BSD96 79": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+  },
+  "BSD96 109": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Blum et al. (2003, Galactic center)'; Sect. 6.11: 'We observed 7 out of the 17 RSGs listed by Blum et al. (2003), but no maser lines were detected.'"
+  },
+  "FMR2006 16": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3, group 'Figer et al. (2006, RSGC1 cluster)'; Sect. 6.1: 'Figer et al. (2006) reported on a cluster containing 14 RSGs [...] High-resolution near-infrared spectroscopy confirmed their memberships'."
+  },
+  "V500Cas": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Table 3 ('Red Supergiants without SiO v = 1; J = 2 - 1 detection'), group 'Pierce et al. (2000); Mermilliod et al. (2008, Per OB1)'."
+  },
+  "VLH96 A": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Sect. 6.8: 'the two RSG stars that are members of the stellar cluster associated with the magnetar [...] The two M5I stars have an angular separation of just ~2\"'."
+  },
+  "VLH96 B": {
+    "type": "Red supergiant",
+    "reason": "2012A&A...541A..36V, Sect. 6.8: 'the two RSG stars that are members of the stellar cluster associated with the magnetar [...] The two M5I stars have an angular separation of just ~2\"'."
+  },
+  "MFD2010 6": {
+    "type": "Red supergiant candidate",
+    "reason": "2012A&A...541A..36V, Sect. 6.7: 'We included in our target list all 4 late-type stars detected in the direction of the GLIMPSE9 cluster (3 RSGs and 1 giant).' The paper does not say which of the four is the giant."
+  },
+  "2MASS J18452254-0322261": {
+    "type": "Red supergiant candidate",
+    "reason": "2012A&A...541A..36V, Sect. 6.3 (RSGC3): 'Our list includes also 2MASS J18452254-0322261, which is not listed among the stellar members by Clark et al. (2009).'"
+  },
+  "IRAS04553-6933": {
+    "type": "Red supergiant",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.1.2: 'This supergiant is of spectral type M2 (WOH S71: Westerlund et al. 1981).'"
+  },
+  "IRAS04581-7013": {
+    "type": "Red supergiant",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.1.4: 'This is a variable star (HV2255) of spectral type M4.'"
+  },
+  "IRAS05346-6949": {
+    "type": "Red supergiant candidate",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG'; Sect. 3.2.1: 'This is thought to be a very luminous and highly obscured RSG (Elias et al. 1986), but this is still uncertain.'"
+  },
+  "IRAS04530-6916": {
+    "type": "Red supergiant candidate",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG ?'; Sect. 3.1.1: 'This source may be interpreted as a luminous RSG or AGB star'."
+  },
+  "IRAS05216-6753": {
+    "type": "Red supergiant candidate",
+    "reason": "2001A&A...368..950V, Table 2 type 'RSG ?'; Sect. 3.1.5: 'possibly an earlytype supergiant underlying its CSE (Zijlstra et al. 1996) [...] it may be a proto-PN or post-RSG object'."
+  },
+  "LHA 120-S 96": {
+    "type": "LBV",
+    "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 96 (S Dor, HD 35343, R88), class 'LBV'; text: 'The LBVs S Dor and LHA 120-S 128'."
+  },
+  "LHA 120-S 116": {
+    "type": "LBV",
+    "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 116 (HD 269662, R110), class 'LBV'."
+  },
+  "LHA 120-S 93": {
+    "type": "B[e] supergiant",
+    "reason": "2013A&A...558A..17O, Table 1 ('Literature stellar parameters'): LHA 120-S 93, spectral type 'B9Ib', class 'B[e]SG'."
+  },
+  "Hen 3-298": {
+    "type": "B[e] supergiant",
+    "reason": "2013A&A...558A..17O, Table 1: Hen 3-298, spectral type '< B3', class 'B[e]SG'; 2005A&A...436..653M title: 'Properties of galactic B[e] supergiants. IV. Hen3-298 and Hen3-303.'"
+  },
+  "HD 87643": {
+    "type": "B[e] supergiant",
+    "reason": "2026ApJ..1005L..34B: 'it is a B3I star (S. N. Shore et al. 1990)'; 2018MNRAS.480..320M title: 'Resolving the kinematics of the disks around Galactic B[e] supergiants'."
+  },
+  "TW Peg": {
+    "type": "Red supergiant candidate",
+    "reason": "1977A&A....54..593B, Table 1 ('OH survey of M supergiants'): TW Peg, spectral type 'M6-7I, SR' (read on the scan; the OCR text lost the cell). SIMBAD lists an AGB star."
+  },
+  "Hen3-303": {
+    "drop": true,
+    "reason": "2005A&A...436..653M: 'Hen3-303 seems to be a less luminous B-type object (logL/L⊙ ∼4.3)'; below the supergiant range, not shown to be an evolved massive star. Dropped by cbordiu, 2026-11-23 (docs/star-classes-2026-11-23.md)."
+  },
+  "IRC+10401": {
+    "drop": true,
+    "reason": "2019ApJ...876..116Q: 'while IRC+10401 might be an AGB star, AFGL 2233 could be an RSG star'; 'log(L/L⊙)=4.1 for IRC +10401'. Dropped as a likely AGB star by cbordiu, 2026-11-23 (docs/star-classes-2026-11-23.md)."
+  },
+  "IRAS 00483-7347": {
+    "drop": true,
+    "reason": "2001A&A...368..950V, Table 2 type 'AGB'; 2008A&A...487.1055V gives no individual class (Table 2: 'dust-enshrouded oxygen-rich AGB stars and red supergiants'). Dropped as AGB by cbordiu, 2026-11-23 (docs/star-classes-2026-11-23.md)."
+  },
+  "BI Cru": {
+    "drop": true,
+    "reason": "1988ApJ...324.1071M, Appendix: 'suggest that BI Cru may be a symbiotic star'; the paper leaves its nature open. Dropped by cbordiu, 2026-11-23 (docs/star-classes-2026-11-23.md)."
+  },
+  "V4332 Sgr": {
+    "drop": true,
+    "reason": "2005PASJ...57L..25D: 'the same type of eruptive variable [as V838 Mon], V4332 Sgr'; a red-nova remnant whose progenitor is thought to be low-mass. Dropped by cbordiu, 2026-11-23 (docs/star-classes-2026-11-23.md)."
   }
 }

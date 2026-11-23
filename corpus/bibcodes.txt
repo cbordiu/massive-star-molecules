@@ -65,7 +65,7 @@
 1987ApJ...323..749J  vy-cma,vx-sgr,nml-cyg                    # High-Excitation SiO Masers in Evolved Stars
 1987MNRAS.225..491C  vy-cma,vx-sgr,irc-+10420,nml-cyg         # Narrow polarized components in the OH 1612-MHz maser emission from sup
 1987PASP...99..839P  vy-cma                                   # TiO molecular emission in the spectrum of VY Canis Majoris.
-1988ApJ...324.1071M  hd-90177,cpd-52-9243,cd-57-3107,hd-94878,hd-327083,bi-cru,ag-car # Atomic and Molecular Line Emission from Early-Type High-Luminosity Sta
+1988ApJ...324.1071M  hd-90177,cpd-52-9243,cd-57-3107,hd-94878,hd-327083,ag-car # Atomic and Molecular Line Emission from Early-Type High-Luminosity Sta
 1988ApJ...329..511O  vy-cma                                   # The Laboratory Spectrum of the PS Radical and Related Astronomical Sea
 1988ApJ...330..374N  vy-cma                                   # A Sensitive Line Search in Circumstellar Envelopes
 1988ApJ...334..639M  hd-268835,lha-120-s-12,hd-38489,hd-37836,hd-269953,hd-269723,s-dor,hd-269858,hd-269006,hd-34664,hd-269217,hd-37974,hd-269599s # CO Overtone Emission from Magellanic Cloud Supergiants
@@ -170,7 +170,7 @@
 2005A&A...434.1029V  vx-sgr                                   # The magnetic field around late-type stars revealed by the circumstella
 2005A&A...436..155C  hd-92809                                 # H I bubbles surrounding southern optical ring nebulae: Anon (WR 23) an
 2005A&A...436..317P  mu-cep                                   # Study of molecular layers in the atmosphere of the supergiant star μ C
-2005A&A...436..653M  wray-15-406,wray-15-413                  # Properties of galactic B[e] supergiants. IV. Hen 3-298 and Hen 3-303
+2005A&A...436..653M  wray-15-406                              # Properties of galactic B[e] supergiants. IV. Hen 3-298 and Hen 3-303
 2005A&A...437..127L  s-per                                    # Variability of the H<SUB>2</SUB>O maser associated with the M-supergia
 2005ApJ...629.1034V  eta-car                                  # Discovery of CH and OH in the -513 km s<SUP>-1</SUP> Ejecta of η Carin
 2005ApJS..157..138N  eta-car                                  # The Ultraviolet Spectrum of η Carinae: Investigation of the Ejecta Abs
@@ -178,7 +178,7 @@
 2005MNRAS.359..624R  v838-mon                                 # Infall and SiO emission in V838 Mon
 2005MNRAS.362..681V  ls-3982                                  # An HI interstellar bubble surrounding WR85 and RCW118
 2005PASJ...57..341K  vx-sgr                                   # Time Variation of SiO Masers in VX Sagittarii over an Optically Quiesc
-2005PASJ...57L..25D  v838-mon,v4332-sgr                       # Detection of SiO Maser Emission in V838 Mon
+2005PASJ...57L..25D  v838-mon                                 # Detection of SiO Maser Emission in V838 Mon
 2006A&A...447..311V  alf-ori                                  # Amorphous alumina in the extended atmosphere of α Orionis
 2006A&A...454L.107M  vy-cma                                   # Submillimeter vibrationally excited water emission from the peculiar r
 2006A&A...456..549D  vy-cma                                   # Probing the mass-loss history of AGB and red supergiant stars from CO 
@@ -204,7 +204,7 @@
 2008A&A...477..185M  vy-cma                                   # A multi-transition submillimeter water maser study of evolved stars. D
 2008A&A...484..371O  woh-g-64                                 # Spatially resolved dusty torus toward the red supergiant WOH G64 in th
 2008A&A...486..971B  wr-102ka,wr-102c                         # Two extremely luminous WN stars in the Galactic center with circumstel
-2008A&A...487.1055V  pmmr-41,sv-hv-2084,sv-hv-1652,iras-00483-7347 # Molecules and dust production in the Magellanic Clouds
+2008A&A...487.1055V  pmmr-41,sv-hv-2084,sv-hv-1652            # Molecules and dust production in the Magellanic Clouds
 2008A&A...488..203Q  hd-179821                                # The structure and chemistry of the massive shell around AFGL 2343: ^29
 2008ApJ...676.1016D  oh-025-284-00-156,fmr2006-15             # The Cool Supergiant Population of the Massive Young Star Cluster RSGC1
 2008ApJ...681..355R  iras-20298+4011                          # Discovery of Warm and Dense Molecular Gas Surrounding the Ring Nebula 
@@ -345,7 +345,7 @@
 2018NatCo...9.2534Y  vx-sgr                                   # Astrometrically registered maps of H<SUB>2</SUB>O and SiO masers towar
 2019A&A...627A.114K  vy-cma                                   # Massive dust clumps in the envelope of the red supergiant VY Canis Maj
 2019ApJ...874L..26H  vy-cma                                   # The Unexpected Spectrum of the Innermost Ejecta of the Red Hypergiant 
-2019ApJ...876..116Q  case-181,case-176                        # Hints of the Existence of C-rich Massive Evolved Stars
+2019ApJ...876..116Q  case-176                                 # Hints of the Existence of C-rich Massive Evolved Stars
 2019MNRAS.482.1651B  iras-19040+0817                          # A slowly expanding torus associated with the candidate LBV MGE 042.078
 2019MNRAS.485.2417M  mu-cep                                   # NOEMA maps the CO J = 2 - 1 environment of the red supergiant μ Cep
 2019MNRAS.489.2595H  alf-sco                                  # A CO-multilayer outer atmosphere for eight evolved stars revealed with
