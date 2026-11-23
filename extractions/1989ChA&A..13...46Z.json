@@ -490,8 +490,8 @@
     "emission": "thermal_and_maser",
     "transitions": [
      "v=0 J=1-0",
-     "v=2 J=1-0",
-     "v=3 J=1-0"
+     "v=1 J=1-0",
+     "v=2 J=1-0"
     ],
     "region": "stellar envelope; v=0 J=1-0 probably thermal",
     "facility": "Nobeyama 45m",
@@ -504,12 +504,29 @@
       "value": "7.8",
       "error": "",
       "limit": "none",
-      "unit": "cm-1 (effective kinetic temperature, ~11 K)",
+      "unit": "cm-1 (effective kinetic temperature, 11.1 K)",
       "method": "LTE line-ratio analysis of thermal 28SiO v=0 J=2-1 and J=3-2 data from Wolff and Carlson",
       "evidence": {
        "page": 4,
        "location": "Sect. 2",
        "quote": "Using the above analysis we derive .!& * 7.8cm-' (ll.lK)."
+      },
+      "replaced": {
+       "original": {
+        "kind": "kinetic_temperature",
+        "value": "7.8",
+        "error": "",
+        "limit": "none",
+        "unit": "cm-1 (effective kinetic temperature, ~11 K)",
+        "method": "LTE line-ratio analysis of thermal 28SiO v=0 J=2-1 and J=3-2 data from Wolff and Carlson",
+        "evidence": {
+         "page": 4,
+         "location": "Sect. 2",
+         "quote": "Using the above analysis we derive .!& * 7.8cm-' (ll.lK)."
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Sect. 2 (scan p. 4) prints 'E_K ≃ 7.8 cm^-1 (11.1 K)'; the OCR text had '(ll.lK)'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      }
     ],
@@ -537,6 +554,17 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "v=0 J=1-0",
+       "v=2 J=1-0",
+       "v=3 J=1-0"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 (scan p. 2) has v=0, v=1 and v=2 columns: VY CMa 28SiO v=0 (2.7, probably thermal), v=1 390 K, v=2 180 K. There is no v=3; the extractor shifted v=1/v=2 to v=2/v=3. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    },
    {
@@ -545,8 +573,9 @@
     "status": "detected",
     "emission": "maser",
     "transitions": [
+     "v=1 J=1-0",
      "v=2 J=1-0",
-     "v=0 J=1-0"
+     "v=0 J=1-0 (not detected)"
     ],
     "region": "stellar envelope; v=0 J=1-0 not detected",
     "facility": "Nobeyama 45m",
@@ -566,6 +595,16 @@
       "page": 2
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "v=2 J=1-0",
+       "v=0 J=1-0"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 (scan p. 2), VX Sgr: 28SiO v=0 < 0.1 K, v=1 62 K, v=2 53 K; Sect. 3: 'we have found no 28SiO v=0 J=1-0 emission from VX Sgr'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    }
   ],

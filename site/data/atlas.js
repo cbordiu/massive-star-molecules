@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-11-14T13:41:12+00:00",
+ "generated": "2026-11-23T15:32:22+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -24788,7 +24788,7 @@ window.ATLAS = {
   },
   {
    "id": "hd-193576",
-   "status": "curated",
+   "status": "queued",
    "names_seen": [
     "WR 139"
    ],
@@ -24824,63 +24824,7 @@ window.ATLAS = {
     "Gaia DR3 2061291595788070656"
    ],
    "ascii": "HD 193576",
-   "params": [
-    {
-     "target": "WR 139",
-     "param": "shell_size",
-     "value": "30",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Table II: angular size 1 deg, linear size 30 pc",
-     "audit": {
-      "tokens": [
-       "30"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988PAZh...14..240L"
-    },
-    {
-     "target": "WR 139",
-     "param": "age",
-     "value": "0.2 0.1",
-     "unit": "10° yr (as printed in Table II header)",
-     "limit": "range",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Table II col. 4: expected age of local shell for two assumed ambient densities (n=0.1 and higher); unit header garbled",
-     "audit": {
-      "tokens": [
-       "0.2",
-       "0.1"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988PAZh...14..240L"
-    },
-    {
-     "target": "WR 139",
-     "param": "expansion_velocity",
-     "value": "50 400",
-     "unit": "km s-1",
-     "limit": "range",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Table II col. 5: expected expansion velocity of local shell for two assumed densities; second value possibly OCR error",
-     "audit": {
-      "tokens": [
-       "50400"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988PAZh...14..240L"
-    }
-   ],
+   "params": [],
    "type_source": {
     "from": "simbad",
     "otype": "WR*"
@@ -24890,7 +24834,7 @@ window.ATLAS = {
   },
   {
    "id": "hd-195177",
-   "status": "curated",
+   "status": "queued",
    "names_seen": [
     "WR 143"
    ],
@@ -24926,64 +24870,7 @@ window.ATLAS = {
     "MR 109"
    ],
    "ascii": "HD 195177",
-   "params": [
-    {
-     "target": "WR 143",
-     "param": "shell_size",
-     "value": "10X16",
-     "unit": "pc",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Table II: angular size 20'x30'",
-     "audit": {
-      "tokens": [
-       "10",
-       "16"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988PAZh...14..240L"
-    },
-    {
-     "target": "WR 143",
-     "param": "age",
-     "value": "0.06 0.03",
-     "unit": "10° yr (as printed in Table II header)",
-     "limit": "range",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Table II col. 4: expected age of local shell for two assumed ambient densities; unit header garbled",
-     "audit": {
-      "tokens": [
-       "0.06",
-       "0.03"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988PAZh...14..240L"
-    },
-    {
-     "target": "WR 143",
-     "param": "expansion_velocity",
-     "value": "76 150",
-     "unit": "km s-1",
-     "limit": "range",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "Table II col. 5: expected expansion velocity of local shell for two assumed densities",
-     "audit": {
-      "tokens": [
-       "76150"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1988PAZh...14..240L"
-    }
-   ],
+   "params": [],
    "type_source": {
     "from": "simbad",
     "otype": "WR*"
@@ -96899,6 +96786,24 @@ window.ATLAS = {
    "charge": 0,
    "cyclic": false
   },
+  "C3N": {
+   "key": "C3N",
+   "parent": "C3N",
+   "html": "C<sub>3</sub>N",
+   "name": "",
+   "family": "N-bearing",
+   "isotopologue": false,
+   "mass": 50.0031,
+   "n_atoms": 4,
+   "shape": "tetratomic",
+   "elements": [
+    "C",
+    "N"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
   "C4H": {
    "key": "C4H",
    "parent": "C4H",
@@ -97415,6 +97320,25 @@ window.ATLAS = {
    "mass": 51.0109,
    "n_atoms": 5,
    "shape": "pentatomic",
+   "elements": [
+    "H",
+    "C",
+    "N"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
+  "HC5N": {
+   "key": "HC5N",
+   "parent": "HC5N",
+   "html": "HC<sub>5</sub>N",
+   "name": "",
+   "family": "N-bearing",
+   "isotopologue": false,
+   "mass": 75.0109,
+   "n_atoms": 7,
+   "shape": "7-atomic",
    "elements": [
     "H",
     "C",
@@ -107839,10 +107763,10 @@ window.ATLAS = {
       }
      ],
      "has_coverage": true,
-     "n_records": 2,
+     "n_records": 5,
      "notes": "The paper is an 85–89 GHz line search toward 11 evolved stars with the Nobeyama 45 m telescope. VY CMa is the only evolved massive star in the sample, so only its HCN detection and HCO+ non-detection are recorded. The other targets are AGB stars and protoplanetary nebulae, which are out of scope. Table 2 is unreadable in the source text.",
      "audit_summary": {
-      "exact": 2
+      "exact": 5
      },
      "skipped_species": [],
      "provenance": {
@@ -107858,7 +107782,7 @@ window.ATLAS = {
     }
    },
    "extraction_status": "done",
-   "n_records": 2
+   "n_records": 5
   },
   {
    "bibcode": "1988ApJ...334..639M",
@@ -108693,126 +108617,6 @@ window.ATLAS = {
    },
    "extraction_status": "done",
    "n_records": 13
-  },
-  {
-   "bibcode": "1988PAZh...14..240L",
-   "title": "The hierarchical system of the wind-blown shells around the CYG OB1 association.",
-   "year": 1988,
-   "first_author": "Lozinskaya, T. A.",
-   "second_author": "Sitnik, T. G.",
-   "n_authors": 2,
-   "journal": "Pisma v Astronomicheskii Zhurnal",
-   "volume": "14",
-   "page": "240",
-   "doi": null,
-   "arxiv": null,
-   "citations": 7,
-   "stars": [
-    "hd-193576",
-    "hd-195177"
-   ],
-   "target_ids": {
-    "WR 139": "hd-193576",
-    "WR 143": "hd-195177"
-   },
-   "search_year": 1988,
-   "control": false,
-   "label": "Lozinskaya & Sitnik 1988",
-   "pdf_url": null,
-   "fulltext": false,
-   "text_source": "scan_ocr_local",
-   "by_star": {
-    "hd-193576": {
-     "status": "done",
-     "observations": [
-      {
-       "targets": [
-        "WR 139",
-        "WR 143"
-       ],
-       "facility": "CO survey (Cong 1977 dissertation, reanalysed)",
-       "spectral_coverage": "CO line",
-       "sensitivity": "",
-       "beam": "",
-       "evidence": {
-        "page": 2,
-        "location": "Sect. 2",
-        "quote": "Along with optical imagery we have now also considered the density distribution of the molecular gas:shown by Cong's observations' in the CO line."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 2
-       },
-       "ghz": [],
-       "ghz_from": "",
-       "telescopes": []
-      }
-     ],
-     "has_coverage": true,
-     "n_records": 1,
-     "notes": "The paper studies the hierarchy of shells around Cyg OB1 using new Halpha interferometry plus existing radio data. It re-reads Cong's CO maps and finds cavities in the CO distribution around WR 139 and WR 143. These are recorded as qualitative CO records with no quantities; the paper itself says the cavities' association with the stars still needs confirmation.",
-     "audit_summary": {
-      "exact": 1
-     },
-     "skipped_species": [],
-     "provenance": {
-      "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
-      "model": "claude-opus-5-5",
-      "prompt_sha256": "8df6f39d827868abe0a740d674d71774b49bfbcb6907d9c96900ce957404f086",
-      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
-      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
-      "source_sha256": "660fca68f0f3b285e778d2406c63543dd1bf2d2b454baf008ce6a93d9783fcda",
-      "finished": "2026-11-11T20:28:09+00:00",
-      "conversation_id": "15ba19d1-e1d7-4305-82eb-ee353ed2a5f9"
-     }
-    },
-    "hd-195177": {
-     "status": "done",
-     "observations": [
-      {
-       "targets": [
-        "WR 139",
-        "WR 143"
-       ],
-       "facility": "CO survey (Cong 1977 dissertation, reanalysed)",
-       "spectral_coverage": "CO line",
-       "sensitivity": "",
-       "beam": "",
-       "evidence": {
-        "page": 2,
-        "location": "Sect. 2",
-        "quote": "Along with optical imagery we have now also considered the density distribution of the molecular gas:shown by Cong's observations' in the CO line."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 2
-       },
-       "ghz": [],
-       "ghz_from": "",
-       "telescopes": []
-      }
-     ],
-     "has_coverage": true,
-     "n_records": 1,
-     "notes": "The paper studies the hierarchy of shells around Cyg OB1 using new Halpha interferometry plus existing radio data. It re-reads Cong's CO maps and finds cavities in the CO distribution around WR 139 and WR 143. These are recorded as qualitative CO records with no quantities; the paper itself says the cavities' association with the stars still needs confirmation.",
-     "audit_summary": {
-      "exact": 1
-     },
-     "skipped_species": [],
-     "provenance": {
-      "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
-      "model": "claude-opus-5-5",
-      "prompt_sha256": "8df6f39d827868abe0a740d674d71774b49bfbcb6907d9c96900ce957404f086",
-      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
-      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
-      "source_sha256": "660fca68f0f3b285e778d2406c63543dd1bf2d2b454baf008ce6a93d9783fcda",
-      "finished": "2026-11-11T20:28:09+00:00",
-      "conversation_id": "15ba19d1-e1d7-4305-82eb-ee353ed2a5f9"
-     }
-    }
-   },
-   "extraction_status": "done",
-   "n_records": 2
   },
   {
    "bibcode": "1989A&A...210..225N",
@@ -113999,7 +113803,7 @@ window.ATLAS = {
    "page": "L67",
    "doi": "10.1086/316776",
    "arxiv": null,
-   "citations": 55,
+   "citations": 56,
    "stars": [
     "vy-cma",
     "vx-sgr",
@@ -117400,7 +117204,7 @@ window.ATLAS = {
    "page": "888",
    "doi": null,
    "arxiv": null,
-   "citations": 67,
+   "citations": 68,
    "stars": [
     "ci-cam"
    ],
@@ -120077,7 +119881,7 @@ window.ATLAS = {
    "page": "868",
    "doi": "10.1051/0004-6361:20011090",
    "arxiv": null,
-   "citations": 291,
+   "citations": 292,
    "stars": [
     "hd-179821",
     "irc-+10420"
@@ -131446,7 +131250,7 @@ window.ATLAS = {
    "page": "3558",
    "doi": "10.1088/0004-6256/137/3/3558",
    "arxiv": "0811.3037",
-   "citations": 181,
+   "citations": 182,
    "stars": [
     "alf-ori",
     "vy-cma"
@@ -133584,7 +133388,7 @@ window.ATLAS = {
    "page": "A18",
    "doi": "10.1051/0004-6361/200913771",
    "arxiv": "1008.1083",
-   "citations": 244,
+   "citations": 245,
    "stars": [
     "nml-cyg",
     "alf-ori",
@@ -135162,7 +134966,7 @@ window.ATLAS = {
    "page": "429",
    "doi": "10.1088/0004-637X/713/1/429",
    "arxiv": "1003.4455",
-   "citations": 25,
+   "citations": 26,
    "stars": [
     "iras-20298+4011"
    ],
@@ -173951,7 +173755,7 @@ window.ATLAS = {
    "page": "A19",
    "doi": "10.1051/0004-6361/202348047",
    "arxiv": "2312.12521",
-   "citations": 11,
+   "citations": 12,
    "stars": [
     "ah-sco",
     "kw-sgr",
@@ -176229,7 +176033,7 @@ window.ATLAS = {
    "page": "A83",
    "doi": "10.1051/0004-6361/202659501",
    "arxiv": "2603.12526",
-   "citations": 0,
+   "citations": 1,
    "stars": [
     "wray-15-1676",
     "irc-+10420"
@@ -177476,15 +177280,32 @@ window.ATLAS = {
    "quantities": [
     {
      "kind": "other",
-     "value": "0.12",
+     "value": "0.13",
      "error": "",
      "limit": "upper",
      "unit": "K (5σ antenna temperature limit; 3.8 Jy/K)",
-     "method": "Table 1 5σ Trms column; 0.73 km/s resolution; LSR range -99 to 101 km/s",
+     "method": "Table 1 5σ Trms column; 0.73 km/s resolution; LSR range -105 to 95 km/s",
      "evidence": {
       "page": 2,
-      "quote": "0.12",
+      "quote": "0.13",
       "location": "Table 1"
+     },
+     "replaced": {
+      "original": {
+       "kind": "other",
+       "value": "0.12",
+       "error": "",
+       "limit": "upper",
+       "unit": "K (5σ antenna temperature limit; 3.8 Jy/K)",
+       "method": "Table 1 5σ Trms column; 0.73 km/s resolution; LSR range -99 to 101 km/s",
+       "evidence": {
+        "page": 2,
+        "quote": "0.12",
+        "location": "Table 1"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 (scan p. 2), RW Cep row: 5ΔT_rms = 0.13 K, LSR range searched -105 to 95 km/s. The extractor took 0.12 K and -99 to 101 km/s from the W Cep row above. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     }
    ],
@@ -177506,9 +177327,9 @@ window.ATLAS = {
     },
     "values": [
      {
-      "value": "0.12",
+      "value": "0.13",
       "tokens": [
-       "0.12"
+       "0.13"
       ],
       "quote": {
        "verdict": "not_found",
@@ -177886,7 +177707,12 @@ window.ATLAS = {
     "γ(1,0)",
     "γ'(0,1)",
     "γ'(2,2)",
-    "γ(3,6)"
+    "γ(3,6)",
+    "γ'(1,1) R3",
+    "γ'(1,1) R2",
+    "γ'(0,0) Q3",
+    "γ'(0,0) R3",
+    "γ'(0,0) R1"
    ],
    "region": "",
    "facility": "Optical spectrograms",
@@ -177910,7 +177736,21 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "γ(3,2)",
+      "γ(2,1)",
+      "γ(1,0)",
+      "γ'(0,1)",
+      "γ'(2,2)",
+      "γ(3,6)"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 2 (scan p. 2) also identifies TiO γ'(1,1) R3 (6274.8 Å), γ'(1,1) R2 (6238.8), γ'(0,0) Q3 (6222.0), γ'(0,0) R3 (6214.8) and γ'(0,0) R1 (6158.3); the OCR text garbled γ'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1977ApJ...211..170W#vy-cma#2",
@@ -178147,28 +177987,61 @@ window.ATLAS = {
    "quantities": [
     {
      "kind": "other",
-     "value": "3.8e-9",
+     "value": "9.2e-10 - 3.8e-9",
      "error": "",
-     "limit": "none",
+     "limit": "range",
      "unit": "M_sun yr-1 (SiO mass-loss rate fM)",
      "method": "radiative transfer model (IR-pumped excitation), eq. (2), closest model in Table 1",
      "evidence": {
       "page": 8,
-      "location": "Table 2",
+      "location": "Table 2, VY CMa row, col. 6",
+      "quote": "9.2 x lO\" 10"
+     },
+     "components": "2 assumed distances (400 pc, 1500 pc), Table 2 col. 6",
+     "evidence_max": {
+      "page": 8,
+      "location": "Table 2, VY CMa row, col. 6",
       "quote": "3.8 x 10\" 9"
+     },
+     "replaced": {
+      "original": {
+       "kind": "other",
+       "value": "3.8e-9",
+       "error": "",
+       "limit": "none",
+       "unit": "M_sun yr-1 (SiO mass-loss rate fM)",
+       "method": "radiative transfer model (IR-pumped excitation), eq. (2), closest model in Table 1",
+       "evidence": {
+        "page": 8,
+        "location": "Table 2",
+        "quote": "3.8 x 10\" 9"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 2 (scan p. 8) gives VY CMa twice, for D = 400 pc (fM = 9.2e-10) and D = 1500 pc (3.8e-9); the extractor kept only the second. Now the range over the two distances. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     },
     {
-     "kind": "abundance",
-     "value": "6e-5",
+     "kind": "other",
+     "value": "6.9e-7 - 2.9e-6",
      "error": "",
-     "limit": "none",
-     "unit": "relative to H2 (by number)",
-     "method": "adopted: all cosmic Si in SiO, used to derive minimum total mass-loss rate",
+     "limit": "range",
+     "unit": "M_sun yr-1 (minimum total mass-loss rate, Mdot_min)",
+     "method": "from fM assuming all cosmic Si in SiO ([SiO]/[H2] = 6e-5, f = 1.32e-3)",
+     "components": "2 assumed distances (400 pc, 1500 pc), Table 2 col. 7",
      "evidence": {
-      "page": 7,
-      "location": "Sect. V",
-      "quote": "SiO molecules ([SiO]/[H2] = 6 x 10\" 5 by number, or"
+      "page": 8,
+      "location": "Table 2, VY CMa row, col. 7",
+      "quote": "6.9 x 10\" 7"
+     },
+     "evidence_max": {
+      "page": 8,
+      "location": "Table 2, VY CMa row, col. 7",
+      "quote": "2.9 x 10\" 6"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 2 (scan p. 8), col. 7: minimum total mass-loss rates 6.9e-7 (400 pc) and 2.9e-6 (1500 pc) M_sun/yr, derived from the SiO line; the extractor left them out. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     }
    ],
@@ -178190,31 +178063,60 @@ window.ATLAS = {
     },
     "values": [
      {
-      "value": "3.8e-9",
+      "value": "9.2e-10 - 3.8e-9",
       "tokens": [
+       "9.2",
        "3.8"
       ],
       "quote": {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": true
+      "in_quote": true,
+      "quote_max": {
+       "verdict": "exact",
+       "page": 8
+      }
      },
      {
-      "value": "6e-5",
+      "value": "6.9e-7 - 2.9e-6",
       "tokens": [
-       "6"
+       "6.9",
+       "2.9"
       ],
       "quote": {
        "verdict": "exact",
-       "page": 7
+       "page": 8
       },
-      "in_quote": true
+      "in_quote": true,
+      "quote_max": {
+       "verdict": "exact",
+       "page": 8
+      }
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "6e-5",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2 (by number)",
+     "method": "adopted: all cosmic Si in SiO, used to derive minimum total mass-loss rate",
+     "evidence": {
+      "page": 7,
+      "location": "Sect. V",
+      "quote": "SiO molecules ([SiO]/[H2] = 6 x 10\" 5 by number, or"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "[SiO]/[H2] = 6e-5 is the assumption (all cosmic Si in SiO) used to derive Mdot_min (Sect. V, scan p. 7), not a measured abundance; the paper concludes that SiO is < 10% of the available Si. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
+    }
+   ]
   },
   {
    "id": "1977MNRAS.180...37C#mr-80#1",
@@ -178510,7 +178412,8 @@ window.ATLAS = {
    "transitions": [
     "Δν = 3 band near λ9400",
     "λ9301 (v'=201)",
-    "λ9308 (v'=201)"
+    "λ9308 (v'=201)",
+    "Δν = 4 band near λ8100"
    ],
    "region": "photosphere and circumstellar envelope",
    "facility": "KPNO 2.1-m coudé",
@@ -178562,7 +178465,18 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "Δν = 3 band near λ9400",
+      "λ9301 (v'=201)",
+      "λ9308 (v'=201)"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Sect. II (scan p. 2): spectra were also taken in the Δν = 4 band near λ8100, and all lines on the VY CMa spectrograms were measured with no identification of stellar H2O; the OCR text lost 'Δν'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1977PASP...89..391W#pz-cas#1",
@@ -178945,7 +178859,9 @@ window.ATLAS = {
    "species_raw": "H2O",
    "variant": "",
    "status": "detected",
-   "transitions": [],
+   "transitions": [
+    "1.35 cm (22 GHz)"
+   ],
    "region": "maser spots close to the stellar optical image (features at 14.6, 17 and -3.6 km/s coincide to within 0.1\")",
    "facility": "Hat Creek interferometer",
    "quantities": [],
@@ -178968,7 +178884,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Sect. II (scan p. 1) gives the observed H2O maser line as 1.35 cm; the record had no transition. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1978ApJ...221..854L#alf-ori#1",
@@ -179607,15 +179530,32 @@ window.ATLAS = {
    "quantities": [
     {
      "kind": "column_density",
-     "value": "(7 + 3) X10 17",
+     "value": "7e17",
      "error": "3e17",
      "limit": "none",
      "unit": "cm-2",
      "method": "isothermal shell analysis",
      "evidence": {
-      "page": 1,
+      "page": 2,
       "location": "Table 1",
       "quote": "(7 + 3) X10 17 cm -2"
+     },
+     "replaced": {
+      "original": {
+       "kind": "column_density",
+       "value": "(7 + 3) X10 17",
+       "error": "3e17",
+       "limit": "none",
+       "unit": "cm-2",
+       "method": "isothermal shell analysis",
+       "evidence": {
+        "page": 1,
+        "location": "Table 1",
+        "quote": "(7 + 3) X10 17 cm -2"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 (scan p. 2): NL(28SiO) = (7±3)×10^17 cm^-2. The value field held the raw OCR string '(7 + 3) X10 17'; normalised to 7e17 (error 3e17 unchanged). The quote is on page 2 of the text, not page 1. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     },
     {
@@ -179691,17 +179631,13 @@ window.ATLAS = {
     },
     "values": [
      {
-      "value": "(7 + 3) X10 17",
+      "value": "7e17",
       "tokens": [
-       "7",
-       "3",
-       "10",
-       "17"
+       "7"
       ],
       "quote": {
-       "verdict": "exact_moved",
-       "page": 2,
-       "claimed_page": 1
+       "verdict": "exact",
+       "page": 2
       },
       "in_quote": true
      },
@@ -180883,6 +180819,23 @@ window.ATLAS = {
       "location": "Sect. III e",
       "quote": "relative to H. With the cosmic value of H/CO of 2500,"
      }
+    },
+    {
+     "kind": "other",
+     "value": "4e-7 - 2e-6",
+     "error": "",
+     "limit": "range",
+     "unit": "M_sun yr-1 (mass-loss rate)",
+     "method": "from the CO loss rate with H/CO = 2500 (lower end, all C in CO) to 1/4 of C in CO (upper end), Sect. III e",
+     "evidence": {
+      "page": 1,
+      "location": "Abstract",
+      "quote": "The mass-loss rate from the star is 4 X 10~ 7 < M < 2 X 10~ 6 M0 yr -1 ,"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "The abstract (scan p. 1) gives the CO-derived mass-loss rate 4e-7 < Mdot < 2e-6 M_sun/yr, the paper's headline result; the extractor kept only its inputs. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    ],
    "first_detection_claim": false,
@@ -180946,6 +180899,18 @@ window.ATLAS = {
       "quote": {
        "verdict": "exact",
        "page": 3
+      },
+      "in_quote": true
+     },
+     {
+      "value": "4e-7 - 2e-6",
+      "tokens": [
+       "4",
+       "2"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
       },
       "in_quote": true
      }
@@ -181885,7 +181850,28 @@ window.ATLAS = {
    "transitions": [],
    "region": "circumstellar shell",
    "facility": "KPNO 4 m FTS",
-   "quantities": [
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 10,
+    "location": "Sect. IV b",
+    "quote": "spectrum and revealed the 13 C 16 0 band heads."
+   },
+   "emission": "thermal",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 10
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
     {
      "kind": "excitation_temperature",
      "value": "2200 - 2400",
@@ -181903,46 +181889,13 @@ window.ATLAS = {
       "page": 10,
       "location": "Table 3",
       "quote": "2400 ±200"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 3 (scan p. 10) gives the temperatures of the CO 2.3 µm lines (12CO, already in record 2 as 1500-2400 K); the paper derives no 13C16O temperature. The quantity also misquoted its own components: 1979 Nov 3 is 2100 ± 200 K, not 2200. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     }
-   ],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 10,
-    "location": "Sect. IV b",
-    "quote": "spectrum and revealed the 13 C 16 0 band heads."
-   },
-   "emission": "thermal",
-   "telescopes": [],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 10
-    },
-    "values": [
-     {
-      "value": "2200 - 2400",
-      "tokens": [
-       "2200",
-       "2400"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 10
-      },
-      "in_quote": true,
-      "quote_max": {
-       "verdict": "exact",
-       "page": 10
-      }
-     }
-    ]
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   ]
   },
   {
    "id": "1981ApJ...251..181J#alf-ori#1",
@@ -182158,6 +182111,23 @@ window.ATLAS = {
       "location": "Sect. IV b",
       "quote": "We take [CO]/[H] = 3.3X 10~ 4 , the cosmic"
      }
+    },
+    {
+     "kind": "other",
+     "value": "8.1e-7",
+     "error": "",
+     "limit": "none",
+     "unit": "M_sun yr-1 (mass-loss rate)",
+     "method": "optically thin CO model, eq. (15); D = 200 pc",
+     "evidence": {
+      "page": 12,
+      "location": "Table 5, α Ori row",
+      "quote": "8.1 X 10 -7"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 5 (scan p. 12), α Ori row: Mdot = 8.1e-7 M_sun/yr from CO, the paper's headline quantity; the extractor left it out. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    ],
    "first_detection_claim": true,
@@ -182198,6 +182168,17 @@ window.ATLAS = {
       "quote": {
        "verdict": "exact",
        "page": 11
+      },
+      "in_quote": true
+     },
+     {
+      "value": "8.1e-7",
+      "tokens": [
+       "8.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 12
       },
       "in_quote": true
      }
@@ -182258,12 +182239,11 @@ window.ATLAS = {
     "J=1-0 v=2",
     "J=2-1 v=1",
     "J=3-2 v=1",
-    "J=3-2 v=2",
     "J=4-3 v=1",
     "J=4-3 v=2",
-    "J=5-4 v=0",
-    "J=5-4 v=1",
-    "J=5-4 v=2"
+    "J=5-4 v=0 (not detected)",
+    "J=5-4 v=1 (not detected)",
+    "J=5-4 v=2 (not detected)"
    ],
    "region": "stellar envelope (maser region)",
    "facility": "NRL Maryland Point 25 m; NRAO 11 m Kitt Peak",
@@ -182292,7 +182272,25 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "J=1-0 v=1",
+      "J=1-0 v=2",
+      "J=2-1 v=1",
+      "J=3-2 v=1",
+      "J=3-2 v=2",
+      "J=4-3 v=1",
+      "J=4-3 v=2",
+      "J=5-4 v=0",
+      "J=5-4 v=1",
+      "J=5-4 v=2"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 1 (scan p. 2, landscape) marks J=3-2 v=2 as not observed for VY CMa; footnote 4 (scan p. 5) says J=5-4 v=0, 1, 2 were searched in VY CMa with no emission above 50 Jy. The extractor listed all of them as detected. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1982ApJ...256L..55S#vx-sgr#1",
@@ -182308,7 +182306,7 @@ window.ATLAS = {
     "J=1-0 v=2",
     "J=2-1 v=1",
     "J=3-2 v=1",
-    "J=3-2 v=2",
+    "J=3-2 v=2 (not detected)",
     "J=4-3 v=1",
     "J=4-3 v=2"
    ],
@@ -182337,7 +182335,22 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "J=1-0 v=1",
+      "J=1-0 v=2",
+      "J=2-1 v=1",
+      "J=3-2 v=1",
+      "J=3-2 v=2",
+      "J=4-3 v=1",
+      "J=4-3 v=2"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 1 (scan p. 2, landscape), VX Sgr row: J=3-2 v=2 is < 20 Jy, a non-detection. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1982ApJ...263..153C#irc-+10420#1",
@@ -183281,7 +183294,7 @@ window.ATLAS = {
     "v=1, J=1-0",
     "v=2, J=1-0",
     "v=3, J=1-0",
-    "v=4, J=1-0"
+    "v=4, J=1-0 (not detected)"
    ],
    "region": "inner circumstellar envelope (SiO maser zone); v=4 J=1-0 not detected",
    "facility": "Haystack 37 m",
@@ -183305,7 +183318,19 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "v=1, J=1-0",
+      "v=2, J=1-0",
+      "v=3, J=1-0",
+      "v=4, J=1-0"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Sect. IV j (scan p. 12), VX Sgr: 'A search for emission from the J = 1-0, v = 4 state was negative (Fig. 10 and Table I)'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1986AJ.....92..416S#nml-cyg#1",
@@ -183318,8 +183343,9 @@ window.ATLAS = {
    "status": "detected",
    "transitions": [
     "v=1, J=1-0",
-    "v=3, J=1-0",
-    "v=4, J=1-0"
+    "v=2, J=1-0",
+    "v=3, J=1-0 (not detected)",
+    "v=4, J=1-0 (not detected)"
    ],
    "region": "inner circumstellar envelope (SiO maser zone); v=3 and v=4 J=1-0 not detected",
    "facility": "Haystack 37 m",
@@ -183343,7 +183369,18 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "v=1, J=1-0",
+      "v=3, J=1-0",
+      "v=4, J=1-0"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table I (scan p. 3), NML Cyg: v=2 detected (5.3 K, 8.3 K), v=3 < 1.1 K, v=4 < 1.74 K (footnote c); Sect. IV l (scan p. 12): 'The searches for emission from the J = 1-0, v = 3 and v = 4 states were negative'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1986ApJ...302L..23L#irc-+10420#1",
@@ -184417,8 +184454,8 @@ window.ATLAS = {
    "transitions": [
     "v=1, J=2-1",
     "v=1, J=5-4",
-    "v=2, J=5-4",
-    "v=1, J=6-5"
+    "v=2, J=5-4 (tentative)",
+    "v=1, J=6-5 (not detected)"
    ],
    "region": "unresolved",
    "facility": "NRAO 12 m",
@@ -184446,7 +184483,19 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "v=1, J=2-1",
+      "v=1, J=5-4",
+      "v=2, J=5-4",
+      "v=1, J=6-5"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 1 (scan pp. 2-3), VY CMa: v=2 J=5-4 is marked '?' (21.1 Jy) and v=1 J=6-5 is < 38.3 Jy. Not flagged by Gemini; found while checking the NML Cyg row. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1987ApJ...323..749J#vx-sgr#1",
@@ -184461,8 +184510,8 @@ window.ATLAS = {
     "v=1, J=2-1",
     "v=1, J=5-4",
     "v=2, J=5-4",
-    "v=3, J=5-4",
-    "v=1, J=6-5"
+    "v=3, J=5-4 (tentative)",
+    "v=1, J=6-5 (not detected)"
    ],
    "region": "unresolved",
    "facility": "NRAO 12 m",
@@ -184490,7 +184539,20 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "v=1, J=2-1",
+      "v=1, J=5-4",
+      "v=2, J=5-4",
+      "v=3, J=5-4",
+      "v=1, J=6-5"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 1 (scan pp. 2-3), VX Sgr: v=3 J=5-4 is marked '?' (7.5 Jy) and v=1 J=6-5 is < 39.4 Jy. Not flagged by Gemini; found while checking the NML Cyg row. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1987ApJ...323..749J#nml-cyg#1",
@@ -184506,7 +184568,25 @@ window.ATLAS = {
    ],
    "region": "",
    "facility": "NRAO 12 m",
-   "quantities": [],
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "31.1",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux density S_ν; rms 6.2 Jy)",
+     "method": "",
+     "evidence": {
+      "page": 3,
+      "location": "Table 1 continued, NML Cyg row, col. 7",
+      "quote": "<31.1"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 continued (scan p. 3), NML Cyg, v=1 J=5-4: S_ν < 31.1 Jy (rms 6.2 Jy). The upper limit of a maser search that detected nothing is kept (prompt, protocol v5). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
+    }
+   ],
    "first_detection_claim": false,
    "evidence": {
     "page": 6,
@@ -184525,7 +184605,20 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 6
     },
-    "values": []
+    "values": [
+     {
+      "value": "31.1",
+      "tokens": [
+       "31.1"
+      ],
+      "quote": {
+       "verdict": "not_found",
+       "page": 3,
+       "note": "quote too short"
+      },
+      "in_quote": true
+     }
+    ]
    },
    "model": "claude-opus-5-5",
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
@@ -186174,7 +186267,8 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "J = 1-0"
+    "J = 1-0",
+    "J = 1-0, v = 2 (not detected)"
    ],
    "region": "outer circumstellar envelope; two narrow peaks plus weak broad asymmetric emission",
    "facility": "Nobeyama 45 m",
@@ -186226,7 +186320,16 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "J = 1-0"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 2 (scan p. 3, landscape), VY CMa row: HCN 1-0 v=2 (89.087 GHz) < 0.20 K. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1988ApJ...330..374N#vy-cma#2",
@@ -186288,6 +186391,120 @@ window.ATLAS = {
       "in_quote": true
      }
     ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1988ApJ...330..374N#vy-cma#3",
+   "star": "vy-cma",
+   "bibcode": "1988ApJ...330..374N",
+   "year": 1988,
+   "species": "C2H",
+   "species_raw": "C2H",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1-0"
+   ],
+   "region": "",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "transitions of C2H, C4H, and C3N have been observed in 11 stars."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1988ApJ...330..374N#vy-cma#4",
+   "star": "vy-cma",
+   "bibcode": "1988ApJ...330..374N",
+   "year": 1988,
+   "species": "HC5N",
+   "species_raw": "HC5N",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "J = 33-32"
+   ],
+   "region": "",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "HC5N J = 33-32, HCO + J = 1-0 transitions, and other"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1988ApJ...330..374N#vy-cma#5",
+   "star": "vy-cma",
+   "bibcode": "1988ApJ...330..374N",
+   "year": 1988,
+   "species": "C3N",
+   "species_raw": "C3N",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "9-8"
+   ],
+   "region": "",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "transitions of C2H, C4H, and C3N have been observed in 11 stars."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": []
    },
    "model": "claude-opus-5-5",
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
@@ -187141,74 +187358,6 @@ window.ATLAS = {
    "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "1988PAZh...14..240L#hd-193576#1",
-   "star": "hd-193576",
-   "bibcode": "1988PAZh...14..240L",
-   "year": 1988,
-   "species": "CO",
-   "species_raw": "CO",
-   "variant": "",
-   "status": "detected",
-   "transitions": [],
-   "region": "cavity in the CO distribution at VLSR = 0-8 km/s, coinciding with a faint ring nebula; association with the star uncertain",
-   "facility": "CO survey (Cong 1977)",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 3,
-    "location": "Table II",
-    "quote": "tical emission; cavity in OPO distr. at VESR = 0-8, km/sec"
-   },
-   "emission": "thermal",
-   "telescopes": [],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 3
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "1988PAZh...14..240L#hd-195177#1",
-   "star": "hd-195177",
-   "bibcode": "1988PAZh...14..240L",
-   "year": 1988,
-   "species": "CO",
-   "species_raw": "CO",
-   "variant": "",
-   "status": "detected",
-   "transitions": [],
-   "region": "eccentric cavity in the CO distribution at VLSR = 0-8 km/s; association with the star uncertain",
-   "facility": "CO survey (Cong 1977)",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 3,
-    "location": "Table II",
-    "quote": "Eccentric cavity in CO distri- bution at Vigp = 0-8 km/sec"
-   },
-   "emission": "thermal",
-   "telescopes": [],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 3
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
-  },
-  {
    "id": "1989A&A...210..225N#irc-+10420#1",
    "star": "irc-+10420",
    "bibcode": "1989A&A...210..225N",
@@ -187225,15 +187374,32 @@ window.ATLAS = {
    "quantities": [
     {
      "kind": "abundance",
-     "value": "4e-7",
+     "value": "4.2e-7",
      "error": "",
      "limit": "none",
      "unit": "relative to H nuclei",
-     "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('42107'), read as 4 10^-7",
+     "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('42107'), 4.2 10^-7 on the scan",
      "evidence": {
       "page": 3,
       "location": "Table 2",
       "quote": "| 42107    | 7.1406    |"
+     },
+     "replaced": {
+      "original": {
+       "kind": "abundance",
+       "value": "4e-7",
+       "error": "",
+       "limit": "none",
+       "unit": "relative to H nuclei",
+       "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('42107'), read as 4 10^-7",
+       "evidence": {
+        "page": 3,
+        "location": "Table 2",
+        "quote": "| 42107    | 7.1406    |"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 2 (scan p. 3), IRC+10420: f_HCN = 4.2 10^-7, not 4e-7. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     },
     {
@@ -187284,15 +187450,15 @@ window.ATLAS = {
     },
     "values": [
      {
-      "value": "4e-7",
+      "value": "4.2e-7",
       "tokens": [
-       "4"
+       "4.2"
       ],
       "quote": {
        "verdict": "exact",
        "page": 3
       },
-      "in_quote": true
+      "in_quote": false
      },
      {
       "value": "25",
@@ -187379,12 +187545,29 @@ window.ATLAS = {
      "value": "1e-7",
      "error": "",
      "limit": "upper",
-     "unit": "",
+     "unit": "relative to hydrogen nuclei (as Table 2)",
      "method": "3 sigma antenna temperature limit about 0.1 K",
      "evidence": {
       "page": 3,
       "location": "Sect. 3.2",
       "quote": "HNC (J=1-0) could not be detected and a 3¢ upper limit on the antenna temperature is about 0.1 K, corresponding to an upper limit of 10-7 on the abundance."
+     },
+     "replaced": {
+      "original": {
+       "kind": "abundance",
+       "value": "1e-7",
+       "error": "",
+       "limit": "upper",
+       "unit": "",
+       "method": "3 sigma antenna temperature limit about 0.1 K",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 3.2",
+        "quote": "HNC (J=1-0) could not be detected and a 3¢ upper limit on the antenna temperature is about 0.1 K, corresponding to an upper limit of 10-7 on the abundance."
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "The HNC abundance limit had no unit; the paper gives abundances relative to hydrogen nuclei (Table 2 caption, scan p. 3). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     }
    ],
@@ -187516,15 +187699,32 @@ window.ATLAS = {
    "quantities": [
     {
      "kind": "abundance",
-     "value": "7.9e-7",
+     "value": "7.9e-8",
      "error": "",
      "limit": "none",
      "unit": "relative to H nuclei",
-     "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('7.910°'), read as 7.9 10^-7",
+     "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('7.910°'), 7.9 10^-8 on the scan",
      "evidence": {
       "page": 3,
       "location": "Table 2",
       "quote": "| 7.910°   | 10.042.5  |"
+     },
+     "replaced": {
+      "original": {
+       "kind": "abundance",
+       "value": "7.9e-7",
+       "error": "",
+       "limit": "none",
+       "unit": "relative to H nuclei",
+       "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('7.910°'), read as 7.9 10^-7",
+       "evidence": {
+        "page": 3,
+        "location": "Table 2",
+        "quote": "| 7.910°   | 10.042.5  |"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 2 (scan p. 3), NML Cyg: f_HCN = 7.9 10^-8; the extractor guessed the exponent as -7. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     },
     {
@@ -187575,7 +187775,7 @@ window.ATLAS = {
     },
     "values": [
      {
-      "value": "7.9e-7",
+      "value": "7.9e-8",
       "tokens": [
        "7.9"
       ],
@@ -187670,12 +187870,29 @@ window.ATLAS = {
      "value": "3e-8",
      "error": "",
      "limit": "upper",
-     "unit": "",
+     "unit": "relative to hydrogen nuclei (as Table 2)",
      "method": "",
      "evidence": {
       "page": 3,
       "location": "Sect. 3.3",
       "quote": "no HNC(J=1--0) emission could be detected in the direction of NML Cyg with an upper limit of 310-8 for the abundance"
+     },
+     "replaced": {
+      "original": {
+       "kind": "abundance",
+       "value": "3e-8",
+       "error": "",
+       "limit": "upper",
+       "unit": "",
+       "method": "",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 3.3",
+        "quote": "no HNC(J=1--0) emission could be detected in the direction of NML Cyg with an upper limit of 310-8 for the abundance"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "The HNC abundance limit had no unit; the paper gives abundances relative to hydrogen nuclei (Table 2 caption, scan p. 3). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     }
    ],
@@ -187834,14 +188051,31 @@ window.ATLAS = {
     {
      "kind": "isotopic_ratio",
      "value": "36",
-     "error": "",
+     "error": "9",
      "limit": "none",
      "unit": "H12CN/H13CN",
-     "method": "line ratio",
+     "method": "line ratio, Table 2",
      "evidence": {
-      "page": 4,
-      "location": "Sect. 3",
-      "quote": "The much higher value found (36) in VY CMa"
+      "page": 3,
+      "location": "Table 2, VY CMa row",
+      "quote": "| 2.810\"   | 3649      |"
+     },
+     "replaced": {
+      "original": {
+       "kind": "isotopic_ratio",
+       "value": "36",
+       "error": "",
+       "limit": "none",
+       "unit": "H12CN/H13CN",
+       "method": "line ratio",
+       "evidence": {
+        "page": 4,
+        "location": "Sect. 3",
+        "quote": "The much higher value found (36) in VY CMa"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 2 (scan p. 3), VY CMa: [12C/13C] = 36±9; the error was missing. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     }
    ],
@@ -187894,7 +188128,7 @@ window.ATLAS = {
       ],
       "quote": {
        "verdict": "exact",
-       "page": 4
+       "page": 3
       },
       "in_quote": true
      }
@@ -187949,7 +188183,7 @@ window.ATLAS = {
    "species": "CO",
    "species_raw": "12CO",
    "variant": "",
-   "status": "detected",
+   "status": "tentative",
    "transitions": [
     "J=1-0"
    ],
@@ -187977,7 +188211,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "status": {
+     "original": "detected",
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Sect. 3.3 (scan p. 3): the VY CMa 12CO J=1-0 line (~0.12 K) is weaker than HCN and 'Confusion with galactic emission is however possible.' Status set to tentative; decision by cbordiu."
+    }
+   }
   },
   {
    "id": "1989A&A...210..225N#vy-cma#4",
@@ -188897,8 +189138,8 @@ window.ATLAS = {
    "status": "detected",
    "transitions": [
     "v=0 J=1-0",
-    "v=2 J=1-0",
-    "v=3 J=1-0"
+    "v=1 J=1-0",
+    "v=2 J=1-0"
    ],
    "region": "stellar envelope; v=0 J=1-0 probably thermal",
    "facility": "Nobeyama 45m",
@@ -188908,12 +189149,29 @@ window.ATLAS = {
      "value": "7.8",
      "error": "",
      "limit": "none",
-     "unit": "cm-1 (effective kinetic temperature, ~11 K)",
+     "unit": "cm-1 (effective kinetic temperature, 11.1 K)",
      "method": "LTE line-ratio analysis of thermal 28SiO v=0 J=2-1 and J=3-2 data from Wolff and Carlson",
      "evidence": {
       "page": 4,
       "location": "Sect. 2",
       "quote": "Using the above analysis we derive .!& * 7.8cm-' (ll.lK)."
+     },
+     "replaced": {
+      "original": {
+       "kind": "kinetic_temperature",
+       "value": "7.8",
+       "error": "",
+       "limit": "none",
+       "unit": "cm-1 (effective kinetic temperature, ~11 K)",
+       "method": "LTE line-ratio analysis of thermal 28SiO v=0 J=2-1 and J=3-2 data from Wolff and Carlson",
+       "evidence": {
+        "page": 4,
+        "location": "Sect. 2",
+        "quote": "Using the above analysis we derive .!& * 7.8cm-' (ll.lK)."
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Sect. 2 (scan p. 4) prints 'E_K ≃ 7.8 cm^-1 (11.1 K)'; the OCR text had '(ll.lK)'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
      }
     }
    ],
@@ -188950,7 +189208,18 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "v=0 J=1-0",
+      "v=2 J=1-0",
+      "v=3 J=1-0"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 1 (scan p. 2) has v=0, v=1 and v=2 columns: VY CMa 28SiO v=0 (2.7, probably thermal), v=1 390 K, v=2 180 K. There is no v=3; the extractor shifted v=1/v=2 to v=2/v=3. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1989ChA&A..13...46Z#vx-sgr#1",
@@ -189026,8 +189295,9 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
+    "v=1 J=1-0",
     "v=2 J=1-0",
-    "v=0 J=1-0"
+    "v=0 J=1-0 (not detected)"
    ],
    "region": "stellar envelope; v=0 J=1-0 not detected",
    "facility": "Nobeyama 45m",
@@ -189053,7 +189323,17 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "v=2 J=1-0",
+      "v=0 J=1-0"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 1 (scan p. 2), VX Sgr: 28SiO v=0 < 0.1 K, v=1 62 K, v=2 53 K; Sect. 3: 'we have found no 28SiO v=0 J=1-0 emission from VX Sgr'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1990AJ.....99.1299W#vy-cma#1",
@@ -189209,7 +189489,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "6,,-5,,"
+    "6(1,6)-5(2,3)"
    ],
    "region": "circumstellar maser shell; about a dozen features (A-F labelled) from -25 to -51 km/s, blue- and red-shifted sides",
    "facility": "Haystack 37 m",
@@ -189233,7 +189513,16 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "6,,-5,,"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Sect. 2 (scan p. 1) prints 6_16-5_23 at 22,235.080 MHz; the OCR text had '6,,-5,,'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1991ApJ...377..647M#vy-cma#1",
@@ -189287,7 +189576,25 @@ window.ATLAS = {
    ],
    "region": "",
    "facility": "CSO 10.4 m",
-   "quantities": [],
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "15",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux density, 3σ)",
+     "method": "",
+     "evidence": {
+      "page": 5,
+      "location": "Table 3, NML Cyg row",
+      "quote": "<15"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 3 (scan p. 5), NML Cyg: S_peak < 15 Jy (3σ) in the 10_29-9_36 line. The upper limit of a maser search that detected nothing is kept (prompt, protocol v5). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
+    }
+   ],
    "first_detection_claim": false,
    "evidence": {
     "page": 5,
@@ -189304,7 +189611,20 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 5
     },
-    "values": []
+    "values": [
+     {
+      "value": "15",
+      "tokens": [
+       "15"
+      ],
+      "quote": {
+       "verdict": "not_found",
+       "page": 5,
+       "note": "quote too short"
+      },
+      "in_quote": true
+     }
+    ]
    },
    "model": "claude-opus-5-5",
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
@@ -189319,8 +189639,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "17413 - 167,10",
-    "17413 - 16739"
+    "17(4,13)-16(7,10)"
    ],
    "region": "circumstellar envelope",
    "facility": "JCMT Rx B3i",
@@ -189346,7 +189665,17 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "17413 - 167,10",
+      "17413 - 16739"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Abstract and Fig. 1 caption (scan p. 1) give one line, 17_4,13-16_7,10 at 355 GHz; the OCR garbled it into two. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1992A&A...262..491L#vy-cma#1",
@@ -190040,15 +190369,14 @@ window.ATLAS = {
     "v=0 J=6-5",
     "v=1 J=3-2",
     "v=1 J=4-3",
-    "v=1 J=5-4",
     "v=1 J=6-5",
+    "v=1 J=2-1 (not detected)",
+    "v=1 J=5-4 (not detected)",
     "v=2 J=2-1",
     "v=2 J=6-5",
-    "v=2 J=4-3",
-    "v=3 J=4-3",
-    "v=1 J=2-1",
-    "v=2 J=3-2",
-    "v=2 J=5-4"
+    "v=2 J=4-3 (not detected)",
+    "v=2 J=5-4 (not detected)",
+    "v=3 J=4-3 (not detected)"
    ],
    "region": "unresolved; SiO maser region close to the star",
    "facility": "IRAM 30m",
@@ -190100,7 +190428,31 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "v=0 J=2-1",
+      "v=0 J=3-2",
+      "v=0 J=4-3",
+      "v=0 J=5-4",
+      "v=0 J=6-5",
+      "v=1 J=3-2",
+      "v=1 J=4-3",
+      "v=1 J=5-4",
+      "v=1 J=6-5",
+      "v=2 J=2-1",
+      "v=2 J=6-5",
+      "v=2 J=4-3",
+      "v=3 J=4-3",
+      "v=1 J=2-1",
+      "v=2 J=3-2",
+      "v=2 J=5-4"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Fig. 1c (scan p. 2): v=2 J=3-2 'No data'. Sect. 3: no emission in v=1 J=5-4; in v=2 only J=6-5 and J=2-1 mase; v=2 J=4-3 not detected (< 0.1 K, 3σ); Sect. 2: v=3 J=4-3 not detected (< 0.04 K). v=1 J=2-1 shows no line in Fig. 1b. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1992ApJ...401L.109C#vy-cma#2",
@@ -190275,17 +190627,23 @@ window.ATLAS = {
     "v=1 J=3-2",
     "v=1 J=4-3",
     "v=1 J=5-4",
-    "v=1 J=6-5",
+    "v=1 J=6-5 (not detected)",
     "v=2 J=1-0",
     "v=2 J=2-1 (not detected)",
     "v=2 J=3-2",
     "v=2 J=4-3",
+    "v=2 J=5-4",
     "v=2 J=6-5",
     "v=3 J=1-0",
     "v=3 J=2-1 (not detected)",
     "v=3 J=4-3",
     "v=3 J=5-4",
-    "v=4 J=5-4"
+    "v=3 J=6-5 (not detected)",
+    "v=4 J=5-4",
+    "v=4 J=1-0 (not detected)",
+    "v=4 J=2-1 (not detected)",
+    "v=4 J=4-3 (not detected)",
+    "v=4 J=6-5 (not detected)"
    ],
    "region": "dense clumps in the innermost envelope, a few stellar radii from the star",
    "facility": "IRAM 30 m; Yebes 13.7 m",
@@ -190313,7 +190671,31 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "v=1 J=1-0",
+      "v=1 J=2-1",
+      "v=1 J=3-2",
+      "v=1 J=4-3",
+      "v=1 J=5-4",
+      "v=1 J=6-5",
+      "v=2 J=1-0",
+      "v=2 J=2-1 (not detected)",
+      "v=2 J=3-2",
+      "v=2 J=4-3",
+      "v=2 J=6-5",
+      "v=3 J=1-0",
+      "v=3 J=2-1 (not detected)",
+      "v=3 J=4-3",
+      "v=3 J=5-4",
+      "v=4 J=5-4"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Fig. 1 (scan p. 2): v=2 J=5-4 shows a line, v=1 J=6-5, v=3 J=6-5 and v=4 J=1-0, 2-1, 4-3, 6-5 show none; this gives the 14 maser lines of the abstract. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1994A&A...281..451L#vx-sgr#1",
@@ -194965,8 +195347,8 @@ window.ATLAS = {
    "status": "detected",
    "transitions": [
     "34.6 µm 2Π1/2(5/2)-2Π3/2(3/2) (absorption)",
-    "48.8 µm 2Π1/2(3/2)-2Π3/2(3/2) (not detected)",
-    "53.3 µm 2Π1/2(5/2)-2Π3/2(5/2) (not detected)",
+    "48.8 µm 2Π1/2(5/2)-2Π3/2(5/2) (not detected)",
+    "53.3 µm 2Π1/2(3/2)-2Π3/2(3/2) (not detected)",
     "79.2 µm 2Π1/2(1/2)-2Π3/2(3/2)",
     "84.5 µm 2Π3/2(7/2)-2Π3/2(5/2) (not detected)",
     "96.3 µm 2Π1/2(3/2)-2Π3/2(5/2) (not detected)",
@@ -195028,7 +195410,25 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "34.6 µm 2Π1/2(5/2)-2Π3/2(3/2) (absorption)",
+      "48.8 µm 2Π1/2(3/2)-2Π3/2(3/2) (not detected)",
+      "53.3 µm 2Π1/2(5/2)-2Π3/2(5/2) (not detected)",
+      "79.2 µm 2Π1/2(1/2)-2Π3/2(3/2)",
+      "84.5 µm 2Π3/2(7/2)-2Π3/2(5/2) (not detected)",
+      "96.3 µm 2Π1/2(3/2)-2Π3/2(5/2) (not detected)",
+      "98.7 µm 2Π1/2(5/2)-2Π1/2(3/2)",
+      "119.3 µm 2Π3/2(5/2)-2Π3/2(3/2)",
+      "163.2 µm 2Π1/2(3/2)-2Π1/2(1/2)",
+      "1612 MHz 2Π3/2(3/2) F=1-2 (maser)"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 2 (scan p. 4): 48.8 µm is 2Π1/2(5/2)-2Π3/2(5/2) and 53.3 µm is 2Π1/2(3/2)-2Π3/2(3/2); the extractor swapped the two labels. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    }
+   }
   },
   {
    "id": "1998A&A...337..141V#woh-g-64#1",
@@ -296327,9 +296727,14 @@ window.ATLAS = {
  ],
  "method": {
   "protocol": {
-   "version": "9",
-   "date": "2026-11-06",
+   "version": "10",
+   "date": "2026-11-14",
    "changes": [
+    {
+     "version": "v10",
+     "date": "2026-11-14",
+     "text": "phase 2 is the name query Q2 alone; the reference lists of included papers are not checked, and the *citation* source is not used."
+    },
     {
      "version": "v9",
      "date": "2026-11-06",
@@ -298979,16 +299384,19 @@ window.ATLAS = {
     "sampled": 21,
     "to_fulltext": 7,
     "no_fulltext": 1,
-    "excluded_fulltext": 0,
-    "fulltext_codes": {},
-    "included": 5,
-    "pending": 1,
-    "done": false,
+    "excluded_fulltext": 2,
+    "fulltext_codes": {
+     "EX-ISM": 1,
+     "EX-TYPE": 1
+    },
+    "included": 4,
+    "pending": 0,
+    "done": true,
     "either": 8,
     "joint": 21,
     "outcomes": {
-     "included": 5,
-     "excluded": 0,
+     "included": 4,
+     "excluded": 2,
      "no_fulltext": 1
     },
     "awaiting_verdict": 0,
@@ -298996,7 +299404,7 @@ window.ATLAS = {
     "kept_out": 0,
     "confirmed": 7,
     "confirmed_joint": 0,
-    "awaiting_extraction": 1,
+    "awaiting_extraction": 0,
     "kappa": 1.0,
     "agree": {
      "both": 8,

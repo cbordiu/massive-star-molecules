@@ -260,7 +260,8 @@
     "status": "detected",
     "emission": "thermal",
     "transitions": [
-     "J = 1-0"
+     "J = 1-0",
+     "J = 1-0, v = 2 (not detected)"
     ],
     "region": "outer circumstellar envelope; two narrow peaks plus weak broad asymmetric emission",
     "facility": "Nobeyama 45 m",
@@ -306,6 +307,15 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "J = 1-0"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 2 (scan p. 3, landscape), VY CMa row: HCN 1-0 v=2 (89.087 GHz) < 0.20 K. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    },
    {
@@ -360,6 +370,102 @@
        "in_quote": true
       }
      ]
+    }
+   },
+   {
+    "target": "VY CMa",
+    "status": "not_detected",
+    "emission": "thermal",
+    "region": "",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "species": "C2H",
+    "transitions": [
+     "1-0"
+    ],
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "transitions of C2H, C4H, and C3N have been observed in 11 stars."
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 2 (scan p. 3, landscape), VY CMa row: C2H 1-0 T_A* < 0.20 K, a non-detection the extractor left out (the OCR text of the table is unreadable, so the limit has no quote and is not recorded as a value; the evidence is the abstract's list of searched lines). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "status": "not_detected",
+    "emission": "thermal",
+    "region": "",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "species": "HC5N",
+    "transitions": [
+     "J = 33-32"
+    ],
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "HC5N J = 33-32, HCO + J = 1-0 transitions, and other"
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 2 (scan p. 3, landscape), VY CMa row: HC5N J = 33-32 T_A* < 0.22 K, a non-detection the extractor left out (the OCR text of the table is unreadable, so the limit has no quote and is not recorded as a value; the evidence is the abstract's list of searched lines). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VY CMa",
+    "status": "not_detected",
+    "emission": "thermal",
+    "region": "",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "species": "C3N",
+    "transitions": [
+     "9-8"
+    ],
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "transitions of C2H, C4H, and C3N have been observed in 11 stars."
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 2 (scan p. 3, landscape), VY CMa row: C3N 9-8 T_A* < 0.23 K, a non-detection the extractor left out (the OCR text of the table is unreadable, so the limit has no quote and is not recorded as a value; the evidence is the abstract's list of searched lines). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
     }
    }
   ],
@@ -423,6 +529,6 @@
  },
  "year": 1988,
  "audit_summary": {
-  "exact": 2
+  "exact": 5
  }
 }

@@ -364,8 +364,8 @@
     "emission": "thermal_and_maser",
     "transitions": [
      "34.6 µm 2Π1/2(5/2)-2Π3/2(3/2) (absorption)",
-     "48.8 µm 2Π1/2(3/2)-2Π3/2(3/2) (not detected)",
-     "53.3 µm 2Π1/2(5/2)-2Π3/2(5/2) (not detected)",
+     "48.8 µm 2Π1/2(5/2)-2Π3/2(5/2) (not detected)",
+     "53.3 µm 2Π1/2(3/2)-2Π3/2(3/2) (not detected)",
      "79.2 µm 2Π1/2(1/2)-2Π3/2(3/2)",
      "84.5 µm 2Π3/2(7/2)-2Π3/2(5/2) (not detected)",
      "96.3 µm 2Π1/2(3/2)-2Π3/2(5/2) (not detected)",
@@ -421,6 +421,24 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "34.6 µm 2Π1/2(5/2)-2Π3/2(3/2) (absorption)",
+       "48.8 µm 2Π1/2(3/2)-2Π3/2(3/2) (not detected)",
+       "53.3 µm 2Π1/2(5/2)-2Π3/2(5/2) (not detected)",
+       "79.2 µm 2Π1/2(1/2)-2Π3/2(3/2)",
+       "84.5 µm 2Π3/2(7/2)-2Π3/2(5/2) (not detected)",
+       "96.3 µm 2Π1/2(3/2)-2Π3/2(5/2) (not detected)",
+       "98.7 µm 2Π1/2(5/2)-2Π1/2(3/2)",
+       "119.3 µm 2Π3/2(5/2)-2Π3/2(3/2)",
+       "163.2 µm 2Π1/2(3/2)-2Π1/2(1/2)",
+       "1612 MHz 2Π3/2(3/2) F=1-2 (maser)"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 2 (scan p. 4): 48.8 µm is 2Π1/2(5/2)-2Π3/2(5/2) and 53.3 µm is 2Π1/2(3/2)-2Π3/2(3/2); the extractor swapped the two labels. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    }
   ],

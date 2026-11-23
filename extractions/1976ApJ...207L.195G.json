@@ -497,15 +497,32 @@
     "quantities": [
      {
       "kind": "other",
-      "value": "0.12",
+      "value": "0.13",
       "error": "",
       "limit": "upper",
       "unit": "K (5σ antenna temperature limit; 3.8 Jy/K)",
-      "method": "Table 1 5σ Trms column; 0.73 km/s resolution; LSR range -99 to 101 km/s",
+      "method": "Table 1 5σ Trms column; 0.73 km/s resolution; LSR range -105 to 95 km/s",
       "evidence": {
        "page": 2,
-       "quote": "0.12",
+       "quote": "0.13",
        "location": "Table 1"
+      },
+      "replaced": {
+       "original": {
+        "kind": "other",
+        "value": "0.12",
+        "error": "",
+        "limit": "upper",
+        "unit": "K (5σ antenna temperature limit; 3.8 Jy/K)",
+        "method": "Table 1 5σ Trms column; 0.73 km/s resolution; LSR range -99 to 101 km/s",
+        "evidence": {
+         "page": 2,
+         "quote": "0.12",
+         "location": "Table 1"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 1 (scan p. 2), RW Cep row: 5ΔT_rms = 0.13 K, LSR range searched -105 to 95 km/s. The extractor took 0.12 K and -99 to 101 km/s from the W Cep row above. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      }
     ],
@@ -522,9 +539,9 @@
      },
      "values": [
       {
-       "value": "0.12",
+       "value": "0.13",
        "tokens": [
-        "0.12"
+        "0.13"
        ],
        "quote": {
         "verdict": "not_found",

@@ -910,15 +910,32 @@
     "quantities": [
      {
       "kind": "abundance",
-      "value": "4e-7",
+      "value": "4.2e-7",
       "error": "",
       "limit": "none",
       "unit": "relative to H nuclei",
-      "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('42107'), read as 4 10^-7",
+      "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('42107'), 4.2 10^-7 on the scan",
       "evidence": {
        "page": 3,
        "location": "Table 2",
        "quote": "| 42107    | 7.1406    |"
+      },
+      "replaced": {
+       "original": {
+        "kind": "abundance",
+        "value": "4e-7",
+        "error": "",
+        "limit": "none",
+        "unit": "relative to H nuclei",
+        "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('42107'), read as 4 10^-7",
+        "evidence": {
+         "page": 3,
+         "location": "Table 2",
+         "quote": "| 42107    | 7.1406    |"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 2 (scan p. 3), IRC+10420: f_HCN = 4.2 10^-7, not 4e-7. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      },
      {
@@ -961,15 +978,15 @@
      },
      "values": [
       {
-       "value": "4e-7",
+       "value": "4.2e-7",
        "tokens": [
-        "4"
+        "4.2"
        ],
        "quote": {
         "verdict": "exact",
         "page": 3
        },
-       "in_quote": true
+       "in_quote": false
       },
       {
        "value": "25",
@@ -1043,12 +1060,29 @@
       "value": "1e-7",
       "error": "",
       "limit": "upper",
-      "unit": "",
+      "unit": "relative to hydrogen nuclei (as Table 2)",
       "method": "3 sigma antenna temperature limit about 0.1 K",
       "evidence": {
        "page": 3,
        "location": "Sect. 3.2",
        "quote": "HNC (J=1-0) could not be detected and a 3¢ upper limit on the antenna temperature is about 0.1 K, corresponding to an upper limit of 10-7 on the abundance."
+      },
+      "replaced": {
+       "original": {
+        "kind": "abundance",
+        "value": "1e-7",
+        "error": "",
+        "limit": "upper",
+        "unit": "",
+        "method": "3 sigma antenna temperature limit about 0.1 K",
+        "evidence": {
+         "page": 3,
+         "location": "Sect. 3.2",
+         "quote": "HNC (J=1-0) could not be detected and a 3¢ upper limit on the antenna temperature is about 0.1 K, corresponding to an upper limit of 10-7 on the abundance."
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "The HNC abundance limit had no unit; the paper gives abundances relative to hydrogen nuclei (Table 2 caption, scan p. 3). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      }
     ],
@@ -1151,15 +1185,32 @@
     "quantities": [
      {
       "kind": "abundance",
-      "value": "7.9e-7",
+      "value": "7.9e-8",
       "error": "",
       "limit": "none",
       "unit": "relative to H nuclei",
-      "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('7.910°'), read as 7.9 10^-7",
+      "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('7.910°'), 7.9 10^-8 on the scan",
       "evidence": {
        "page": 3,
        "location": "Table 2",
        "quote": "| 7.910°   | 10.042.5  |"
+      },
+      "replaced": {
+       "original": {
+        "kind": "abundance",
+        "value": "7.9e-7",
+        "error": "",
+        "limit": "none",
+        "unit": "relative to H nuclei",
+        "method": "optically thin, constant Tex; Table 2 value OCR-garbled ('7.910°'), read as 7.9 10^-7",
+        "evidence": {
+         "page": 3,
+         "location": "Table 2",
+         "quote": "| 7.910°   | 10.042.5  |"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 2 (scan p. 3), NML Cyg: f_HCN = 7.9 10^-8; the extractor guessed the exponent as -7. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      },
      {
@@ -1202,7 +1253,7 @@
      },
      "values": [
       {
-       "value": "7.9e-7",
+       "value": "7.9e-8",
        "tokens": [
         "7.9"
        ],
@@ -1284,12 +1335,29 @@
       "value": "3e-8",
       "error": "",
       "limit": "upper",
-      "unit": "",
+      "unit": "relative to hydrogen nuclei (as Table 2)",
       "method": "",
       "evidence": {
        "page": 3,
        "location": "Sect. 3.3",
        "quote": "no HNC(J=1--0) emission could be detected in the direction of NML Cyg with an upper limit of 310-8 for the abundance"
+      },
+      "replaced": {
+       "original": {
+        "kind": "abundance",
+        "value": "3e-8",
+        "error": "",
+        "limit": "upper",
+        "unit": "",
+        "method": "",
+        "evidence": {
+         "page": 3,
+         "location": "Sect. 3.3",
+         "quote": "no HNC(J=1--0) emission could be detected in the direction of NML Cyg with an upper limit of 310-8 for the abundance"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "The HNC abundance limit had no unit; the paper gives abundances relative to hydrogen nuclei (Table 2 caption, scan p. 3). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      }
     ],
@@ -1419,14 +1487,31 @@
      {
       "kind": "isotopic_ratio",
       "value": "36",
-      "error": "",
+      "error": "9",
       "limit": "none",
       "unit": "H12CN/H13CN",
-      "method": "line ratio",
+      "method": "line ratio, Table 2",
       "evidence": {
-       "page": 4,
-       "location": "Sect. 3",
-       "quote": "The much higher value found (36) in VY CMa"
+       "page": 3,
+       "location": "Table 2, VY CMa row",
+       "quote": "| 2.810\"   | 3649      |"
+      },
+      "replaced": {
+       "original": {
+        "kind": "isotopic_ratio",
+        "value": "36",
+        "error": "",
+        "limit": "none",
+        "unit": "H12CN/H13CN",
+        "method": "line ratio",
+        "evidence": {
+         "page": 4,
+         "location": "Sect. 3",
+         "quote": "The much higher value found (36) in VY CMa"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 2 (scan p. 3), VY CMa: [12C/13C] = 36±9; the error was missing. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      }
     ],
@@ -1471,7 +1556,7 @@
        ],
        "quote": {
         "verdict": "exact",
-        "page": 4
+        "page": 3
        },
        "in_quote": true
       }
@@ -1509,7 +1594,7 @@
    {
     "target": "VY CMa",
     "species": "12CO",
-    "status": "detected",
+    "status": "tentative",
     "emission": "thermal",
     "transitions": [
      "J=1-0"
@@ -1532,6 +1617,13 @@
       "page": 3
      },
      "values": []
+    },
+    "amended_fields": {
+     "status": {
+      "original": "detected",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Sect. 3.3 (scan p. 3): the VY CMa 12CO J=1-0 line (~0.12 K) is weaker than HCN and 'Confusion with galactic emission is however possible.' Status set to tentative; decision by cbordiu."
+     }
     }
    },
    {

@@ -189,17 +189,31 @@
  "extraction": {
   "bibcode": "1988PAZh...14..240L",
   "eligibility": {
-   "decision": "include",
-   "code": "IN",
-   "reason": "The authors re-examine existing CO maps (Cong 1977) and identify possible wind-blown cavities in the molecular gas around the Wolf-Rayet stars WR 139 and WR 143, i.e. molecular gas in WR wind bubbles.",
+   "decision": "exclude",
+   "code": "EX-ISM",
+   "reason": "The CO 'detections' are cavities in the ambient Cygnus OB1 molecular cloud (Cong's maps); the paper says their association with WR 139 and WR 143 is unconfirmed, so the gas is interstellar, not the stars' ejecta.",
    "evidence": {
-    "page": 2,
-    "location": "Sect. 2",
-    "quote": "Along with optical imagery we have now also considered the density distribution of the molecular gas:shown by Cong's observations' in the CO line. Several new ring structures have emerged-emission nebulae and/or voids in the pattern of CO emission."
+    "page": 3,
+    "location": "Sect. 4",
+    "quote": "Additional support will certainly be needed before one can be confident that the faint ring nebulae and voids in the CO distribution around the W-R and Of stars are real."
+   },
+   "amended": {
+    "original": {
+     "decision": "include",
+     "code": "IN",
+     "reason": "The authors re-examine existing CO maps (Cong 1977) and identify possible wind-blown cavities in the molecular gas around the Wolf-Rayet stars WR 139 and WR 143, i.e. molecular gas in WR wind bubbles.",
+     "evidence": {
+      "page": 2,
+      "location": "Sect. 2",
+      "quote": "Along with optical imagery we have now also considered the density distribution of the molecular gas:shown by Cong's observations' in the CO line. Several new ring structures have emerged-emission nebulae and/or voids in the pattern of CO emission."
+     }
+    },
+    "by": "claude-opus-5-5 (integration)",
+    "reason": "Table II and Sect. 4 (scan p. 3): the CO voids around WR 139 and WR 143 are features of the ambient cloud whose link to the stars is unconfirmed. Interstellar material (EX-ISM); decision by cbordiu, raised by the Gemini OCR audit of 2026-11-18."
    },
    "audit": {
     "verdict": "exact",
-    "page": 2
+    "page": 3
    }
   },
   "targets": [

@@ -246,28 +246,61 @@
     "quantities": [
      {
       "kind": "other",
-      "value": "3.8e-9",
+      "value": "9.2e-10 - 3.8e-9",
       "error": "",
-      "limit": "none",
+      "limit": "range",
       "unit": "M_sun yr-1 (SiO mass-loss rate fM)",
       "method": "radiative transfer model (IR-pumped excitation), eq. (2), closest model in Table 1",
       "evidence": {
        "page": 8,
-       "location": "Table 2",
+       "location": "Table 2, VY CMa row, col. 6",
+       "quote": "9.2 x lO\" 10"
+      },
+      "components": "2 assumed distances (400 pc, 1500 pc), Table 2 col. 6",
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 2, VY CMa row, col. 6",
        "quote": "3.8 x 10\" 9"
+      },
+      "replaced": {
+       "original": {
+        "kind": "other",
+        "value": "3.8e-9",
+        "error": "",
+        "limit": "none",
+        "unit": "M_sun yr-1 (SiO mass-loss rate fM)",
+        "method": "radiative transfer model (IR-pumped excitation), eq. (2), closest model in Table 1",
+        "evidence": {
+         "page": 8,
+         "location": "Table 2",
+         "quote": "3.8 x 10\" 9"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 2 (scan p. 8) gives VY CMa twice, for D = 400 pc (fM = 9.2e-10) and D = 1500 pc (3.8e-9); the extractor kept only the second. Now the range over the two distances. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      },
      {
-      "kind": "abundance",
-      "value": "6e-5",
+      "kind": "other",
+      "value": "6.9e-7 - 2.9e-6",
       "error": "",
-      "limit": "none",
-      "unit": "relative to H2 (by number)",
-      "method": "adopted: all cosmic Si in SiO, used to derive minimum total mass-loss rate",
+      "limit": "range",
+      "unit": "M_sun yr-1 (minimum total mass-loss rate, Mdot_min)",
+      "method": "from fM assuming all cosmic Si in SiO ([SiO]/[H2] = 6e-5, f = 1.32e-3)",
+      "components": "2 assumed distances (400 pc, 1500 pc), Table 2 col. 7",
       "evidence": {
-       "page": 7,
-       "location": "Sect. V",
-       "quote": "SiO molecules ([SiO]/[H2] = 6 x 10\" 5 by number, or"
+       "page": 8,
+       "location": "Table 2, VY CMa row, col. 7",
+       "quote": "6.9 x 10\" 7"
+      },
+      "evidence_max": {
+       "page": 8,
+       "location": "Table 2, VY CMa row, col. 7",
+       "quote": "2.9 x 10\" 6"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 2 (scan p. 8), col. 7: minimum total mass-loss rates 6.9e-7 (400 pc) and 2.9e-6 (1500 pc) M_sun/yr, derived from the SiO line; the extractor left them out. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      }
     ],
@@ -284,29 +317,58 @@
      },
      "values": [
       {
-       "value": "3.8e-9",
+       "value": "9.2e-10 - 3.8e-9",
        "tokens": [
+        "9.2",
         "3.8"
        ],
        "quote": {
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": true
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 8
+       }
       },
       {
-       "value": "6e-5",
+       "value": "6.9e-7 - 2.9e-6",
        "tokens": [
-        "6"
+        "6.9",
+        "2.9"
        ],
        "quote": {
         "verdict": "exact",
-        "page": 7
+        "page": 8
        },
-       "in_quote": true
+       "in_quote": true,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 8
+       }
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "6e-5",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2 (by number)",
+      "method": "adopted: all cosmic Si in SiO, used to derive minimum total mass-loss rate",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. V",
+       "quote": "SiO molecules ([SiO]/[H2] = 6 x 10\" 5 by number, or"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "[SiO]/[H2] = 6e-5 is the assumption (all cosmic Si in SiO) used to derive Mdot_min (Sect. V, scan p. 7), not a measured abundance; the paper concludes that SiO is < 10% of the available Si. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+      }
+     }
+    ]
    }
   ],
   "stellar_parameters": [

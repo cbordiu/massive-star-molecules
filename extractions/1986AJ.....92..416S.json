@@ -370,7 +370,7 @@
      "v=1, J=1-0",
      "v=2, J=1-0",
      "v=3, J=1-0",
-     "v=4, J=1-0"
+     "v=4, J=1-0 (not detected)"
     ],
     "region": "inner circumstellar envelope (SiO maser zone); v=4 J=1-0 not detected",
     "facility": "Haystack 37 m",
@@ -390,6 +390,18 @@
       "page": 12
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "v=1, J=1-0",
+       "v=2, J=1-0",
+       "v=3, J=1-0",
+       "v=4, J=1-0"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Sect. IV j (scan p. 12), VX Sgr: 'A search for emission from the J = 1-0, v = 4 state was negative (Fig. 10 and Table I)'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    },
    {
@@ -399,8 +411,9 @@
     "emission": "maser",
     "transitions": [
      "v=1, J=1-0",
-     "v=3, J=1-0",
-     "v=4, J=1-0"
+     "v=2, J=1-0",
+     "v=3, J=1-0 (not detected)",
+     "v=4, J=1-0 (not detected)"
     ],
     "region": "inner circumstellar envelope (SiO maser zone); v=3 and v=4 J=1-0 not detected",
     "facility": "Haystack 37 m",
@@ -420,6 +433,17 @@
       "page": 12
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "v=1, J=1-0",
+       "v=3, J=1-0",
+       "v=4, J=1-0"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table I (scan p. 3), NML Cyg: v=2 detected (5.3 K, 8.3 K), v=3 < 1.1 K, v=4 < 1.74 K (footnote c); Sect. IV l (scan p. 12): 'The searches for emission from the J = 1-0, v = 3 and v = 4 states were negative'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    }
   ],

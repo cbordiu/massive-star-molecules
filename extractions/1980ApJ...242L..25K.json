@@ -372,6 +372,23 @@
        "location": "Sect. III e",
        "quote": "relative to H. With the cosmic value of H/CO of 2500,"
       }
+     },
+     {
+      "kind": "other",
+      "value": "4e-7 - 2e-6",
+      "error": "",
+      "limit": "range",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "from the CO loss rate with H/CO = 2500 (lower end, all C in CO) to 1/4 of C in CO (upper end), Sect. III e",
+      "evidence": {
+       "page": 1,
+       "location": "Abstract",
+       "quote": "The mass-loss rate from the star is 4 X 10~ 7 < M < 2 X 10~ 6 M0 yr -1 ,"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "The abstract (scan p. 1) gives the CO-derived mass-loss rate 4e-7 < Mdot < 2e-6 M_sun/yr, the paper's headline result; the extractor kept only its inputs. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+      }
      }
     ],
     "first_detection_claim": false,
@@ -428,6 +445,18 @@
        "quote": {
         "verdict": "exact",
         "page": 3
+       },
+       "in_quote": true
+      },
+      {
+       "value": "4e-7 - 2e-6",
+       "tokens": [
+        "4",
+        "2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
        },
        "in_quote": true
       }

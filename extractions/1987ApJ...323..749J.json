@@ -174,8 +174,8 @@
     "transitions": [
      "v=1, J=2-1",
      "v=1, J=5-4",
-     "v=2, J=5-4",
-     "v=1, J=6-5"
+     "v=2, J=5-4 (tentative)",
+     "v=1, J=6-5 (not detected)"
     ],
     "region": "unresolved",
     "facility": "NRAO 12 m",
@@ -197,6 +197,18 @@
       "page": 5
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "v=1, J=2-1",
+       "v=1, J=5-4",
+       "v=2, J=5-4",
+       "v=1, J=6-5"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 (scan pp. 2-3), VY CMa: v=2 J=5-4 is marked '?' (21.1 Jy) and v=1 J=6-5 is < 38.3 Jy. Not flagged by Gemini; found while checking the NML Cyg row. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    },
    {
@@ -208,8 +220,8 @@
      "v=1, J=2-1",
      "v=1, J=5-4",
      "v=2, J=5-4",
-     "v=3, J=5-4",
-     "v=1, J=6-5"
+     "v=3, J=5-4 (tentative)",
+     "v=1, J=6-5 (not detected)"
     ],
     "region": "unresolved",
     "facility": "NRAO 12 m",
@@ -231,6 +243,19 @@
       "page": 6
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "v=1, J=2-1",
+       "v=1, J=5-4",
+       "v=2, J=5-4",
+       "v=3, J=5-4",
+       "v=1, J=6-5"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 (scan pp. 2-3), VX Sgr: v=3 J=5-4 is marked '?' (7.5 Jy) and v=1 J=6-5 is < 39.4 Jy. Not flagged by Gemini; found while checking the NML Cyg row. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    },
    {
@@ -246,7 +271,25 @@
     "observations": [
      0
     ],
-    "quantities": [],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "31.1",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux density S_ν; rms 6.2 Jy)",
+      "method": "",
+      "evidence": {
+       "page": 3,
+       "location": "Table 1 continued, NML Cyg row, col. 7",
+       "quote": "<31.1"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 1 continued (scan p. 3), NML Cyg, v=1 J=5-4: S_ν < 31.1 Jy (rms 6.2 Jy). The upper limit of a maser search that detected nothing is kept (prompt, protocol v5). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+      }
+     }
+    ],
     "first_detection_claim": false,
     "evidence": {
      "page": 6,
@@ -258,7 +301,20 @@
       "verdict": "exact",
       "page": 6
      },
-     "values": []
+     "values": [
+      {
+       "value": "31.1",
+       "tokens": [
+        "31.1"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 3,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
     }
    }
   ],

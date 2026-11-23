@@ -434,15 +434,32 @@
     "quantities": [
      {
       "kind": "column_density",
-      "value": "(7 + 3) X10 17",
+      "value": "7e17",
       "error": "3e17",
       "limit": "none",
       "unit": "cm-2",
       "method": "isothermal shell analysis",
       "evidence": {
-       "page": 1,
+       "page": 2,
        "location": "Table 1",
        "quote": "(7 + 3) X10 17 cm -2"
+      },
+      "replaced": {
+       "original": {
+        "kind": "column_density",
+        "value": "(7 + 3) X10 17",
+        "error": "3e17",
+        "limit": "none",
+        "unit": "cm-2",
+        "method": "isothermal shell analysis",
+        "evidence": {
+         "page": 1,
+         "location": "Table 1",
+         "quote": "(7 + 3) X10 17 cm -2"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 1 (scan p. 2): NL(28SiO) = (7±3)×10^17 cm^-2. The value field held the raw OCR string '(7 + 3) X10 17'; normalised to 7e17 (error 3e17 unchanged). The quote is on page 2 of the text, not page 1. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      },
      {
@@ -505,17 +522,13 @@
      },
      "values": [
       {
-       "value": "(7 + 3) X10 17",
+       "value": "7e17",
        "tokens": [
-        "7",
-        "3",
-        "10",
-        "17"
+        "7"
        ],
        "quote": {
-        "verdict": "exact_moved",
-        "page": 2,
-        "claimed_page": 1
+        "verdict": "exact",
+        "page": 2
        },
        "in_quote": true
       },

@@ -211,8 +211,7 @@
     "status": "detected",
     "emission": "maser",
     "transitions": [
-     "17413 - 167,10",
-     "17413 - 16739"
+     "17(4,13)-16(7,10)"
     ],
     "region": "circumstellar envelope",
     "facility": "JCMT Rx B3i",
@@ -232,6 +231,16 @@
       "page": 1
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "17413 - 167,10",
+       "17413 - 16739"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Abstract and Fig. 1 caption (scan p. 1) give one line, 17_4,13-16_7,10 at 355 GHz; the OCR garbled it into two. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    }
   ],

@@ -69,7 +69,6 @@
 1988ApJ...329..511O  vy-cma                                   # The Laboratory Spectrum of the PS Radical and Related Astronomical Sea
 1988ApJ...330..374N  vy-cma                                   # A Sensitive Line Search in Circumstellar Envelopes
 1988ApJ...334..639M  hd-268835,lha-120-s-12,hd-38489,hd-37836,hd-269953,hd-269723,s-dor,hd-269858,hd-269006,hd-34664,hd-269217,hd-37974,hd-269599s # CO Overtone Emission from Magellanic Cloud Supergiants
-1988PAZh...14..240L  hd-193576,hd-195177                      # The hierarchical system of the wind-blown shells around the CYG OB1 as
 1989A&A...210..225N  irc-+10420,nml-cyg,vy-cma,vx-sgr         # HCN emission and nitrogen-bearing molecules in oxygen-rich circumstell
 1989A&A...215L...9B  vy-cma,vx-sgr                            # A new circumstellar maser : 30SiO.
 1989A&A...223..237M  lha-115-s-6,cpd-75-116,lha-115-s-18      # Emission-line stars in the Magellanic Clouds : infrared spectroscopy o

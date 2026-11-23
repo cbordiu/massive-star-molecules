@@ -187,7 +187,25 @@
     "observations": [
      0
     ],
-    "quantities": [],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "15",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux density, 3σ)",
+      "method": "",
+      "evidence": {
+       "page": 5,
+       "location": "Table 3, NML Cyg row",
+       "quote": "<15"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 3 (scan p. 5), NML Cyg: S_peak < 15 Jy (3σ) in the 10_29-9_36 line. The upper limit of a maser search that detected nothing is kept (prompt, protocol v5). Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+      }
+     }
+    ],
     "first_detection_claim": false,
     "evidence": {
      "page": 5,
@@ -199,7 +217,20 @@
       "verdict": "exact",
       "page": 5
      },
-     "values": []
+     "values": [
+      {
+       "value": "15",
+       "tokens": [
+        "15"
+       ],
+       "quote": {
+        "verdict": "not_found",
+        "page": 5,
+        "note": "quote too short"
+       },
+       "in_quote": true
+      }
+     ]
     }
    }
   ],

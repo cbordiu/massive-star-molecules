@@ -254,7 +254,12 @@
      "γ(1,0)",
      "γ'(0,1)",
      "γ'(2,2)",
-     "γ(3,6)"
+     "γ(3,6)",
+     "γ'(1,1) R3",
+     "γ'(1,1) R2",
+     "γ'(0,0) Q3",
+     "γ'(0,0) R3",
+     "γ'(0,0) R1"
     ],
     "region": "",
     "facility": "Optical spectrograms",
@@ -274,6 +279,20 @@
       "page": 2
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "γ(3,2)",
+       "γ(2,1)",
+       "γ(1,0)",
+       "γ'(0,1)",
+       "γ'(2,2)",
+       "γ(3,6)"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 2 (scan p. 2) also identifies TiO γ'(1,1) R3 (6274.8 Å), γ'(1,1) R2 (6238.8), γ'(0,0) Q3 (6222.0), γ'(0,0) R3 (6214.8) and γ'(0,0) R1 (6158.3); the OCR text garbled γ'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    },
    {

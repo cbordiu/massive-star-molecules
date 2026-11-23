@@ -310,7 +310,8 @@
     "transitions": [
      "Δν = 3 band near λ9400",
      "λ9301 (v'=201)",
-     "λ9308 (v'=201)"
+     "λ9308 (v'=201)",
+     "Δν = 4 band near λ8100"
     ],
     "region": "photosphere and circumstellar envelope",
     "facility": "KPNO 2.1-m coudé",
@@ -358,6 +359,17 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "Δν = 3 band near λ9400",
+       "λ9301 (v'=201)",
+       "λ9308 (v'=201)"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Sect. II (scan p. 2): spectra were also taken in the Δν = 4 band near λ8100, and all lines on the VY CMa spectrograms were measured with no identification of stellar H2O; the OCR text lost 'Δν'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    },
    {

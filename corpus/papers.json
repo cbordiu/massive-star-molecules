@@ -1654,30 +1654,6 @@
   "control": false
  },
  {
-  "bibcode": "1988PAZh...14..240L",
-  "title": "The hierarchical system of the wind-blown shells around the CYG OB1 association.",
-  "year": 1988,
-  "first_author": "Lozinskaya, T. A.",
-  "second_author": "Sitnik, T. G.",
-  "n_authors": 2,
-  "journal": "Pisma v Astronomicheskii Zhurnal",
-  "volume": "14",
-  "page": "240",
-  "doi": null,
-  "arxiv": null,
-  "citations": 7,
-  "stars": [
-   "hd-193576",
-   "hd-195177"
-  ],
-  "target_ids": {
-   "WR 139": "hd-193576",
-   "WR 143": "hd-195177"
-  },
-  "search_year": 1988,
-  "control": false
- },
- {
   "bibcode": "1989A&A...210..225N",
   "title": "HCN emission and nitrogen-bearing molecules in oxygen-rich circumstellar envelopes.",
   "year": 1989,
@@ -2475,7 +2451,7 @@
   "page": "L67",
   "doi": "10.1086/316776",
   "arxiv": null,
-  "citations": 55,
+  "citations": 56,
   "stars": [
    "vy-cma",
    "vx-sgr",
@@ -2999,7 +2975,7 @@
   "page": "888",
   "doi": null,
   "arxiv": null,
-  "citations": 67,
+  "citations": 68,
   "stars": [
    "ci-cam"
   ],
@@ -3369,7 +3345,7 @@
   "page": "868",
   "doi": "10.1051/0004-6361:20011090",
   "arxiv": null,
-  "citations": 291,
+  "citations": 292,
   "stars": [
    "hd-179821",
    "irc-+10420"
@@ -5167,7 +5143,7 @@
   "page": "3558",
   "doi": "10.1088/0004-6256/137/3/3558",
   "arxiv": "0811.3037",
-  "citations": 181,
+  "citations": 182,
   "stars": [
    "alf-ori",
    "vy-cma"
@@ -5509,7 +5485,7 @@
   "page": "A18",
   "doi": "10.1051/0004-6361/200913771",
   "arxiv": "1008.1083",
-  "citations": 244,
+  "citations": 245,
   "stars": [
    "nml-cyg",
    "alf-ori",
@@ -5613,7 +5589,7 @@
   "page": "429",
   "doi": "10.1088/0004-637X/713/1/429",
   "arxiv": "1003.4455",
-  "citations": 25,
+  "citations": 26,
   "stars": [
    "iras-20298+4011"
   ],
@@ -9259,7 +9235,7 @@
   "page": "A19",
   "doi": "10.1051/0004-6361/202348047",
   "arxiv": "2312.12521",
-  "citations": 11,
+  "citations": 12,
   "stars": [
    "ah-sco",
    "kw-sgr",
@@ -9603,7 +9579,7 @@
   "page": "A83",
   "doi": "10.1051/0004-6361/202659501",
   "arxiv": "2603.12526",
-  "citations": 0,
+  "citations": 1,
   "stars": [
    "wray-15-1676",
    "irc-+10420"

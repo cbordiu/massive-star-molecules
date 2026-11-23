@@ -129,7 +129,9 @@
     "species": "H2O",
     "status": "detected",
     "emission": "maser",
-    "transitions": [],
+    "transitions": [
+     "1.35 cm (22 GHz)"
+    ],
     "region": "maser spots close to the stellar optical image (features at 14.6, 17 and -3.6 km/s coincide to within 0.1\")",
     "facility": "Hat Creek interferometer",
     "observations": [
@@ -148,6 +150,13 @@
       "page": 6
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Sect. II (scan p. 1) gives the observed H2O maser line as 1.35 cm; the record had no transition. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    }
   ],

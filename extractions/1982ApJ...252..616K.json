@@ -257,6 +257,23 @@
        "location": "Sect. IV b",
        "quote": "We take [CO]/[H] = 3.3X 10~ 4 , the cosmic"
       }
+     },
+     {
+      "kind": "other",
+      "value": "8.1e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "M_sun yr-1 (mass-loss rate)",
+      "method": "optically thin CO model, eq. (15); D = 200 pc",
+      "evidence": {
+       "page": 12,
+       "location": "Table 5, α Ori row",
+       "quote": "8.1 X 10 -7"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 5 (scan p. 12), α Ori row: Mdot = 8.1e-7 M_sun/yr from CO, the paper's headline quantity; the extractor left it out. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+      }
      }
     ],
     "first_detection_claim": true,
@@ -290,6 +307,17 @@
        "quote": {
         "verdict": "exact",
         "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "8.1e-7",
+       "tokens": [
+        "8.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 12
        },
        "in_quote": true
       }

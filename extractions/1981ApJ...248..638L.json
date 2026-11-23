@@ -976,7 +976,21 @@
     "observations": [
      0
     ],
-    "quantities": [
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 10,
+     "location": "Sect. IV b",
+     "quote": "spectrum and revealed the 13 C 16 0 band heads."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 10
+     },
+     "values": []
+    },
+    "dropped_quantities": [
      {
       "kind": "excitation_temperature",
       "value": "2200 - 2400",
@@ -994,39 +1008,13 @@
        "page": 10,
        "location": "Table 3",
        "quote": "2400 ±200"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 3 (scan p. 10) gives the temperatures of the CO 2.3 µm lines (12CO, already in record 2 as 1500-2400 K); the paper derives no 13C16O temperature. The quantity also misquoted its own components: 1979 Nov 3 is 2100 ± 200 K, not 2200. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
       }
      }
-    ],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 10,
-     "location": "Sect. IV b",
-     "quote": "spectrum and revealed the 13 C 16 0 band heads."
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 10
-     },
-     "values": [
-      {
-       "value": "2200 - 2400",
-       "tokens": [
-        "2200",
-        "2400"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 10
-       },
-       "in_quote": true,
-       "quote_max": {
-        "verdict": "exact",
-        "page": 10
-       }
-      }
-     ]
-    }
+    ]
    }
   ],
   "stellar_parameters": [

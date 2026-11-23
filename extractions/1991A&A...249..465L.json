@@ -247,7 +247,7 @@
     "status": "detected",
     "emission": "maser",
     "transitions": [
-     "6,,-5,,"
+     "6(1,6)-5(2,3)"
     ],
     "region": "circumstellar maser shell; about a dozen features (A-F labelled) from -25 to -51 km/s, blue- and red-shifted sides",
     "facility": "Haystack 37 m",
@@ -267,6 +267,15 @@
       "page": 2
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "6,,-5,,"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Sect. 2 (scan p. 1) prints 6_16-5_23 at 22,235.080 MHz; the OCR text had '6,,-5,,'. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    }
   ],

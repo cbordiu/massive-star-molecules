@@ -211,12 +211,11 @@
      "J=1-0 v=2",
      "J=2-1 v=1",
      "J=3-2 v=1",
-     "J=3-2 v=2",
      "J=4-3 v=1",
      "J=4-3 v=2",
-     "J=5-4 v=0",
-     "J=5-4 v=1",
-     "J=5-4 v=2"
+     "J=5-4 v=0 (not detected)",
+     "J=5-4 v=1 (not detected)",
+     "J=5-4 v=2 (not detected)"
     ],
     "region": "stellar envelope (maser region)",
     "facility": "NRL Maryland Point 25 m; NRAO 11 m Kitt Peak",
@@ -241,6 +240,24 @@
       "similarity": 1.0
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "J=1-0 v=1",
+       "J=1-0 v=2",
+       "J=2-1 v=1",
+       "J=3-2 v=1",
+       "J=3-2 v=2",
+       "J=4-3 v=1",
+       "J=4-3 v=2",
+       "J=5-4 v=0",
+       "J=5-4 v=1",
+       "J=5-4 v=2"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 (scan p. 2, landscape) marks J=3-2 v=2 as not observed for VY CMa; footnote 4 (scan p. 5) says J=5-4 v=0, 1, 2 were searched in VY CMa with no emission above 50 Jy. The extractor listed all of them as detected. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    },
    {
@@ -253,7 +270,7 @@
      "J=1-0 v=2",
      "J=2-1 v=1",
      "J=3-2 v=1",
-     "J=3-2 v=2",
+     "J=3-2 v=2 (not detected)",
      "J=4-3 v=1",
      "J=4-3 v=2"
     ],
@@ -278,6 +295,21 @@
       "page": 1
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "J=1-0 v=1",
+       "J=1-0 v=2",
+       "J=2-1 v=1",
+       "J=3-2 v=1",
+       "J=3-2 v=2",
+       "J=4-3 v=1",
+       "J=4-3 v=2"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 (scan p. 2, landscape), VX Sgr row: J=3-2 v=2 is < 20 Jy, a non-detection. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    }
   ],

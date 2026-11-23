@@ -248,15 +248,14 @@
      "v=0 J=6-5",
      "v=1 J=3-2",
      "v=1 J=4-3",
-     "v=1 J=5-4",
      "v=1 J=6-5",
+     "v=1 J=2-1 (not detected)",
+     "v=1 J=5-4 (not detected)",
      "v=2 J=2-1",
      "v=2 J=6-5",
-     "v=2 J=4-3",
-     "v=3 J=4-3",
-     "v=1 J=2-1",
-     "v=2 J=3-2",
-     "v=2 J=5-4"
+     "v=2 J=4-3 (not detected)",
+     "v=2 J=5-4 (not detected)",
+     "v=3 J=4-3 (not detected)"
     ],
     "region": "unresolved; SiO maser region close to the star",
     "facility": "IRAM 30m",
@@ -302,6 +301,30 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "v=0 J=2-1",
+       "v=0 J=3-2",
+       "v=0 J=4-3",
+       "v=0 J=5-4",
+       "v=0 J=6-5",
+       "v=1 J=3-2",
+       "v=1 J=4-3",
+       "v=1 J=5-4",
+       "v=1 J=6-5",
+       "v=2 J=2-1",
+       "v=2 J=6-5",
+       "v=2 J=4-3",
+       "v=3 J=4-3",
+       "v=1 J=2-1",
+       "v=2 J=3-2",
+       "v=2 J=5-4"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Fig. 1c (scan p. 2): v=2 J=3-2 'No data'. Sect. 3: no emission in v=1 J=5-4; in v=2 only J=6-5 and J=2-1 mase; v=2 J=4-3 not detected (< 0.1 K, 3σ); Sect. 2: v=3 J=4-3 not detected (< 0.04 K). v=1 J=2-1 shows no line in Fig. 1b. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     }
     }
    },
    {
