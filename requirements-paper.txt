@@ -1,2 +1,0 @@
-# Paper figures (paper/figures.py): make venv-paper, then make figures.
-matplotlib==3.10.3

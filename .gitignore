@@ -8,3 +8,9 @@ __pycache__/
 .venv/
 corpus/years/*/abstracts.json
 archive/*/corpus/ads_raw.json
+
+# Paper drafts, figures and scripts stay local, never committed
+paper/
+
+# Throwaway prototypes
+scratchpad/

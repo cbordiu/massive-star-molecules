@@ -8,9 +8,6 @@ venv-md:       ## add Docling for the Markdown rendering (CPU PyTorch, ~1.5 GB)
 	uv pip install --python .venv/bin/python --extra-index-url https://download.pytorch.org/whl/cpu \
 	  --index-strategy unsafe-best-match -r requirements-md.txt
 
-venv-paper:    ## add matplotlib for the paper figures
-	uv pip install --python .venv/bin/python -r requirements-paper.txt
-
 corpus:        ## fetch ADS metadata and PDFs, then convert to text
 	$(PY) pipeline/fetch_corpus.py
 	$(PY) pipeline/pdf_to_text.py
@@ -39,12 +36,9 @@ site: audit    ## rebuild site/data/atlas.js
 serve: site    ## serve the static site on http://localhost:8765
 	$(PY) -m http.server 8765 --directory site
 
-figures:       ## paper figures from site/data/atlas.js into paper/figures/ (needs make venv-paper)
-	$(PY) paper/figures.py
-
 test:          ## offline tests of the pipeline (no network, no model calls) and a syntax check of the site
 	$(PY) -m unittest discover -s tests -t tests
 	node --check site/app.js
 	node --check site/chemistry.js
 
-.PHONY: venv-paper corpus year extract-year audit site serve figures test
+.PHONY: corpus year extract-year audit site serve test
