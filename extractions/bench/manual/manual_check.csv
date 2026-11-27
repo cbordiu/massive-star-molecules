@@ -1,0 +1,64 @@
+bibcode,target,species,status,emission,kind,value,limit,page,note
+1978ApJ...224..512S,VY CMa,SiO,detected,maser,,,,5,
+1978ApJ...224..512S,VX Sgr,SiO,detected,maser,,,,5,
+1978ApJ...224..512S,NML Cyg,SiO,detected,maser,,,,5,
+1986A&A…164..101W,VY CMa,TiO,detected,thermal,rotational_temperature,500,,3,
+1989A&A…223..237M,R4,CO,detected,thermal,other,3.9,,3,line_flux
+1989A&A…223..237M,R50,CO,not detected,thermal,,,,,
+1989A&A…223..237M,Hen S18,CO,not detected,thermal,,,,,
+1989A&A…223..237M,Hen S18,TiO,detected,thermal,,,,,cited from another paper
+1995ApJ…448..416M,IRC+10420,NH3,detected,thermal,column_density,5.5E+017,,8,
+1995ApJ…448..416M,IRC+10420,HCN,detected,thermal,other,10.5,,3,integrated_intensity
+1995ApJ…448..416M,NML Cyg,NH3,not detected,thermal,,,,,reported in table 2
+1995ApJ…448..416M,VY Cma,NH3,not detected,thermal,,,,,reported in table 2
+1996MNRAS.280.1062O,IRC+10420,CO,detected,thermal,other,0.62,,5,temperature_peak
+1998MNRAS.299..319R,VY CMa,H2O,detected,maser,,,,,
+1999A&A…348..888C,CI Cam,CO,detected,thermal,excitation_temperature,3000-5000,,,
+1999A&A…348..888C,CI Cam,H2,not detected,thermal,,,,,
+2011ApJ…743…36P,NML Cyg,HCO+,detected,thermal,abundance,0.000000028,,6,
+2012ApJ...749L...4L,eta Car,CO,detected,thermal,column_density,6.5E+018,,8,
+2012ApJ...749L...4L,eta Car,13CO,detected,thermal,column_density,1.4E+018,,8,
+2012ApJ...749L...4L,eta Car,CN,detected,thermal,column_density,9000000000000000,,8,
+2012ApJ...749L...4L,eta Car,HCO+,detected,thermal,column_density,1700000000000000,,8,
+2012ApJ...749L...4L,eta Car,HCN,detected,thermal,column_density,5500000000000000,,8,
+2012ApJ...749L...4L,eta Car,H13CN,detected,thermal,column_density,3100000000000000,,8,
+2012ApJ...749L...4L,eta Car,HNC,detected,thermal,column_density,2100000000000000,,8,
+2012ApJ...749L...4L,eta Car,N2H+,detected,thermal,column_density,6100000000000000,,8,
+2022AJ....164..219D,VY Cma,TiO,detected,thermal,excitation_temperature,600,,4,assumed (not real)
+2022AJ....164..219D,VY Cma,ScO,detected,thermal,,,,,no quantities
+2022AJ....164..219D,VY Cma,VO,detected,thermal,,,,,no quantities
+2026ApJ..1005L..34B,HD87643,CO,detected,thermal,abundance,0.0001,,6,
+2026ApJ..1005L..34B,HD87643,13CO,detected,thermal,abundance,0.000033,,6,
+2026ApJ..1005L..34B,HD87643,OCS,detected,thermal,abundance,0.000000028,,6,
+2026ApJ..1005L..34B,HD87643,O13CS,detected,thermal,abundance,0.000000012,,6,
+2026ApJ..1005L..34B,HD87643,SO,detected,thermal,abundance,0.000000074,,6,
+2026ApJ..1005L..34B,HD87643,SO2,detected,thermal,abundance,0.000011,,6,
+2026ApJ..1005L..34B,HD87643,33SO,detected,thermal,abundance,0.000000005,,6,
+2026ApJ..1005L..34B,HD87643,HNCO,detected,thermal,abundance,0.0000000048,,6,
+2026ApJ..1005L..34B,HD87643,H2CO,detected,thermal,abundance,0.000000015,,6,
+2026ApJ..1005L..34B,HD87643,13CS,detected,thermal,abundance,7.8E-10,,6,
+2026ApJ..1005L..34B,HD87643,33SO2,not detected,thermal,column_density,60000000000000,<,7,
+2008ApJ...684..618M,VY Cma,PN,detected,thermal,column_density,2000000000000000,,6,
+2008ApJ...684..618M,VY Cma,PO,detected,thermal,column_density,3000000000000000,,6,cited from another paper
+2004MNRAS.351L..15S,eta Car,H2,detected,thermal,other,-8.1,,1,systemic_velocity
+2015AJ....149...13M,MWC137,CO,detected,thermal,column_density,3E+021,,8,
+2015AJ....149...13M,MWC137,13CO,detected,thermal,excitation_temperature,1900,,8,
+2003MNRAS.344....1M,VX Sgr,H2O,detected,maser,,,,,
+2009ApJ...695.1604Z,VY Cma,CO,detected,thermal,abundance,4e-5-2e-4,,7,
+2009ApJ...695.1604Z,VY Cma,HCN,detected,thermal,abundance,1.2e-6-7.5e-6,,7,
+2009ApJ...695.1604Z,VY Cma,CS,detected,thermal,abundance,2e-7-6e-7,,7,
+2009ApJ...695.1604Z,VY Cma,HNC,detected,thermal,abundance,4e-8-5e-8,,7,
+2009ApJ...695.1604Z,VY Cma,CN,detected,thermal,abundance,0.000000018,,7,
+2009ApJ...695.1604Z,VY Cma,HCO+,detected,thermal,abundance,4e-9-1.6e-8,,7,
+2009ApJ...695.1604Z,NML Cyg,CO,detected,thermal,abundance,0.00008,,8,
+2009ApJ...695.1604Z,NML Cyg,HCN,detected,thermal,abundance,0.000002,,8,
+1989ApJ...341L..91M,VY Cma,H2O,detected,thermal,column_density,8.3E+020,,4,
+1976ApJ...207L.195G,IRC+10420,OH,detected,maser,,,,,
+1976ApJ...207L.195G,IRC+10420,H2O,not detected,maser,,,,,
+1984MNRAS.207..611D,NML Cyg,OH,detected,maser,,,,,
+2018A&A...609A..67K,Betelgeuse,SiO,detected,thermal,,,,,
+2018A&A...609A..67K,Betelgeuse,13CO,detected,thermal,,,,,
+2018A&A...609A..67K,Betelgeuse,30SiO,detected,thermal,,,,,
+2018A&A...609A..67K,Betelgeuse,28Si17O,detected,thermal,,,,,
+2018A&A...609A..67K,Betelgeuse,CO,detected,thermal,,,,,
+2018A&A...609A..67K,Betelgeuse,29SiO,detected,thermal,,,,,
