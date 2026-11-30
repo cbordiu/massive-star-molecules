@@ -1968,24 +1968,6 @@
    },
    {
     "target": "V838 Mon",
-    "param": "current_mass",
-    "value": "0.008-0.03",
-    "unit": "M_sun",
-    "limit": "range",
-    "numeric": 0.019,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "mass of outer photosphere from OH column",
-    "audit": {
-     "tokens": [
-      "0.008",
-      "0.03"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "V838 Mon",
     "param": "expansion_velocity",
     "value": "160",
     "unit": "km s-1",
@@ -2100,6 +2082,30 @@
     "audit": {
      "tokens": [],
      "in_paper": true
+    }
+   }
+  ],
+  "dropped_parameters": [
+   {
+    "target": "V838 Mon",
+    "param": "current_mass",
+    "value": "0.008-0.03",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 0.019,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "mass of outer photosphere from OH column",
+    "audit": {
+     "tokens": [
+      "0.008",
+      "0.03"
+     ],
+     "in_paper": true
+    },
+    "dropped": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Not the star's mass. Sect. 7.3 (p. 11): 'association of the OH with the outer photosphere enables the mass of the outer photosphere to be estimated, resulting in 0.008-0.03 M'. A gas layer's mass, for which the contract has no parameter kind. Consistency audit 2026-11-30 (H1); removed at cbordiu's request."
     }
    }
   ]

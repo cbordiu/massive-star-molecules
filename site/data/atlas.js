@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-11-30T17:59:39+00:00",
+ "generated": "2026-11-30T18:15:10+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -10502,7 +10502,7 @@ window.ATLAS = {
    "type_source": {
     "from": "paper",
     "name": "J004320.97+414039.6",
-    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+    "reason": "2025MNRAS.541.4049K (abstract): 'two M31 objects, J004320.97+414039.6 and J004621.08+421308.2, which we classify as B[e] supergiants, with J004320.97+414039.6 being most likely in a post-red supergiant stage'; SIMBAD lists a blue supergiant."
    },
    "simbad_type": "B[e] supergiant",
    "sp_class": null
@@ -35975,7 +35975,7 @@ window.ATLAS = {
    "resolved_by": "IRC +10420",
    "name": "IRC +10420",
    "otype": "pA*",
-   "type": "Yellow supergiant",
+   "type": "Yellow hypergiant",
    "ra": "19 26 48.09",
    "dec": "+11 21 16.7",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRC%20%2B10420",
@@ -41278,9 +41278,9 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "spectral_type",
-    "value": "F8 Ia",
-    "bibcode": "1976ApJ...207L.195G"
+    "from": "paper",
+    "name": "IRC +10420",
+    "reason": "2016A&A...592A..51Q: 'the prototypical yellow hypergiant star, IRC+10420'; 2009ApJ...697..409D (title): 'the yellow hypergiant IRC+10420'. The F8 Ia of 1976ApJ...207L.195G implied a yellow supergiant. Yellow hypergiant by cbordiu, 2026-11-30."
    },
    "simbad_type": "Evolved massive star",
    "sp_class": "F"
@@ -46407,7 +46407,7 @@ window.ATLAS = {
    "resolved_by": "LHA 120-S 59",
    "name": "LHA 120-S 59",
    "otype": "LP*",
-   "type": "Evolved massive star",
+   "type": "B[e] supergiant candidate",
    "ra": "05 45 29.47",
    "dec": "-68 11 45.9",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=LHA%20120-S%20%2059",
@@ -46520,7 +46520,9 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "none"
+    "from": "paper",
+    "name": "LHA 120-S 59",
+    "reason": "2013A&A...558A..17O, Table 1: type 'B[e]SG', spectral type 'B5 II'; Sect. 2.5: 'Of the LMC B[e]SGs, we find 6 of the 10 do not show CO emission, three of which are below this \"luminosity limit\" (LHA 120-S 59, LHA 120-S 93, and LHA 120-137)'. A bright giant by its spectral type; B[e] supergiant candidate by cbordiu, 2026-11-30."
    },
    "simbad_type": "Evolved massive star",
    "sp_class": "B"
@@ -68218,25 +68220,6 @@ window.ATLAS = {
     },
     {
      "target": "V838 Mon",
-     "param": "current_mass",
-     "value": "0.008-0.03",
-     "unit": "M_sun",
-     "limit": "range",
-     "numeric": 0.019,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "mass of outer photosphere from OH column",
-     "audit": {
-      "tokens": [
-       "0.008",
-       "0.03"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2004ApJ...607..460L"
-    },
-    {
-     "target": "V838 Mon",
      "param": "expansion_velocity",
      "value": "160",
      "unit": "km s-1",
@@ -69803,12 +69786,39 @@ window.ATLAS = {
      "bibcode": "2023A&A...670A..13L"
     }
    ],
+   "dropped_params": [
+    {
+     "target": "V838 Mon",
+     "param": "current_mass",
+     "value": "0.008-0.03",
+     "unit": "M_sun",
+     "limit": "range",
+     "numeric": 0.019,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "mass of outer photosphere from OH column",
+     "audit": {
+      "tokens": [
+       "0.008",
+       "0.03"
+      ],
+      "in_paper": true
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Not the star's mass. Sect. 7.3 (p. 11): 'association of the OH with the outer photosphere enables the mass of the outer photosphere to be estimated, resulting in 0.008-0.03 M'. A gas layer's mass, for which the contract has no parameter kind. Consistency audit 2026-11-30 (H1); removed at cbordiu's request."
+     },
+     "bibcode": "2004ApJ...607..460L"
+    }
+   ],
    "type_source": {
     "from": "paper",
     "name": "V838 Mon",
-    "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant."
+    "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant. Kept outside class statistics by cbordiu, 2026-11-30."
    },
    "simbad_type": "Luminous red nova remnant",
+   "caveat": "Nature uncertain: the remnant of the 2002 luminous red nova, probably a stellar merger (Kamiński et al. 2021; Liimets et al. 2023), not an evolved massive star of the classes compared here. Listed for its molecules, and left out of class groups and totals.",
+   "class_statistics": false,
    "sp_class": "K"
   },
   {
@@ -90679,7 +90689,7 @@ window.ATLAS = {
    "type_source": {
     "from": "paper",
     "name": "J004621.08+421308.2",
-    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+    "reason": "2025MNRAS.541.4049K (abstract): 'two M31 objects, J004320.97+414039.6 and J004621.08+421308.2, which we classify as B[e] supergiants'; SIMBAD lists a blue supergiant."
    },
    "simbad_type": "B[e] supergiant",
    "sp_class": "A"
@@ -162174,6 +162184,42 @@ window.ATLAS = {
        "ghz_from": "band",
        "telescopes": [
         "Gemini"
+       ]
+      },
+      {
+       "targets": [
+        "MWC137"
+       ],
+       "facility": "APEX SHeFI APEX-1",
+       "spectral_coverage": "SiO(5-4) and CS(5-4) at 217.104980 and 244.935644 GHz",
+       "sensitivity": "",
+       "beam": "30′′ (half-power beam-width, SiO and CS lines)",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.3",
+        "quote": "the APEX1 receiver (150 K) to observe the SiO(5-4) and CS(5-4) molecular lines at 217.104980 and 244.935644 GHz, respectively."
+       },
+       "added": {
+        "by": "claude-opus-5-5 (integration)",
+        "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         217.105,
+         217.105
+        ],
+        [
+         244.936,
+         244.936
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "APEX"
        ]
       }
      ],
@@ -258559,10 +258605,11 @@ window.ATLAS = {
    "variant": "",
    "status": "not_detected",
    "transitions": [
-    "band heads (4 µm region)"
+    "band heads (4 µm region)",
+    "J=5-4"
    ],
    "region": "",
-   "facility": "Gemini North GNIRS L-band",
+   "facility": "Gemini North GNIRS L-band; APEX SHeFI APEX-1",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
@@ -258572,10 +258619,12 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
+    "APEX",
     "Gemini"
    ],
    "observations": [
-    1
+    1,
+    2
    ],
    "audit": {
     "quote": {
@@ -258585,7 +258634,28 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "observations": {
+     "original": [
+      1
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+    },
+    "transitions": {
+     "original": [
+      "band heads (4 µm region)"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+    },
+    "facility": {
+     "original": "Gemini North GNIRS L-band",
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+    }
+   }
   },
   {
    "id": "2017AJ....154..186K#mwc-137#3",
@@ -258597,10 +258667,11 @@ window.ATLAS = {
    "variant": "",
    "status": "not_detected",
    "transitions": [
-    "band heads (4 µm region)"
+    "band heads (4 µm region)",
+    "J=5-4"
    ],
    "region": "",
-   "facility": "Gemini North GNIRS L-band",
+   "facility": "Gemini North GNIRS L-band; APEX SHeFI APEX-1",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
@@ -258610,10 +258681,12 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
+    "APEX",
     "Gemini"
    ],
    "observations": [
-    1
+    1,
+    2
    ],
    "audit": {
     "quote": {
@@ -258623,7 +258696,28 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "observations": {
+     "original": [
+      1
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+    },
+    "transitions": {
+     "original": [
+      "band heads (4 µm region)"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+    },
+    "facility": {
+     "original": "Gemini North GNIRS L-band",
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+    }
+   }
   },
   {
    "id": "2017AJ....154..186K#mwc-137#4",

@@ -139,6 +139,28 @@
      "verdict": "exact",
      "page": 3
     }
+   },
+   {
+    "targets": [
+     "MWC137"
+    ],
+    "facility": "APEX SHeFI APEX-1",
+    "spectral_coverage": "SiO(5-4) and CS(5-4) at 217.104980 and 244.935644 GHz",
+    "sensitivity": "",
+    "beam": "30′′ (half-power beam-width, SiO and CS lines)",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.3",
+     "quote": "the APEX1 receiver (150 K) to observe the SiO(5-4) and CS(5-4) molecular lines at 217.104980 and 244.935644 GHz, respectively."
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
    }
   ],
   "records": [
@@ -177,12 +199,14 @@
     "status": "not_detected",
     "emission": "thermal",
     "transitions": [
-     "band heads (4 µm region)"
+     "band heads (4 µm region)",
+     "J=5-4"
     ],
     "region": "",
-    "facility": "Gemini North GNIRS L-band",
+    "facility": "Gemini North GNIRS L-band; APEX SHeFI APEX-1",
     "observations": [
-     1
+     1,
+     2
     ],
     "quantities": [],
     "first_detection_claim": false,
@@ -197,6 +221,27 @@
       "page": 10
      },
      "values": []
+    },
+    "amended_fields": {
+     "observations": {
+      "original": [
+       1
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+     },
+     "transitions": {
+      "original": [
+       "band heads (4 µm region)"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+     },
+     "facility": {
+      "original": "Gemini North GNIRS L-band",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+     }
     }
    },
    {
@@ -205,12 +250,14 @@
     "status": "not_detected",
     "emission": "thermal",
     "transitions": [
-     "band heads (4 µm region)"
+     "band heads (4 µm region)",
+     "J=5-4"
     ],
     "region": "",
-    "facility": "Gemini North GNIRS L-band",
+    "facility": "Gemini North GNIRS L-band; APEX SHeFI APEX-1",
     "observations": [
-     1
+     1,
+     2
     ],
     "quantities": [],
     "first_detection_claim": false,
@@ -225,6 +272,27 @@
       "page": 10
      },
      "values": []
+    },
+    "amended_fields": {
+     "observations": {
+      "original": [
+       1
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+     },
+     "transitions": {
+      "original": [
+       "band heads (4 µm region)"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+     },
+     "facility": {
+      "original": "Gemini North GNIRS L-band",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Recorded by decision of cbordiu, 2026-11-30: the APEX SiO(5-4) and CS(5-4) search toward MWC 137 was left out by the extractor with the CO it judged interstellar; p. 12: 'No obvious signal was detected in either the SiO(5-4) or CS(5-4) molecular lines.'"
+     }
     }
    },
    {

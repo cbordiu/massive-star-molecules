@@ -1,5 +1,5 @@
 {
-  "_doc": "Hand fixes for pipeline/promote.py, keyed by the target name as written in a paper. simbad_query: the string that resolves the name in SIMBAD. type: the class to show, when the paper is more specific than SIMBAD's object type. name: the name to show, when SIMBAD's main identifier is not the one the papers use. drop: true takes the target out of the atlas (its paper stays included for its other targets). Every entry gives its reason.",
+  "_doc": "Hand fixes for pipeline/promote.py, keyed by the target name as written in a paper. simbad_query: the string that resolves the name in SIMBAD. type: the class to show, when the paper is more specific than SIMBAD's object type. name: the name to show, when SIMBAD's main identifier is not the one the papers use. drop: true takes the target out of the atlas (its paper stays included for its other targets). caveat: a warning on the star's nature, shown on the site; class_statistics: false keeps the star out of every class group and total (it stays in the atlas, under its class). Every entry gives its reason.",
   "6 Cas": {
     "type": "Yellow hypergiant",
     "reason": "2023Galax..11...76K: 'we have selected four Galactic YHGs, [FMR2006] 15, HD 179821, V509 Cas, and 6 Cas'; SIMBAD lists other types for some of them (post-AGB, long-period variable)."
@@ -93,11 +93,11 @@
   },
   "J004320.97+414039.6": {
     "type": "B[e] supergiant",
-    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+    "reason": "2025MNRAS.541.4049K (abstract): 'two M31 objects, J004320.97+414039.6 and J004621.08+421308.2, which we classify as B[e] supergiants, with J004320.97+414039.6 being most likely in a post-red supergiant stage'; SIMBAD lists a blue supergiant."
   },
   "J004621.08+421308.2": {
     "type": "B[e] supergiant",
-    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+    "reason": "2025MNRAS.541.4049K (abstract): 'two M31 objects, J004320.97+414039.6 and J004621.08+421308.2, which we classify as B[e] supergiants'; SIMBAD lists a blue supergiant."
   },
   "V460 Car": {
     "type": "Red supergiant",
@@ -109,7 +109,9 @@
   },
   "V838 Mon": {
     "type": "Luminous red nova remnant",
-    "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant."
+    "caveat": "Nature uncertain: the remnant of the 2002 luminous red nova, probably a stellar merger (Kamiński et al. 2021; Liimets et al. 2023), not an evolved massive star of the classes compared here. Listed for its molecules, and left out of class groups and totals.",
+    "class_statistics": false,
+    "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant. Kept outside class statistics by cbordiu, 2026-11-30."
   },
   "VYCMa": {
     "simbad_query": "VY CMa",
@@ -682,5 +684,13 @@
   "V4332 Sgr": {
     "drop": true,
     "reason": "2005PASJ...57L..25D: 'the same type of eruptive variable [as V838 Mon], V4332 Sgr'; a red-nova remnant whose progenitor is thought to be low-mass. Dropped by cbordiu, 2026-11-23 (docs/star-classes-2026-11-23.md)."
+  },
+  "IRC +10420": {
+    "type": "Yellow hypergiant",
+    "reason": "2016A&A...592A..51Q: 'the prototypical yellow hypergiant star, IRC+10420'; 2009ApJ...697..409D (title): 'the yellow hypergiant IRC+10420'. The F8 Ia of 1976ApJ...207L.195G implied a yellow supergiant. Yellow hypergiant by cbordiu, 2026-11-30."
+  },
+  "LHA 120-S 59": {
+    "type": "B[e] supergiant candidate",
+    "reason": "2013A&A...558A..17O, Table 1: type 'B[e]SG', spectral type 'B5 II'; Sect. 2.5: 'Of the LMC B[e]SGs, we find 6 of the 10 do not show CO emission, three of which are below this \"luminosity limit\" (LHA 120-S 59, LHA 120-S 93, and LHA 120-137)'. A bright giant by its spectral type; B[e] supergiant candidate by cbordiu, 2026-11-30."
   }
 }
