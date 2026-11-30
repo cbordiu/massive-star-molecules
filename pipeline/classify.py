@@ -24,7 +24,7 @@ WORDS = [  # class words written in a spectral-type field
 # temperature class (first letter of a range such as "F8-G2"), then a luminosity class
 TEMP = re.compile(r"^\s*([OBAFGKM])(?=\s*\d|\s|-|$)")
 # the luminosity class follows a space, so the 0 of "G0" is a subtype, not class 0
-MK = re.compile(r"^\s*([OBAFGKM])\s*\d*(?:\.\d+)?(?:\s*[-–/]\s*[OBAFGKM]?\s*\d*(?:\.\d+)?)?\s+(Ia\+|Ia0|Iab|Ia|Ib|0|I)(?![a-zV])")
+MK = re.compile(r"^\s*([OBAFGKM])\s*\d*(?:\.\d+)?(?:\s*[-–/]\s*[OBAFGKM]?\s*\d*(?:\.\d+)?)?\s+(Ia\+|Ia0|Iab|Ia|Ib|0|I)(?![a-zIV])")
 HYPER = {"Ia+", "Ia0", "0"}
 
 
@@ -71,10 +71,13 @@ def star_class(star: dict, overrides: dict, sptypes: list[dict]) -> tuple[str, d
 # by keyword, first that applies; the site draws a glyph for it and keeps the paper's text beside it.
 # A `multiplicity` entry in pipeline/star_overrides.json ({bibcode: state}, with a reason) wins.
 MULTIPLICITY = [
-    ("none_found", re.compile(r"\bno (?:confirmed |binary |known |embedded )*(?:companion|evidence)|never confirmed|inconclusive", re.I)),
-    ("suspected", re.compile(r"suspect|suggest|propos|possible\b|postulat|hypothe|tentative|candidate|not known whether|argue against|\?", re.I)),
+    ("none_found", re.compile(r"\bno (?:confirmed |binary |known |embedded |visible )*(?:companion|evidence)|never confirmed|inconclusive"
+                              r"|\bno indications? (?:for|of) (?:a )?(?:companion|binar)|not known to be (?:a )?binary"
+                              r"|shows no \w* ?companion|\bsingle\b(?![- ]lined)", re.I)),
+    ("suspected", re.compile(r"suspect|suggest|propos|possible\b|postulat|hypothe|tentative|candidate|not known whether|argue against"
+                             r"|marginal|\?", re.I)),
     ("multiple", re.compile(r"triple system|quadruple|multiple system|hierarchical", re.I)),
-    ("binary", re.compile(r"binary|companion|components?\b|secondary", re.I)),
+    ("binary", re.compile(r"binary|companion|components?\b|secondary|\b(?:W[NCO]|[OBAFGKM])\d[\w.]*\s?\+\s?[OBAFGKM]\d", re.I)),
 ]
 MULTIPLICITY_RANK = ["multiple", "binary", "suspected", "none_found"]  # strongest claim first
 PERIOD = re.compile(r"period\s*(?:of\s*)?[~≈]?\s*(\d[\d.]*)\s*(d|days?|yr|years?)\b|(\d[\d.]*)[- ](day|year|yr|d)\s+period", re.I)

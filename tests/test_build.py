@@ -32,6 +32,7 @@ class Families(unittest.TestCase):
     def test_formulas_keep_their_families(self):
         self.assertEqual(build_site.family("PN"), "P-bearing")
         self.assertEqual(build_site.family("C2H"), "C-bearing")
+        self.assertEqual(build_site.family("YO"), "Metal-bearing")  # yttrium monoxide (V838 Mon)
         self.assertEqual(build_site.metadata("C60")["n_atoms"], 60)
 
 
@@ -40,7 +41,8 @@ class StarNames(unittest.TestCase):
 
     def test_bayer_letters_become_greek(self):
         for ascii_, shown in (("alf Ori", "α Ori"), ("mu. Cep", "μ Cep"), ("rho Cas", "ρ Cas"),
-                              ("eta Car", "η Car"), ("zet01 Sco", "ζ¹ Sco"), ("ksi Cyg", "ξ Cyg")):
+                              ("eta Car", "η Car"), ("zet01 Sco", "ζ¹ Sco"), ("ksi Cyg", "ξ Cyg"),
+                              ("omi01 CMa", "ο¹ CMa"), ("sig CMa", "σ CMa")):
             self.assertEqual(build_site.display_name(ascii_), shown)
 
     def test_other_names_unchanged(self):
@@ -165,11 +167,48 @@ class Parsing(unittest.TestCase):
         self.assertEqual(c("22-GHz H2O maser line"), [[22.0, 22.0]])
         self.assertEqual(c("22.2 GHz H2O maser; 16-MHz IF band"), [[22.2, 22.2]])  # a hyphenated MHz is a width
         self.assertAlmostEqual(c("H2O line at λ = 1.35 cm")[0][0], 22.207, places=2)
-        self.assertEqual(c("2000-2200 cm-1"), [])  # a wavenumber, not a wavelength
+        self.assertAlmostEqual(c("2000-2200 cm-1")[0][0], 59958.492, places=2)  # a wavenumber, not a wavelength
         self.assertEqual(len(c("[194-313] [303-671] µm")), 2)
         self.assertEqual(c("SiO v=1, J=2-1 at 86.24335 GHz (240 MHz VESPA band)"), [[86.243, 86.243]])  # a width, not a line
         self.assertEqual(c("AlOH J = 9→8 (283,253.9 MHz)"), [[283.254, 283.254]])  # thousands written with a comma
         self.assertEqual(c("spw centres 330.65, 345.80 GHz (widths 0.94, 1.88 GHz)"), [[330.65, 330.65], [345.8, 345.8]])
+        # widths and quantum numbers read as frequencies (consistency check of 2026-11-30)
+        self.assertEqual(c("HCN(1-0) at 88.6316 GHz (2 GHz total bandwidth)"), [[88.632, 88.632]])
+        self.assertEqual(c("two 1.875 GHz windows centered at 230.481 GHz (CO 2-1) and 220.4 GHz"),
+                         [[230.481, 230.481], [220.4, 220.4]])
+        self.assertEqual(c("centered at 231.9 GHz with a bandwidth of 1.875 GHz"), [[231.9, 231.9]])
+        self.assertEqual(c("85-95 GHz (SiO v=1 J=2-1, 86.243442 GHz)"), [[85.0, 95.0], [86.243, 86.243]])
+        self.assertEqual(c("42.1-44.1 GHz (SiO v=1, 2 J=1-0, 43.122080 and 42.820587 GHz)"),
+                         [[42.1, 44.1], [43.122, 43.122], [42.821, 42.821]])
+        self.assertEqual(c("12C16O(J = 12-11, 1.38 THz, 216.9µm)"), [[1380.0, 1380.0], [1382.169, 1382.169]])
+        # patterns from the Gemini consistency audit of 2026-11-30 (docs/consistency-audit-2026-11-30)
+        self.assertEqual(c("1612-MHz OH"), [[1.612, 1.612]])
+        self.assertAlmostEqual(c("7600 to 8700 Â")[0][0], 344589.032, places=2)  # ångström written Â, ˚A or A
+        self.assertAlmostEqual(c("1150 to 2350˚A")[0][1], 2606890.939, places=2)
+        self.assertAlmostEqual(c("1350-1450 A")[0][0], 2067534.193, places=2)
+        self.assertAlmostEqual(c("9200 to 24,500 A")[0][0], 122364.269, places=2)  # thousands with a comma
+        self.assertAlmostEqual(c("3060-10,430 Å")[0][0], 287432.846, places=2)
+        self.assertEqual(len(c("6180 A to 6250 A")), 1)
+        self.assertEqual(c("Structure A at 4 K"), [])  # a capital A after a small number is not a unit
+        self.assertAlmostEqual(c("λλ4270-6700")[0][1], 702090.065, places=2)  # λ notation, in ångström
+        self.assertEqual(len(c("λ9200 to λ9460")), 1)
+        self.assertEqual(len(c("H2 v=1-0 S(1) λ21218 (and [Fe ii] λ16435)")), 2)
+        self.assertAlmostEqual(c("1970-2200 cm-1")[0][0], 59059.114, places=2)  # a wavenumber, in cm-1
+        self.assertEqual(c("4010-5220Å (blue), 6460-83 15Å (red)")[1:], [])  # 15 Å is an OCR split, not X-rays
+        self.assertEqual(c("4 MHz centred on 22.235 079 GHz"), [[22.235, 22.235]])  # digits grouped by a thin space
+        self.assertEqual(c("1.665/7 GHz"), [[1.665, 1.665], [1.667, 1.667]])  # '1.665/7' is 1.665 and 1.667
+        self.assertEqual(c("22,235 GHz"), [[22.235, 22.235]])  # a decimal comma before GHz
+        self.assertEqual(c("H2O 616 → 523, 22.23507985 GHz"), [[22.235, 22.235]])  # H2O quantum numbers
+        self.assertEqual(c("21.3-23.3 GHz (H2O 616-523, 22.235080 GHz)"), [[21.3, 23.3], [22.235, 22.235]])
+        self.assertEqual(c("2 GHz band centered at 214.8 GHz (28SiO v=1 215.5959 GHz)"), [[214.8, 214.8], [215.596, 215.596]])
+        self.assertEqual(c("12CO(2-1) in USB (2 GHz per sideband)"), [])
+        self.assertEqual(c("SPW centres 214.800, 217.105 GHz (1.875 GHz each)"), [[214.8, 214.8], [217.105, 217.105]])
+        self.assertEqual(c("LO 564.56 GHz (DSB, WBS 2.4-4 GHz)"), [[564.56, 564.56]])  # an IF range, not the sky
+        self.assertEqual(c("3 mm atmospheric window"), [[72.0, 116.0]])  # a window name, not one frequency
+        self.assertEqual(c("1.3 mm"), [[230.61, 230.61]])
+        self.assertEqual(c("1, 2 and 3mm (75270GHz)"), [[200.0, 300.0], [125.0, 180.0], [72.0, 116.0]])  # OCR-merged 75–270
+        self.assertEqual(c("∼ 0.1µm centered on Brα"), [])  # a width in µm, not a UV wavelength
+        self.assertEqual(c("47706825 Å with an inter-chip gap"), [])  # an OCR-merged range, not 4.8 mm
 
     def test_lines_ghz(self):
         f = lambda t: [a for a, _ in build_site.lines_ghz(t)]
@@ -181,6 +220,16 @@ class Parsing(unittest.TestCase):
         self.assertEqual(f("SO JK=22-11"), [])  # not a ΔJ = 1 line of a listed molecule
         self.assertEqual(f("velocity coverage -5 to 135 km s-1"), [])
         self.assertEqual(f("NH3 (3,3)"), [23.87])
+        self.assertEqual(f("NH3 (J,K)=(1,1) and (2,2) inversion lines"), [23.694, 23.723])
+        self.assertEqual(f("H2O maser line"), [22.235])  # the 22 GHz line, when no other is named
+        self.assertEqual(f("NH3 aR(0,0) and aQ(2,2) (VY CMa)"), [])  # infrared rovibrational lines, not inversion lines
+
+    def test_letter_band_lists(self):
+        b = build_site.letter_bands_ghz
+        self.assertEqual(len(b("H and K windows")), 2)
+        self.assertEqual(len(b("I, J, H, and K infrared bands")), 4)
+        self.assertEqual(len(b("J, H and K band")), 3)
+        self.assertEqual(len(b("K-band")), 1)
 
     def test_search_coverage_says_how_it_was_read(self):
         s = build_site.search_coverage
@@ -199,6 +248,8 @@ class Parsing(unittest.TestCase):
         self.assertEqual(t("VLT UT4 SINFONI K-band (R=4500)"), ["VLT"])
         self.assertEqual(t("VLTI/AMBER MR-K 2.3 µm"), ["VLTI"])  # VLTI is not the VLT
         self.assertEqual(t("VLBA; VLA"), ["VLBA", "VLA"])
+        self.assertEqual(t("KPNO 2.1m Phoenix echelle spectrograph"), [])  # Phoenix at Kitt Peak, before Gemini
+        self.assertEqual(t("Gemini South Phoenix (K band)"), ["Gemini"])
         self.assertEqual(t("ARO SMT 1 mm (ALMA Band 6 receiver)"), ["ARO SMT / 12 m"])  # a receiver, not ALMA
         self.assertEqual(t("ALMA Band 6 (combined with ARO SMT via feathering)"), ["ALMA", "ARO SMT / 12 m"])
         self.assertEqual(t("Single-dish line profiles from QL07 (reanalysed)"), [])  # no telescope named
@@ -209,6 +260,11 @@ class Parsing(unittest.TestCase):
         self.assertEqual(build_site.canonical("13CO")[0], "13CO")
         self.assertEqual(build_site.canonical("c-C3H2")[0], "c-C3H2")
         self.assertEqual(build_site.canonical("o-H2O")[:3:2], ("H2O", "ortho"))
+        self.assertEqual(build_site.canonical("NNH+")[:2], ("N2H+", "N2H+"))  # diazenylium written as NNH+
+        self.assertEqual(build_site.canonical("H2(18)O")[:2], ("H218O", "H2O"))  # a mass number in parentheses
+        self.assertEqual(build_site.canonical("SO17O")[:2], ("SO17O", "SO2"))  # parent SO2, not 'SOO'
+        self.assertEqual(build_site.canonical("HDO")[:2], ("HDO", "H2O"))  # deuterated water is an isotopologue
+        self.assertEqual(build_site.canonical("NNO")[:2], ("N2O", "N2O"))  # one key per molecule
         for raw in ("TiO rare isotopologues", "TiO2 rare isotopologues", "SiO isotopologues"):
             with self.assertRaises(ValueError, msg=raw):
                 build_site.canonical(raw)

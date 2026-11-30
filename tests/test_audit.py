@@ -45,6 +45,13 @@ class QuoteAudit(unittest.TestCase):
         self.assertEqual(verify.value_tokens("1e18"), ["1018"])
         self.assertEqual(verify.value_tokens("0.74e14 - 2.75e14"), ["0.74", "2.75"])
 
+    def test_power_of_ten_with_a_space(self):
+        """Markdown prints the superscript of 10^13 after a space; '10 130' is not 10^13."""
+        self.assertTrue(verify.in_text("1013", "a(tio) < 10 13 cm\" 2"))
+        self.assertTrue(verify.in_text("10-6", "10 -6 , roughly 30 times lower"))
+        self.assertFalse(verify.in_text("1013", "between 10 130 and 200"))
+        self.assertFalse(verify.in_text("1013", "~10\" 4 mq yr"))
+
 
 class ExtractionAudit(unittest.TestCase):
     def setUp(self):

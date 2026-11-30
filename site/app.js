@@ -119,7 +119,7 @@
   const emissionOptions = (selected) => [["any", "Either"], ["thermal", "Thermal"], ["maser", "Maser"]]
     .map(([k, label]) => `<option value="${k}"${k === selected ? " selected" : ""}>${label}</option>`).join("");
   const index = [
-    ...A.stars.map((s) => ({ kind: "Star", label: esc(s.name), sub: esc(s.type) + (s.status === "curated" ? "" : " · in curation queue"), href: `#/star/${s.id}`, disabled: s.status !== "curated", terms: [s.name, s.ascii, ...(s.aliases || [])].map(norm) })),
+    ...A.stars.map((s) => ({ kind: "Star", label: esc(s.name), sub: esc(s.type) + (s.status === "curated" ? "" : " · in curation queue"), href: `#/star/${s.id}`, disabled: s.status !== "curated", terms: [s.name, s.ascii, ...(s.names_seen || []), ...(s.aliases || [])].map(norm) })),
     ...Object.values(A.species).map((m) => ({ kind: "Molecule", label: m.html, sub: esc(m.name || (m.isotopologue ? `isotopologue of ${m.parent}` : "")), href: `#/molecule/${encodeURIComponent(m.key)}`, terms: [m.key, m.parent, m.name].filter(Boolean).map(norm) })),
   ];
   function searchBox(id, placeholder, filter = false) {
@@ -665,7 +665,7 @@
       const det = aggregate(recs).filter((a) => a.status === "detected");
       return {
         s, recs, n: det.length, papers: new Set(recs.map((r) => r.bibcode)).size,
-        terms: [s.name, s.ascii, s.id, s.type, ...(s.aliases || [])].filter(Boolean).map(norm),
+        terms: [s.name, s.ascii, s.id, s.type, ...(s.names_seen || []), ...(s.aliases || [])].filter(Boolean).map(norm),
         te: firstParam(s, "teff"), lu: firstParam(s, "luminosity"), di: firstParam(s, "distance"),
         masses: (s.params || []).filter((p) => (p.param === "initial_mass" || p.param === "current_mass") && typeof p.numeric === "number"),
         maser: recs.some((r) => emissionOf(r) !== "thermal"), search: searched.has(s.id),

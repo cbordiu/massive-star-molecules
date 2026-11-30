@@ -27,7 +27,7 @@ GREEK = dict(zip(
     "alf bet gam del eps zet eta tet iot kap lam mu nu ksi omi pi rho sig tau ups phi chi psi ome".split(),
     "αβγδεζηθικλμνξοπρστυφχψω"))
 GREEK |= {"xi": "ξ"}
-BAYER = re.compile(r"^(%s)\.?(\d{0,2})(?= [A-Z][a-z]{2}$)" % "|".join(GREEK))
+BAYER = re.compile(r"^(%s)\.?(\d{0,2})(?= [A-Z][A-Za-z]{2}$)" % "|".join(GREEK))
 
 
 def display_name(name: str) -> str:
@@ -64,6 +64,8 @@ CLASSES = {
     "PAH": {"name": "polycyclic aromatic hydrocarbons", "elements": ["C", "H"]},
 }
 CLASS_ALIASES = {"PAHs": "PAH"}
+# The same molecule written as another formula: one key each, so a search for one is not missed under the other.
+FORMULA_SYNONYMS = {"NNH+": "N2H+"}
 LARGE_C = "Large carbonaceous molecules"  # PAHs and fullerenes
 FULLERENE = re.compile(r"C(\d{2,})[+-]?")  # pure-carbon clusters, e.g. C60, C70, C60+
 
@@ -94,18 +96,40 @@ def canonical(raw: str) -> tuple[str, str, str]:
         variant = (variant + " " if variant else "") + vm.group(0).strip("() ").replace(" ", "")
         s = s.replace(vm.group(0), "")
     s = re.sub(r"[\^{}\s$_]", "", s)
+    s = re.sub(r"\((\d{1,2})\)(?=[A-Z])", r"\1", s)  # a mass number in parentheses, 'H2(18)O', is an isotope
     s = re.sub(r"\(.*?\)", "", s)
     s = re.sub(r"[^A-Za-z0-9+\-]", "", s)  # keys are used in URLs and HTML
     if re.search(r"[a-z]{2}", re.sub(r"^[a-z]{1,2}-", "", s)):  # an element symbol has at most one lower-case letter
         raise ValueError(f"not a formula: {raw!r}")
     s = CLASS_ALIASES.get(s, s)
+    s = FORMULA_SYNONYMS.get(s, s)
     if s in CLASSES:
         return s, s, variant
     toks = tokenize(s)
     main = [t for t in toks if not (t[0] == "iso" and MAIN_ISOTOPE.get(t[2]) == t[1])]
     key = "".join(t[1] for t in main)
-    parent = "".join(t[1] for t in main if t[0] != "iso")
+    parent = parent_formula(main)
+    if not any(t[0] == "iso" or t[1:] == ("D",) for t in main):
+        key = parent  # 'NNO' and 'N2O' are one key; only an isotopologue keeps its spelling ('SO17O')
     return key, parent or key, variant
+
+
+def parent_formula(tokens: list[tuple]) -> str:
+    """The main isotopic species of a tokenised formula: isotope labels dropped, deuterium counted as hydrogen,
+    and the same element written twice in a row merged, so SO17O -> SO2 (not 'SOO') and HDO -> H2O."""
+    out: list[list] = []  # [text, count] per element, or [text, None] for a prefix or charge
+    for t in tokens:
+        if t[0] == "el":
+            el = "H" if t[1] == "D" else t[1]
+            if out and out[-1][0] == el and out[-1][1] is not None:
+                out[-1][1] += 1
+            else:
+                out.append([el, 1])
+        elif t[0] == "count" and out and out[-1][1] is not None:
+            out[-1][1] += int(t[1]) - 1
+        elif t[0] in ("prefix", "charge"):
+            out.append([t[1], None])
+    return "".join(text if n is None else text + (str(n) if n > 1 else "") for text, n in out)
 
 
 # Mass numbers per element, used to tell isotope labels from atom counts:
@@ -207,7 +231,7 @@ def family(parent: str) -> str:
     if parent in CLASSES or (m and int(m.group(1)) >= 20):
         return LARGE_C
     elements = set(re.findall(r"[A-Z][a-z]?", parent))
-    if elements & {"Na", "K", "Al", "Ti", "Fe", "Mg", "Ca", "V", "Sc", "Cr"}:
+    if elements & {"Li", "Na", "K", "Rb", "Mg", "Ca", "Sr", "Ba", "Al", "Sc", "Ti", "V", "Cr", "Fe", "Ni", "Y", "Zr", "La"}:
         return "Metal-bearing"
     if "P" in elements:
         return "P-bearing"
@@ -243,9 +267,15 @@ _TO_GHZ = {"thz": lambda v: v * 1e3, "ghz": lambda v: v, "mhz": lambda v: v / 1e
            "µm": lambda v: C_UM_GHZ / v, "um": lambda v: C_UM_GHZ / v, "μm": lambda v: C_UM_GHZ / v,
            "micron": lambda v: C_UM_GHZ / v, "mm": lambda v: C_UM_GHZ / (v * 1e3),
            "nm": lambda v: C_UM_GHZ / (v / 1e3), "å": lambda v: C_UM_GHZ / (v / 1e4),
-           "cm": lambda v: C_UM_GHZ / (v * 1e4)}
+           "cm": lambda v: C_UM_GHZ / (v * 1e4), "kayser": lambda v: v * C_UM_GHZ / 1e4}
 _NUM = r"\d+(?:\.\d+)?"
-_UNIT = r"thz|ghz|mhz|µm|μm|um|microns?|mm|cm|nm|å"
+_UNIT = r"thz|ghz|mhz|µm|μm|um|microns?|mm|cm|nm|å|kayser"
+# radio windows named by their wavelength ('3 mm atmospheric window', 'ARO 12 m, 1 mm'), as frequency ranges in GHz
+_MM_WINDOWS = {"1": "200-300", "2": "125-180", "3": "72-116"}
+
+
+def _mm_windows(m: re.Match) -> str:
+    return ", ".join(_MM_WINDOWS[w] for w in re.findall(r"[123]", m.group(1))) + " GHz;"
 
 
 def coverage_ghz(text: str) -> list[list[float]]:
@@ -258,32 +288,58 @@ def coverage_ghz(text: str) -> list[list[float]]:
     either. Unparsable text gives [] and the search is left out of the band
     comparison."""
     text = (text or "").replace("\U0001D707", "µ").replace("Å", "å")  # mathematical italic mu (𝜇), ångström sign
+    text = re.sub(r"[˚°]\s?A\b|Â", "å", text)  # ångström as scans and old typesetting give it: '1150 to 2350˚A', '8700 Â'
+    # a bare capital A after a wavelength-sized number is an ångström: '1350-1450 A', '9200 to 24,500 A'
+    text = re.sub(r"(\d[\d,]*(?:\.\d+)?)\s?A(?![A-Za-z])",
+                  lambda m: m.group(1) + " å" if float(m.group(1).replace(",", "")) >= 900 else m.group(0), text)
+    # λ notation, in ångström: 'λλ4270-6700', 'λ9200 to λ9460', 'λ21218'
+    text = re.sub(r"λλ?\s?(\d{3,5}(?:\.\d+)?)(?:\s*([-–]|to)\s*λ?\s?(\d{3,5}(?:\.\d+)?))?(?!\s*(?:å|nm|µm|μm))",
+                  lambda m: f"{m.group(1)} - {m.group(3)} å" if m.group(3) else f"{m.group(1)} å", text)
+    text = re.sub(r"cm\s*(?:\^\s*)?(?:-|−|⁻)\s*1\b(?!\d)", "kayser", text)  # wavenumbers, '1970-2200 cm-1'
     text = re.sub(r"\s*\([LUD]SB\)", "", text)  # '556.55-560.69 (LSB) and 568.54-572.68 (USB) GHz'
     text = re.sub(r"\(\s*widths?\b[^)]*\)", "", text, flags=re.I)  # '(widths 0.94, 1.88 GHz)' are spw widths
-    text = re.sub(r"(?<![\d.,])(\d{1,3}),(\d{3}(?:\.\d+)?)(?=\s*[mg]hz)", r"\1\2", text, flags=re.I)  # '283,253.9 MHz'
-    text = re.sub(r"(\d)-(?=ghz\b)", r"\1 ", text, flags=re.I)  # '22-GHz H2O maser'
+    text = re.sub(r"(?<![\d.,])(\d{1,3}),(\d{3})(?![\d.])(?=\s*ghz)", r"\1.\2", text, flags=re.I)  # '22,235 GHz': a decimal comma
+    text = re.sub(r"(?<![\d.,])(\d{1,3}),(\d{3}(?:\.\d+)?)(?=\s*(?:mhz|å))", r"\1\2", text, flags=re.I)  # '283,253.9 MHz'
+    text = re.sub(r"(\d)-(?=[mg]hz\b)", r"\1 ", text, flags=re.I)  # '22-GHz H2O maser', '1612-MHz OH'
+    text = re.sub(r"(\d+\.\d{3})\s(\d{1,3})(?=\s*[mg]hz\b)", r"\1\2", text, flags=re.I)  # '22.235 079 GHz'
+    text = re.sub(r"(\d+\.\d*?)(\d)/(\d)(?=\s*[mg]hz\b)", r"\1\2, \1\3", text, flags=re.I)  # '1.665/7 GHz'
+    text = re.sub(r"(H2O\s*)\(?\d{3}\)?\s*(?:→|->|[-–])\s*\(?\d{3}\)?", r"\1", text)  # 'H2O 616 → 523' is a transition
+    text = re.sub(r"(?<![\d.])((?:[123]\s*(?:,|and|&)\s*)*[123])\s*mm\b", _mm_windows, text)  # '3 mm', '1, 2 and 3mm'
     # '2.2 µm - 2.4 µm', '22.243 GHz to 22.227 GHz': the unit written on both ends of a range
     text = re.sub(rf"({_NUM})\s*({_UNIT})\s*([-–—−]|to)\s*({_NUM})\s*\2", r"\1 \3 \4 \2", text, flags=re.I)
     text = re.sub(rf"({_NUM})\s*<\s*[λν]\s*<\s*({_NUM})", r"\1-\2", text)  # '1.8 < λ < 2.4µm'
     text = re.sub(r"(?<![\d.])(\d{1,2}) (\d{3})(?![\d.])", r"\1\2", text)  # thousands written with a space: '12 500 Å'
     text = re.sub(rf"\bbetween\s+({_NUM})\s+and\s+({_NUM})", r"\1-\2", text, flags=re.I)  # 'between 12500 and 23000 Å'
+    # quantum numbers are not frequencies: the 1 of 'J=2-1, 86.24 GHz' would otherwise join the list before 'GHz'
+    text = re.sub(r"(?<![A-Za-z])v\s*=\s*\d+(?![\d.])(?:\s*(?:,|and|&)\s*\d+(?![\d.]))*", " ", text)  # 'v=1, 2'
+    text = re.sub(r"(?<![A-Za-z])[JNFK]\s*=\s*\d+(?![\d.])(?:/\d+)?(?:\s*(?:[-–—−→]|->)\s*\d+(?![\d.])(?:/\d+)?)?", " ", text)
     end = rf"(?!\d)(?!(?!(?:{_UNIT})(?![a-z]))[A-Za-z])"  # a number may touch its unit ('240.0GHz'), no other letter
     num = rf"(?<![A-Za-z\d.=])({_NUM}){end}"  # not part of a name ('G750M', '12CO') or a quantum number ('J=2-1')
     unit = rf"(?<![A-Za-z])({_UNIT})(?![a-z])(?!\s*(?:\^|⁻|[-−]\s*\d))"  # not 'cm-1' (a wavenumber) or 'cm-2'
     token = re.compile(rf"{num}\s*(?:\.\.|[-–—−\ufffd]|to)\s*({_NUM}){end}|{num}|{unit}", re.I)
     separator = re.compile(r"[\s,;/&\[\]]*(?:(?:and|or)[\s,;/&\[\]]*)?", re.I)  # '[54-73] [102-220] µm'
-    width = re.compile(r"\s*(?:(?:line\s+)?spws?|wide|band\s*width|bandwidth|width|resolution|channels?)\b", re.I)
-    out, pending, pos = [], [], 0
+    width = re.compile(r"\s*(?:(?:line\s+)?spws?|(?:spectral\s+)?windows?|wide|(?:total\s+)?band\s*width|width|resolution"
+                       r"|channels?|higher|lower|apart|each|per\s+sideband|band\s+cent(?:e?re)d)\b", re.I)
+    # '(DSB, WBS 2.4-4 GHz)' is an IF range of the backend, not the sky
+    width_before = re.compile(r"(?:band\s*width|width|resolution|spacing|separation)\s*(?:of|=|:|is)?\s*[~∼≈]?\s*$"
+                              r"|\b(?:WBS|IF)\s*$", re.I)
+    out, pending, pos, start = [], [], 0, 0
     for m in token.finditer(text):
         gap = text[pos:m.start()]
         # numbers apart by more than a list separator, or by bare space ('CO 4-3 461.04 GHz'), are unrelated
         if not separator.fullmatch(gap) or (pending and not m.group(4) and not gap.strip()):
             pending = []
+        if not pending:
+            start = m.start()
         pos = m.end()
         if m.group(4):
-            conv = _TO_GHZ[m.group(4).lower().rstrip("s")]
-            if not width.match(text, pos):
+            unit_name = m.group(4).lower().rstrip("s")
+            conv = _TO_GHZ[unit_name]
+            # '2 GHz total bandwidth', 'with a bandwidth of 1.875 GHz': widths, not frequencies
+            if not width.match(text, pos) and not width_before.search(text, 0, start):
                 for lo, hi in (p for p in pending if p[0] > 0 and p[1] > 0):  # a zero is never a frequency or wavelength
+                    if not _plausible(lo, unit_name) or not _plausible(hi, unit_name):
+                        continue
                     a, b = sorted((conv(lo), conv(hi)))
                     # no line in the atlas lies below OH at 1.6 GHz: a smaller number is a bandwidth, channel or window
                     if a >= 1:
@@ -296,17 +352,31 @@ def coverage_ghz(text: str) -> list[list[float]]:
     return out
 
 
+def _plausible(value: float, unit: str) -> bool:
+    """Whether a number can be a wavelength in this unit: nobody writes a UV wavelength as '0.1 µm' (it is a
+    width, '∼ 0.1µm centered on Brα'), and a wavelength past 10 µm is not written in ångström (an OCR-merged range,
+    '47706825 Å' for 4770–6825 Å)."""
+    if unit in ("µm", "μm", "um", "micron"):
+        return value >= 0.3
+    if unit == "å":  # below the Lyman limit nothing in the atlas was observed: '6460-83 15Å' is an OCR split
+        return 500 <= value <= 1e5
+    if unit == "ghz":  # past Herschel/PACS (5.5 THz) a frequency is written in THz or µm: '75270GHz' is '75–270 GHz'
+        return value <= 6000
+    return True
+
+
 # Rotational constants B (GHz) of linear molecules: a J -> J-1 line sits near 2 B J, close enough to place it in a
 # band (CO J=16-15: 1844 vs 1841 GHz). Rest frequencies of the few non-linear lines that are named without one.
 _ROTOR_B = {"CO": 57.636, "12CO": 57.636, "13CO": 55.101, "C18O": 54.891, "C17O": 56.180,
             "SiO": 21.712, "28SiO": 21.712, "29SiO": 21.449, "30SiO": 21.213, "HCN": 44.316, "H13CN": 43.170,
             "HNC": 45.332, "HCO+": 44.594, "CS": 24.496, "SiS": 9.077, "HC3N": 4.549, "N2H+": 46.587,
             "CN": 56.694, "PN": 23.495}
-_FIXED_LINES = [(r"NH3\s*\(\s*1\s*,\s*1\s*\)", 23.694), (r"NH3\s*\(\s*2\s*,\s*2\s*\)", 23.723),
-                (r"NH3\s*\(\s*3\s*,\s*3\s*\)", 23.870),
-                (r"H2O\s*(?:6\s*\(?\s*1\s*,?\s*6\s*\)?\s*[-–→]\s*5\s*\(?\s*2\s*,?\s*3\s*\)?|616\s*[-–→]\s*523)", 22.235)]
+_FIXED_LINES = [(r"H2O\s*(?:6\s*\(?\s*1\s*,?\s*6\s*\)?\s*[-–→]\s*5\s*\(?\s*2\s*,?\s*3\s*\)?|616\s*[-–→]\s*523)", 22.235),
+                (r"\b(?:H2O|water)\s+masers?\b", 22.235)]  # 'H2O maser line' with no other line named: the 22 GHz line
+# NH3 metastable inversion lines (J,K) = (n,n), named anywhere after 'NH3': 'NH3 (J,K)=(1,1) and (2,2)'
+_NH3_INVERSION = {1: 23.694, 2: 23.723, 3: 23.870, 4: 24.139, 5: 24.533, 6: 25.056}
 # photometric bands (µm), and ALMA receiver bands (GHz)
-_LETTER_UM = {"J": (1.1, 1.4), "H": (1.5, 1.8), "K": (1.95, 2.45), "L": (3.4, 4.1), "M": (4.5, 5.0),
+_LETTER_UM = {"I": (0.7, 0.9), "J": (1.1, 1.4), "H": (1.5, 1.8), "K": (1.95, 2.45), "L": (3.4, 4.1), "M": (4.5, 5.0),
               "N": (8.0, 13.0), "Q": (17.0, 25.0)}
 _ALMA_GHZ = {3: (84, 116), 4: (125, 163), 5: (163, 211), 6: (211, 275), 7: (275, 373), 8: (385, 500),
              9: (602, 720), 10: (787, 950)}
@@ -319,6 +389,9 @@ def lines_ghz(text: str) -> list[list[float]]:
     and velocity ranges are not lines."""
     text = text or ""
     out = {f for pat, f in _FIXED_LINES if re.search(pat, text)}
+    nh3 = re.search(r"\bNH3\b|ammonia", text, re.I)
+    if nh3:
+        out |= {_NH3_INVERSION[int(n)] for n in re.findall(r"(?<![A-Za-z])\(\s*([1-6])\s*,\s*\1\s*\)", text[nh3.start():])}  # not 'aQ(2,2)', an infrared line
     names = "|".join(re.escape(k) for k in sorted(_ROTOR_B, key=len, reverse=True))
     token = re.compile(rf"(?<![A-Za-z0-9+])({names})(?![A-Za-z0-9+])|(?<![\d.(,])(?<!v\s=\s)(?<!v=)(\d{{1,2}})\s*(?:-|–|→|->)\s*(\d{{1,2}})(?![\d.])"
                        rf"|\(\s*(\d{{1,2}})\s*(?:-|–|→|->)\s*(\d{{1,2}})\s*\)")
@@ -346,8 +419,13 @@ def letter_bands_ghz(text: str) -> list[list[float]]:
     """'K band', 'K-band', 'N-band', 'band K', and 'ALMA Band 6' (only with ALMA named)."""
     text = text or ""
     out = []
-    for m in re.finditer(r"(?<![A-Za-z])([JHKLMNQ])[-\s]?band\b|\bband\s+([JHKLMNQ])\b", text):
-        lo, hi = _LETTER_UM[m.group(1) or m.group(2)]
+    letters = [m.group(1) or m.group(2) for m in re.finditer(r"(?<![A-Za-z])([JHKLMNQ])[-\s]?band\b|\bband\s+([JHKLMNQ])\b", text)]
+    # lists: 'H and K windows', 'I, J, H, and K infrared bands', 'J, H and K band'
+    for m in re.finditer(r"(?<![A-Za-z])((?:[IJHKLMNQ]\s*(?:,\s*(?:and\s+)?|\s+and\s+|\s*&\s*))+[IJHKLMNQ])"
+                         r"[-\s]+(?:infrared\s+)?(?:bands?|windows?)\b", text):
+        letters += re.findall(r"[IJHKLMNQ]", m.group(1))
+    for letter in dict.fromkeys(letters):
+        lo, hi = _LETTER_UM[letter]
         out.append([round(C_UM_GHZ / hi, 3), round(C_UM_GHZ / lo, 3)])
     if "ALMA" in text:
         for m in re.finditer(r"\bband\s*(\d{1,2})\b", text, re.I):
@@ -370,7 +448,7 @@ _TELESCOPES = [
     ("SOFIA", r"\bSOFIA\b"), ("ISO", r"\bISO\b"), ("Spitzer", r"\bSpitzer\b"), ("HST", r"\bHST\b"),
     ("VLTI", r"\bVLTI\b|\bAMBER\b|\bMATISSE\b|\bGRAVITY\b|\bMIDI\b"),
     ("VLT", r"\bVLT\b|\bSINFONI\b|\bCRIRES\b|\bISAAC\b|\bUVES\b|\bVISIR\b|\bNACO\b"),
-    ("Gemini", r"\bGemini\b|\bGEMINI\b|\bGNIRS\b|\bPhoenix\b|\bIGRINS\b|\bT-ReCS\b|\bFLAMINGOS"), ("Keck", r"\bKeck\b"),
+    ("Gemini", r"\bGemini\b|\bGEMINI\b|\bGNIRS\b|^(?!.*\bKPNO\b).*\bPhoenix\b|\bIGRINS\b|\bT-ReCS\b|\bFLAMINGOS"), ("Keck", r"\bKeck\b"),
     ("LBT", r"\bLBT\b"), ("IRTF", r"\bIRTF\b"), ("UKIRT", r"\bUKIRT\b"), ("CFHT", r"\bCFHT\b"), ("NOT", r"\bNOT\b"),
     ("WHT", r"\bWHT\b"), ("SOAR", r"\bSOAR\b"), ("NTT", r"\bNTT\b"), ("VATT", r"\bVATT\b"), ("ESO 2.2 m (FEROS)", r"\bFEROS\b"),
     ("du Pont 2.5 m", r"du Pont"), ("NAOJ 1.5 m", r"\bNAOJ 1\.5"), ("Ritter 1 m", r"\bRitter\b"), ("CASLEO", r"\bCASLEO\b"), ("CHARA", r"\bCHARA\b"), ("ISI", r"\bISI\b"), ("Stratoscope II", r"Stratoscope"),

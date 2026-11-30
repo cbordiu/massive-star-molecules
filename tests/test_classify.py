@@ -20,7 +20,7 @@ class SpectralType(unittest.TestCase):
             self.assertEqual(classify.class_from_sptype(value), cls, value)
 
     def test_no_luminosity_class_implies_no_class(self):
-        for value in ("M5", "F3-5", "G0 (±2 subtypes)", "L-type supergiant", ""):
+        for value in ("M5", "F3-5", "G0 (±2 subtypes)", "L-type supergiant", "", "B5 II"):  # B5 II: a bright giant
             self.assertIsNone(classify.class_from_sptype(value), value)
 
     def test_subtype_zero_is_not_luminosity_class_zero(self):
@@ -72,6 +72,15 @@ class Multiplicity(unittest.TestCase):
             "companion at 0.3 mas (~0.63 au), 3.7 mag fainter": "binary",
             "binary": "binary",
             "": None,
+            # phrases from the consistency audit of 2026-11-30
+            "single (free of the effects of binarity)": "none_found",
+            "no visible companion": "none_found",
+            "no indications for a companion": "none_found",
+            "not known to be a binary": "none_found",
+            "probably single star (IUE shows no B companion; white dwarf not excluded)": "none_found",
+            "only marginal evidence of a binary system": "suspected",
+            "WN5+B1II": "binary",
+            "single-lined spectroscopic binary": "binary",
         }
         for value, state in cases.items():
             self.assertEqual(classify.multiplicity_status({"value": value}, {}, {}), state, value)

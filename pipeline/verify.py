@@ -121,7 +121,12 @@ def value_tokens(value: str) -> list[str]:
 
 
 def in_text(token: str, text: str) -> bool:
-    return re.search(rf"(?<![\d.]){re.escape(token)}", text) is not None
+    if re.search(rf"(?<![\d.]){re.escape(token)}", text):
+        return True
+    # a power of ten as the Markdown text prints a superscript, with a space: '10 13 cm', '10 -6'
+    power = re.fullmatch(r"10([+-]?)(\d+(?:\.\d+)?)", token)
+    return bool(power) and re.search(
+        rf"(?<![\d.])10 ?\^? ?{re.escape(power.group(1))} ?{re.escape(power.group(2))}(?![\d.])", text) is not None
 
 
 def check_values(record: dict, pages: dict[int, list[str]]) -> list[dict]:
