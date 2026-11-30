@@ -392,7 +392,7 @@
         "verdict": "exact",
         "page": 1
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "2000",
@@ -414,7 +414,7 @@
         "verdict": "exact",
         "page": 10
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }

@@ -1968,7 +1968,7 @@
         "verdict": "exact",
         "page": 9
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "500",

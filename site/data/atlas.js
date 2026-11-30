@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-11-23T17:04:56+00:00",
+ "generated": "2026-11-30T17:59:39+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -7269,7 +7269,7 @@ window.ATLAS = {
       "tokens": [
        "10-6"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2009ApJ...690..837M"
     },
@@ -25253,7 +25253,7 @@ window.ATLAS = {
       "tokens": [
        "10-4.5"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2012ApJ...751...68L"
     },
@@ -25443,7 +25443,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2009MNRAS.395.2045V",
-     "multiplicity": null,
+     "multiplicity": "binary",
      "key_number": null
     },
     {
@@ -28014,7 +28014,7 @@ window.ATLAS = {
       "tokens": [
        "106"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2012A&A...538A...6W"
     },
@@ -36138,7 +36138,7 @@ window.ATLAS = {
       "tokens": [
        "1014"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1979ApJ...227L..89R"
     },
@@ -36156,7 +36156,7 @@ window.ATLAS = {
       "tokens": [
        "1016"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1979ApJ...227L..89R"
     },
@@ -36352,7 +36352,7 @@ window.ATLAS = {
       "tokens": [
        "103"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1979ApJ...228..771M"
     },
@@ -36496,7 +36496,7 @@ window.ATLAS = {
       "tokens": [
        "1017"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1979ApJ...229L..87B"
     },
@@ -36833,7 +36833,7 @@ window.ATLAS = {
       "tokens": [
        "10-4"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1984ApJ...279..350B"
     },
@@ -37155,7 +37155,7 @@ window.ATLAS = {
       "tokens": [
        "1013"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1987ApJ...312..290F"
     },
@@ -37228,7 +37228,7 @@ window.ATLAS = {
       "tokens": [
        "1012"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1987ApJ...312..290F"
     },
@@ -37695,7 +37695,7 @@ window.ATLAS = {
       "tokens": [
        "10-4"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1992ApJ...392..249N"
     },
@@ -44124,7 +44124,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2014ApJ...794...41C",
-     "multiplicity": "binary",
+     "multiplicity": "none_found",
      "key_number": null
     }
    ],
@@ -46407,7 +46407,7 @@ window.ATLAS = {
    "resolved_by": "LHA 120-S 59",
    "name": "LHA 120-S 59",
    "otype": "LP*",
-   "type": "Blue supergiant",
+   "type": "Evolved massive star",
    "ra": "05 45 29.47",
    "dec": "-68 11 45.9",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=LHA%20120-S%20%2059",
@@ -46520,9 +46520,7 @@ window.ATLAS = {
     }
    ],
    "type_source": {
-    "from": "spectral_type",
-    "value": "B5 II",
-    "bibcode": "2013A&A...558A..17O"
+    "from": "none"
    },
    "simbad_type": "Evolved massive star",
    "sp_class": "B"
@@ -50166,7 +50164,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2013A&A...558A..17O",
-     "multiplicity": "binary",
+     "multiplicity": "none_found",
      "key_number": null
     },
     {
@@ -52570,7 +52568,7 @@ window.ATLAS = {
        "4.4",
        "1016"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1984MNRAS.207..611D"
     },
@@ -52589,7 +52587,7 @@ window.ATLAS = {
        "7.3",
        "1016"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1984MNRAS.207..611D"
     },
@@ -58206,7 +58204,7 @@ window.ATLAS = {
    "resolved": true,
    "simbad_id": "* omi01 CMa",
    "resolved_by": "omi01 CMa",
-   "name": "omi01 CMa",
+   "name": "ο¹ CMa",
    "otype": "s*r",
    "type": "Red supergiant",
    "ra": "06 54 07.95",
@@ -59167,7 +59165,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "1981ApJ...248..638L",
-     "multiplicity": "binary",
+     "multiplicity": "none_found",
      "key_number": null
     },
     {
@@ -59382,7 +59380,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2003ApJ...583..923L",
-     "multiplicity": "binary",
+     "multiplicity": "none_found",
      "key_number": null
     },
     {
@@ -59692,7 +59690,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2006ApJ...651.1130G",
-     "multiplicity": null,
+     "multiplicity": "none_found",
      "key_number": null
     },
     {
@@ -61289,7 +61287,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "1989ApJ...340..479B",
-     "multiplicity": "binary",
+     "multiplicity": "none_found",
      "key_number": null
     },
     {
@@ -63660,7 +63658,7 @@ window.ATLAS = {
    "resolved": true,
    "simbad_id": "* sig CMa",
    "resolved_by": "sig CMa",
-   "name": "sig CMa",
+   "name": "σ CMa",
    "otype": "s*r",
    "type": "Red supergiant",
    "ra": "07 01 43.14",
@@ -70293,7 +70291,7 @@ window.ATLAS = {
       "tokens": [
        "1014"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1979ApJ...231L..67M"
     },
@@ -70311,7 +70309,7 @@ window.ATLAS = {
       "tokens": [
        "105"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1979ApJ...231L..67M"
     },
@@ -70365,7 +70363,7 @@ window.ATLAS = {
       "tokens": [
        "10-6"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1979ApJ...231L..67M"
     },
@@ -73258,7 +73256,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2005A&A...434.1029V",
-     "multiplicity": null,
+     "multiplicity": "none_found",
      "key_number": null
     },
     {
@@ -73456,7 +73454,7 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2005PASJ...57..341K",
-     "multiplicity": "binary",
+     "multiplicity": "suspected",
      "key_number": null
     },
     {
@@ -78478,7 +78476,7 @@ window.ATLAS = {
        "1016",
        "1017"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1983ApJ...264L..65D"
     },
@@ -78516,7 +78514,7 @@ window.ATLAS = {
        "2",
        "1016"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1983ApJ...264L..65D"
     },
@@ -96984,11 +96982,11 @@ window.ATLAS = {
   },
   "HDO": {
    "key": "HDO",
-   "parent": "HDO",
+   "parent": "H2O",
    "html": "HDO",
-   "name": "",
+   "name": "water",
    "family": "O/H-bearing",
-   "isotopologue": false,
+   "isotopologue": true,
    "mass": 19.0168,
    "n_atoms": 3,
    "shape": "triatomic",
@@ -97280,24 +97278,6 @@ window.ATLAS = {
    ],
    "isotopes": [],
    "charge": 0,
-   "cyclic": false
-  },
-  "NNH+": {
-   "key": "NNH+",
-   "parent": "NNH+",
-   "html": "NNH<sup>+</sup>",
-   "name": "",
-   "family": "N-bearing",
-   "isotopologue": false,
-   "mass": 29.0134,
-   "n_atoms": 3,
-   "shape": "triatomic",
-   "elements": [
-    "N",
-    "H"
-   ],
-   "isotopes": [],
-   "charge": 1,
    "cyclic": false
   },
   "NO": {
@@ -97673,9 +97653,9 @@ window.ATLAS = {
   },
   "SO17O": {
    "key": "SO17O",
-   "parent": "SOO",
+   "parent": "SO2",
    "html": "SO<sup>17</sup>O",
-   "name": "",
+   "name": "sulfur dioxide",
    "family": "S-bearing",
    "isotopologue": true,
    "mass": 64.9661,
@@ -97693,9 +97673,9 @@ window.ATLAS = {
   },
   "SO18O": {
    "key": "SO18O",
-   "parent": "SOO",
+   "parent": "SO2",
    "html": "SO<sup>18</sup>O",
-   "name": "",
+   "name": "sulfur dioxide",
    "family": "S-bearing",
    "isotopologue": true,
    "mass": 65.9661,
@@ -97976,7 +97956,7 @@ window.ATLAS = {
    "parent": "YO",
    "html": "YO",
    "name": "",
-   "family": "O/H-bearing",
+   "family": "Metal-bearing",
    "isotopologue": false,
    "mass": null,
    "n_atoms": 2,
@@ -98055,8 +98035,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -99166,8 +99151,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         344589.032,
+         394463.761
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -99323,8 +99313,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         447451.43,
+         702090.066
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -99368,8 +99363,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         447451.43,
+         702090.066
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -99413,8 +99413,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         447451.43,
+         702090.066
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -99634,8 +99639,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         316905.347,
+         325861.367
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -99679,8 +99689,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         316905.347,
+         325861.367
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -99724,8 +99739,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         316905.347,
+         325861.367
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -99806,8 +99826,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         22.235,
+         22.235
+        ]
+       ],
+       "ghz_from": "lines",
        "telescopes": []
       }
      ],
@@ -99852,8 +99877,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         22.235,
+         22.235
+        ]
+       ],
+       "ghz_from": "lines",
        "telescopes": []
       }
      ],
@@ -99898,8 +99928,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         22.235,
+         22.235
+        ]
+       ],
+       "ghz_from": "lines",
        "telescopes": []
       }
      ],
@@ -99944,8 +99979,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         22.235,
+         22.235
+        ]
+       ],
+       "ghz_from": "lines",
        "telescopes": []
       }
      ],
@@ -101265,6 +101305,14 @@ window.ATLAS = {
        },
        "ghz": [
         [
+         34985.78,
+         34985.78
+        ],
+        [
+         37024.369,
+         37024.369
+        ],
+        [
          37011.415,
          37011.415
         ],
@@ -101557,8 +101605,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         59059.114,
+         65954.341
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       },
       {
@@ -101578,8 +101631,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         63256.209,
+         65954.341
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -101899,11 +101957,23 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         29979.246,
-         29979.246
+         28480.284,
+         28480.284
+        ],
+        [
+         27920.673,
+         27920.673
+        ],
+        [
+         28533.533,
+         28533.533
+        ],
+        [
+         27877.647,
+         27877.647
         ]
        ],
-       "ghz_from": "facility",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -101949,11 +102019,23 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         29979.246,
-         29979.246
+         28480.284,
+         28480.284
+        ],
+        [
+         27920.673,
+         27920.673
+        ],
+        [
+         28533.533,
+         28533.533
+        ],
+        [
+         27877.647,
+         27877.647
         ]
        ],
-       "ghz_from": "facility",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -101999,11 +102081,23 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         29979.246,
-         29979.246
+         28480.284,
+         28480.284
+        ],
+        [
+         27920.673,
+         27920.673
+        ],
+        [
+         28533.533,
+         28533.533
+        ],
+        [
+         27877.647,
+         27877.647
         ]
        ],
-       "ghz_from": "facility",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -102590,11 +102684,11 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         121415.945,
+         146898.304
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -102639,11 +102733,11 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         121415.945,
+         146898.304
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -105806,11 +105900,11 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         65172.273,
-         65172.273
+         63256.209,
+         65954.341
         ]
        ],
-       "ghz_from": "facility",
+       "ghz_from": "text",
        "telescopes": []
       },
       {
@@ -105832,11 +105926,11 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         90846.199,
-         90846.199
+         88438.775,
+         95933.587
         ]
        ],
-       "ghz_from": "facility",
+       "ghz_from": "text",
        "telescopes": []
       },
       {
@@ -105858,11 +105952,11 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         187370.286,
-         187370.286
+         172980.248,
+         199062.192
         ]
        ],
-       "ghz_from": "facility",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -106584,8 +106678,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         479667.933,
+         485101.065
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -106702,8 +106801,17 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 11
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         166551.366,
+         199861.639
+        ],
+        [
+         122364.269,
+         153739.722
+        ]
+       ],
+       "ghz_from": "band",
        "telescopes": []
       }
      ],
@@ -106780,8 +106888,17 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 11
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         166551.366,
+         199861.639
+        ],
+        [
+         122364.269,
+         153739.722
+        ]
+       ],
+       "ghz_from": "band",
        "telescopes": []
       }
      ],
@@ -106858,8 +106975,17 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 11
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         166551.366,
+         199861.639
+        ],
+        [
+         122364.269,
+         153739.722
+        ]
+       ],
+       "ghz_from": "band",
        "telescopes": []
       }
      ],
@@ -106990,8 +107116,17 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 11
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         166551.366,
+         199861.639
+        ],
+        [
+         122364.269,
+         153739.722
+        ]
+       ],
+       "ghz_from": "band",
        "telescopes": []
       }
      ],
@@ -111773,8 +111908,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         2067534.193,
+         2220684.874
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -111821,8 +111961,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         2067534.193,
+         2220684.874
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -111869,8 +112014,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         2067534.193,
+         2220684.874
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -111917,8 +112067,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         2067534.193,
+         2220684.874
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -111965,8 +112120,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         2067534.193,
+         2220684.874
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -112013,8 +112173,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         2067534.193,
+         2220684.874
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -112086,8 +112251,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         122364.269,
+         325861.367
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -112159,8 +112329,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         1553328.798,
+         2498270.483
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": [
         "HST"
        ]
@@ -113333,10 +113508,6 @@ window.ATLAS = {
          658.007
         ],
         [
-         3.0,
-         3.0
-        ],
-        [
          661.067,
          661.067
         ]
@@ -113420,10 +113591,6 @@ window.ATLAS = {
          658.007
         ],
         [
-         3.0,
-         3.0
-        ],
-        [
          661.067,
          661.067
         ]
@@ -113505,10 +113672,6 @@ window.ATLAS = {
         [
          658.007,
          658.007
-        ],
-        [
-         3.0,
-         3.0
         ],
         [
          661.067,
@@ -114389,8 +114552,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         79.0,
-         79.0
+         22.235,
+         22.235
         ]
        ],
        "ghz_from": "text",
@@ -116138,8 +116301,8 @@ window.ATLAS = {
          1.665
         ],
         [
-         7.0,
-         7.0
+         1.667,
+         1.667
         ]
        ],
        "ghz_from": "text",
@@ -116298,8 +116461,8 @@ window.ATLAS = {
          1.665
         ],
         [
-         7.0,
-         7.0
+         1.667,
+         1.667
         ]
        ],
        "ghz_from": "text",
@@ -116376,8 +116539,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         22235.0,
-         22235.0
+         22.235,
+         22.235
         ]
        ],
        "ghz_from": "text",
@@ -116460,7 +116623,7 @@ window.ATLAS = {
          1.612
         ]
        ],
-       "ghz_from": "facility",
+       "ghz_from": "text",
        "telescopes": [
         "MERLIN"
        ]
@@ -116644,14 +116807,12 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         65172.273,
-         65172.273
+         64425.399,
+         64725.192
         ]
        ],
-       "ghz_from": "facility",
-       "telescopes": [
-        "Gemini"
-       ]
+       "ghz_from": "text",
+       "telescopes": []
       }
      ],
      "has_coverage": true,
@@ -116726,6 +116887,14 @@ window.ATLAS = {
         [
          122364.269,
          153739.722
+        ],
+        [
+         214137.47,
+         272538.598
+        ],
+        [
+         166551.366,
+         199861.639
         ]
        ],
        "ghz_from": "band",
@@ -118131,10 +118300,6 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         523.0,
-         523.0
-        ],
-        [
          22.235,
          22.235
         ]
@@ -118167,10 +118332,6 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         523.0,
-         523.0
-        ],
-        [
          22.235,
          22.235
         ]
@@ -118201,10 +118362,6 @@ window.ATLAS = {
         "page": 3
        },
        "ghz": [
-        [
-         523.0,
-         523.0
-        ],
         [
          22.235,
          22.235
@@ -118411,10 +118568,6 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         523.0,
-         523.0
-        ],
-        [
          22.235,
          22.235
         ]
@@ -118445,10 +118598,6 @@ window.ATLAS = {
         "page": 3
        },
        "ghz": [
-        [
-         523.0,
-         523.0
-        ],
         [
          22.235,
          22.235
@@ -118655,10 +118804,6 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         523.0,
-         523.0
-        ],
-        [
          22.235,
          22.235
         ]
@@ -118806,10 +118951,6 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         523.0,
-         523.0
-        ],
-        [
          22.235,
          22.235
         ]
@@ -118840,10 +118981,6 @@ window.ATLAS = {
         "page": 3
        },
        "ghz": [
-        [
-         523.0,
-         523.0
-        ],
         [
          22.235,
          22.235
@@ -119009,10 +119146,6 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         523.0,
-         523.0
-        ],
-        [
          22.235,
          22.235
         ]
@@ -119043,10 +119176,6 @@ window.ATLAS = {
         "page": 3
        },
        "ghz": [
-        [
-         523.0,
-         523.0
-        ],
         [
          22.235,
          22.235
@@ -119723,8 +119852,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         333102.731,
+         428274.94
+        ],
+        [
+         214137.47,
+         272538.598
+        ],
+        [
+         166551.366,
+         199861.639
+        ],
+        [
+         122364.269,
+         153739.722
+        ]
+       ],
+       "ghz_from": "band",
        "telescopes": []
       }
      ],
@@ -123580,6 +123726,14 @@ window.ATLAS = {
         [
          127734.324,
          127734.324
+        ],
+        [
+         127711.587,
+         127711.587
+        ],
+        [
+         128610.964,
+         128610.964
         ]
        ],
        "ghz_from": "text",
@@ -123608,6 +123762,10 @@ window.ATLAS = {
         [
          127734.324,
          130118.254
+        ],
+        [
+         127711.587,
+         130109.927
         ]
        ],
        "ghz_from": "text",
@@ -125069,8 +125227,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         299792.458,
-         299792.458
+         24277.193,
+         24594.973
         ],
         [
          24274.693,
@@ -125231,8 +125389,17 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 4
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         141291.572,
+         141291.572
+        ],
+        [
+         182410.988,
+         182410.988
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": [
         "Gemini"
        ]
@@ -127890,11 +128057,15 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         2.0,
-         2.0
+         220.404,
+         220.404
+        ],
+        [
+         230.544,
+         230.544
         ]
        ],
-       "ghz_from": "text",
+       "ghz_from": "lines",
        "telescopes": [
         "SMA"
        ]
@@ -128372,20 +128543,16 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         299.792,
-         299.792
+         200.0,
+         300.0
         ],
         [
-         149.896,
-         149.896
+         125.0,
+         180.0
         ],
         [
-         99.931,
-         99.931
-        ],
-        [
-         75270.0,
-         75270.0
+         72.0,
+         116.0
         ]
        ],
        "ghz_from": "text",
@@ -130768,8 +130935,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         99.931,
-         99.931
+         72.0,
+         116.0
         ]
        ],
        "ghz_from": "text",
@@ -130799,8 +130966,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         299.792,
-         299.792
+         200.0,
+         300.0
         ]
        ],
        "ghz_from": "text",
@@ -130852,8 +131019,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         99.931,
-         99.931
+         72.0,
+         116.0
         ]
        ],
        "ghz_from": "text",
@@ -130883,8 +131050,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         299.792,
-         299.792
+         200.0,
+         300.0
         ]
        ],
        "ghz_from": "text",
@@ -130936,8 +131103,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         99.931,
-         99.931
+         72.0,
+         116.0
         ]
        ],
        "ghz_from": "text",
@@ -130967,8 +131134,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         299.792,
-         299.792
+         200.0,
+         300.0
         ]
        ],
        "ghz_from": "text",
@@ -131020,8 +131187,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         99.931,
-         99.931
+         72.0,
+         116.0
         ]
        ],
        "ghz_from": "text",
@@ -131051,8 +131218,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         299.792,
-         299.792
+         200.0,
+         300.0
         ]
        ],
        "ghz_from": "text",
@@ -131794,12 +131961,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         979713.915,
-         299792458.0
-        ],
-        [
-         6971917.628,
-         6971917.628
+         287432.846,
+         979713.915
         ]
        ],
        "ghz_from": "text",
@@ -132550,8 +132713,17 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         23.694,
+         23.694
+        ],
+        [
+         23.723,
+         23.723
+        ]
+       ],
+       "ghz_from": "lines",
        "telescopes": [
         "VLA"
        ]
@@ -137102,10 +137274,6 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         62.841,
-         62.841
-        ],
-        [
          518223.782,
          518223.782
         ],
@@ -137270,10 +137438,6 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         2.0,
-         2.0
-        ],
-        [
          214.8,
          214.8
         ],
@@ -137362,8 +137526,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         99.931,
-         99.931
+         72.0,
+         116.0
         ],
         [
          82.0,
@@ -150559,10 +150723,6 @@ window.ATLAS = {
         [
          564.56,
          564.56
-        ],
-        [
-         2.4,
-         4.0
         ]
        ],
        "ghz_from": "text",
@@ -150831,10 +150991,6 @@ window.ATLAS = {
         [
          564.56,
          564.56
-        ],
-        [
-         2.4,
-         4.0
         ]
        ],
        "ghz_from": "text",
@@ -151074,10 +151230,6 @@ window.ATLAS = {
         [
          564.56,
          564.56
-        ],
-        [
-         2.4,
-         4.0
         ]
        ],
        "ghz_from": "text",
@@ -151346,10 +151498,6 @@ window.ATLAS = {
         [
          564.56,
          564.56
-        ],
-        [
-         2.4,
-         4.0
         ]
        ],
        "ghz_from": "text",
@@ -151939,10 +152087,6 @@ window.ATLAS = {
         "page": 11
        },
        "ghz": [
-        [
-         11000.0,
-         12000.0
-        ],
         [
          1380.0,
          1380.0
@@ -153206,10 +153350,6 @@ window.ATLAS = {
         [
          574315.054,
          747612.115
-        ],
-        [
-         199861638.667,
-         199861638.667
         ],
         [
          291060.639,
@@ -156591,8 +156731,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         99.931,
-         99.931
+         72.0,
+         116.0
         ]
        ],
        "ghz_from": "text",
@@ -156619,8 +156759,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         299.792,
-         299.792
+         200.0,
+         300.0
         ]
        ],
        "ghz_from": "text",
@@ -156779,8 +156919,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         299.792,
-         299.792
+         200.0,
+         300.0
         ]
        ],
        "ghz_from": "text",
@@ -156808,16 +156948,16 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         99.931,
-         99.931
+         72.0,
+         116.0
         ],
         [
          88.0,
          115.0
         ],
         [
-         99.931,
-         99.931
+         72.0,
+         116.0
         ],
         [
          65.0,
@@ -160347,8 +160487,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         99.931,
-         99.931
+         72.0,
+         116.0
         ]
        ],
        "ghz_from": "text",
@@ -160375,8 +160515,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         299.792,
-         299.792
+         200.0,
+         300.0
         ]
        ],
        "ghz_from": "text",
@@ -161021,10 +161161,6 @@ window.ATLAS = {
         [
          88.632,
          88.632
-        ],
-        [
-         2.0,
-         2.0
         ]
        ],
        "ghz_from": "text",
@@ -161637,10 +161773,6 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         1.875,
-         1.875
-        ],
-        [
          230.481,
          230.481
         ],
@@ -162035,11 +162167,11 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         2997924.58,
-         2997924.58
+         73120.112,
+         88174.252
         ]
        ],
-       "ghz_from": "text",
+       "ghz_from": "band",
        "telescopes": [
         "Gemini"
        ]
@@ -163404,6 +163536,10 @@ window.ATLAS = {
         [
          28017.987,
          28017.987
+        ],
+        [
+         27880.699,
+         27880.699
         ]
        ],
        "ghz_from": "text",
@@ -163476,6 +163612,10 @@ window.ATLAS = {
         [
          23.694,
          23.694
+        ],
+        [
+         23.723,
+         23.723
         ]
        ],
        "ghz_from": "lines",
@@ -165654,10 +165794,6 @@ window.ATLAS = {
          23.3
         ],
         [
-         523.0,
-         616.0
-        ],
-        [
          22.235,
          22.235
         ]
@@ -165726,10 +165862,6 @@ window.ATLAS = {
          95.0
         ],
         [
-         1.0,
-         1.0
-        ],
-        [
          86.243,
          86.243
         ]
@@ -165760,10 +165892,6 @@ window.ATLAS = {
         [
          125.0,
          142.0
-        ],
-        [
-         2.0,
-         2.0
         ],
         [
          129.363,
@@ -166504,10 +166632,6 @@ window.ATLAS = {
         "page": 2
        },
        "ghz": [
-        [
-         1.0,
-         1.0
-        ],
         [
          345.796,
          345.796
@@ -168872,8 +168996,13 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 6
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         1275712.587,
+         2606890.939
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": [
         "HST"
        ]
@@ -168895,8 +169024,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 7
        },
-       "ghz": [],
-       "ghz_from": "",
+       "ghz": [
+        [
+         1784478.917,
+         2606890.939
+        ],
+        [
+         2429436.451,
+         2429436.451
+        ],
+        [
+         2117178.376,
+         2117178.376
+        ],
+        [
+         1876047.922,
+         1876047.922
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": [
         "HST"
        ]
@@ -169444,10 +169590,6 @@ window.ATLAS = {
         [
          231.9,
          231.9
-        ],
-        [
-         1.875,
-         1.875
         ]
        ],
        "ghz_from": "text",
@@ -169488,10 +169630,6 @@ window.ATLAS = {
         [
          216.645,
          216.645
-        ],
-        [
-         1.875,
-         1.875
         ]
        ],
        "ghz_from": "text",
@@ -170146,8 +170284,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         99.931,
-         99.931
+         72.0,
+         116.0
         ],
         [
          86.75,
@@ -175497,10 +175635,6 @@ window.ATLAS = {
         [
          232.0,
          232.0
-        ],
-        [
-         1.875,
-         1.875
         ]
        ],
        "ghz_from": "text",
@@ -175541,10 +175675,6 @@ window.ATLAS = {
         [
          345.1,
          345.1
-        ],
-        [
-         1.875,
-         1.875
         ]
        ],
        "ghz_from": "text",
@@ -175585,10 +175715,6 @@ window.ATLAS = {
         [
          492.2,
          492.2
-        ],
-        [
-         1.875,
-         1.875
         ]
        ],
        "ghz_from": "text",
@@ -178357,7 +178483,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 5
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "0.01",
@@ -178874,7 +179000,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 3
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "20",
@@ -183434,7 +183560,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 2
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -192959,7 +193085,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 2
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "300",
@@ -193211,7 +193337,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 3
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "7e-5",
@@ -195099,9 +195225,7 @@ window.ATLAS = {
     "quote": "We have succeeded in detecting circumstellar CO-vib-rot lines in emission at 4.6µm around the supergiant α Ori and the Mtype Mira R Leo."
    },
    "emission": "thermal",
-   "telescopes": [
-    "Gemini"
-   ],
+   "telescopes": [],
    "observations": [
     0
    ],
@@ -200652,7 +200776,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 6
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -201588,7 +201712,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 7
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "1500",
@@ -208798,7 +208922,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 9
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "15",
@@ -208943,7 +209067,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 10
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -209056,7 +209180,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -211534,7 +211658,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 12
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -211671,7 +211795,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 12
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -213541,7 +213665,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 1
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "1800",
@@ -214602,7 +214726,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "8",
@@ -214822,7 +214946,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "exact",
        "page": 8
@@ -215471,7 +215595,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 3
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "0.2%",
@@ -219643,7 +219767,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -219798,7 +219922,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -219958,7 +220082,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -220116,7 +220240,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -220248,7 +220372,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -220368,7 +220492,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -220521,7 +220645,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -220871,7 +220995,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 1
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "17",
@@ -221084,7 +221208,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 4
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -221157,7 +221281,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 4
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "8e-9",
@@ -221338,7 +221462,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 4
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -226223,7 +226347,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 5
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "1800 - 2250",
@@ -236918,7 +237042,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "60",
@@ -236940,7 +237064,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 2
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -238320,7 +238444,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 1
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "3200",
@@ -239609,7 +239733,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 1
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "2000",
@@ -239631,7 +239755,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 10
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -243005,7 +243129,7 @@ window.ATLAS = {
    "star": "vy-cma",
    "bibcode": "2013A&A...559A..93A",
    "year": 2013,
-   "species": "H2O",
+   "species": "H218O",
    "species_raw": "H2(18)O",
    "variant": "",
    "status": "detected",
@@ -243073,7 +243197,7 @@ window.ATLAS = {
    "star": "vy-cma",
    "bibcode": "2013A&A...559A..93A",
    "year": 2013,
-   "species": "H2O",
+   "species": "H217O",
    "species_raw": "H2(17)O",
    "variant": "",
    "status": "detected",
@@ -248473,7 +248597,7 @@ window.ATLAS = {
    "star": "vy-cma",
    "bibcode": "2013ApJS..209...38K",
    "year": 2013,
-   "species": "NNH+",
+   "species": "N2H+",
    "species_raw": "NNH+",
    "variant": "",
    "status": "not_detected",
@@ -249056,7 +249180,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 6
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "1e-10 - 1e-9",
@@ -249907,7 +250031,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 4
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "8 - 13",
@@ -253991,7 +254115,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "10",
@@ -256006,7 +256130,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 5
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "22.1",
@@ -263631,7 +263755,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "9 - 12",
@@ -263666,7 +263790,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 1
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -265114,7 +265238,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 9
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "500",
@@ -266127,7 +266251,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "0.3",
@@ -266245,7 +266369,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 10
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "4.0e12 - 4.80e13",
@@ -270020,7 +270144,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 3
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "0.1",
@@ -270053,7 +270177,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -271433,7 +271557,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 5
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "3.5e6 - 4.0e6",
@@ -271621,7 +271745,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 6
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "270",
@@ -271965,7 +272089,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 6
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "270",
@@ -272343,7 +272467,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 5
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "exact",
        "page": 5
@@ -275342,7 +275466,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 9
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "270",
@@ -292080,7 +292204,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 9
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "2300",
@@ -293728,7 +293852,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 5
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -299570,9 +299694,9 @@ window.ATLAS = {
     },
     {
      "key": "D13CO+",
-     "parent": "DCO+",
+     "parent": "HCO+",
      "html": "D<sup>13</sup>CO<sup>+</sup>",
-     "name": "",
+     "name": "formyl cation",
      "family": "C-bearing",
      "isotopologue": true,
      "mass": 31.0118,
@@ -299593,11 +299717,11 @@ window.ATLAS = {
     },
     {
      "key": "DCN",
-     "parent": "DCN",
+     "parent": "HCN",
      "html": "DCN",
-     "name": "",
+     "name": "hydrogen cyanide",
      "family": "N-bearing",
-     "isotopologue": false,
+     "isotopologue": true,
      "mass": 28.0172,
      "n_atoms": 3,
      "shape": "triatomic",

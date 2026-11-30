@@ -2242,7 +2242,7 @@
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "10",
@@ -4087,7 +4087,7 @@
         "verdict": "exact",
         "page": 5
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "22.1",

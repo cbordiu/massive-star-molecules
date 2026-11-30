@@ -1710,7 +1710,7 @@
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }
@@ -1845,7 +1845,7 @@
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }
@@ -1985,7 +1985,7 @@
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }
@@ -2123,7 +2123,7 @@
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }
@@ -2235,7 +2235,7 @@
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }
@@ -2345,7 +2345,7 @@
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }
@@ -2478,7 +2478,7 @@
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }

@@ -692,7 +692,7 @@
         "verdict": "exact",
         "page": 3
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "0.1",
@@ -725,7 +725,7 @@
         "verdict": "exact",
         "page": 11
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }

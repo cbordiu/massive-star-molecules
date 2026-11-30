@@ -565,7 +565,7 @@
         "verdict": "exact",
         "page": 3
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "20",

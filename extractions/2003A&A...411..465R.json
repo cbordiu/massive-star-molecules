@@ -741,7 +741,7 @@
         "verdict": "exact",
         "page": 6
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }

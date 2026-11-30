@@ -1294,7 +1294,7 @@
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "8",
@@ -1494,7 +1494,7 @@
         "verdict": "exact",
         "page": 8
        },
-       "in_quote": false,
+       "in_quote": true,
        "quote_max": {
         "verdict": "exact",
         "page": 8
@@ -2123,7 +2123,7 @@
      "tokens": [
       "10-6"
      ],
-     "in_paper": false
+     "in_paper": true
     }
    },
    {

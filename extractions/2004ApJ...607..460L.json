@@ -1184,7 +1184,7 @@
         "verdict": "exact",
         "page": 7
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "1500",

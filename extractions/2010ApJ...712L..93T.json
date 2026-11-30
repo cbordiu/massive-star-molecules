@@ -686,7 +686,7 @@
         "verdict": "exact",
         "page": 1
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "17",
@@ -879,7 +879,7 @@
         "verdict": "exact",
         "page": 4
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }
@@ -942,7 +942,7 @@
         "verdict": "exact",
         "page": 4
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "8e-9",
@@ -1103,7 +1103,7 @@
         "verdict": "exact",
         "page": 4
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }

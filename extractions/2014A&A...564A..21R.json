@@ -258,7 +258,7 @@
         "verdict": "exact",
         "page": 6
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "1e-10 - 1e-9",

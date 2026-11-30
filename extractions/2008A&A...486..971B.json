@@ -681,7 +681,7 @@
         "verdict": "exact",
         "page": 12
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }
@@ -808,7 +808,7 @@
         "verdict": "exact",
         "page": 12
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }

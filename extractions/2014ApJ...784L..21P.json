@@ -207,7 +207,7 @@
         "verdict": "exact",
         "page": 4
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "8 - 13",

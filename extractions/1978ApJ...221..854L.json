@@ -577,7 +577,7 @@
         "verdict": "exact",
         "page": 5
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "0.01",
