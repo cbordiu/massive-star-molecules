@@ -66,6 +66,17 @@ def star_class(star: dict, overrides: dict, sptypes: list[dict]) -> tuple[str, d
     return GENERIC, {"from": "none"}
 
 
+def caveat(star: dict, overrides: dict) -> dict:
+    """A warning on the star's nature, from a `caveat` override: {'text', 'name'}, and whether the star counts in class
+    statistics (`class_statistics`, default true), e.g. a merger remnant shown beside the classes but in none of their
+    totals. {} when no override gives one."""
+    for name in star.get("names_seen", []):
+        ov = overrides.get(name, {})
+        if "caveat" in ov or "class_statistics" in ov:
+            return {"text": ov.get("caveat", ""), "name": name, "class_statistics": ov.get("class_statistics", True)}
+    return {}
+
+
 # ---------- multiplicity ----------
 # The papers write multiplicity as free text (`binarity`). Each entry gets the state the paper claims,
 # by keyword, first that applies; the site draws a glyph for it and keeps the paper's text beside it.

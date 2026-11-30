@@ -246,7 +246,7 @@
     const queueHTML = `<div class="eyebrow">In the curation queue</div>
       <div class="queue">${queued.map((s) => `<span class="pill" title="${esc(s.type)}">${esc(s.name)}</span>`).join("")}</div>`;
     const cardsHTML = () => `<div class="grid grid-3">${rows.map(({ s, det, fams, papers }) => `<a class="card pad star-card" href="#/star/${s.id}">
-            <div class="star-card-head">${starIcon(s, 40)}<div><div class="eyebrow">${esc(s.type)}</div>
+            <div class="star-card-head">${starIcon(s, 40)}<div><div class="eyebrow">${typeHTML(s)}</div>
             <h3 style="margin:4px 0 2px">${esc(s.name)}</h3></div></div>
             <div class="small muted">${det.length} species detected · ${plural(papers, "paper")}</div>
             ${famfill(fams)}
@@ -336,7 +336,8 @@
       band: P.get("band") || "any",
       iso: P.get("iso") !== "0",
     };
-    const classes = [...new Set(curated.map((s) => s.type))].sort((a, b) => curated.filter((s) => s.type === b).length - curated.filter((s) => s.type === a).length || a.localeCompare(b));
+    const grouped = curated.filter(inClassStats);  // stars that count in class groups
+    const classes = [...new Set(grouped.map((s) => s.type))].sort((a, b) => grouped.filter((s) => s.type === b).length - grouped.filter((s) => s.type === a).length || a.localeCompare(b));
     state.groups = state.groups.filter((g) => classes.includes(g));
     const MAX = 8;
     const top20 = A.presets?.top20;
@@ -379,7 +380,7 @@
     // columns: stars, or groups (each a set of stars)
     const columns = () => state.mode === "stars"
       ? state.stars.map((id) => ({ id, label: byIdC[id].name, sub: byIdC[id].type, stars: [id], star: byIdC[id] }))
-      : state.groups.map((g) => ({ id: g, label: g, stars: curated.filter((s) => s.type === g).map((s) => s.id) }));
+      : state.groups.map((g) => ({ id: g, label: g, stars: grouped.filter((s) => s.type === g).map((s) => s.id) }));
 
     const rowKeys = (cells) => {
       const keep = (k) => state.iso || !spx(k).isotopologue;
@@ -494,7 +495,7 @@
         ? `<div class="cx-combo"><input id="cx-add" class="cx-input" role="combobox" aria-expanded="false" aria-controls="cx-suggest" aria-autocomplete="list"
              placeholder="${sel.length ? "Add a star…" : "Choose a star…"}" ${sel.length >= MAX ? "disabled" : ""} autocomplete="off" spellcheck="false">
            <ul id="cx-suggest" class="cx-suggest" role="listbox" hidden></ul></div>`
-        : `<select id="cx-add-group" class="cx-input" ${sel.length >= MAX ? "disabled" : ""}><option value="">${sel.length ? "Add a group…" : "Choose a group…"}</option>${classes.filter((g) => !state.groups.includes(g)).map((g) => `<option value="${esc(g)}">${esc(g)} (${curated.filter((s) => s.type === g).length})</option>`).join("")}</select>`;
+        : `<select id="cx-add-group" class="cx-input" ${sel.length >= MAX ? "disabled" : ""}><option value="">${sel.length ? "Add a group…" : "Choose a group…"}</option>${classes.filter((g) => !state.groups.includes(g)).map((g) => `<option value="${esc(g)}">${esc(g)} (${grouped.filter((s) => s.type === g).length})</option>`).join("")}</select>`;
       const m = app.querySelector("#cx-matrix");
       if (!sel.length) {
         m.innerHTML = isStars
@@ -702,7 +703,7 @@
       const { s, n, te, lu, di } = r;
       const facts = [te && `T<sub>eff</sub> ${fmt.te(te)}`, lu && `log L ${fmt.lu(lu)}`, di && fmt.di(di)].filter(Boolean);
       const title = s.status === "curated" && inventory.rules.length ? `<a href="#/star/${s.id}">${esc(s.name)}</a>` : esc(s.name);
-      const body = `<div class="star-card-head">${starIcon(s, 44)}<div><div class="eyebrow">${esc(s.type)}</div><h3 style="margin:4px 0 2px">${title}</h3></div></div>
+      const body = `<div class="star-card-head">${starIcon(s, 44)}<div><div class="eyebrow">${typeHTML(s)}</div><h3 style="margin:4px 0 2px">${title}</h3></div></div>
         <div class="small muted" style="margin-top:10px">${s.status === "curated" ? `${n} species detected${facts.length ? " · " + facts.join(" · ") : ""}` : "In curation queue"}</div>
         ${massActive() ? `<div class="small" style="margin-top:6px">${r.masses.length ? `Mass ${massText(r)}` : `<span class="muted">No mass reported</span>`}</div>` : ""}
         ${inventory.rules.length ? `<div class="inventory-matches small">${matchingRecords(r)}</div>` : ""}`;
@@ -742,7 +743,7 @@
         <thead><tr>${COLS.filter((c) => !c.hidden).map((c) => `<th class="${c.num ? "num" : ""}" aria-sort="${sort.k === c.k ? (sort.dir > 0 ? "ascending" : "descending") : "none"}"><button class="sort" data-sort="${c.k}">${c.label}${sort.k === c.k ? (sort.dir > 0 ? " ▲" : " ▼") : ""}</button></th>`).join("")}${massActive() ? "<th>Mass (matching values)</th>" : ""}${inventory.rules.length ? "<th>Matching records</th>" : ""}</tr></thead>
         <tbody>${sorted(list).map((r) => `<tr${r.s.status === "curated" ? ` data-href="#/star/${r.s.id}"` : ""}>
           <td>${r.s.status === "curated" ? `<a class="star-list-name" href="#/star/${r.s.id}">${starIcon(r.s, 24)}<span>${esc(r.s.name)}</span></a>` : `<span class="star-list-name">${starIcon(r.s, 24)}<span>${esc(r.s.name)}</span></span>`}</td>
-          <td class="small muted">${esc(r.s.type)}</td>
+          <td class="small muted">${typeHTML(r.s)}</td>
           <td class="num">${r.n}</td>
           <td class="num">${r.papers}</td>
           ${paramCell(r, "te")}${paramCell(r, "lu")}${paramCell(r, "di")}
@@ -1040,7 +1041,7 @@
               ${p.text_source === "scan_ocr" || p.text_source === "scan_ocr_local" ? `<div class="small amend">${esc(SCAN[p.text_source].tip)}</div>` : ""}
               ${r.evidence.amended ? `<div class="small amend">Quote amended during integration: ${esc(r.evidence.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(r.evidence.original_quote)}”</span></div>` : ""}
               ${r.added ? `<div class="small amend">Record added during integration by ${esc(r.added.by)} (the extractor left it out): ${esc(r.added.reason)}</div>` : ""}
-              ${Object.entries(r.amended_fields || {}).map(([f, a]) => `<div class="small amend">${{ species: "Species", status: "Status", transitions: "Transitions" }[f] || esc(f)} corrected during integration by ${esc(a.by)}: ${esc(a.reason)}<br><span class="muted">Extractor’s original: ${esc([].concat(a.original).join("; "))}</span></div>`).join("")}
+              ${Object.entries(r.amended_fields || {}).map(([f, a]) => `<div class="small amend">${{ species: "Species", status: "Status", transitions: "Transitions", facility: "Facility", observations: "Searches" }[f] || esc(f)} corrected during integration by ${esc(a.by)}: ${esc(a.reason)}<br><span class="muted">Extractor’s original: ${esc([].concat(a.original).join("; "))}</span></div>`).join("")}
               ${(r.dropped_quantities || []).map((x) => `<div class="small amend">Value removed during integration by ${esc(x.dropped.by)}: ${esc(x.dropped.reason)}<br><span class="muted">Extractor’s value: ${esc(x.kind.replace(/_/g, " "))} ${esc(x.value)} ${esc(x.unit)}</span></div>`).join("")}
               <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:13px">
                 ${pdf ? `<a href="${esc(pdf)}" target="_blank" rel="noopener">Open page ${esc(page)} in the arXiv PDF ↗</a>` : ""}
@@ -1125,6 +1126,13 @@
   }
 
   // ---------- star classes ----------
+  // A star with `class_statistics: false` (a caveat override, e.g. V838 Mon) is shown under its class but counted in
+  // no class group or total.
+  function inClassStats(s) { return s.class_statistics !== false; }
+  // The star's class as text, with a warning mark when the papers leave its nature in doubt (the caveat in the tooltip).
+  function typeHTML(s) {
+    return esc(s.type) + (s.caveat ? ` <span class="caveat-mark" title="${esc(s.caveat)}" aria-label="${esc(s.caveat)}">${ICON.warn}</span>` : "");
+  }
   function starClass(type) {
     const t = (type || "").toLowerCase();
     if (t.includes("b[e]")) return "bes";
@@ -1296,8 +1304,10 @@
     if (!params.length) return `<div class="empty">No stellar parameters extracted yet.</div>`;
     const build = (keys) => keys.map((k) => [k, params.filter((p) => p.param === k)]).filter(([, e]) => e.length).map(([k, e]) => factHTML(k, e)).join("");
     const more = build(FACT_MORE);
+    // values removed during integration (amend.py --drop-parameter): not in the fact sheet, listed with the reason
+    const dropped = (s.dropped_params || []).map((p) => `<div class="small amend">Value removed during integration by ${esc(p.dropped.by)}: ${esc(p.dropped.reason)}<br><span class="muted">Extractor’s value: ${esc((PARAM[p.param]?.label || p.param).toLowerCase())} ${esc(p.value)} ${esc(p.unit)} (${esc(paperOf[p.bibcode]?.label || p.bibcode)})</span></div>`).join("");
     return `<div class="facts card">${build(FACT_MAIN)}</div>
-      ${more ? `<details class="facts-more"><summary>Show all parameters</summary><div class="facts card">${more}</div></details>` : ""}`;
+      ${more ? `<details class="facts-more"><summary>Show all parameters</summary><div class="facts card">${more}</div></details>` : ""}${dropped}`;
   }
 
   // Open a fact's sources under its row; the same tile, Close, Esc or a click elsewhere closes it.
@@ -1469,7 +1479,7 @@
     return `<div class="card"><div class="table-wrap"><table>
       <thead><tr><th>Paper</th><th>Facility</th><th>Coverage</th><th>Sensitivity</th><th>Beam</th><th>Audit</th></tr></thead>
       <tbody>${rows.sort((a, b) => a.p.year - b.p.year).map(({ o, p }) => `<tr>
-        <td style="white-space:nowrap">${esc(p.label)}</td><td>${esc(o.facility) || "—"}</td>
+        <td style="white-space:nowrap">${esc(p.label)}</td><td>${esc(o.facility) || "—"}${o.added ? `<div class="small amend" title="${esc(o.added.reason)}">Added during integration by ${esc(o.added.by)} (the extractor left it out)</div>` : ""}</td>
         <td>${esc(o.spectral_coverage) || "—"}</td><td>${esc(o.sensitivity) || "—"}</td><td>${esc(o.beam) || "—"}</td>
         <td title="${esc(`${o.evidence?.location || ""}, p. ${o.evidence?.page}: “${o.evidence?.quote || ""}”`)}">${o.audit ? (quoteOk(o.audit) ? verified(p) : `<span class="badge warn">${ICON.warn}Check quote</span>`) : `<span class="badge neutral">Not audited</span>`}</td></tr>`).join("")}</tbody></table></div></div>${note}`;
   }
@@ -1533,6 +1543,7 @@
           <p class="lede" style="margin:16px 0 14px">${esc(s.summary)}</p>
           <div class="star-meta">${spt ? `<span><b>${esc(spt.value)}</b></span>` : ""}<span>RA <b>${esc(s.ra)}</b></span><span>Dec <b>${esc(s.dec)}</b></span></div>
           ${classSourceHTML(s)}
+          ${s.caveat ? `<p class="small amend caveat">${ICON.warn} ${esc(s.caveat)}</p>` : ""}
           <div class="small" style="margin-top:12px;display:flex;gap:14px;flex-wrap:wrap">
             <a href="${esc(s.simbad)}" target="_blank" rel="noopener">SIMBAD ↗</a>
             <a href="#/compare?stars=${encodeURIComponent(s.id)}">Compare with other stars →</a>
@@ -1880,7 +1891,8 @@
     const searched = (s, band) => (SEARCHES.get(s.id)?.obs || []).filter(({ o }) => inBand(o, band));
     const hasAny = (s) => (SEARCHES.get(s.id)?.obs || []).some(({ o }) => (o.ghz || []).length);
     const shade = (f) => f ? `style="background:color-mix(in srgb, var(--accent) ${Math.round(12 + f * 63)}%, transparent)${f > 0.55 ? ";color:#fff" : ""}"` : "";
-    const types = [...new Set(stars.map((s) => s.type))].sort((a, b) => stars.filter((s) => s.type === b).length - stars.filter((s) => s.type === a).length || a.localeCompare(b));
+    const typesOf = (list) => [...new Set(list.map((s) => s.type))].sort((a, b) => list.filter((s) => s.type === b).length - list.filter((s) => s.type === a).length || a.localeCompare(b));
+    const counted = stars.filter(inClassStats), types = typesOf(stars);
     const summaryRow = (label, list) => {
       const withS = list.filter(hasAny);
       const cells = BANDS.map((band) => {
@@ -1891,7 +1903,7 @@
       return `<tr><th scope="row">${esc(label)}</th><td class="mx sg-n">${withS.length}<span class="muted"> / ${list.length}</span></td>${cells}</tr>`;
     };
     const head = `<thead><tr><th></th><th title="Stars with at least one search whose band could be read, out of stars in the class">Stars searched</th>${BANDS.map((b) => `<th title="${esc(b.long)}">${esc(b.label)}</th>`).join("")}</tr></thead>`;
-    const summary = `<table class="matrix sg-grid">${head}<tbody>${summaryRow("All classes", stars)}${types.map((t) => summaryRow(t, stars.filter((s) => s.type === t))).join("")}</tbody></table>`;
+    const summary = `<table class="matrix sg-grid">${head}<tbody>${summaryRow("All classes", counted)}${typesOf(counted).map((t) => summaryRow(t, counted.filter((s) => s.type === t))).join("")}</tbody></table>`;
 
     const starRow = (s) => {
       const e = SEARCHES.get(s.id) || { obs: [], uncovered: 0 };
@@ -2376,7 +2388,7 @@
       <section>
         <div class="toolbar"><h2 style="margin:0">Where the stars have been searched</h2></div>
         <p class="small muted" style="margin:-4px 0 12px">Searches, not results: each paper lists where it looked (facility and spectral coverage), and a search counts in every band its coverage falls in. Per class, stars with a search in the band; the second column is stars with any search whose band could be read, out of stars in the class. Papers extracted before searches were recorded (2026-09-30) add none. Where the coverage names lines but no frequency, the band is read from the line names, and failing that from the facility or band name; the tooltips say so.</p>
-        <div class="card pad"><div class="chart cs" id="vz-cs">${coverageSpectrumSVG(curated)}</div>
+        <div class="card pad"><div class="chart cs" id="vz-cs">${coverageSpectrumSVG(curated.filter(inClassStats))}</div>
           <p class="small muted" style="margin:6px 0 0">Darker: a larger share of the class's searched stars (the count on the left) has a search reaching into that frequency range. A narrow spectral window fills its whole bin, so this shows where anyone looked, not how much of each range was covered or how deep. Blank is no recorded search.</p></div>
         <div class="card" style="margin-top:12px"><div class="table-wrap" id="vz-sg-summary"></div></div>
         <details class="sg-details"><summary class="small">Per star: papers with a search in each band</summary>
@@ -2797,6 +2809,7 @@
         <ul class="small">
           <li>Target names are resolved in SIMBAD (${src("pipeline/promote.py")}); names SIMBAD does not resolve get a reasoned entry in ${src("pipeline/star_overrides.json", "star_overrides.json")}.</li>
           <li>A star's class comes from the papers (${src("pipeline/classify.py")}), first that applies: the paper's own class for the target (an override with its quote); the class implied by a cited spectral type (a class word such as YHG or LBV, or an MK type with a luminosity class: K/M I → RSG, F/G Ia0/Ia+ → YHG, F/G I → YSG, O/B/A I → BSG); SIMBAD's object type; the generic class. Each star page says where its class comes from, and what SIMBAD lists when it differs.</li>
+          <li>A star whose nature the papers leave in doubt (V838 Mon, the remnant of a luminous red nova) carries a warning and is counted in no class group or total; it stays in the atlas for its molecules.</li>
           <li>Stellar parameters are listed per paper. Where a single value is shown (cards, lists, the star colour), it is the first value a paper gives, never a combination across papers.</li>
         </ul>
       </section>

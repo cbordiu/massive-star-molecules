@@ -608,6 +608,7 @@ def main() -> None:
     species: dict[str, dict] = {}
     records = []
     stellar_params: dict[str, list] = {}  # star id -> cited parameters from the per-paper extractions
+    dropped_params: dict[str, list] = {}  # star id -> parameters dropped during integration (amend.py), shown with the reason
     sources = text_source.load()
     for p in papers:
         p["label"] = author_label(p)
@@ -644,6 +645,8 @@ def main() -> None:
                         for r in recs if r.get("target") in mine]
                 params = [{**sp, "bibcode": p["bibcode"]} for sp in ext.get("stellar_parameters", []) if sp["target"] in mine]
                 stellar_params.setdefault(star, []).extend(params)
+                dropped_params.setdefault(star, []).extend(
+                    {**sp, "bibcode": p["bibcode"]} for sp in ext.get("dropped_parameters", []) if sp["target"] in mine)
             # a record whose species is written in words is left out of the site and reported (it stays in the extraction)
             skipped = []
             for r in recs:
@@ -699,12 +702,19 @@ def main() -> None:
         s["status"] = "curated" if s["id"] in with_records else "queued"
         f = ROOT / "star_params" / f"{s['id']}.json"
         s["params"] = (json.loads(f.read_text())["parameters"] if f.exists() else []) + stellar_params.get(s["id"], [])
+        if dropped_params.get(s["id"]):
+            s["dropped_params"] = dropped_params[s["id"]]
         # class from the papers first (issue #4); SIMBAD's type is kept for the star page when it differs
         overrides = json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}
         sptypes = [x for x in s["params"] if x.get("param") == "spectral_type"]
         simbad_type = s.get("simbad_type", s.get("type"))
         s["type"], s["type_source"] = classify.star_class({**s, "type": simbad_type}, overrides, sptypes)
         s["simbad_type"] = simbad_type
+        note = classify.caveat(s, overrides)  # e.g. V838 Mon: shown with a warning, in no class total
+        if note.get("text"):
+            s["caveat"] = note["text"]
+        if note and not note["class_statistics"]:
+            s["class_statistics"] = False
         for x in s["params"]:
             if x.get("param") == "binarity":  # the state each paper claims, drawn as a glyph by the site
                 x["multiplicity"] = classify.multiplicity_status(x, s, overrides)

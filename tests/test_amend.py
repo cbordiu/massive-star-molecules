@@ -84,6 +84,36 @@ class Amend(unittest.TestCase):
         with self.assertRaises(jsonschema.ValidationError):
             amend.add_record(ext, {k: v for k, v in new.items() if k != "emission"}, "me", "r")
 
+    def test_added_search_is_checked_against_the_contract_and_its_targets(self):
+        obs = {"targets": ["Star A"], "facility": "APEX SHeFI APEX-1", "spectral_coverage": "217.104980 and 244.935644 GHz",
+               "sensitivity": "", "beam": "30\"", "evidence": {"page": 3, "location": "Sect. 2.3", "quote": "at 217.104980"}}
+        ext = {"targets": ["Star A"], "records": [record()], "observations": [{"targets": ["Star A"]}]}
+        entry = amend.add_observation(ext, obs, "me", "left out with the interstellar CO")
+        self.assertEqual((entry["observation"], ext["observations"][1]),
+                         (1, {**obs, "added": {"by": "me", "reason": "left out with the interstellar CO"}}))
+        with self.assertRaises(ValueError):
+            amend.add_observation(ext, {**obs, "targets": ["Star B"]}, "me", "r")
+        with self.assertRaises(jsonschema.ValidationError):
+            amend.add_observation(ext, {k: v for k, v in obs.items() if k != "beam"}, "me", "r")
+
+    def test_a_record_points_only_to_searches_the_paper_has(self):
+        rec = {**record(), "facility": "GNIRS", "observations": [1]}
+        amend.amend_field(rec, "observations", [1, 2], "me", "APEX search added", n_searches=3)
+        self.assertEqual((rec["observations"], rec["amended_fields"]["observations"]["original"]), ([1, 2], [1]))
+        with self.assertRaises(ValueError):
+            amend.amend_field(rec, "observations", [3], "me", "r", n_searches=3)
+        amend.amend_field(rec, "facility", "GNIRS; APEX", "me", "APEX search added")
+        self.assertEqual(rec["amended_fields"]["facility"]["original"], "GNIRS")
+
+    def test_dropped_parameter_keeps_the_extractors_value_and_reason(self):
+        sp = {"target": "Star A", "param": "current_mass", "value": "0.008-0.03", "unit": "M_sun", "limit": "range",
+              "numeric": 0.019, "origin": "this_paper", "cited": "", "note": "mass of outer photosphere"}
+        ext = {"stellar_parameters": [{**sp, "param": "teff"}, sp]}
+        entry = amend.drop_parameter(ext, 1, "me", "a gas layer, not the star")
+        self.assertEqual([x["param"] for x in ext["stellar_parameters"]], ["teff"])
+        self.assertEqual(ext["dropped_parameters"], [{**sp, "dropped": {"by": "me", "reason": "a gas layer, not the star"}}])
+        self.assertEqual((entry["parameter"], entry["old"], entry["new"]), (1, sp, None))
+
     def test_eligibility_keeps_the_extractors_decision_and_codes_match_decisions(self):
         ev = {"page": 2, "location": "Sect. 4", "quote": "voids in the CO distribution"}
         ext = {"eligibility": {"decision": "include", "code": "IN", "reason": "CO", "evidence": ev, "audit": {}}}

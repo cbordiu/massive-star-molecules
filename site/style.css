@@ -271,6 +271,9 @@ blockquote.quote {
 }
 .values { display: grid; gap: 10px; }
 .amend { margin: 4px 0 6px; padding: 6px 9px; border-radius: 7px; background: color-mix(in srgb, var(--warning) 12%, transparent); color: var(--ink-2); }
+.caveat { margin-top: 10px; }
+.caveat svg, .caveat-mark svg { width: 11px; height: 11px; vertical-align: -1px; }
+.caveat-mark { color: var(--warning-ink); cursor: help; }
 .value-item { padding: 10px 12px; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); }
 .value-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
 .value-head .qty { font-variant-numeric: tabular-nums; }

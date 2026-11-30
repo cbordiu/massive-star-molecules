@@ -103,7 +103,29 @@ with "and" read as two points; `line_status_audit.py` tests `emission == "both"`
 extractions write `thermal_and_maser`, so mixed records were outside the 2026-11-23
 selection.
 
-**Decisions for cbordiu:**
+**Decided by cbordiu, 2026-11-30** (applied the same day):
+- V838 Mon stays, as a luminous red nova remnant outside class statistics: a `caveat`
+  override (shown on the site) with `class_statistics: false` keeps it out of every
+  class group and total (Compare groups, the search grid, coverage per class). The
+  caveat rests on 2021A&A...655A..32K ("The red nova outbursts are thought to be caused
+  by stellar mergers") and 2023A&A...670A..13L ("The nature of the explosion is still
+  uncertain. Currently, the most accepted model favours a stellar merger").
+- MWC 137 (2017AJ....154..186K): the APEX search is recorded (`amend.py
+  --add-observation`, search 2), and the SiO and CS records point to it, with J=5-4,
+  as non-detections ("No obvious signal was detected in either the SiO(5-4) or
+  CS(5-4) molecular lines", p. 12). The CO stays out as interstellar.
+- LHA 120-S 59: B[e] supergiant candidate (the paper's B[e]SG, with spectral type
+  B5 II and below its "luminosity limit").
+- IRC +10420: yellow hypergiant (override; the F8 Ia of 1976 implied a yellow
+  supergiant).
+- V838 Mon's "current mass" of 0.008–0.03 M☉ (2004ApJ...607..460L) is the mass of the
+  outer photosphere; dropped (`amend.py --drop-parameter`, kept in
+  `dropped_parameters` and listed under the fact sheet with the reason).
+- The two M31 B[e] supergiants of 2025MNRAS.541.4049K were to become candidates, on
+  the override's word "candidate"; the paper classifies both as B[e] supergiants, so
+  they stay, with the override's reason now quoting the abstract.
+
+**Decisions for cbordiu (open):**
 - D1/D3 (72): searches and results left out on purpose. MWC 137 (2017AJ....154..186K):
   the APEX 2016 search (¹²CO, ¹³CO 3–2 detected and judged interstellar; SiO 5–4 and
   CS 5–4 not detected) went out with the cold gas; recording it needs an

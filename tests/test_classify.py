@@ -53,6 +53,17 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class Caveat(unittest.TestCase):
+    def test_a_caveat_override_takes_the_star_out_of_class_statistics(self):
+        ov = {"V838 Mon": {"type": "Luminous red nova remnant", "caveat": "Probably a merger remnant.",
+                           "class_statistics": False, "reason": "r"}}
+        self.assertEqual(classify.caveat({"names_seen": ["V838 Mon"]}, ov),
+                         {"text": "Probably a merger remnant.", "name": "V838 Mon", "class_statistics": False})
+
+    def test_no_caveat_without_the_override(self):
+        self.assertEqual(classify.caveat({"names_seen": ["VY CMa"]}, {"VY CMa": {"type": "Red supergiant"}}), {})
+
+
 class Multiplicity(unittest.TestCase):
     """The state each paper claims for a star's multiplicity (site glyphs), from the cited free text."""
 
