@@ -623,7 +623,7 @@
      1
     ],
     "quantities": [],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 1,
      "location": "Abstract",
@@ -635,6 +635,13 @@
       "page": 1
      },
      "values": []
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is first detection of these far-IR/submm lines in LMC evolved stars (class/sample); the abstract claim covers CO only, and H2O masers were known in IRAS 05280-6910. p. 10: 'We have detected far-infrared and sub-millimetre CO and H2O lines from two red-supergiants in the LMC. These are the first detections of these lines in LMC evolved stars.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

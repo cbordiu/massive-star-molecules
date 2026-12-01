@@ -501,7 +501,7 @@
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 4,
      "location": "Sect. 3.1",
@@ -559,6 +559,13 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is first detection of the FUV electronic (A-X) CO bands; CO was already known in Antares from IR first-overtone lines (Ohnaka et al.). p. 4: 'Figures 1 and 2 clearly show the electronic CO absorption bands in Antares for the first time'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

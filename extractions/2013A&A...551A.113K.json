@@ -688,7 +688,7 @@
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 3.1",
@@ -745,6 +745,13 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "For TiO the first is of the pure rotational transitions; the paper states TiO has been seen in M-type stars at visible wavelengths for decades, so this is not a species-level first. p. 1: 'We report the first detection of pure rotational transitions of TiO and TiO2 at (sub-)millimeter wavelengths towards the red supergiant VYCMa.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

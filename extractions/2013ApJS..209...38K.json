@@ -3842,7 +3842,7 @@
      0
     ],
     "quantities": [],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 8,
      "location": "Sect. 3",
@@ -3854,6 +3854,13 @@
       "page": 8
      },
      "values": []
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is the first detection of the rotational spectrum of TiO in VY CMa; TiO was known in this source from optical emission bands (Kaminski et al. 2013), so not a species-level first. p. 8: 'including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

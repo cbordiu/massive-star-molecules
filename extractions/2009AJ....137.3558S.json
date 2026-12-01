@@ -733,7 +733,7 @@
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 10,
      "location": "Sect. 4.3",
@@ -779,6 +779,13 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is the first detection of spatially extended emission in the IR vibration-rotation CO lines; CO itself was known toward VY CMa. p. 10: 'and they are the first detection of extended emission in the IR vibration-rotation lines of CO.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

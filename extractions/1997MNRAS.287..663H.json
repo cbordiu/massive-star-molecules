@@ -161,7 +161,7 @@
      1
     ],
     "quantities": [],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 4.1",
@@ -173,6 +173,13 @@
       "page": 3
      },
      "values": []
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is first detection of the SiO v=1 J=8-7 line (and 3-sigma v=2 J=8-7) toward VY CMa, a transition-level first for a known SiO maser source. p. 1: 'The first detection\n\nof the SiO v = l,J=8-7 line and a 3a detection of the v = 2,J= 8-7 line towards the\n\nsupergiant VY CMa'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

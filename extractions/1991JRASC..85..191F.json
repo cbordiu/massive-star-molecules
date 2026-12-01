@@ -219,7 +219,7 @@
      0
     ],
     "quantities": [],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 1,
      "location": "Abstract",
@@ -240,6 +240,11 @@
       ],
       "by": "claude-opus-5-5 (integration)",
       "reason": "Abstract and Fig. 1 caption (scan p. 1) give one line, 17_4,13-16_7,10 at 355 GHz; the OCR garbled it into two. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     },
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "No explicit first-detection sentence; the title announces a new maser transition (17(4,13)-16(7,10)) of water, which was already known in VY CMa. p. 1: 'Detection of a New Submillimetre Water Maser Transition toward the Supergiant VY CMa'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
      }
     }
    }

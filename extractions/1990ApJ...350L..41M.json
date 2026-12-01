@@ -138,7 +138,7 @@
      0
     ],
     "quantities": [],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 1,
      "location": "Abstract",
@@ -150,6 +150,13 @@
       "page": 1
      },
      "values": []
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is the first detection of one rotational transition (10(2,9)-9(3,6)) of water; H2O was known in VY CMa. p. 1: 'We report the first astronomical detection of the 1029 -► 936 transition of water vapor (H20)'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

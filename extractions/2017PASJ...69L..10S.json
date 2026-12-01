@@ -318,19 +318,6 @@
        "location": "Sect. 3",
        "quote": "When we apply the above equation to the v = 0 emission towards the three clumps, the field strengths of the three clumps range between 6 G and 80 G."
       }
-     },
-     {
-      "kind": "other",
-      "value": "10",
-      "error": "",
-      "limit": "lower",
-      "unit": "G (magnetic field strength)",
-      "method": "high degree of linear polarization (Western & Watson 1984)",
-      "evidence": {
-       "page": 3,
-       "location": "Sect. 3",
-       "quote": "A theoretical study (Western &Watson 1984) predicts that linearly polarized emission of 50% requires a magnetic field strength greater than 10 G (Western & Watson 1984), which may correspond to a lower limit of the field strength of the CSE of VY CMa."
-      }
      }
     ],
     "first_detection_claim": false,
@@ -368,20 +355,28 @@
         "page": 5
        },
        "in_quote": true
-      },
-      {
-       "value": "10",
-       "tokens": [
-        "10"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 3
-       },
-       "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "other",
+      "value": "10",
+      "error": "",
+      "limit": "lower",
+      "unit": "G (magnetic field strength)",
+      "method": "high degree of linear polarization (Western & Watson 1984)",
+      "evidence": {
+       "page": 3,
+       "location": "Sect. 3",
+       "quote": "A theoretical study (Western &Watson 1984) predicts that linearly polarized emission of 50% requires a magnetic field strength greater than 10 G (Western & Watson 1984), which may correspond to a lower limit of the field strength of the CSE of VY CMa."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Theoretical prediction applied speculatively (\"may correspond\"), not a measurement. p. 3: 'A theoretical study (Western &Watson 1984) predicts that linearly polarized emission of 50% requires a magnetic field strength greater than 10 G (Western & Watson 1984), which may correspond to a lower limit of the field strength of the CSE of VY CMa.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    }
   ],
   "stellar_parameters": [

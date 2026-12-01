@@ -957,13 +957,20 @@
     "numeric": 0.0003,
     "origin": "adopted",
     "cited": "Smith et al. 2009",
-    "note": "introduction value",
+    "note": "introduction value; unit printed as M_sun, yr-1 evidently dropped in print (rate in M_sun/yr)",
     "audit": {
      "tokens": [
       "2",
       "4"
      ],
      "in_paper": true
+    },
+    "amended_fields": {
+     "note": {
+      "original": "introduction value",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Kind, value, limit and numeric (midpoint 3e-4) are fine; the unit is printed \"M_sun\" with yr-1 lost in the text; keep as printed and add a note. p. 2: 'a mass-loss rate of ∼2-4 × 10 -4 M⊙ (e.g., Smith et al. 2009)'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

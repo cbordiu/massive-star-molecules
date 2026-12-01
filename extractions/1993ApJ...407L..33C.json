@@ -289,7 +289,7 @@
      1
     ],
     "quantities": [],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 1,
      "location": "Abstract",
@@ -324,6 +324,11 @@
       ],
       "by": "claude-opus-5-5 (integration)",
       "reason": "Fig. 1 (scan p. 2): v=2 J=5-4 shows a line, v=1 J=6-5, v=3 J=6-5 and v=4 J=1-0, 2-1, 4-3, 6-5 show none; this gives the 14 maser lines of the abstract. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     },
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is the first maser from the v=4 level (J=5-4 line), not first SiO in VY CMa (a well-known SiO maser source). p. 1: 'This is the first time that maser emission arising from a level of about 7000 K has been observed.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
      }
     }
    }

@@ -1119,29 +1119,33 @@
       }
      },
      {
-      "kind": "abundance",
-      "value": "1e-4",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2",
-      "method": "standard [CO]/[H2] assumed for the torus mass estimate",
-      "evidence": {
-       "page": 10,
-       "location": "Sect. 5.4",
-       "quote": "For the torus, a standard [CO]/[H2] abundance of 10�4 yields a mass of 0.07�0.02 M�."
-      }
-     },
-     {
       "kind": "excitation_temperature",
       "value": "500",
       "error": "",
-      "limit": "upper",
+      "limit": "none",
       "unit": "K",
-      "method": "dust equilibrium temperature assumed",
+      "method": "LTE transfer equation solved for the absorbing bullet",
       "evidence": {
-       "page": 11,
-       "location": "Table 1",
-       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+       "page": 7,
+       "location": "Sect. 4",
+       "quote": "The continuum and excitation temperatures result to be 3390 and 500 K, respectively."
+      },
+      "replaced": {
+       "original": {
+        "kind": "excitation_temperature",
+        "value": "500",
+        "error": "",
+        "limit": "upper",
+        "unit": "K",
+        "method": "dust equilibrium temperature assumed",
+        "evidence": {
+         "page": 11,
+         "location": "Table 1",
+         "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Upper-limit 500 K is from the Peanut row (other record). For the Absorp position the paper solves the transfer equation and gets Tex = 500 K (no limit). p. 7: 'The continuum and excitation temperatures result to be 3390 and 500 K, respectively.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
       }
      }
     ],
@@ -1169,29 +1173,37 @@
        "in_quote": false
       },
       {
-       "value": "1e-4",
-       "tokens": [
-        "10-4"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 10
-       },
-       "in_quote": false
-      },
-      {
        "value": "500",
        "tokens": [
         "500"
        ],
        "quote": {
         "verdict": "exact",
-        "page": 11
+        "page": 7
        },
        "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "standard [CO]/[H2] assumed for the torus mass estimate",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.4",
+       "quote": "For the torus, a standard [CO]/[H2] abundance of 10�4 yields a mass of 0.07�0.02 M�."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Assumed standard abundance used to derive the torus mass (and it concerns the torus, not the Absorp position); not a measurement. p. 10: 'For the torus, a standard [CO]/[H2] abundance of 10�4 yields a mass of 0.07�0.02 M�.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    },
    {
     "target": "η Car",
@@ -1837,6 +1849,28 @@
        "location": "Sect. 5.2",
        "quote": "The torus presents [HCO+ ]/[CO] ratios of � 10 �4"
       }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.12 - 0.25",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to HCN",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved from record 11 (HCO+). 0.12-0.25 relative to HCN comes from the torus positions (A, B and a limit for C), not the Absorp non-detection; move to the detected torus HCO+ record (A and B measured: 0.13-0.25). p. 11: '| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
      }
     ],
     "first_detection_claim": false,
@@ -1889,6 +1923,22 @@
         "page": 8
        },
        "in_quote": false
+      },
+      {
+       "value": "0.12 - 0.25",
+       "tokens": [
+        "0.12",
+        "0.25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": false,
+       "quote_max": {
+        "verdict": "exact",
+        "page": 11
+       }
       }
      ]
     }
@@ -1945,9 +1995,26 @@
        "location": "Table 1",
        "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
       }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "18",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to HCN",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved from record 11 (HCO+). Lower limit >18 relative to HCN belongs to the Peanut (HCO+ detected there), not to the Absorp non-detection; move to the Peanut HCO+ record. p. 11: '| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 1,
      "location": "Abstract",
@@ -1991,8 +2058,26 @@
         "page": 11
        },
        "in_quote": true
+      },
+      {
+       "value": "18",
+       "tokens": [
+        "18"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Closest claim is the first direct detection of the HCO+ \"Peanut\" structure; no claim of first HCO+ in eta Car (HCO+ was among species of Loinard et al. 2012 per the text). p. 4: 'To the best of our knowledge, this is the very first direct detection of this structure beyond infrared'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {
@@ -2020,51 +2105,23 @@
        "page": 11,
        "location": "Table 1",
        "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
-      }
-     },
-     {
-      "kind": "abundance_ratio",
-      "value": "0.12 - 0.25",
-      "error": "",
-      "limit": "range",
-      "unit": "relative to HCN",
-      "method": "LTE",
-      "components": "torus positions A and B and clump C, Table 1; the 0.12 lower end is an upper limit (<0.12) from clump C",
-      "evidence": {
-       "page": 11,
-       "location": "Table 1",
-       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
       },
-      "evidence_max": {
-       "page": 11,
-       "location": "Table 1",
-       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
-      }
-     },
-     {
-      "kind": "abundance_ratio",
-      "value": "18",
-      "error": "",
-      "limit": "lower",
-      "unit": "relative to HCN",
-      "method": "LTE",
-      "evidence": {
-       "page": 11,
-       "location": "Table 1",
-       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
-      }
-     },
-     {
-      "kind": "abundance",
-      "value": "1e-8",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2",
-      "method": "adopted reference value for the Peanut mass estimate (Pulliam et al. 2011)",
-      "evidence": {
-       "page": 10,
-       "location": "Sect. 5.4",
-       "quote": "by taking a reference value of 10�8 (typically measured in oxygen-rich envelopes, Pulliam et al. 2011)"
+      "replaced": {
+       "original": {
+        "kind": "column_density",
+        "value": "3.4e14",
+        "error": "",
+        "limit": "upper",
+        "unit": "cm-2",
+        "method": "LTE, Tex=500 K",
+        "evidence": {
+         "page": 11,
+         "location": "Table 1",
+         "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+        }
+       },
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Table 1 gives \"< 3.4\" (10^14 cm-2) for Absorp, so limit must be upper. p. 11: '| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
       }
      },
      {
@@ -2118,44 +2175,6 @@
        "in_quote": false
       },
       {
-       "value": "0.12 - 0.25",
-       "tokens": [
-        "0.12",
-        "0.25"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 11
-       },
-       "in_quote": false,
-       "quote_max": {
-        "verdict": "exact",
-        "page": 11
-       }
-      },
-      {
-       "value": "18",
-       "tokens": [
-        "18"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 11
-       },
-       "in_quote": true
-      },
-      {
-       "value": "1e-8",
-       "tokens": [
-        "10-8"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 10
-       },
-       "in_quote": false
-      },
-      {
        "value": "0.55",
        "tokens": [
         "0.55"
@@ -2178,7 +2197,66 @@
        "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "adopted reference value for the Peanut mass estimate (Pulliam et al. 2011)",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.4",
+       "quote": "by taking a reference value of 10�8 (typically measured in oxygen-rich envelopes, Pulliam et al. 2011)"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Adopted reference abundance used to estimate the Peanut mass, not measured here (and for the Peanut, not the Absorp position). p. 10: 'by taking a reference value of 10�8 (typically measured in oxygen-rich envelopes, Pulliam et al. 2011)'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "18",
+      "error": "",
+      "limit": "lower",
+      "unit": "relative to HCN",
+      "method": "LTE",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved to record 10. Lower limit >18 relative to HCN belongs to the Peanut (HCO+ detected there), not to the Absorp non-detection; move to the Peanut HCO+ record. p. 11: '| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     },
+     {
+      "kind": "abundance_ratio",
+      "value": "0.12 - 0.25",
+      "error": "",
+      "limit": "range",
+      "unit": "relative to HCN",
+      "method": "LTE",
+      "components": "torus positions A and B and clump C, Table 1; the 0.12 lower end is an upper limit (<0.12) from clump C",
+      "evidence": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+      },
+      "evidence_max": {
+       "page": 11,
+       "location": "Table 1",
+       "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved to record 9. 0.12-0.25 relative to HCN comes from the torus positions (A, B and a limit for C), not the Absorp non-detection; move to the detected torus HCO+ record (A and B measured: 0.13-0.25). p. 11: '| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    }
   ],
   "stellar_parameters": [

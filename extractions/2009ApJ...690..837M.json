@@ -994,6 +994,23 @@
        "location": "Sect. 4.1",
        "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
       }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "14",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "radiative transfer model abundances",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "| IRC+10420   | 14                 | . . .          | 7 (l)                             |"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved from record 1 (13CO). 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| IRC+10420   | 14                 | . . .          | 7 (l)                             |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
      }
     ],
     "first_detection_claim": false,
@@ -1029,6 +1046,17 @@
         "page": 8
        },
        "in_quote": true
+      },
+      {
+       "value": "14",
+       "tokens": [
+        "14"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
       }
      ]
     }
@@ -1061,32 +1089,6 @@
        "location": "Table 5",
        "quote": "| IRC+10420 | 5.0 × 10 -4   | 3.5 × 10 -5   |"
       }
-     },
-     {
-      "kind": "isotopic_ratio",
-      "value": "14",
-      "error": "",
-      "limit": "none",
-      "unit": "12CO/13CO",
-      "method": "radiative transfer model abundances",
-      "evidence": {
-       "page": 9,
-       "location": "Table 6",
-       "quote": "| IRC+10420   | 14                 | . . .          | 7 (l)                             |"
-      }
-     },
-     {
-      "kind": "kinetic_temperature",
-      "value": "300",
-      "error": "",
-      "limit": "none",
-      "unit": "K",
-      "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
-      "evidence": {
-       "page": 8,
-       "location": "Sect. 4.1",
-       "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
-      }
      }
     ],
     "first_detection_claim": false,
@@ -1111,31 +1113,45 @@
         "page": 8
        },
        "in_quote": true
-      },
-      {
-       "value": "14",
-       "tokens": [
-        "14"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 9
-       },
-       "in_quote": true
-      },
-      {
-       "value": "300",
-       "tokens": [
-        "300"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 8
-       },
-       "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.1",
+       "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Tkin0 is the generic starting value (300 K at 1e15 cm) of an assumed power-law temperature profile used for all sources, not a temperature derived for the species. p. 8: 'where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "14",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "radiative transfer model abundances",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "| IRC+10420   | 14                 | . . .          | 7 (l)                             |"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved to record 0. 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| IRC+10420   | 14                 | . . .          | 7 (l)                             |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    },
    {
     "target": "α Ori",
@@ -1178,6 +1194,23 @@
        "location": "Sect. 4.1",
        "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
       }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "8",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "radiative transfer model abundances",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "| α Ori       | 8                  | . . .          | 7 (g), 4 (k)                      |"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved from record 3 (13CO). 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| α Ori       | 8                  | . . .          | 7 (g), 4 (k)                      |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
      }
     ],
     "first_detection_claim": false,
@@ -1213,6 +1246,17 @@
         "page": 8
        },
        "in_quote": true
+      },
+      {
+       "value": "8",
+       "tokens": [
+        "8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
       }
      ]
     }
@@ -1245,32 +1289,6 @@
        "location": "Table 5",
        "quote": "| α Ori     | 8.0 × 10 -4   | 1.0 × 10 -4   |"
       }
-     },
-     {
-      "kind": "isotopic_ratio",
-      "value": "8",
-      "error": "",
-      "limit": "none",
-      "unit": "12CO/13CO",
-      "method": "radiative transfer model abundances",
-      "evidence": {
-       "page": 9,
-       "location": "Table 6",
-       "quote": "| α Ori       | 8                  | . . .          | 7 (g), 4 (k)                      |"
-      }
-     },
-     {
-      "kind": "kinetic_temperature",
-      "value": "300",
-      "error": "",
-      "limit": "none",
-      "unit": "K",
-      "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
-      "evidence": {
-       "page": 8,
-       "location": "Sect. 4.1",
-       "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
-      }
      }
     ],
     "first_detection_claim": false,
@@ -1295,31 +1313,45 @@
         "page": 8
        },
        "in_quote": true
-      },
-      {
-       "value": "8",
-       "tokens": [
-        "8"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 9
-       },
-       "in_quote": true
-      },
-      {
-       "value": "300",
-       "tokens": [
-        "300"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 8
-       },
-       "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.1",
+       "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Tkin0 is the generic starting value (300 K at 1e15 cm) of an assumed power-law temperature profile used for all sources, not a temperature derived for the species. p. 8: 'where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "8",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "radiative transfer model abundances",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "| α Ori       | 8                  | . . .          | 7 (g), 4 (k)                      |"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved to record 2. 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| α Ori       | 8                  | . . .          | 7 (g), 4 (k)                      |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    },
    {
     "target": "VY CMa",
@@ -1675,6 +1707,23 @@
        "location": "Sect. 4.1",
        "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
       }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "13",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "radiative transfer model abundances",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "| NML Cyg     | 13                 | >1             | 10 (l)                            |"
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved from record 9 (13CO). 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| NML Cyg     | 13                 | >1             | 10 (l)                            |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
      }
     ],
     "first_detection_claim": false,
@@ -1710,6 +1759,17 @@
         "page": 8
        },
        "in_quote": true
+      },
+      {
+       "value": "13",
+       "tokens": [
+        "13"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
       }
      ]
     }
@@ -1740,32 +1800,6 @@
        "location": "Table 5",
        "quote": "| NML Cyg   | 4.0 × 10 -4   | 3.0 × 10 -5   |"
       }
-     },
-     {
-      "kind": "isotopic_ratio",
-      "value": "13",
-      "error": "",
-      "limit": "none",
-      "unit": "12CO/13CO",
-      "method": "radiative transfer model abundances",
-      "evidence": {
-       "page": 9,
-       "location": "Table 6",
-       "quote": "| NML Cyg     | 13                 | >1             | 10 (l)                            |"
-      }
-     },
-     {
-      "kind": "kinetic_temperature",
-      "value": "300",
-      "error": "",
-      "limit": "none",
-      "unit": "K",
-      "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
-      "evidence": {
-       "page": 8,
-       "location": "Sect. 4.1",
-       "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
-      }
      }
     ],
     "first_detection_claim": false,
@@ -1790,31 +1824,45 @@
         "page": 8
        },
        "in_quote": true
-      },
-      {
-       "value": "13",
-       "tokens": [
-        "13"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 9
-       },
-       "in_quote": true
-      },
-      {
-       "value": "300",
-       "tokens": [
-        "300"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 8
-       },
-       "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "kinetic_temperature",
+      "value": "300",
+      "error": "",
+      "limit": "none",
+      "unit": "K",
+      "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.1",
+       "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Tkin0 is the generic starting value (300 K at 1e15 cm) of an assumed power-law temperature profile used for all sources, not a temperature derived for the species. p. 8: 'where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "13",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "radiative transfer model abundances",
+      "evidence": {
+       "page": 9,
+       "location": "Table 6",
+       "quote": "| NML Cyg     | 13                 | >1             | 10 (l)                            |"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved to record 8. 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| NML Cyg     | 13                 | >1             | 10 (l)                            |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    },
    {
     "target": "NML Cyg",

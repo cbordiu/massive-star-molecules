@@ -209,7 +209,7 @@
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 1,
      "location": "Abstract",
@@ -244,6 +244,13 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is for two lines of vibrationally excited water, not for H2O in VY CMa (water was already known there). p. 1: 'We report the first astronomical detection of two millimeter-wave emission lines from vibrationally excited'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

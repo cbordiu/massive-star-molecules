@@ -397,7 +397,7 @@
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 4,
      "location": "Sect. 3",
@@ -438,6 +438,11 @@
       ],
       "by": "claude-opus-5-5 (integration)",
       "reason": "Table 2 (scan p. 4): 48.8 µm is 2Π1/2(5/2)-2Π3/2(5/2) and 53.3 µm is 2Π1/2(3/2)-2Π3/2(3/2); the extractor swapped the two labels. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     },
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is first observation of the 34.6 um OH pumping line and the cascade emission lines in an OH maser source, not first OH in IRC+10420 (OH 1612 MHz was the first molecule detected there). p. 2: 'Here we report the first observations for a circumstellar OH maser\n\nsource of both the 34.6-|xm OH pumping line and the longer\n\nwavelength OH emission lines from the resulting downwards\n\ncascade.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
      }
     }
    }

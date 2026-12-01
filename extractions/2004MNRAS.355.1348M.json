@@ -348,21 +348,7 @@
     "observations": [
      0
     ],
-    "quantities": [
-     {
-      "kind": "abundance",
-      "value": "1.6e-4",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2",
-      "method": "assumed in the Baud & Habing (1983) mass-loss prescription (Eq. 2), after Goldreich & Scoville 1976; the paper finds the data favour an abundance lower by a factor 5",
-      "evidence": {
-       "page": 10,
-       "location": "Sect. 5.4",
-       "quote": "in Eq. (2) the OH abundance was assumed to be fOH = 1.6×10-4 (see Goldreich & Scoville 1976)"
-      }
-     }
-    ],
+    "quantities": [],
     "first_detection_claim": false,
     "evidence": {
      "page": 6,
@@ -374,20 +360,27 @@
       "verdict": "exact",
       "page": 6
      },
-     "values": [
-      {
-       "value": "1.6e-4",
-       "tokens": [
-        "1.6"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 10
-       },
-       "in_quote": true
+     "values": []
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "1.6e-4",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "assumed in the Baud & Habing (1983) mass-loss prescription (Eq. 2), after Goldreich & Scoville 1976; the paper finds the data favour an abundance lower by a factor 5",
+      "evidence": {
+       "page": 10,
+       "location": "Sect. 5.4",
+       "quote": "in Eq. (2) the OH abundance was assumed to be fOH = 1.6×10-4 (see Goldreich & Scoville 1976)"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Assumed input of the Baud & Habing mass-loss prescription, not measured for this star (the paper only argues the sample favours a value ~5 times lower). p. 10: 'in Eq. (2) the OH abundance was assumed to be fOH = 1.6×10−4 (see Goldreich & Scoville 1976)'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
       }
-     ]
-    }
+     }
+    ]
    },
    {
     "target": "IRAS00591-7307",

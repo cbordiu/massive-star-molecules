@@ -657,6 +657,23 @@
        "location": "Sect. 7.3.1",
        "quote": "From CO observations we estimate that the H2 density near the B star is about 10 6 cm"
       }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "80",
+      "error": "",
+      "limit": "upper",
+      "unit": "CO/C18O",
+      "method": "LTE spectral simulation",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved from record 2 (C18O). Ratio has CO as numerator, so it belongs to the CO record (record 0). Kept limit \"upper\" as the paper prints it (logically a non-detection of C18O gives a lower limit on CO/C18O; author may want to check). p. 4: 'The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
      }
     ],
     "first_detection_claim": false,
@@ -726,6 +743,17 @@
         "page": 11
        },
        "in_quote": true
+      },
+      {
+       "value": "80",
+       "tokens": [
+        "80"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
       }
      ]
     }
@@ -771,21 +799,7 @@
     "observations": [
      0
     ],
-    "quantities": [
-     {
-      "kind": "isotopic_ratio",
-      "value": "80",
-      "error": "",
-      "limit": "upper",
-      "unit": "CO/C18O",
-      "method": "LTE spectral simulation",
-      "evidence": {
-       "page": 4,
-       "location": "Sect. 4",
-       "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
-      }
-     }
-    ],
+    "quantities": [],
     "first_detection_claim": false,
     "evidence": {
      "page": 4,
@@ -797,20 +811,27 @@
       "verdict": "exact",
       "page": 4
      },
-     "values": [
-      {
-       "value": "80",
-       "tokens": [
-        "80"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 4
-       },
-       "in_quote": true
+     "values": []
+    },
+    "dropped_quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "80",
+      "error": "",
+      "limit": "upper",
+      "unit": "CO/C18O",
+      "method": "LTE spectral simulation",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved to record 0. Ratio has CO as numerator, so it belongs to the CO record (record 0). Kept limit \"upper\" as the paper prints it (logically a non-detection of C18O gives a lower limit on CO/C18O; author may want to check). p. 4: 'The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
       }
-     ]
-    }
+     }
+    ]
    },
    {
     "target": "V838 Mon",

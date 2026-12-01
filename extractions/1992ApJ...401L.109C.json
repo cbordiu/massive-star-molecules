@@ -277,7 +277,7 @@
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 2,
      "location": "Sect. 3",
@@ -324,6 +324,11 @@
       ],
       "by": "claude-opus-5-5 (integration)",
       "reason": "Fig. 1c (scan p. 2): v=2 J=3-2 'No data'. Sect. 3: no emission in v=1 J=5-4; in v=2 only J=6-5 and J=2-1 mase; v=2 J=4-3 not detected (< 0.1 K, 3σ); Sect. 2: v=3 J=4-3 not detected (< 0.04 K). v=1 J=2-1 shows no line in Fig. 1b. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+     },
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is first strong maser emission from high-J lines of v=1,2 states; 29SiO v=0 J=2-1 was already known (paper says so), so not species-level. p. 1: 'We present the first detection of strong maser emission from high-J rotational levels of the v = 1, 2 vibrationally excited states of °°SiO and of ?°SiO in the oxygen-rich supergiant star VY CMa.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
      }
     }
    },
@@ -346,7 +351,7 @@
      0
     ],
     "quantities": [],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 3",
@@ -358,6 +363,13 @@
       "page": 3
      },
      "values": []
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim concerns high-J lines of the v=1,2 states of 30SiO; the J=2-1 v=0 line was already known as masing. p. 1: 'We present the first detection of strong maser emission from high-J rotational levels of the v = 1, 2 vibrationally excited states of °°SiO and of ?°SiO in the oxygen-rich supergiant star VY CMa.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

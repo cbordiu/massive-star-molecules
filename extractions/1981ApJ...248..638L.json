@@ -1288,23 +1288,6 @@
    },
    {
     "target": "p Cas",
-    "param": "expansion_velocity",
-    "value": "-68",
-    "unit": "km s-1",
-    "limit": "none",
-    "numeric": -68,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "heliocentric shell velocity from atomic shell lines, 1979 July",
-    "audit": {
-     "tokens": [
-      "68"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "p Cas",
     "param": "shell_size",
     "value": "2-3",
     "unit": "R*",
@@ -1417,6 +1400,29 @@
       "50"
      ],
      "in_paper": true
+    }
+   }
+  ],
+  "dropped_parameters": [
+   {
+    "target": "p Cas",
+    "param": "expansion_velocity",
+    "value": "-68",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -68,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "heliocentric shell velocity from atomic shell lines, 1979 July",
+    "audit": {
+     "tokens": [
+      "68"
+     ],
+     "in_paper": true
+    },
+    "dropped": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "-68 km/s is a heliocentric shell (absorption) velocity, not an expansion velocity; with the stellar radial velocity of -48 km/s the expansion is ~20 km/s. p. 4: 'Reticon spectra of Na ID lines, K i 7699 Â, Fe i (10 lines), and Ba n (4 lines) gave a shell velocity of - 68 km'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
     }
    }
   ]

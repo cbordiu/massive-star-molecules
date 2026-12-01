@@ -1680,34 +1680,7 @@
     "observations": [
      1
     ],
-    "quantities": [
-     {
-      "kind": "column_density",
-      "value": "3.5e20",
-      "error": "",
-      "limit": "none",
-      "unit": "cm-2",
-      "method": "assumed model column, scaled from H2O by S/O ratio; no discernible features",
-      "evidence": {
-       "page": 7,
-       "location": "Table 4",
-       "quote": "| H2S ................................ | 3.5  10 20"
-      }
-     },
-     {
-      "kind": "abundance_ratio",
-      "value": "0.022",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2O",
-      "method": "adopted S/O abundance ratio used to scale H2S column from H2O",
-      "evidence": {
-       "page": 11,
-       "location": "Sect. 7.2",
-       "quote": "The potential presence of H2S in the cloud was evaluated using a column amount scaled from H2O based on the S/O abundance ratio of 0.022."
-      }
-     }
-    ],
+    "quantities": [],
     "first_detection_claim": false,
     "evidence": {
      "page": 11,
@@ -1719,31 +1692,44 @@
       "verdict": "exact",
       "page": 11
      },
-     "values": [
-      {
-       "value": "3.5e20",
-       "tokens": [
-        "3.5"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 7
-       },
-       "in_quote": true
+     "values": []
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance_ratio",
+      "value": "0.022",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2O",
+      "method": "adopted S/O abundance ratio used to scale H2S column from H2O",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 7.2",
+       "quote": "The potential presence of H2S in the cloud was evaluated using a column amount scaled from H2O based on the S/O abundance ratio of 0.022."
       },
-      {
-       "value": "0.022",
-       "tokens": [
-        "0.022"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 11
-       },
-       "in_quote": true
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "0.022 is the adopted elemental S/O abundance ratio used to scale the model column, not a measured H2S/H2O ratio. p. 11: 'The potential presence of H2S in the cloud was evaluated using a column amount scaled from H2O based on the S/O abundance ratio of 0.022.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
       }
-     ]
-    }
+     },
+     {
+      "kind": "column_density",
+      "value": "3.5e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "assumed model column, scaled from H2O by S/O ratio; no discernible features",
+      "evidence": {
+       "page": 7,
+       "location": "Table 4",
+       "quote": "| H2S ................................ | 3.5  10 20"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Column 3.5e20 is a model input scaled from H2O (no H2S features seen), not a measurement or a stated limit. p. 11: 'The potential presence of H2S in the cloud was evaluated using a column amount scaled from H2O based on the S/O abundance ratio of 0.022.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    }
   ],
   "stellar_parameters": [

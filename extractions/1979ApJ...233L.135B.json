@@ -614,7 +614,7 @@
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 1,
      "location": "Abstract",
@@ -682,6 +682,13 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is the first observation of the CO 1-0 vibration-rotation band absorption lines in the shell of alpha Ori, not a first detection of CO in the object (the paper builds on earlier CO shell work of Bernat). p. 1: 'First observations of circumstellar absorption lines of the 1-0 vibration rotation band of CO in'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

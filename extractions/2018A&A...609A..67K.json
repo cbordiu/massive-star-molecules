@@ -592,23 +592,6 @@
    },
    {
     "target": "Betelgeuse",
-    "param": "distance",
-    "value": "4.51",
-    "unit": "mas (parallax)",
-    "limit": "none",
-    "numeric": 0.222,
-    "origin": "adopted",
-    "cited": "Harper et al. 2017a",
-    "note": "parallax 4.51 ± 0.80 mas; numeric is 1/parallax in kpc",
-    "audit": {
-     "tokens": [
-      "4.51"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "Betelgeuse",
     "param": "systemic_velocity",
     "value": "20.4",
     "unit": "km s-1",
@@ -691,6 +674,29 @@
       "3700"
      ],
      "in_paper": true
+    }
+   }
+  ],
+  "dropped_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "distance",
+    "value": "4.51",
+    "unit": "mas (parallax)",
+    "limit": "none",
+    "numeric": 0.222,
+    "origin": "adopted",
+    "cited": "Harper et al. 2017a",
+    "note": "parallax 4.51 ± 0.80 mas; numeric is 1/parallax in kpc",
+    "audit": {
+     "tokens": [
+      "4.51"
+     ],
+     "in_paper": true
+    },
+    "dropped": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Only a parallax is printed (no distance); a parallax is not a distance and no parallax param exists. numeric is derived by the extractor, not printed. p. 9: 'π = 4.51 ± 0.80 mas by Harper et al. 2017a'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
     }
    }
   ]

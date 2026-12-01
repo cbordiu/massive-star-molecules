@@ -758,19 +758,6 @@
        "location": "Sect. 4.2",
        "quote": "The observed upper limit to AlCl in VY CMa is f ⩽ 5 × 10 -8 , comparable to its maximum predicted concentration."
       }
-     },
-     {
-      "kind": "abundance",
-      "value": "4e-8",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2",
-      "method": "LTE chemistry prediction (Table 2)",
-      "evidence": {
-       "page": 4,
-       "location": "Table 2",
-       "quote": "| AlCl      | ⩽ 5 × 10 -8            | 4 × 10 -8                 |"
-      }
      }
     ],
     "first_detection_claim": false,
@@ -795,20 +782,28 @@
         "page": 3
        },
        "in_quote": true
-      },
-      {
-       "value": "4e-8",
-       "tokens": [
-        "4"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 4
-       },
-       "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "4e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| AlCl      | ⩽ 5 × 10 -8            | 4 × 10 -8                 |"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "LTE-predicted abundance is a theoretical prediction, not a measurement of this species. p. 4: '| AlCl      | ⩽ 5 × 10 -8            | 4 × 10 -8                 |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    },
    {
     "target": "VY CMa",
@@ -827,19 +822,6 @@
       "limit": "upper",
       "unit": "relative to H2",
       "method": "radiative transfer model, source size 0.26\"",
-      "evidence": {
-       "page": 4,
-       "location": "Table 2",
-       "quote": "| NaOH      | ⩽ 3 × 10 -9            | 1 × 10 -7                 |"
-      }
-     },
-     {
-      "kind": "abundance",
-      "value": "1e-7",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2",
-      "method": "LTE chemistry prediction (Table 2)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
@@ -869,20 +851,28 @@
         "page": 4
        },
        "in_quote": true
-      },
-      {
-       "value": "1e-7",
-       "tokens": [
-        "10-7"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 4
-       },
-       "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "1e-7",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| NaOH      | ⩽ 3 × 10 -9            | 1 × 10 -7                 |"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "LTE-predicted abundance is a theoretical prediction, not a measurement of this species. p. 4: '| NaOH      | ⩽ 3 × 10 -9            | 1 × 10 -7                 |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    },
    {
     "target": "VY CMa",
@@ -901,19 +891,6 @@
       "limit": "upper",
       "unit": "relative to H2",
       "method": "radiative transfer model, source size 0.26\"",
-      "evidence": {
-       "page": 4,
-       "location": "Table 2",
-       "quote": "| KOH       | ⩽ 1 × 10 -9            | 8 × 10 -9                 |"
-      }
-     },
-     {
-      "kind": "abundance",
-      "value": "8e-9",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2",
-      "method": "LTE chemistry prediction (Table 2)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
@@ -943,20 +920,28 @@
         "page": 4
        },
        "in_quote": true
-      },
-      {
-       "value": "8e-9",
-       "tokens": [
-        "8"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 4
-       },
-       "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "8e-9",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| KOH       | ⩽ 1 × 10 -9            | 8 × 10 -9                 |"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "LTE-predicted abundance is a theoretical prediction, not a measurement of this species. p. 4: '| KOH       | ⩽ 1 × 10 -9            | 8 × 10 -9                 |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    },
    {
     "target": "VY CMa",
@@ -975,19 +960,6 @@
       "limit": "upper",
       "unit": "relative to H2",
       "method": "radiative transfer model, source size 0.26\"",
-      "evidence": {
-       "page": 4,
-       "location": "Table 2",
-       "quote": "| KCl       | ⩽ 4 × 10 -10           | 6 × 10 -8                 |"
-      }
-     },
-     {
-      "kind": "abundance",
-      "value": "6e-8",
-      "error": "",
-      "limit": "none",
-      "unit": "relative to H2",
-      "method": "LTE chemistry prediction (Table 2)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
@@ -1017,20 +989,28 @@
         "page": 4
        },
        "in_quote": true
-      },
-      {
-       "value": "6e-8",
-       "tokens": [
-        "6"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 4
-       },
-       "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "abundance",
+      "value": "6e-8",
+      "error": "",
+      "limit": "none",
+      "unit": "relative to H2",
+      "method": "LTE chemistry prediction (Table 2)",
+      "evidence": {
+       "page": 4,
+       "location": "Table 2",
+       "quote": "| KCl       | ⩽ 4 × 10 -10           | 6 × 10 -8                 |"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "LTE-predicted abundance is a theoretical prediction, not a measurement of this species. p. 4: '| KCl       | ⩽ 4 × 10 -10           | 6 × 10 -8                 |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    },
    {
     "target": "VY CMa",

@@ -140,7 +140,7 @@
      0
     ],
     "quantities": [],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 2,
      "location": "Sect. 3",
@@ -152,6 +152,13 @@
       "page": 2
      },
      "values": []
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is the first 30SiO v=0 J=1-0 maser emission in circumstellar envelopes (VY CMa, VX Sgr, IK Tau, W Hya listed): a maser component/transition and a class-wide claim; the paper itself notes earlier 30SiO IR and thermal detections (Geballe 1979, Kahane 1988). p. 2: 'We have detected for the first time 72°sio maser emission in circumstellar envelopes'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

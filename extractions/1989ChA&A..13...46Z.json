@@ -334,7 +334,28 @@
     "observations": [
      0
     ],
-    "quantities": [
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4",
+     "quote": "we have definitely detected the \"SiO v=O J=l-0 maser in the stars VY CMa, VX Sgr and U Her"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is the first detection of the 29SiO (and 30SiO) v=0 J=1-0 maser; the paper itself cites Deguchi et al. 1982 for earlier detection of the isotopes in VY CMa (J=2-1). p. 1: 'Abstract We report the first detection of the '%iO v=O, J=l-0 maser from the stars VY CMa, VX Sgr and U Her, and of the 3oSi0 v=O, J=l-0 maser from VY CMa'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    "dropped_quantities": [
      {
       "kind": "isotopic_ratio",
       "value": "20",
@@ -346,34 +367,13 @@
        "page": 5,
        "location": "Fig. 3 text / Sect. 3",
        "quote": "[zsSio]/[2sSiOl= 20,"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Isotope ratio is an assumed input of the pumping model (taken from refs [3,6,7]), not measured; also its numerator is 28SiO, not this species. p. 5: 'adopting the abundance ratios [3,6,7],'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
       }
      }
-    ],
-    "first_detection_claim": true,
-    "evidence": {
-     "page": 6,
-     "location": "Sect. 4",
-     "quote": "we have definitely detected the \"SiO v=O J=l-0 maser in the stars VY CMa, VX Sgr and U Her"
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 6
-     },
-     "values": [
-      {
-       "value": "20",
-       "tokens": [
-        "20"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 5
-       },
-       "in_quote": true
-      }
-     ]
-    }
+    ]
    },
    {
     "target": "VX Sgr",
@@ -388,21 +388,7 @@
     "observations": [
      0
     ],
-    "quantities": [
-     {
-      "kind": "isotopic_ratio",
-      "value": "20",
-      "error": "",
-      "limit": "none",
-      "unit": "28SiO/29SiO",
-      "method": "adopted for thermal estimate and LVG pumping model",
-      "evidence": {
-       "page": 5,
-       "location": "Fig. 3 text / Sect. 3",
-       "quote": "[zsSio]/[2sSiOl= 20,"
-      }
-     }
-    ],
+    "quantities": [],
     "first_detection_claim": true,
     "evidence": {
      "page": 6,
@@ -414,20 +400,27 @@
       "verdict": "exact",
       "page": 6
      },
-     "values": [
-      {
-       "value": "20",
-       "tokens": [
-        "20"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 5
-       },
-       "in_quote": true
+     "values": []
+    },
+    "dropped_quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "20",
+      "error": "",
+      "limit": "none",
+      "unit": "28SiO/29SiO",
+      "method": "adopted for thermal estimate and LVG pumping model",
+      "evidence": {
+       "page": 5,
+       "location": "Fig. 3 text / Sect. 3",
+       "quote": "[zsSio]/[2sSiOl= 20,"
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Isotope ratio is an assumed input of the pumping model (taken from refs [3,6,7]), not measured; also its numerator is 28SiO, not this species. p. 5: 'adopting the abundance ratios [3,6,7],'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
       }
-     ]
-    }
+     }
+    ]
    },
    {
     "target": "VY CMa",
@@ -442,7 +435,28 @@
     "observations": [
      0
     ],
-    "quantities": [
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4",
+     "quote": "and the 3oSi0 v=O J=l-0 maser in VY CMa."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is the first detection of the 30SiO v=0 J=1-0 maser from VY CMa, a single maser transition; the paper cites Deguchi et al. 1982 for earlier 30SiO in VY CMa. p. 1: 'Abstract We report the first detection of the '%iO v=O, J=l-0 maser from the stars VY CMa, VX Sgr and U Her, and of the 3oSi0 v=O, J=l-0 maser from VY CMa'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    "dropped_quantities": [
      {
       "kind": "isotopic_ratio",
       "value": "30",
@@ -454,34 +468,13 @@
        "page": 5,
        "location": "Fig. 3 text / Sect. 3",
        "quote": "[2sSiO]/[30SiOl= 30."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Isotope ratio is an assumed input of the pumping model (taken from refs [3,6,7]), not measured; also its numerator is 28SiO, not this species. p. 5: 'adopting the abundance ratios [3,6,7],'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
       }
      }
-    ],
-    "first_detection_claim": true,
-    "evidence": {
-     "page": 6,
-     "location": "Sect. 4",
-     "quote": "and the 3oSi0 v=O J=l-0 maser in VY CMa."
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 6
-     },
-     "values": [
-      {
-       "value": "30",
-       "tokens": [
-        "30"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 5
-       },
-       "in_quote": true
-      }
-     ]
-    }
+    ]
    },
    {
     "target": "VY CMa",

@@ -593,6 +593,40 @@
        "location": "Table 3",
        "quote": "|           |      100 |                     4.2 |                      1 |   2.4 |   1.2 |"
       }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "25",
+      "error": "4",
+      "limit": "none",
+      "unit": "CO/13CO J=2-1 line ratio (R12/13)",
+      "method": "line ratio, corrected for filling factor",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4.2",
+       "quote": "On the other hand, we measure a 𝑅12�13 of 25 � 4 in C4."
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved from record 1 (13CO). 12CO/13CO line ratio has 12CO as numerator; belongs to the CO record (record 0). p. 7: 'On the other hand, we measure a 𝑅12�13 of 25 � 4 in C4.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "N(CO)/N(13CO)",
+      "method": "RADEX column densities",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2",
+       "quote": "which yields an isotopic ratio of � 30."
+      },
+      "added": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved from record 1 (13CO). N(CO)/N(13CO) has CO as numerator; belongs to the CO record (record 0). p. 8: 'which yields an isotopic ratio of � 30.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
      }
     ],
     "first_detection_claim": false,
@@ -677,6 +711,28 @@
         "verdict": "exact",
         "page": 8
        }
+      },
+      {
+       "value": "25",
+       "tokens": [
+        "25"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "30",
+       "tokens": [
+        "30"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 8
+       },
+       "in_quote": true
       }
      ]
     }
@@ -709,19 +765,6 @@
       }
      },
      {
-      "kind": "isotopic_ratio",
-      "value": "25",
-      "error": "4",
-      "limit": "none",
-      "unit": "CO/13CO J=2-1 line ratio (R12/13)",
-      "method": "line ratio, corrected for filling factor",
-      "evidence": {
-       "page": 7,
-       "location": "Sect. 4.2",
-       "quote": "On the other hand, we measure a 𝑅12�13 of 25 � 4 in C4."
-      }
-     },
-     {
       "kind": "kinetic_temperature",
       "value": "50",
       "error": "",
@@ -732,19 +775,6 @@
        "page": 8,
        "location": "Sect. 4.2",
        "quote": "We find that the model that best fits the observations is that with 𝑇k = 50 K"
-      }
-     },
-     {
-      "kind": "isotopic_ratio",
-      "value": "30",
-      "error": "",
-      "limit": "none",
-      "unit": "N(CO)/N(13CO)",
-      "method": "RADEX column densities",
-      "evidence": {
-       "page": 8,
-       "location": "Sect. 4.2",
-       "quote": "which yields an isotopic ratio of � 30."
       }
      }
     ],
@@ -772,17 +802,6 @@
        "in_quote": false
       },
       {
-       "value": "25",
-       "tokens": [
-        "25"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 7
-       },
-       "in_quote": true
-      },
-      {
        "value": "50",
        "tokens": [
         "50"
@@ -792,20 +811,45 @@
         "page": 8
        },
        "in_quote": true
-      },
-      {
-       "value": "30",
-       "tokens": [
-        "30"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 8
-       },
-       "in_quote": true
       }
      ]
-    }
+    },
+    "dropped_quantities": [
+     {
+      "kind": "isotopic_ratio",
+      "value": "30",
+      "error": "",
+      "limit": "none",
+      "unit": "N(CO)/N(13CO)",
+      "method": "RADEX column densities",
+      "evidence": {
+       "page": 8,
+       "location": "Sect. 4.2",
+       "quote": "which yields an isotopic ratio of � 30."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved to record 0. N(CO)/N(13CO) has CO as numerator; belongs to the CO record (record 0). p. 8: 'which yields an isotopic ratio of � 30.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "25",
+      "error": "4",
+      "limit": "none",
+      "unit": "CO/13CO J=2-1 line ratio (R12/13)",
+      "method": "line ratio, corrected for filling factor",
+      "evidence": {
+       "page": 7,
+       "location": "Sect. 4.2",
+       "quote": "On the other hand, we measure a 𝑅12�13 of 25 � 4 in C4."
+      },
+      "dropped": {
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Moved to record 0. 12CO/13CO line ratio has 12CO as numerator; belongs to the CO record (record 0). p. 7: 'On the other hand, we measure a 𝑅12�13 of 25 � 4 in C4.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
+     }
+    ]
    }
   ],
   "stellar_parameters": [

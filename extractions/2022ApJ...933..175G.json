@@ -504,12 +504,19 @@
     "numeric": 947,
     "origin": "this_paper",
     "cited": "",
-    "note": "Teff(τ = 2/3) of the CMFGEN model for η Car-A (Table 3), copied as printed",
+    "note": "copied as printed (9.47x10^2 K); R=742 Rsun and L=4e6 Lsun imply ~9.5e3 K, probable misprint in the paper",
     "audit": {
      "tokens": [
       "9.47"
      ],
      "in_paper": true
+    },
+    "amended_fields": {
+     "note": {
+      "original": "Teff(τ = 2/3) of the CMFGEN model for η Car-A (Table 3), copied as printed",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Value as printed in Table 3 (checked in the PDF); R and L imply ~9.5e3 K, so it is probably a misprint. Keep as printed, add a note. p. 9: '| Teff(τ = 2/3) | 9.47×102 K         |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

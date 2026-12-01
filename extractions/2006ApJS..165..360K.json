@@ -162,7 +162,7 @@
      1
     ],
     "quantities": [],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 6,
      "location": "Sect. 4.1.3",
@@ -174,6 +174,13 @@
       "page": 6
      },
      "values": []
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Only first-time statement concerning VY CMa is the v=2 J=2-1 maser line (marginal); 28SiO masers in VY CMa are well known. p. 25: 'In VY CMa, it was a marginal detection for the first time as a v ¼ 2, J ¼ 2Y1 maser.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

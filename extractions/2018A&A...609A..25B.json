@@ -487,7 +487,7 @@
      0
     ],
     "quantities": [],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 1,
      "location": "Abstract",
@@ -499,6 +499,13 @@
       "page": 1
      },
      "values": []
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is a new detection of the 658 GHz (v2=1) H2O line in AH Sco, a transition-level claim. p. 1: 'Five Asymptotic Giant Branch (AGB) stars and one supergiant (AH Sco) are new detections.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

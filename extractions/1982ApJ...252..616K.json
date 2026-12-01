@@ -276,7 +276,7 @@
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 2,
      "location": "Sect. III",
@@ -322,6 +322,13 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "first_detection_claim": {
+      "original": true,
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Claim is first detection as a millimetre-wavelength CO source (J=2-1 emission); CO was already known in alpha Ori from IR absorption, so this is a transition/wavelength-regime first. p. 2: 'for the first time as millimeter-wavelength CO sources.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

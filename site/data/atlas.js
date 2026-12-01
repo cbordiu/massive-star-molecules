@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-12-01T16:43:07+00:00",
+ "generated": "2026-12-01T17:37:23+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -8104,24 +8104,6 @@ window.ATLAS = {
     },
     {
      "target": "Betelgeuse",
-     "param": "distance",
-     "value": "4.51",
-     "unit": "mas (parallax)",
-     "limit": "none",
-     "numeric": 0.222,
-     "origin": "adopted",
-     "cited": "Harper et al. 2017a",
-     "note": "parallax 4.51 ± 0.80 mas; numeric is 1/parallax in kpc",
-     "audit": {
-      "tokens": [
-       "4.51"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2018A&A...609A..67K"
-    },
-    {
-     "target": "Betelgeuse",
      "param": "systemic_velocity",
      "value": "20.4",
      "unit": "km s-1",
@@ -8942,6 +8924,30 @@ window.ATLAS = {
      "bibcode": "2026ApJ..1002...80H",
      "multiplicity": "suspected",
      "key_number": null
+    }
+   ],
+   "dropped_params": [
+    {
+     "target": "Betelgeuse",
+     "param": "distance",
+     "value": "4.51",
+     "unit": "mas (parallax)",
+     "limit": "none",
+     "numeric": 0.222,
+     "origin": "adopted",
+     "cited": "Harper et al. 2017a",
+     "note": "parallax 4.51 ± 0.80 mas; numeric is 1/parallax in kpc",
+     "audit": {
+      "tokens": [
+       "4.51"
+      ],
+      "in_paper": true
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Only a parallax is printed (no distance); a parallax is not a distance and no parallax param exists. numeric is derived by the extractor, not printed. p. 9: 'π = 4.51 ± 0.80 mas by Harper et al. 2017a'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     },
+     "bibcode": "2018A&A...609A..67K"
     }
    ],
    "type_source": {
@@ -17076,12 +17082,19 @@ window.ATLAS = {
      "numeric": 947,
      "origin": "this_paper",
      "cited": "",
-     "note": "Teff(τ = 2/3) of the CMFGEN model for η Car-A (Table 3), copied as printed",
+     "note": "copied as printed (9.47x10^2 K); R=742 Rsun and L=4e6 Lsun imply ~9.5e3 K, probable misprint in the paper",
      "audit": {
       "tokens": [
        "9.47"
       ],
       "in_paper": true
+     },
+     "amended_fields": {
+      "note": {
+       "original": "Teff(τ = 2/3) of the CMFGEN model for η Car-A (Table 3), copied as printed",
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Value as printed in Table 3 (checked in the PDF); R and L imply ~9.5e3 K, so it is probably a misprint. Keep as printed, add a note. p. 9: '| Teff(τ = 2/3) | 9.47×102 K         |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
      },
      "bibcode": "2022ApJ...933..175G"
     },
@@ -59007,24 +59020,6 @@ window.ATLAS = {
     },
     {
      "target": "p Cas",
-     "param": "expansion_velocity",
-     "value": "-68",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": -68,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "heliocentric shell velocity from atomic shell lines, 1979 July",
-     "audit": {
-      "tokens": [
-       "68"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "1981ApJ...248..638L"
-    },
-    {
-     "target": "p Cas",
      "param": "shell_size",
      "value": "2-3",
      "unit": "R*",
@@ -60267,6 +60262,30 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2024ApJ...974..113A"
+    }
+   ],
+   "dropped_params": [
+    {
+     "target": "p Cas",
+     "param": "expansion_velocity",
+     "value": "-68",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -68,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "heliocentric shell velocity from atomic shell lines, 1979 July",
+     "audit": {
+      "tokens": [
+       "68"
+      ],
+      "in_paper": true
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "-68 km/s is a heliocentric shell (absorption) velocity, not an expansion velocity; with the stellar radial velocity of -48 km/s the expansion is ~20 km/s. p. 4: 'Reticon spectra of Na ID lines, K i 7699 Â, Fe i (10 lines), and Ba n (4 lines) gave a shell velocity of - 68 km'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     },
+     "bibcode": "1981ApJ...248..638L"
     }
    ],
    "type_source": {
@@ -86693,13 +86712,20 @@ window.ATLAS = {
      "numeric": 0.0003,
      "origin": "adopted",
      "cited": "Smith et al. 2009",
-     "note": "introduction value",
+     "note": "introduction value; unit printed as M_sun, yr-1 evidently dropped in print (rate in M_sun/yr)",
      "audit": {
       "tokens": [
        "2",
        "4"
       ],
       "in_paper": true
+     },
+     "amended_fields": {
+      "note": {
+       "original": "introduction value",
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "Kind, value, limit and numeric (midpoint 3e-4) are fine; the unit is printed \"M_sun\" with yr-1 lost in the text; keep as printed and add a note. p. 2: 'a mass-loss rate of ∼2-4 × 10 -4 M⊙ (e.g., Smith et al. 2009)'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+      }
      },
      "bibcode": "2013ApJ...778...22A"
     },
@@ -180432,7 +180458,7 @@ window.ATLAS = {
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -180508,7 +180534,14 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is the first observation of the CO 1-0 vibration-rotation band absorption lines in the shell of alpha Ori, not a first detection of CO in the object (the paper builds on earlier CO shell work of Bernat). p. 1: 'First observations of circumstellar absorption lines of the 1-0 vibration rotation band of CO in'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "1979ApJ...233L.135B#alf-ori#2",
@@ -182448,7 +182481,7 @@ window.ATLAS = {
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 2,
     "location": "Sect. III",
@@ -182503,7 +182536,14 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is first detection as a millimetre-wavelength CO source (J=2-1 emission); CO was already known in alpha Ori from IR absorption, so this is a transition/wavelength-regime first. p. 2: 'for the first time as millimeter-wavelength CO sources.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "1982ApJ...253..199B#vy-cma#1",
@@ -188453,7 +188493,7 @@ window.ATLAS = {
    "region": "inner envelope",
    "facility": "Yebes 13.7 m",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 2,
     "location": "Sect. 3",
@@ -188474,7 +188514,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is the first 30SiO v=0 J=1-0 maser emission in circumstellar envelopes (VY CMa, VX Sgr, IK Tau, W Hya listed): a maser component/transition and a class-wide claim; the paper itself notes earlier 30SiO IR and thermal detections (Geballe 1979, Kahane 1988). p. 2: 'We have detected for the first time 72°sio maser emission in circumstellar envelopes'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "1989A&A...215L...9B#vy-cma#2",
@@ -188974,7 +189021,7 @@ window.ATLAS = {
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -189021,7 +189068,14 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is for two lines of vibrationally excited water, not for H2O in VY CMa (water was already known there). p. 1: 'We report the first astronomical detection of two millimeter-wave emission lines from vibrationally excited'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "1989ApJ...341L..91M#nml-cyg#1",
@@ -189105,22 +189159,8 @@ window.ATLAS = {
    ],
    "region": "stellar envelope",
    "facility": "Nobeyama 45m",
-   "quantities": [
-    {
-     "kind": "isotopic_ratio",
-     "value": "20",
-     "error": "",
-     "limit": "none",
-     "unit": "28SiO/29SiO",
-     "method": "adopted for thermal estimate and LVG pumping model",
-     "evidence": {
-      "page": 5,
-      "location": "Fig. 3 text / Sect. 3",
-      "quote": "[zsSio]/[2sSiOl= 20,"
-     }
-    }
-   ],
-   "first_detection_claim": true,
+   "quantities": [],
+   "first_detection_claim": false,
    "evidence": {
     "page": 6,
     "location": "Sect. 4",
@@ -189138,22 +189178,36 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 6
     },
-    "values": [
-     {
-      "value": "20",
-      "tokens": [
-       "20"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 5
-      },
-      "in_quote": true
-     }
-    ]
+    "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is the first detection of the 29SiO (and 30SiO) v=0 J=1-0 maser; the paper itself cites Deguchi et al. 1982 for earlier detection of the isotopes in VY CMa (J=2-1). p. 1: 'Abstract We report the first detection of the '%iO v=O, J=l-0 maser from the stars VY CMa, VX Sgr and U Her, and of the 3oSi0 v=O, J=l-0 maser from VY CMa'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   },
+   "dropped_quantities": [
+    {
+     "kind": "isotopic_ratio",
+     "value": "20",
+     "error": "",
+     "limit": "none",
+     "unit": "28SiO/29SiO",
+     "method": "adopted for thermal estimate and LVG pumping model",
+     "evidence": {
+      "page": 5,
+      "location": "Fig. 3 text / Sect. 3",
+      "quote": "[zsSio]/[2sSiOl= 20,"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Isotope ratio is an assumed input of the pumping model (taken from refs [3,6,7]), not measured; also its numerator is 28SiO, not this species. p. 5: 'adopting the abundance ratios [3,6,7],'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "1989ChA&A..13...46Z#vy-cma#2",
@@ -189169,22 +189223,8 @@ window.ATLAS = {
    ],
    "region": "stellar envelope",
    "facility": "Nobeyama 45m",
-   "quantities": [
-    {
-     "kind": "isotopic_ratio",
-     "value": "30",
-     "error": "",
-     "limit": "none",
-     "unit": "28SiO/30SiO",
-     "method": "adopted for LVG pumping model",
-     "evidence": {
-      "page": 5,
-      "location": "Fig. 3 text / Sect. 3",
-      "quote": "[2sSiO]/[30SiOl= 30."
-     }
-    }
-   ],
-   "first_detection_claim": true,
+   "quantities": [],
+   "first_detection_claim": false,
    "evidence": {
     "page": 6,
     "location": "Sect. 4",
@@ -189202,22 +189242,36 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 6
     },
-    "values": [
-     {
-      "value": "30",
-      "tokens": [
-       "30"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 5
-      },
-      "in_quote": true
-     }
-    ]
+    "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is the first detection of the 30SiO v=0 J=1-0 maser from VY CMa, a single maser transition; the paper cites Deguchi et al. 1982 for earlier 30SiO in VY CMa. p. 1: 'Abstract We report the first detection of the '%iO v=O, J=l-0 maser from the stars VY CMa, VX Sgr and U Her, and of the 3oSi0 v=O, J=l-0 maser from VY CMa'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   },
+   "dropped_quantities": [
+    {
+     "kind": "isotopic_ratio",
+     "value": "30",
+     "error": "",
+     "limit": "none",
+     "unit": "28SiO/30SiO",
+     "method": "adopted for LVG pumping model",
+     "evidence": {
+      "page": 5,
+      "location": "Fig. 3 text / Sect. 3",
+      "quote": "[2sSiO]/[30SiOl= 30."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Isotope ratio is an assumed input of the pumping model (taken from refs [3,6,7]), not measured; also its numerator is 28SiO, not this species. p. 5: 'adopting the abundance ratios [3,6,7],'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "1989ChA&A..13...46Z#vy-cma#3",
@@ -189327,21 +189381,7 @@ window.ATLAS = {
    ],
    "region": "stellar envelope",
    "facility": "Nobeyama 45m",
-   "quantities": [
-    {
-     "kind": "isotopic_ratio",
-     "value": "20",
-     "error": "",
-     "limit": "none",
-     "unit": "28SiO/29SiO",
-     "method": "adopted for thermal estimate and LVG pumping model",
-     "evidence": {
-      "page": 5,
-      "location": "Fig. 3 text / Sect. 3",
-      "quote": "[zsSio]/[2sSiOl= 20,"
-     }
-    }
-   ],
+   "quantities": [],
    "first_detection_claim": true,
    "evidence": {
     "page": 6,
@@ -189360,22 +189400,29 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 6
     },
-    "values": [
-     {
-      "value": "20",
-      "tokens": [
-       "20"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 5
-      },
-      "in_quote": true
-     }
-    ]
+    "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "isotopic_ratio",
+     "value": "20",
+     "error": "",
+     "limit": "none",
+     "unit": "28SiO/29SiO",
+     "method": "adopted for thermal estimate and LVG pumping model",
+     "evidence": {
+      "page": 5,
+      "location": "Fig. 3 text / Sect. 3",
+      "quote": "[zsSio]/[2sSiOl= 20,"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Isotope ratio is an assumed input of the pumping model (taken from refs [3,6,7]), not measured; also its numerator is 28SiO, not this species. p. 5: 'adopting the abundance ratios [3,6,7],'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "1989ChA&A..13...46Z#vx-sgr#2",
@@ -189514,7 +189561,7 @@ window.ATLAS = {
    "region": "circumstellar envelope, unresolved",
    "facility": "CSO",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -189533,7 +189580,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is the first detection of one rotational transition (10(2,9)-9(3,6)) of water; H2O was known in VY CMa. p. 1: 'We report the first astronomical detection of the 1029 -► 936 transition of water vapor (H20)'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "1990ApJ...350L..41M#vy-cma#2",
@@ -189736,7 +189790,7 @@ window.ATLAS = {
    "region": "circumstellar envelope",
    "facility": "JCMT Rx B3i",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -189766,6 +189820,11 @@ window.ATLAS = {
      ],
      "by": "claude-opus-5-5 (integration)",
      "reason": "Abstract and Fig. 1 caption (scan p. 1) give one line, 17_4,13-16_7,10 at 355 GHz; the OCR garbled it into two. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    },
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "No explicit first-detection sentence; the title announces a new maser transition (17(4,13)-16(7,10)) of water, which was already known in VY CMa. p. 1: 'Detection of a New Submillimetre Water Maser Transition toward the Supergiant VY CMa'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
     }
    }
   },
@@ -190487,7 +190546,7 @@ window.ATLAS = {
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 2,
     "location": "Sect. 3",
@@ -190543,6 +190602,11 @@ window.ATLAS = {
      ],
      "by": "claude-opus-5-5 (integration)",
      "reason": "Fig. 1c (scan p. 2): v=2 J=3-2 'No data'. Sect. 3: no emission in v=1 J=5-4; in v=2 only J=6-5 and J=2-1 mase; v=2 J=4-3 not detected (< 0.1 K, 3σ); Sect. 2: v=3 J=4-3 not detected (< 0.04 K). v=1 J=2-1 shows no line in Fig. 1b. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    },
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is first strong maser emission from high-J lines of v=1,2 states; 29SiO v=0 J=2-1 was already known (paper says so), so not species-level. p. 1: 'We present the first detection of strong maser emission from high-J rotational levels of the v = 1, 2 vibrationally excited states of °°SiO and of ?°SiO in the oxygen-rich supergiant star VY CMa.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
     }
    }
   },
@@ -190566,7 +190630,7 @@ window.ATLAS = {
    "region": "unresolved; SiO maser region close to the star",
    "facility": "IRAM 30m",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 3",
@@ -190587,7 +190651,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim concerns high-J lines of the v=1,2 states of 30SiO; the J=2-1 v=0 line was already known as masing. p. 1: 'We present the first detection of strong maser emission from high-J rotational levels of the v = 1, 2 vibrationally excited states of °°SiO and of ?°SiO in the oxygen-rich supergiant star VY CMa.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "1992PASJ...44L.259M#mu-cep#1",
@@ -190740,7 +190811,7 @@ window.ATLAS = {
    "region": "dense clumps in the innermost envelope, a few stellar radii from the star",
    "facility": "IRAM 30 m; Yebes 13.7 m",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -190786,6 +190857,11 @@ window.ATLAS = {
      ],
      "by": "claude-opus-5-5 (integration)",
      "reason": "Fig. 1 (scan p. 2): v=2 J=5-4 shows a line, v=1 J=6-5, v=3 J=6-5 and v=4 J=1-0, 2-1, 4-3, 6-5 show none; this gives the 14 maser lines of the abstract. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    },
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is the first maser from the v=4 level (J=5-4 line), not first SiO in VY CMa (a well-known SiO maser source). p. 1: 'This is the first time that maser emission arising from a level of about 7000 K has been observed.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
     }
    }
   },
@@ -195375,7 +195451,7 @@ window.ATLAS = {
    "region": "inner circumstellar envelope",
    "facility": "JCMT",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 4.1",
@@ -195397,7 +195473,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.301 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.301 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is first detection of the SiO v=1 J=8-7 line (and 3-sigma v=2 J=8-7) toward VY CMa, a transition-level first for a known SiO maser source. p. 1: 'The first detection\n\nof the SiO v = l,J=8-7 line and a 3a detection of the v = 2,J= 8-7 line towards the\n\nsupergiant VY CMa'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "1997MNRAS.288..945S#vx-sgr#1",
@@ -195475,7 +195558,7 @@ window.ATLAS = {
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 4,
     "location": "Sect. 3",
@@ -195528,6 +195611,11 @@ window.ATLAS = {
      ],
      "by": "claude-opus-5-5 (integration)",
      "reason": "Table 2 (scan p. 4): 48.8 µm is 2Π1/2(5/2)-2Π3/2(5/2) and 53.3 µm is 2Π1/2(3/2)-2Π3/2(3/2); the extractor swapped the two labels. Found by an independent OCR audit (Gemini, 2026-11-18); checked on the rendered scan."
+    },
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is first observation of the 34.6 um OH pumping line and the cascade emission lines in an OH maser source, not first OH in IRC+10420 (OH 1612 MHz was the first molecule detected there). p. 2: 'Here we report the first observations for a circumstellar OH maser\n\nsource of both the 34.6-|xm OH pumping line and the longer\n\nwavelength OH emission lines from the resulting downwards\n\ncascade.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
     }
    }
   },
@@ -203262,34 +203350,7 @@ window.ATLAS = {
    ],
    "region": "expanding circumstellar cloud",
    "facility": "IRTF BASS",
-   "quantities": [
-    {
-     "kind": "column_density",
-     "value": "3.5e20",
-     "error": "",
-     "limit": "none",
-     "unit": "cm-2",
-     "method": "assumed model column, scaled from H2O by S/O ratio; no discernible features",
-     "evidence": {
-      "page": 7,
-      "location": "Table 4",
-      "quote": "| H2S ................................ | 3.5  10 20"
-     }
-    },
-    {
-     "kind": "abundance_ratio",
-     "value": "0.022",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2O",
-     "method": "adopted S/O abundance ratio used to scale H2S column from H2O",
-     "evidence": {
-      "page": 11,
-      "location": "Sect. 7.2",
-      "quote": "The potential presence of H2S in the cloud was evaluated using a column amount scaled from H2O based on the S/O abundance ratio of 0.022."
-     }
-    }
-   ],
+   "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
@@ -203308,33 +203369,46 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 11
     },
-    "values": [
-     {
-      "value": "3.5e20",
-      "tokens": [
-       "3.5"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 7
-      },
-      "in_quote": true
-     },
-     {
-      "value": "0.022",
-      "tokens": [
-       "0.022"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 11
-      },
-      "in_quote": true
-     }
-    ]
+    "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance_ratio",
+     "value": "0.022",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2O",
+     "method": "adopted S/O abundance ratio used to scale H2S column from H2O",
+     "evidence": {
+      "page": 11,
+      "location": "Sect. 7.2",
+      "quote": "The potential presence of H2S in the cloud was evaluated using a column amount scaled from H2O based on the S/O abundance ratio of 0.022."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "0.022 is the adopted elemental S/O abundance ratio used to scale the model column, not a measured H2S/H2O ratio. p. 11: 'The potential presence of H2S in the cloud was evaluated using a column amount scaled from H2O based on the S/O abundance ratio of 0.022.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    {
+     "kind": "column_density",
+     "value": "3.5e20",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "assumed model column, scaled from H2O by S/O ratio; no discernible features",
+     "evidence": {
+      "page": 7,
+      "location": "Table 4",
+      "quote": "| H2S ................................ | 3.5  10 20"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Column 3.5e20 is a model input scaled from H2O (no H2S features seen), not a measurement or a stated limit. p. 11: 'The potential presence of H2S in the cloud was evaluated using a column amount scaled from H2O based on the S/O abundance ratio of 0.022.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2004ApJ...608..480B#nml-cyg#1",
@@ -203352,7 +203426,7 @@ window.ATLAS = {
    "region": "v=1 masers in a compact shell (~30-90 mas extent); v=0 masers in a ring-like structure with radius ~50 mas, between the v=1 masers and the inner dust shell",
    "facility": "VLA",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 3.2",
@@ -203373,7 +203447,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is the first v=0 (ground-state) 28SiO maser in a sample of six stars (NML Cyg among them); v=1 28SiO masers were long known, so it is a state/transition and sample claim. p. 1: 'We have made the first unambiguous detection of vibrational ground-state maser emission from 28 SiO toward six evolved stars.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2004ApJ...610..427Z#nml-cyg#1",
@@ -203752,21 +203833,7 @@ window.ATLAS = {
    ],
    "region": "circumstellar wind/outflow; blue and red components, possibly two expanding shells or a bipolar outflow",
    "facility": "Parkes 64m",
-   "quantities": [
-    {
-     "kind": "abundance",
-     "value": "1.6e-4",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2",
-     "method": "assumed in the Baud & Habing (1983) mass-loss prescription (Eq. 2), after Goldreich & Scoville 1976; the paper finds the data favour an abundance lower by a factor 5",
-     "evidence": {
-      "page": 10,
-      "location": "Sect. 5.4",
-      "quote": "in Eq. (2) the OH abundance was assumed to be fOH = 1.6×10-4 (see Goldreich & Scoville 1976)"
-     }
-    }
-   ],
+   "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 6,
@@ -203785,22 +203852,29 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 6
     },
-    "values": [
-     {
-      "value": "1.6e-4",
-      "tokens": [
-       "1.6"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 10
-      },
-      "in_quote": true
-     }
-    ]
+    "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "1.6e-4",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "assumed in the Baud & Habing (1983) mass-loss prescription (Eq. 2), after Goldreich & Scoville 1976; the paper finds the data favour an abundance lower by a factor 5",
+     "evidence": {
+      "page": 10,
+      "location": "Sect. 5.4",
+      "quote": "in Eq. (2) the OH abundance was assumed to be fOH = 1.6×10-4 (see Goldreich & Scoville 1976)"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Assumed input of the Baud & Habing mass-loss prescription, not measured for this star (the paper only argues the sample favours a value ~5 times lower). p. 10: 'in Eq. (2) the OH abundance was assumed to be fOH = 1.6×10−4 (see Goldreich & Scoville 1976)'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2004MNRAS.355.1348M#sv-hv-11417#1",
@@ -207823,7 +207897,7 @@ window.ATLAS = {
    "region": "inner circumstellar envelope (SiO maser zone); unresolved. v=1 J=2-1 and J=3-2 detected at all epochs, v=2 J=2-1 marginal (2001 Jan 17); v=2 J=3-2 and v=3 lines not detected",
    "facility": "TRAO 14 m",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 6,
     "location": "Sect. 4.1.3",
@@ -207843,7 +207917,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Only first-time statement concerning VY CMa is the v=2 J=2-1 maser line (marginal); 28SiO masers in VY CMa are well known. p. 25: 'In VY CMa, it was a marginal detection for the first time as a v ¼ 2, J ¼ 2Y1 maser.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2007A&A...465..457C#irc-+10420#1",
@@ -212451,7 +212532,7 @@ window.ATLAS = {
    "region": "inner circumstellar envelope; 22.2 GHz masers over ~770 x 440 AU region, possibly shocks in high-velocity outflow",
    "facility": "APEX FLASH, APEX 2a, Effelsberg 100m",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -212475,7 +212556,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Only first-time claim is for one new H2O maser transition (475 GHz); water in VY CMa was well known. p. 2: 'the 475 GHz 533 − 440 is for the first time reported here.)'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2008A&A...477..185M#vy-cma#2",
@@ -215292,7 +215380,7 @@ window.ATLAS = {
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 10,
     "location": "Sect. 4.3",
@@ -215347,7 +215435,14 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is the first detection of spatially extended emission in the IR vibration-rotation CO lines; CO itself was known toward VY CMa. p. 10: 'and they are the first detection of extended emission in the IR vibration-rotation lines of CO.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2009AJ....137.3558S#vy-cma#2",
@@ -215429,6 +215524,23 @@ window.ATLAS = {
       "location": "Sect. 4.1",
       "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
      }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "14",
+     "error": "",
+     "limit": "none",
+     "unit": "12CO/13CO",
+     "method": "radiative transfer model abundances",
+     "evidence": {
+      "page": 9,
+      "location": "Table 6",
+      "quote": "| IRC+10420   | 14                 | . . .          | 7 (l)                             |"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved from record 1 (13CO). 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| IRC+10420   | 14                 | . . .          | 7 (l)                             |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    ],
    "first_detection_claim": false,
@@ -215472,6 +215584,17 @@ window.ATLAS = {
        "page": 8
       },
       "in_quote": true
+     },
+     {
+      "value": "14",
+      "tokens": [
+       "14"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
      }
     ]
    },
@@ -215506,32 +215629,6 @@ window.ATLAS = {
       "location": "Table 5",
       "quote": "| IRC+10420 | 5.0 × 10 -4   | 3.5 × 10 -5   |"
      }
-    },
-    {
-     "kind": "isotopic_ratio",
-     "value": "14",
-     "error": "",
-     "limit": "none",
-     "unit": "12CO/13CO",
-     "method": "radiative transfer model abundances",
-     "evidence": {
-      "page": 9,
-      "location": "Table 6",
-      "quote": "| IRC+10420   | 14                 | . . .          | 7 (l)                             |"
-     }
-    },
-    {
-     "kind": "kinetic_temperature",
-     "value": "300",
-     "error": "",
-     "limit": "none",
-     "unit": "K",
-     "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
-     "evidence": {
-      "page": 8,
-      "location": "Sect. 4.1",
-      "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
-     }
     }
    ],
    "first_detection_claim": false,
@@ -215564,33 +215661,47 @@ window.ATLAS = {
        "page": 8
       },
       "in_quote": true
-     },
-     {
-      "value": "14",
-      "tokens": [
-       "14"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 9
-      },
-      "in_quote": true
-     },
-     {
-      "value": "300",
-      "tokens": [
-       "300"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 8
-      },
-      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "kinetic_temperature",
+     "value": "300",
+     "error": "",
+     "limit": "none",
+     "unit": "K",
+     "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 4.1",
+      "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Tkin0 is the generic starting value (300 K at 1e15 cm) of an assumed power-law temperature profile used for all sources, not a temperature derived for the species. p. 8: 'where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "14",
+     "error": "",
+     "limit": "none",
+     "unit": "12CO/13CO",
+     "method": "radiative transfer model abundances",
+     "evidence": {
+      "page": 9,
+      "location": "Table 6",
+      "quote": "| IRC+10420   | 14                 | . . .          | 7 (l)                             |"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved to record 0. 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| IRC+10420   | 14                 | . . .          | 7 (l)                             |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2009ApJ...690..837M#alf-ori#1",
@@ -215632,6 +215743,23 @@ window.ATLAS = {
       "page": 8,
       "location": "Sect. 4.1",
       "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "8",
+     "error": "",
+     "limit": "none",
+     "unit": "12CO/13CO",
+     "method": "radiative transfer model abundances",
+     "evidence": {
+      "page": 9,
+      "location": "Table 6",
+      "quote": "| α Ori       | 8                  | . . .          | 7 (g), 4 (k)                      |"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved from record 3 (13CO). 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| α Ori       | 8                  | . . .          | 7 (g), 4 (k)                      |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
      }
     }
    ],
@@ -215676,6 +215804,17 @@ window.ATLAS = {
        "page": 8
       },
       "in_quote": true
+     },
+     {
+      "value": "8",
+      "tokens": [
+       "8"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
      }
     ]
    },
@@ -215710,32 +215849,6 @@ window.ATLAS = {
       "location": "Table 5",
       "quote": "| α Ori     | 8.0 × 10 -4   | 1.0 × 10 -4   |"
      }
-    },
-    {
-     "kind": "isotopic_ratio",
-     "value": "8",
-     "error": "",
-     "limit": "none",
-     "unit": "12CO/13CO",
-     "method": "radiative transfer model abundances",
-     "evidence": {
-      "page": 9,
-      "location": "Table 6",
-      "quote": "| α Ori       | 8                  | . . .          | 7 (g), 4 (k)                      |"
-     }
-    },
-    {
-     "kind": "kinetic_temperature",
-     "value": "300",
-     "error": "",
-     "limit": "none",
-     "unit": "K",
-     "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
-     "evidence": {
-      "page": 8,
-      "location": "Sect. 4.1",
-      "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
-     }
     }
    ],
    "first_detection_claim": false,
@@ -215768,33 +215881,47 @@ window.ATLAS = {
        "page": 8
       },
       "in_quote": true
-     },
-     {
-      "value": "8",
-      "tokens": [
-       "8"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 9
-      },
-      "in_quote": true
-     },
-     {
-      "value": "300",
-      "tokens": [
-       "300"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 8
-      },
-      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "kinetic_temperature",
+     "value": "300",
+     "error": "",
+     "limit": "none",
+     "unit": "K",
+     "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 4.1",
+      "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Tkin0 is the generic starting value (300 K at 1e15 cm) of an assumed power-law temperature profile used for all sources, not a temperature derived for the species. p. 8: 'where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "8",
+     "error": "",
+     "limit": "none",
+     "unit": "12CO/13CO",
+     "method": "radiative transfer model abundances",
+     "evidence": {
+      "page": 9,
+      "location": "Table 6",
+      "quote": "| α Ori       | 8                  | . . .          | 7 (g), 4 (k)                      |"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved to record 2. 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| α Ori       | 8                  | . . .          | 7 (g), 4 (k)                      |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2009ApJ...690..837M#vy-cma#1",
@@ -216190,6 +216317,23 @@ window.ATLAS = {
       "location": "Sect. 4.1",
       "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
      }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "13",
+     "error": "",
+     "limit": "none",
+     "unit": "12CO/13CO",
+     "method": "radiative transfer model abundances",
+     "evidence": {
+      "page": 9,
+      "location": "Table 6",
+      "quote": "| NML Cyg     | 13                 | >1             | 10 (l)                            |"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved from record 9 (13CO). 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| NML Cyg     | 13                 | >1             | 10 (l)                            |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    ],
    "first_detection_claim": false,
@@ -216233,6 +216377,17 @@ window.ATLAS = {
        "page": 8
       },
       "in_quote": true
+     },
+     {
+      "value": "13",
+      "tokens": [
+       "13"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
      }
     ]
    },
@@ -216266,32 +216421,6 @@ window.ATLAS = {
       "location": "Table 5",
       "quote": "| NML Cyg   | 4.0 × 10 -4   | 3.0 × 10 -5   |"
      }
-    },
-    {
-     "kind": "isotopic_ratio",
-     "value": "13",
-     "error": "",
-     "limit": "none",
-     "unit": "12CO/13CO",
-     "method": "radiative transfer model abundances",
-     "evidence": {
-      "page": 9,
-      "location": "Table 6",
-      "quote": "| NML Cyg     | 13                 | >1             | 10 (l)                            |"
-     }
-    },
-    {
-     "kind": "kinetic_temperature",
-     "value": "300",
-     "error": "",
-     "limit": "none",
-     "unit": "K",
-     "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
-     "evidence": {
-      "page": 8,
-      "location": "Sect. 4.1",
-      "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
-     }
     }
    ],
    "first_detection_claim": false,
@@ -216323,33 +216452,47 @@ window.ATLAS = {
        "page": 8
       },
       "in_quote": true
-     },
-     {
-      "value": "13",
-      "tokens": [
-       "13"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 9
-      },
-      "in_quote": true
-     },
-     {
-      "value": "300",
-      "tokens": [
-       "300"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 8
-      },
-      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "kinetic_temperature",
+     "value": "300",
+     "error": "",
+     "limit": "none",
+     "unit": "K",
+     "method": "adopted initial temperature Tkin0 at rkin0 ~1e15 cm of power-law (exponent -0.7) profile in radiative transfer model",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 4.1",
+      "quote": "where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Tkin0 is the generic starting value (300 K at 1e15 cm) of an assumed power-law temperature profile used for all sources, not a temperature derived for the species. p. 8: 'where the initial temperature, Tkin0, was defined to be ∼ 300 K at rkin0 ∼ 1 × 10 15 cm.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "13",
+     "error": "",
+     "limit": "none",
+     "unit": "12CO/13CO",
+     "method": "radiative transfer model abundances",
+     "evidence": {
+      "page": 9,
+      "location": "Table 6",
+      "quote": "| NML Cyg     | 13                 | >1             | 10 (l)                            |"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved to record 8. 12CO/13CO has 12CO as numerator, so the ratio belongs to the 12CO record; add it there and drop it here. p. 9: '| NML Cyg     | 13                 | >1             | 10 (l)                            |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2009ApJ...690..837M#nml-cyg#3",
@@ -222069,19 +222212,6 @@ window.ATLAS = {
       "location": "Sect. 4.2",
       "quote": "The observed upper limit to AlCl in VY CMa is f ⩽ 5 × 10 -8 , comparable to its maximum predicted concentration."
      }
-    },
-    {
-     "kind": "abundance",
-     "value": "4e-8",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2",
-     "method": "LTE chemistry prediction (Table 2)",
-     "evidence": {
-      "page": 4,
-      "location": "Table 2",
-      "quote": "| AlCl      | ⩽ 5 × 10 -8            | 4 × 10 -8                 |"
-     }
     }
    ],
    "first_detection_claim": false,
@@ -222111,22 +222241,30 @@ window.ATLAS = {
        "page": 3
       },
       "in_quote": true
-     },
-     {
-      "value": "4e-8",
-      "tokens": [
-       "4"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 4
-      },
-      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "4e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "LTE chemistry prediction (Table 2)",
+     "evidence": {
+      "page": 4,
+      "location": "Table 2",
+      "quote": "| AlCl      | ⩽ 5 × 10 -8            | 4 × 10 -8                 |"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "LTE-predicted abundance is a theoretical prediction, not a measurement of this species. p. 4: '| AlCl      | ⩽ 5 × 10 -8            | 4 × 10 -8                 |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2010ApJ...712L..93T#vy-cma#3",
@@ -222148,19 +222286,6 @@ window.ATLAS = {
      "limit": "upper",
      "unit": "relative to H2",
      "method": "radiative transfer model, source size 0.26\"",
-     "evidence": {
-      "page": 4,
-      "location": "Table 2",
-      "quote": "| NaOH      | ⩽ 3 × 10 -9            | 1 × 10 -7                 |"
-     }
-    },
-    {
-     "kind": "abundance",
-     "value": "1e-7",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2",
-     "method": "LTE chemistry prediction (Table 2)",
      "evidence": {
       "page": 4,
       "location": "Table 2",
@@ -222195,22 +222320,30 @@ window.ATLAS = {
        "page": 4
       },
       "in_quote": true
-     },
-     {
-      "value": "1e-7",
-      "tokens": [
-       "10-7"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 4
-      },
-      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "1e-7",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "LTE chemistry prediction (Table 2)",
+     "evidence": {
+      "page": 4,
+      "location": "Table 2",
+      "quote": "| NaOH      | ⩽ 3 × 10 -9            | 1 × 10 -7                 |"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "LTE-predicted abundance is a theoretical prediction, not a measurement of this species. p. 4: '| NaOH      | ⩽ 3 × 10 -9            | 1 × 10 -7                 |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2010ApJ...712L..93T#vy-cma#4",
@@ -222232,19 +222365,6 @@ window.ATLAS = {
      "limit": "upper",
      "unit": "relative to H2",
      "method": "radiative transfer model, source size 0.26\"",
-     "evidence": {
-      "page": 4,
-      "location": "Table 2",
-      "quote": "| KOH       | ⩽ 1 × 10 -9            | 8 × 10 -9                 |"
-     }
-    },
-    {
-     "kind": "abundance",
-     "value": "8e-9",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2",
-     "method": "LTE chemistry prediction (Table 2)",
      "evidence": {
       "page": 4,
       "location": "Table 2",
@@ -222279,22 +222399,30 @@ window.ATLAS = {
        "page": 4
       },
       "in_quote": true
-     },
-     {
-      "value": "8e-9",
-      "tokens": [
-       "8"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 4
-      },
-      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "8e-9",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "LTE chemistry prediction (Table 2)",
+     "evidence": {
+      "page": 4,
+      "location": "Table 2",
+      "quote": "| KOH       | ⩽ 1 × 10 -9            | 8 × 10 -9                 |"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "LTE-predicted abundance is a theoretical prediction, not a measurement of this species. p. 4: '| KOH       | ⩽ 1 × 10 -9            | 8 × 10 -9                 |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2010ApJ...712L..93T#vy-cma#5",
@@ -222316,19 +222444,6 @@ window.ATLAS = {
      "limit": "upper",
      "unit": "relative to H2",
      "method": "radiative transfer model, source size 0.26\"",
-     "evidence": {
-      "page": 4,
-      "location": "Table 2",
-      "quote": "| KCl       | ⩽ 4 × 10 -10           | 6 × 10 -8                 |"
-     }
-    },
-    {
-     "kind": "abundance",
-     "value": "6e-8",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2",
-     "method": "LTE chemistry prediction (Table 2)",
      "evidence": {
       "page": 4,
       "location": "Table 2",
@@ -222363,22 +222478,30 @@ window.ATLAS = {
        "page": 4
       },
       "in_quote": true
-     },
-     {
-      "value": "6e-8",
-      "tokens": [
-       "6"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 4
-      },
-      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "6e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "LTE chemistry prediction (Table 2)",
+     "evidence": {
+      "page": 4,
+      "location": "Table 2",
+      "quote": "| KCl       | ⩽ 4 × 10 -10           | 6 × 10 -8                 |"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "LTE-predicted abundance is a theoretical prediction, not a measurement of this species. p. 4: '| KCl       | ⩽ 4 × 10 -10           | 6 × 10 -8                 |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2010ApJ...712L..93T#vy-cma#6",
@@ -239898,7 +240021,7 @@ window.ATLAS = {
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 3.1",
@@ -239966,7 +240089,14 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "For TiO the first is of the pure rotational transitions; the paper states TiO has been seen in M-type stars at visible wavelengths for decades, so this is not a species-level first. p. 1: 'We report the first detection of pure rotational transitions of TiO and TiO2 at (sub-)millimeter wavelengths towards the red supergiant VYCMa.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2013A&A...551A.113K#vy-cma#2",
@@ -248584,7 +248714,7 @@ window.ATLAS = {
    "region": "point-like central source",
    "facility": "SMA",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 8,
     "location": "Sect. 3",
@@ -248605,7 +248735,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is the first detection of the rotational spectrum of TiO in VY CMa; TiO was known in this source from optical emission bands (Kaminski et al. 2013), so not a species-level first. p. 8: 'including the first detection in this source of the rotational spectrum of TiO and the first astronomical observation of TiO2'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2013ApJS..209...38K#vy-cma#20",
@@ -249862,7 +249999,7 @@ window.ATLAS = {
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 5,
     "location": "Sect. 3.2",
@@ -249906,7 +250043,14 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is the first P-Cyg profile of the SiO 8 um fundamental line; SiO (masers) was long known in VX Sgr. p. 5: 'On the other hand, the SiO line with the P-Cyg profile has been detected for the first time toward VX Sgr.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2014A&A...561A..47O#alf-her#1",
@@ -249920,34 +250064,7 @@ window.ATLAS = {
    "transitions": [],
    "region": "photosphere and possibly extended MOLsphere",
    "facility": "VLT/VISIR",
-   "quantities": [
-    {
-     "kind": "isotopic_ratio",
-     "value": "20",
-     "error": "",
-     "limit": "none",
-     "unit": "28Si/29Si",
-     "method": "adopted MARCS synthetic-spectrum input from Tsuji et al. (1994) SiO first overtone lines",
-     "evidence": {
-      "page": 11,
-      "location": "Sect. 4.2.3",
-      "quote": "For α Ori, α Sco, and α Her, we adopted (logASi, 28 Si/ 29 Si, 28 Si/ 30 Si) = (7.45, 20, 25), (7.44, 13, 25), and (7.26, 20, 29), respectively"
-     }
-    },
-    {
-     "kind": "isotopic_ratio",
-     "value": "29",
-     "error": "",
-     "limit": "none",
-     "unit": "28Si/30Si",
-     "method": "adopted MARCS synthetic-spectrum input from Tsuji et al. (1994) SiO first overtone lines",
-     "evidence": {
-      "page": 10,
-      "location": "Table 2",
-      "quote": "| α Her           | 3293 ± 100 c    | +0.0 ± 1.5 d       | (1.7 +5.8 -1.3 ) × 10 4 c | 5.0 ± 2.0 c     | 3300/0.0/5.0/2.0/+0.0                        | 7.26 i          | 20 i            | 29 i            |"
-     }
-    }
-   ],
+   "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
@@ -249966,33 +250083,46 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 11
     },
-    "values": [
-     {
-      "value": "20",
-      "tokens": [
-       "20"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 11
-      },
-      "in_quote": true
-     },
-     {
-      "value": "29",
-      "tokens": [
-       "29"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 10
-      },
-      "in_quote": true
-     }
-    ]
+    "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "isotopic_ratio",
+     "value": "29",
+     "error": "",
+     "limit": "none",
+     "unit": "28Si/30Si",
+     "method": "adopted MARCS synthetic-spectrum input from Tsuji et al. (1994) SiO first overtone lines",
+     "evidence": {
+      "page": 10,
+      "location": "Table 2",
+      "quote": "| α Her           | 3293 ± 100 c    | +0.0 ± 1.5 d       | (1.7 +5.8 -1.3 ) × 10 4 c | 5.0 ± 2.0 c     | 3300/0.0/5.0/2.0/+0.0                        | 7.26 i          | 20 i            | 29 i            |"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Same: adopted model input, not a measurement. p. 11: 'For α Ori, α Sco, and α Her, we adopted (logASi, 28 Si/ 29 Si, 28 Si/ 30 Si) = (7.45, 20, 25), (7.44, 13, 25), and (7.26, 20, 29), respectively'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "20",
+     "error": "",
+     "limit": "none",
+     "unit": "28Si/29Si",
+     "method": "adopted MARCS synthetic-spectrum input from Tsuji et al. (1994) SiO first overtone lines",
+     "evidence": {
+      "page": 11,
+      "location": "Sect. 4.2.3",
+      "quote": "For α Ori, α Sco, and α Her, we adopted (logASi, 28 Si/ 29 Si, 28 Si/ 30 Si) = (7.45, 20, 25), (7.44, 13, 25), and (7.26, 20, 29), respectively"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Isotope ratio is an adopted input of the synthetic MARCS spectra (from Tsuji et al. 1994), not measured. p. 11: 'For α Ori, α Sco, and α Her, we adopted (logASi, 28 Si/ 29 Si, 28 Si/ 30 Si) = (7.45, 20, 25), (7.44, 13, 25), and (7.26, 20, 29), respectively'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2014A&A...564A..21R#iras-20298+4011#1",
@@ -258400,7 +258530,7 @@ window.ATLAS = {
    "region": "circumstellar envelope (unresolved)",
    "facility": "Herschel SPIRE FTS, Herschel PACS",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -258422,7 +258552,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is first detection of these far-IR/submm lines in LMC evolved stars (class/sample); the abstract claim covers CO only, and H2O masers were known in IRAS 05280-6910. p. 10: 'We have detected far-infrared and sub-millimetre CO and H2O lines from two red-supergiants in the LMC. These are the first detections of these lines in LMC evolved stars.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2016MNRAS.462.2995M#woh-g-64#1",
@@ -259071,7 +259208,7 @@ window.ATLAS = {
    "region": "circumstellar envelope",
    "facility": "APEX SEPIA Band 5",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 4,
     "location": "Sect. 3",
@@ -259092,7 +259229,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is a new detection of the 183 GHz transition in VY CMa; water was already known there in other lines. p. 1: 'We detected the 183 GHz H2O line towards all the stars with peak flux densities >100 Jy, including a new detection from VY CMa.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2017A&A...603A..77H#vy-cma#2",
@@ -260392,19 +260536,6 @@ window.ATLAS = {
       "location": "Sect. 3",
       "quote": "When we apply the above equation to the v = 0 emission towards the three clumps, the field strengths of the three clumps range between 6 G and 80 G."
      }
-    },
-    {
-     "kind": "other",
-     "value": "10",
-     "error": "",
-     "limit": "lower",
-     "unit": "G (magnetic field strength)",
-     "method": "high degree of linear polarization (Western & Watson 1984)",
-     "evidence": {
-      "page": 3,
-      "location": "Sect. 3",
-      "quote": "A theoretical study (Western &Watson 1984) predicts that linearly polarized emission of 50% requires a magnetic field strength greater than 10 G (Western & Watson 1984), which may correspond to a lower limit of the field strength of the CSE of VY CMa."
-     }
     }
    ],
    "first_detection_claim": false,
@@ -260449,22 +260580,30 @@ window.ATLAS = {
        "page": 5
       },
       "in_quote": true
-     },
-     {
-      "value": "10",
-      "tokens": [
-       "10"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 3
-      },
-      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "other",
+     "value": "10",
+     "error": "",
+     "limit": "lower",
+     "unit": "G (magnetic field strength)",
+     "method": "high degree of linear polarization (Western & Watson 1984)",
+     "evidence": {
+      "page": 3,
+      "location": "Sect. 3",
+      "quote": "A theoretical study (Western &Watson 1984) predicts that linearly polarized emission of 50% requires a magnetic field strength greater than 10 G (Western & Watson 1984), which may correspond to a lower limit of the field strength of the CSE of VY CMa."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Theoretical prediction applied speculatively (\"may correspond\"), not a measurement. p. 3: 'A theoretical study (Western &Watson 1984) predicts that linearly polarized emission of 50% requires a magnetic field strength greater than 10 G (Western & Watson 1984), which may correspond to a lower limit of the field strength of the CSE of VY CMa.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2018A&A...609A..25B#vy-cma#1",
@@ -260637,7 +260776,7 @@ window.ATLAS = {
    "region": "inner circumstellar layers close to the star (unresolved in single-dish beam)",
    "facility": "APEX SEPIA Band 9",
    "quantities": [],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -260658,7 +260797,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is a new detection of the 658 GHz (v2=1) H2O line in AH Sco, a transition-level claim. p. 1: 'Five Asymptotic Giant Branch (AGB) stars and one supergiant (AH Sco) are new detections.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2018A&A...609A..25B#ah-sco#2",
@@ -265219,29 +265365,33 @@ window.ATLAS = {
      }
     },
     {
-     "kind": "abundance",
-     "value": "1e-4",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2",
-     "method": "standard [CO]/[H2] assumed for the torus mass estimate",
-     "evidence": {
-      "page": 10,
-      "location": "Sect. 5.4",
-      "quote": "For the torus, a standard [CO]/[H2] abundance of 10�4 yields a mass of 0.07�0.02 M�."
-     }
-    },
-    {
      "kind": "excitation_temperature",
      "value": "500",
      "error": "",
-     "limit": "upper",
+     "limit": "none",
      "unit": "K",
-     "method": "dust equilibrium temperature assumed",
+     "method": "LTE transfer equation solved for the absorbing bullet",
      "evidence": {
-      "page": 11,
-      "location": "Table 1",
-      "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+      "page": 7,
+      "location": "Sect. 4",
+      "quote": "The continuum and excitation temperatures result to be 3390 and 500 K, respectively."
+     },
+     "replaced": {
+      "original": {
+       "kind": "excitation_temperature",
+       "value": "500",
+       "error": "",
+       "limit": "upper",
+       "unit": "K",
+       "method": "dust equilibrium temperature assumed",
+       "evidence": {
+        "page": 11,
+        "location": "Table 1",
+        "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Upper-limit 500 K is from the Peanut row (other record). For the Absorp position the paper solves the transfer equation and gets Tex = 500 K (no limit). p. 7: 'The continuum and excitation temperatures result to be 3390 and 500 K, respectively.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
      }
     }
    ],
@@ -265276,31 +265426,39 @@ window.ATLAS = {
       "in_quote": false
      },
      {
-      "value": "1e-4",
-      "tokens": [
-       "10-4"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 10
-      },
-      "in_quote": false
-     },
-     {
       "value": "500",
       "tokens": [
        "500"
       ],
       "quote": {
        "verdict": "exact",
-       "page": 11
+       "page": 7
       },
       "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "1e-4",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "standard [CO]/[H2] assumed for the torus mass estimate",
+     "evidence": {
+      "page": 10,
+      "location": "Sect. 5.4",
+      "quote": "For the torus, a standard [CO]/[H2] abundance of 10�4 yields a mass of 0.07�0.02 M�."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Assumed standard abundance used to derive the torus mass (and it concerns the torus, not the Absorp position); not a measurement. p. 10: 'For the torus, a standard [CO]/[H2] abundance of 10�4 yields a mass of 0.07�0.02 M�.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2019MNRAS.490.1570B#eta-car#4",
@@ -266007,6 +266165,28 @@ window.ATLAS = {
       "location": "Sect. 5.2",
       "quote": "The torus presents [HCO+ ]/[CO] ratios of � 10 �4"
      }
+    },
+    {
+     "kind": "abundance_ratio",
+     "value": "0.12 - 0.25",
+     "error": "",
+     "limit": "range",
+     "unit": "relative to HCN",
+     "method": "LTE",
+     "evidence": {
+      "page": 11,
+      "location": "Table 1",
+      "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+     },
+     "evidence_max": {
+      "page": 11,
+      "location": "Table 1",
+      "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved from record 11 (HCO+). 0.12-0.25 relative to HCN comes from the torus positions (A, B and a limit for C), not the Absorp non-detection; move to the detected torus HCO+ record (A and B measured: 0.13-0.25). p. 11: '| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    ],
    "first_detection_claim": false,
@@ -266066,6 +266246,22 @@ window.ATLAS = {
        "page": 8
       },
       "in_quote": false
+     },
+     {
+      "value": "0.12 - 0.25",
+      "tokens": [
+       "0.12",
+       "0.25"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 11
+      },
+      "in_quote": false,
+      "quote_max": {
+       "verdict": "exact",
+       "page": 11
+      }
      }
     ]
    },
@@ -266125,9 +266321,26 @@ window.ATLAS = {
       "location": "Table 1",
       "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
      }
+    },
+    {
+     "kind": "abundance_ratio",
+     "value": "18",
+     "error": "",
+     "limit": "lower",
+     "unit": "relative to HCN",
+     "method": "LTE",
+     "evidence": {
+      "page": 11,
+      "location": "Table 1",
+      "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved from record 11 (HCO+). Lower limit >18 relative to HCN belongs to the Peanut (HCO+ detected there), not to the Absorp non-detection; move to the Peanut HCO+ record. p. 11: '| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -266178,11 +266391,29 @@ window.ATLAS = {
        "page": 11
       },
       "in_quote": true
+     },
+     {
+      "value": "18",
+      "tokens": [
+       "18"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 11
+      },
+      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Closest claim is the first direct detection of the HCO+ \"Peanut\" structure; no claim of first HCO+ in eta Car (HCO+ was among species of Loinard et al. 2012 per the text). p. 4: 'To the best of our knowledge, this is the very first direct detection of this structure beyond infrared'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2019MNRAS.490.1570B#eta-car#12",
@@ -266210,51 +266441,23 @@ window.ATLAS = {
       "page": 11,
       "location": "Table 1",
       "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
-     }
-    },
-    {
-     "kind": "abundance_ratio",
-     "value": "0.12 - 0.25",
-     "error": "",
-     "limit": "range",
-     "unit": "relative to HCN",
-     "method": "LTE",
-     "components": "torus positions A and B and clump C, Table 1; the 0.12 lower end is an upper limit (<0.12) from clump C",
-     "evidence": {
-      "page": 11,
-      "location": "Table 1",
-      "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
      },
-     "evidence_max": {
-      "page": 11,
-      "location": "Table 1",
-      "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
-     }
-    },
-    {
-     "kind": "abundance_ratio",
-     "value": "18",
-     "error": "",
-     "limit": "lower",
-     "unit": "relative to HCN",
-     "method": "LTE",
-     "evidence": {
-      "page": 11,
-      "location": "Table 1",
-      "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
-     }
-    },
-    {
-     "kind": "abundance",
-     "value": "1e-8",
-     "error": "",
-     "limit": "none",
-     "unit": "relative to H2",
-     "method": "adopted reference value for the Peanut mass estimate (Pulliam et al. 2011)",
-     "evidence": {
-      "page": 10,
-      "location": "Sect. 5.4",
-      "quote": "by taking a reference value of 10�8 (typically measured in oxygen-rich envelopes, Pulliam et al. 2011)"
+     "replaced": {
+      "original": {
+       "kind": "column_density",
+       "value": "3.4e14",
+       "error": "",
+       "limit": "upper",
+       "unit": "cm-2",
+       "method": "LTE, Tex=500 K",
+       "evidence": {
+        "page": 11,
+        "location": "Table 1",
+        "quote": "| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |"
+       }
+      },
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 gives \"< 3.4\" (10^14 cm-2) for Absorp, so limit must be upper. p. 11: '| Absorp |     500 | (-67, -49)           | < 0:28                | 0.62�0.06              | 0.70�0.05                | < 3:4                    | :::                     | > 2:2                | < 0:55           | 0.89            |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
      }
     },
     {
@@ -266315,44 +266518,6 @@ window.ATLAS = {
       "in_quote": false
      },
      {
-      "value": "0.12 - 0.25",
-      "tokens": [
-       "0.12",
-       "0.25"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 11
-      },
-      "in_quote": false,
-      "quote_max": {
-       "verdict": "exact",
-       "page": 11
-      }
-     },
-     {
-      "value": "18",
-      "tokens": [
-       "18"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 11
-      },
-      "in_quote": true
-     },
-     {
-      "value": "1e-8",
-      "tokens": [
-       "10-8"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 10
-      },
-      "in_quote": false
-     },
-     {
       "value": "0.55",
       "tokens": [
        "0.55"
@@ -266377,7 +266542,66 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "abundance",
+     "value": "1e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "adopted reference value for the Peanut mass estimate (Pulliam et al. 2011)",
+     "evidence": {
+      "page": 10,
+      "location": "Sect. 5.4",
+      "quote": "by taking a reference value of 10�8 (typically measured in oxygen-rich envelopes, Pulliam et al. 2011)"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Adopted reference abundance used to estimate the Peanut mass, not measured here (and for the Peanut, not the Absorp position). p. 10: 'by taking a reference value of 10�8 (typically measured in oxygen-rich envelopes, Pulliam et al. 2011)'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    {
+     "kind": "abundance_ratio",
+     "value": "18",
+     "error": "",
+     "limit": "lower",
+     "unit": "relative to HCN",
+     "method": "LTE",
+     "evidence": {
+      "page": 11,
+      "location": "Table 1",
+      "quote": "| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved to record 10. Lower limit >18 relative to HCN belongs to the Peanut (HCO+ detected there), not to the Absorp non-detection; move to the Peanut HCO+ record. p. 11: '| Peanut |     500 | (-66, +81)           | < 0:56                | < 0:81                 | < 0:87                   | 141:6 � 4:4              | > 250                   | ...                  | > 18             | ...             |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    {
+     "kind": "abundance_ratio",
+     "value": "0.12 - 0.25",
+     "error": "",
+     "limit": "range",
+     "unit": "relative to HCN",
+     "method": "LTE",
+     "components": "torus positions A and B and clump C, Table 1; the 0.12 lower end is an upper limit (<0.12) from clump C",
+     "evidence": {
+      "page": 11,
+      "location": "Table 1",
+      "quote": "| Tor. C |     350 | (-20, +70)           | 0:68 � 0:07           | 3:54 � 0:11            | 2:68 � 0:10              | < 4:6                    | < 6:8                   | 5:2                  | < 0:12           | 1.32            |"
+     },
+     "evidence_max": {
+      "page": 11,
+      "location": "Table 1",
+      "quote": "| Tor. B |     170 | (-90, +20)           | 1:23 � 0:03           | 1:72 � 0:14            | 1:82 � 0:10              | 4:24 � 0:75              | 3:5                     | 1:4                  | 0.25             | 0.94            |"
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved to record 9. 0.12-0.25 relative to HCN comes from the torus positions (A, B and a limit for C), not the Absorp non-detection; move to the detected torus HCO+ record (A and B measured: 0.13-0.25). p. 11: '| Tor. A |     190 | (-35, +0)            | 0:73 � 0:01           | 1:13 � 0:08            | 1:14 � 0:04              | 1:48 � 0:14              | 2:0                     | 1:6                  | 0.13             | 0.99            |'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2020A&A...638A..17O#v838-mon#1",
@@ -271019,6 +271243,23 @@ window.ATLAS = {
       "location": "Sect. 7.3.1",
       "quote": "From CO observations we estimate that the H2 density near the B star is about 10 6 cm"
      }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "80",
+     "error": "",
+     "limit": "upper",
+     "unit": "CO/C18O",
+     "method": "LTE spectral simulation",
+     "evidence": {
+      "page": 4,
+      "location": "Sect. 4",
+      "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved from record 2 (C18O). Ratio has CO as numerator, so it belongs to the CO record (record 0). Kept limit \"upper\" as the paper prints it (logically a non-detection of C18O gives a lower limit on CO/C18O; author may want to check). p. 4: 'The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    ],
    "first_detection_claim": false,
@@ -271095,6 +271336,17 @@ window.ATLAS = {
        "page": 11
       },
       "in_quote": true
+     },
+     {
+      "value": "80",
+      "tokens": [
+       "80"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 4
+      },
+      "in_quote": true
      }
     ]
    },
@@ -271153,21 +271405,7 @@ window.ATLAS = {
    ],
    "region": "",
    "facility": "ALMA Band 6",
-   "quantities": [
-    {
-     "kind": "isotopic_ratio",
-     "value": "80",
-     "error": "",
-     "limit": "upper",
-     "unit": "CO/C18O",
-     "method": "LTE spectral simulation",
-     "evidence": {
-      "page": 4,
-      "location": "Sect. 4",
-      "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
-     }
-    }
-   ],
+   "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 4,
@@ -271186,22 +271424,29 @@ window.ATLAS = {
      "verdict": "exact",
      "page": 4
     },
-    "values": [
-     {
-      "value": "80",
-      "tokens": [
-       "80"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 4
-      },
-      "in_quote": true
-     }
-    ]
+    "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "isotopic_ratio",
+     "value": "80",
+     "error": "",
+     "limit": "upper",
+     "unit": "CO/C18O",
+     "method": "LTE spectral simulation",
+     "evidence": {
+      "page": 4,
+      "location": "Sect. 4",
+      "quote": "The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved to record 0. Ratio has CO as numerator, so it belongs to the CO record (record 0). Kept limit \"upper\" as the paper prints it (logically a non-detection of C18O gives a lower limit on CO/C18O; author may want to check). p. 4: 'The C 18 O is not detected, yielding only an upper limit on the CO/C 18 O ratio of about 80.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2021A&A...655A..32K#v838-mon#4",
@@ -273941,6 +274186,40 @@ window.ATLAS = {
       "location": "Table 3",
       "quote": "|           |      100 |                     4.2 |                      1 |   2.4 |   1.2 |"
      }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "25",
+     "error": "4",
+     "limit": "none",
+     "unit": "CO/13CO J=2-1 line ratio (R12/13)",
+     "method": "line ratio, corrected for filling factor",
+     "evidence": {
+      "page": 7,
+      "location": "Sect. 4.2",
+      "quote": "On the other hand, we measure a 𝑅12�13 of 25 � 4 in C4."
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved from record 1 (13CO). 12CO/13CO line ratio has 12CO as numerator; belongs to the CO record (record 0). p. 7: 'On the other hand, we measure a 𝑅12�13 of 25 � 4 in C4.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "30",
+     "error": "",
+     "limit": "none",
+     "unit": "N(CO)/N(13CO)",
+     "method": "RADEX column densities",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 4.2",
+      "quote": "which yields an isotopic ratio of � 30."
+     },
+     "added": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved from record 1 (13CO). N(CO)/N(13CO) has CO as numerator; belongs to the CO record (record 0). p. 8: 'which yields an isotopic ratio of � 30.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
     }
    ],
    "first_detection_claim": false,
@@ -274034,6 +274313,28 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       }
+     },
+     {
+      "value": "25",
+      "tokens": [
+       "25"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     },
+     {
+      "value": "30",
+      "tokens": [
+       "30"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
      }
     ]
    },
@@ -274069,19 +274370,6 @@ window.ATLAS = {
      }
     },
     {
-     "kind": "isotopic_ratio",
-     "value": "25",
-     "error": "4",
-     "limit": "none",
-     "unit": "CO/13CO J=2-1 line ratio (R12/13)",
-     "method": "line ratio, corrected for filling factor",
-     "evidence": {
-      "page": 7,
-      "location": "Sect. 4.2",
-      "quote": "On the other hand, we measure a 𝑅12�13 of 25 � 4 in C4."
-     }
-    },
-    {
      "kind": "kinetic_temperature",
      "value": "50",
      "error": "",
@@ -274092,19 +274380,6 @@ window.ATLAS = {
       "page": 8,
       "location": "Sect. 4.2",
       "quote": "We find that the model that best fits the observations is that with 𝑇k = 50 K"
-     }
-    },
-    {
-     "kind": "isotopic_ratio",
-     "value": "30",
-     "error": "",
-     "limit": "none",
-     "unit": "N(CO)/N(13CO)",
-     "method": "RADEX column densities",
-     "evidence": {
-      "page": 8,
-      "location": "Sect. 4.2",
-      "quote": "which yields an isotopic ratio of � 30."
      }
     }
    ],
@@ -274139,31 +274414,9 @@ window.ATLAS = {
       "in_quote": false
      },
      {
-      "value": "25",
-      "tokens": [
-       "25"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 7
-      },
-      "in_quote": true
-     },
-     {
       "value": "50",
       "tokens": [
        "50"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 8
-      },
-      "in_quote": true
-     },
-     {
-      "value": "30",
-      "tokens": [
-       "30"
       ],
       "quote": {
        "verdict": "exact",
@@ -274174,7 +274427,43 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+   "dropped_quantities": [
+    {
+     "kind": "isotopic_ratio",
+     "value": "30",
+     "error": "",
+     "limit": "none",
+     "unit": "N(CO)/N(13CO)",
+     "method": "RADEX column densities",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 4.2",
+      "quote": "which yields an isotopic ratio of � 30."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved to record 0. N(CO)/N(13CO) has CO as numerator; belongs to the CO record (record 0). p. 8: 'which yields an isotopic ratio of � 30.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "25",
+     "error": "4",
+     "limit": "none",
+     "unit": "CO/13CO J=2-1 line ratio (R12/13)",
+     "method": "line ratio, corrected for filling factor",
+     "evidence": {
+      "page": 7,
+      "location": "Sect. 4.2",
+      "quote": "On the other hand, we measure a 𝑅12�13 of 25 � 4 in C4."
+     },
+     "dropped": {
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Moved to record 0. 12CO/13CO line ratio has 12CO as numerator; belongs to the CO record (record 0). p. 7: 'On the other hand, we measure a 𝑅12�13 of 25 � 4 in C4.'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+     }
+    }
+   ]
   },
   {
    "id": "2022A&A...660A..94G#ah-sco#1",
@@ -294707,7 +294996,7 @@ window.ATLAS = {
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 4,
     "location": "Sect. 3.1",
@@ -294774,7 +295063,14 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "first_detection_claim": {
+     "original": true,
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Claim is first detection of the FUV electronic (A-X) CO bands; CO was already known in Antares from IR first-overtone lines (Ohnaka et al.). p. 4: 'Figures 1 and 2 clearly show the electronic CO absorption bands in Antares for the first time'. Round 2 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round2.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2026ApJ..1002...80H#alf-sco#2",
