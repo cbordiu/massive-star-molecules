@@ -138,6 +138,23 @@ class Amend(unittest.TestCase):
                                                   "dropped": {"by": "me", "reason": "only a blend on a NaCl line"}}])
         self.assertEqual((entry["record"], entry["species"], entry["new"]), (1, "SiS", None))
 
+    def test_parameter_field_keeps_the_extractors_value(self):
+        sp = {"target": "Star A", "param": "expansion_velocity", "value": "-14.1", "unit": "km s-1", "limit": "none",
+              "numeric": -14.1, "origin": "this_paper", "cited": "", "note": ""}
+        ext = {"stellar_parameters": [sp]}
+        amend.amend_parameter(ext, 0, "note", "infall (contraction) velocity of the SiO maser zone", "me", "r")
+        amend.amend_parameter(ext, 0, "numeric", "null", "me", "not an expansion")
+        self.assertEqual((sp["numeric"], sp["amended_fields"]["numeric"]["original"]), (None, -14.1))
+        with self.assertRaises(jsonschema.ValidationError):
+            amend.amend_parameter(ext, 0, "param", "infall_velocity", "me", "r")  # not a kind of the contract
+        with self.assertRaises(ValueError):
+            amend.amend_parameter(ext, 0, "origin", "adopted", "me", "r")
+
+    def test_first_detection_flag(self):
+        rec = {**record(), "first_detection_claim": True}
+        amend.amend_field(rec, "first_detection_claim", False, "me", "a first for one band, not the species")
+        self.assertEqual((rec["first_detection_claim"], rec["amended_fields"]["first_detection_claim"]["original"]), (False, True))
+
     def test_dropped_parameter_keeps_the_extractors_value_and_reason(self):
         sp = {"target": "Star A", "param": "current_mass", "value": "0.008-0.03", "unit": "M_sun", "limit": "range",
               "numeric": 0.019, "origin": "this_paper", "cited": "", "note": "mass of outer photosphere"}

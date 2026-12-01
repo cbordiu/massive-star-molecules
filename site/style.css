@@ -789,3 +789,4 @@ table.co-grid td.co-empty { border-bottom-color: transparent; }
 .tr-ocr { background: color-mix(in srgb, var(--accent) 40%, var(--surface)); border: 1.5px solid var(--accent); }
 .tr-ocrlocal { background: var(--warning); }
 @media (max-width: 640px) { .tr-row { grid-template-columns: 1fr; } .tr-legend { grid-column: 1; } }
+.mol-first { display: block; margin-top: 4px; color: var(--accent); }

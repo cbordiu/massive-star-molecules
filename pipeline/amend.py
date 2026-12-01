@@ -21,6 +21,8 @@ always shows what the extractor said and what the integrator changed:
   against the contract's search schema, appended to `observations` and marked `added`;
 - a record dropped (e.g. a species the paper names only as a blend on another line): it moves, with
   the reason, to the extraction's `dropped_records`; the records after it move up one index;
+- a cited stellar parameter's field (kind, value, unit, limit, numeric or note, e.g. an infall velocity
+  filed as an expansion velocity): the old value is preserved in the parameter's `amended_fields`;
 - a cited stellar parameter dropped (e.g. a gas layer's mass filed as the star's mass, with no kind in
   the contract that fits): it moves, with the reason, to the extraction's `dropped_parameters`;
 - the eligibility decision changed (e.g. gas the paper does not tie to the star, EX-ISM): checked
@@ -36,6 +38,8 @@ Usage:
     python pipeline/amend.py FILE --add-observation '{"targets": ...}' --reason "..."
     python pipeline/amend.py FILE --set-observation SEARCH_INDEX FIELD=VALUE --reason "..."
     python pipeline/amend.py FILE --drop-parameter PARAMETER_INDEX --reason "..."
+    python pipeline/amend.py FILE --set-parameter PARAMETER_INDEX FIELD=VALUE --reason "..."
+--set first_detection_claim takes true or false; --set-parameter numeric takes a number or null.
     python pipeline/amend.py FILE --drop-record RECORD_INDEX --reason "..."
     python pipeline/amend.py FILE --set-eligibility '{"decision": "exclude", ...}' --reason "..."
 --set transitions and --set observations take a JSON list, e.g. --set 'transitions=["616-523"]',
@@ -54,9 +58,10 @@ import jsonschema
 LOG = Path(__file__).resolve().parent.parent / "extractions" / "integration_log.jsonl"
 SCHEMA = Path(__file__).resolve().parent / "schema.json"
 # record fields an amendment may correct; anything else is a re-extraction
-FIELDS = ("species", "status", "emission", "transitions", "facility", "observations")
+FIELDS = ("species", "status", "emission", "transitions", "facility", "observations", "first_detection_claim")
+PARAM_FIELDS = ("param", "value", "unit", "limit", "numeric", "note")  # stellar-parameter fields an amendment may correct
 SEARCH_FIELDS = ("spectral_coverage", "facility", "sensitivity", "beam", "targets")  # search fields an amendment may correct
-JSON_FIELDS = ("transitions", "observations")  # given on the command line as JSON
+JSON_FIELDS = ("transitions", "observations", "first_detection_claim")  # given on the command line as JSON
 
 
 def amend_quote(rec: dict, quantity: int | None, use_max: bool, quote: str, by: str, reason: str) -> dict:
@@ -154,6 +159,23 @@ def drop_record(ext: dict, index: int, by: str, reason: str) -> dict:
     return {"record": index, "species": old["species"], "field": "record", "old": old, "new": None}
 
 
+def amend_parameter(ext: dict, index: int, field: str, value, by: str, reason: str) -> dict:
+    if field not in PARAM_FIELDS:
+        raise ValueError(f"--set-parameter amends only {', '.join(PARAM_FIELDS)}, not {field!r}")
+    if field == "numeric" and isinstance(value, str):
+        value = json.loads(value)
+    item = json.loads(SCHEMA.read_text())["properties"]["stellar_parameters"]["items"]["properties"][field]
+    jsonschema.validate(value, item)
+    sp = ext["stellar_parameters"][index]
+    old = sp.get(field)
+    if old == value:
+        raise ValueError(f"{field} is already {value!r}")
+    prev = sp.setdefault("amended_fields", {}).get(field, {})
+    sp["amended_fields"][field] = {"original": prev.get("original", old), "by": by, "reason": reason}
+    sp[field] = value
+    return {"record": None, "species": None, "parameter": index, "field": field, "old": old, "new": value}
+
+
 def drop_parameter(ext: dict, index: int, by: str, reason: str) -> dict:
     old = ext["stellar_parameters"].pop(index)
     ext.setdefault("dropped_parameters", []).append({**old, "dropped": {"by": by, "reason": reason}})
@@ -188,6 +210,8 @@ def main() -> None:
                       help=f"correct a search field ({', '.join(SEARCH_FIELDS)}; no RECORD_INDEX)")
     what.add_argument("--drop-record", metavar="RECORD_INDEX", type=int,
                       help="drop a record that should not exist (no positional RECORD_INDEX)")
+    what.add_argument("--set-parameter", nargs=2, metavar=("PARAMETER_INDEX", "FIELD=VALUE"),
+                      help=f"correct a stellar parameter's field ({', '.join(PARAM_FIELDS)}; no RECORD_INDEX)")
     what.add_argument("--drop-parameter", metavar="PARAMETER_INDEX", type=int,
                       help="drop a cited stellar parameter (index into stellar_parameters; no RECORD_INDEX)")
     what.add_argument("--set-eligibility", metavar="JSON", help="change the eligibility decision (no RECORD_INDEX)")
@@ -198,7 +222,8 @@ def main() -> None:
     path = Path(args.file)
     data = json.loads(path.read_text())
     ext = data["extraction"]
-    paper_level = (bool(args.add_record or args.add_observation or args.set_observation or args.set_eligibility)
+    paper_level = (bool(args.add_record or args.add_observation or args.set_observation or args.set_parameter
+                        or args.set_eligibility)
                    or args.drop_parameter is not None or args.drop_record is not None)
     if paper_level != (args.record is None):
         ap.error("--add-record, --add-observation, --set-observation, --drop-record, --drop-parameter and "
@@ -210,6 +235,8 @@ def main() -> None:
                      else amend_search(ext, int(args.set_observation[0]), *split_field(ap, args.set_observation[1]),
                                        args.by, args.reason) if args.set_observation
                      else drop_parameter(ext, args.drop_parameter, args.by, args.reason) if args.drop_parameter is not None
+                     else amend_parameter(ext, int(args.set_parameter[0]), *split_field(ap, args.set_parameter[1]),
+                                          args.by, args.reason) if args.set_parameter
                      else drop_record(ext, args.drop_record, args.by, args.reason) if args.drop_record is not None
                      else set_eligibility(ext, json.loads(args.set_eligibility), args.by, args.reason))
         except (ValueError, IndexError, jsonschema.ValidationError) as e:

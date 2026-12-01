@@ -32,6 +32,11 @@
   const scanTag = (p) => SCAN[p?.text_source] ? `<span class="badge neutral" title="${esc(SCAN[p.text_source].tip)}">${SCAN[p.text_source].label}</span>` : "";
   const EMISSION = { thermal: "Thermal lines", maser: "Maser lines only", thermal_and_maser: "Thermal and maser lines" };
   const emissionOf = (r) => r.emission || "thermal";
+  // The papers that claim the first detection of a species in a star (the paper's claim, not checked against earlier records).
+  const firstClaimHTML = (recs) => {
+    const by = [...new Set(recs.filter((r) => r.first_detection_claim).map((r) => paperOf[r.bibcode]?.label || r.bibcode))];
+    return by.length ? `<span class="mol-first small">First detection claimed by ${by.map(esc).join(", ")}</span>` : "";
+  };
   const maserTag = (r) => emissionOf(r) === "thermal" ? "" : ` <span class="pill pill-sm" title="${EMISSION[emissionOf(r)]}">${emissionOf(r) === "maser" ? "maser" : "+ maser"}</span>`;
   const KIND = {
     column_density: "N", abundance: "X", excitation_temperature: "T<sub>ex</sub>", rotational_temperature: "T<sub>rot</sub>",
@@ -1041,7 +1046,7 @@
               ${p.text_source === "scan_ocr" || p.text_source === "scan_ocr_local" ? `<div class="small amend">${esc(SCAN[p.text_source].tip)}</div>` : ""}
               ${r.evidence.amended ? `<div class="small amend">Quote amended during integration: ${esc(r.evidence.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(r.evidence.original_quote)}”</span></div>` : ""}
               ${r.added ? `<div class="small amend">Record added during integration by ${esc(r.added.by)} (the extractor left it out): ${esc(r.added.reason)}</div>` : ""}
-              ${Object.entries(r.amended_fields || {}).map(([f, a]) => `<div class="small amend">${{ species: "Species", status: "Status", emission: "Emission", transitions: "Transitions", facility: "Facility", observations: "Searches" }[f] || esc(f)} corrected during integration by ${esc(a.by)}: ${esc(a.reason)}<br><span class="muted">Extractor’s original: ${a.original === "" && f === "emission" ? "none (a record made before maser lines were flagged, read as thermal)" : esc([].concat(a.original).join("; "))}</span></div>`).join("")}
+              ${Object.entries(r.amended_fields || {}).map(([f, a]) => `<div class="small amend">${{ species: "Species", status: "Status", emission: "Emission", transitions: "Transitions", facility: "Facility", observations: "Searches", first_detection_claim: "First-detection claim" }[f] || esc(f)} corrected during integration by ${esc(a.by)}: ${esc(a.reason)}<br><span class="muted">Extractor’s original: ${a.original === "" && f === "emission" ? "none (a record made before maser lines were flagged, read as thermal)" : esc([].concat(a.original).join("; "))}</span></div>`).join("")}
               ${(r.dropped_quantities || []).map((x) => `<div class="small amend">Value removed during integration by ${esc(x.dropped.by)}: ${esc(x.dropped.reason)}<br><span class="muted">Extractor’s value: ${esc(x.kind.replace(/_/g, " "))} ${esc(x.value)} ${esc(x.unit)}</span></div>`).join("")}
               <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:13px">
                 ${pdf ? `<a href="${esc(pdf)}" target="_blank" rel="noopener">Open page ${esc(page)} in the arXiv PDF ↗</a>` : ""}
@@ -1088,7 +1093,7 @@
         </td></tr>`;
       return `<tr class="rec" tabindex="0" aria-expanded="false">
         ${showSpecies ? `<td><a class="sp" href="#/molecule/${encodeURIComponent(r.species)}" onclick="event.stopPropagation()">${sp(r.species).html}</a>${r.variant ? ` <span class="muted small">${esc(r.variant)}</span>` : ""}</td>` : ""}
-        <td><span class="status-cell">${glyph(r.status)}${esc(STATUS_SHORT[r.status])}</span>${maserTag(r)}</td>
+        <td><span class="status-cell">${glyph(r.status)}${esc(STATUS_SHORT[r.status])}</span>${maserTag(r)}${r.first_detection_claim ? ` <span class="pill pill-sm" title="The paper claims the first detection of this species in this star">1st</span>` : ""}</td>
         <td class="num">${shown}</td>
         <td>${esc(r.facility) || "—"}</td>
         <td style="white-space:nowrap"><a href="#/papers" onclick="event.stopPropagation()">${esc(p.label)}</a></td>
@@ -1282,6 +1287,7 @@
       return `<div class="f-entry">
           <div>${value} <span class="muted small">· <a href="${ads}" target="_blank" rel="noopener">${esc(paper?.label || p.bibcode)} ↗</a>${origin ? ` · ${origin}` : ""}${paramOk(p) ? "" : ` · <span class="badge warn">${ICON.warn}number not found in paper</span>`}</span></div>
           ${p.note ? `<div class="small muted">${esc(p.note)}</div>` : ""}
+          ${Object.entries(p.amended_fields || {}).map(([f, a]) => `<div class="small amend">${esc(f)} corrected during integration by ${esc(a.by)}: ${esc(a.reason)}<br><span class="muted">Extractor’s original: ${esc(a.original === null ? "none" : String(a.original))}</span></div>`).join("")}
           ${p.evidence ? `<blockquote class="quote small-quote">${esc(p.evidence.quote)}</blockquote>` : ""}
         </div>`;
     }).join("");
@@ -1426,6 +1432,7 @@
               <span class="mol-formula">${pm ? pm.html : esc(e.parent)}</span>
               <span class="mol-name">${esc(pm?.name || NAMES_FALLBACK(e.parent))}</span>
               <span class="mol-meta">${glyph(st)}${STATUS_SHORT[st]} · ${plural(papers(e), "paper")}${e.main ? "" : ' · <span class="muted">isotopologues only</span>'}</span>
+              ${firstClaimHTML(e.main ? e.main.records : [])}
             </button>
             ${e.isos.length ? `<div class="mol-isos">${e.isos.map((i) => `<button class="iso chip-like ${i.status}" data-species="${esc(i.key)}" aria-pressed="false" title="${esc(STATUS_SHORT[i.status])} · ${plural(i.papers.size, "paper")}">${glyph(i.status)}<span>${sp(i.key).html}</span></button>`).join("")}</div>` : ""}
           </div>`;
