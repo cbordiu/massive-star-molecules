@@ -141,3 +141,14 @@ audit had claimed the opposite.
 | C29 | 2025A&A...698A.179D | search 2 · IRAM 30m OTF map (short spacings) | no change | No frequencies, sensitivity or beam are given for the IRAM 30m map, so the lines listed are all the paper states. Records 12CO, 13CO, SO, SO2 already use it; no others should. | “To provide additional information on large-scale extended structure for the CO, 13 CO, SO2, and SO lines, short-spacing observations from the IRAM 30m telescope using an on-thefly map were combined with the NOEMA observations” (p. 2) | high | **—** |
 | C30 | 2026ApJ...999L..25D | search 0 · JWST NIRSpec (G140H, G235H, G395H) | no change | The paper gives no wavelength range per grating. The molecular absorption is in G395H (4-5 µm; 'no significant absorption is detected at shorter wavelengths'), but that is within this single search; records CO, 13CO, H2O, CO2, SO2 correctly use it. | “The NIRSpec observations consisted of a medium resolution R ∼ 3000 spectrum obtained in the G140H, G235H and G395H gratings.” (p. 2) | high | **—** |
 | C31 | 2026ApJ..1002...80H | search 1 · HST-STIS E140M (FUV, ASTRAL archival) | no change | The paper gives no wavelength range for the Betelgeuse E140M spectrum, only 'FUV'; empty coverage stays. Betelgeuse CO record correctly uses it. | “The E140M FUV 0.2 × 0.2 aperture spectrum was obtained on MJD 55599.473.” (p. 3) | high | **—** |
+
+## Outcome (cbordiu, 2026-12-01)
+
+Applied, 36 `amend.py` calls logged in `extractions/integration_log.jsonl`: the 22 rows marked
+*apply*; the four CO records with cited lines (B10–B13) trimmed to each paper's own lines
+(lines cited from other work and only compared with the paper's model are not its
+transitions); Betelgeuse 28SiO (A2) `thermal_and_maser`; HNC (A9) removed, as a rejected
+assignment of the 165.60 µm line, not a search, and the rejected H3O+ K=0, J=5-4 dropped from
+the H3O+ record for the same reason. Kept as extracted: the SiO emission of KW Sgr, AH Sco
+and VX Sgr (A3–A5; the paper's maser statement is for the whole sample), and VY CMa's SiO
+record in 2018A&A...609A..25B (A1). Records 1,861 → 1,855.
