@@ -205,7 +205,7 @@
      "VY CMa"
     ],
     "facility": "CTIO 4-m echelle spectrograph",
-    "spectral_coverage": "45000 to 18000 incompletely",
+    "spectral_coverage": "λ5000 to λ8000 incompletely",
     "sensitivity": "",
     "beam": "",
     "evidence": {
@@ -216,6 +216,13 @@
     "audit": {
      "verdict": "exact",
      "page": 1
+    },
+    "amended_fields": {
+     "spectral_coverage": {
+      "original": "45000 to 18000 incompletely",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Text layer is damaged; the page image prints 'the spectra cover the region of λ5000 to λ8000 incompletely' (Å). Only coverage needs fixing; facility, records fine. p. 1: 'The spectra cover the region of 45000 to 18000 incompletely'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

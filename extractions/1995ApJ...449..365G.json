@@ -271,8 +271,7 @@
     "status": "detected",
     "emission": "maser",
     "transitions": [
-     "J = 1-0, v = 1",
-     "J = 2-1, v = 1"
+     "J = 1-0, v = 1"
     ],
     "region": "ringlike maser shell of radius ~1.3 R* in the extended atmosphere, inside the dust shell; strongest emission from a redshifted southern cluster",
     "facility": "VLBA",
@@ -292,6 +291,16 @@
       "page": 4
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "J = 1-0, v = 1",
+       "J = 2-1, v = 1"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Only the 7 mm J=1-0 v=1 VLBA data are the paper's imaged data (search 0); the v=1 J=2-1 observation is mentioned in passing without any analysis, so it should not be a listed transition. p. 5: 'recent VLBI observations by us at 3 mm wavelength of the J = 2 1, v = 1 transition'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

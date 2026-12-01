@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-12-01T14:58:10+00:00",
+ "generated": "2026-12-01T16:43:07+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -104614,7 +104614,7 @@ window.ATLAS = {
         "VY CMa"
        ],
        "facility": "CTIO 4-m echelle spectrograph",
-       "spectral_coverage": "45000 to 18000 incompletely",
+       "spectral_coverage": "λ5000 to λ8000 incompletely",
        "sensitivity": "",
        "beam": "",
        "evidence": {
@@ -104626,8 +104626,20 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "45000 to 18000 incompletely",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Text layer is damaged; the page image prints 'the spectra cover the region of λ5000 to λ8000 incompletely' (Å). Only coverage needs fixing; facility, records fine. p. 1: 'The spectra cover the region of 45000 to 18000 incompletely'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
+       "ghz": [
+        [
+         374740.572,
+         599584.916
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -106799,12 +106811,10 @@ window.ATLAS = {
       {
        "targets": [
         "HR Car",
-        "He 3-1359",
-        "CPD -57°2874",
-        "CPD -52°9243"
+        "He 3-1359"
        ],
        "facility": "AAT FIGS (H and K)",
-       "spectral_coverage": "H and K windows",
+       "spectral_coverage": "H, 1.473-1.815 µm; K, 2.021-2.414 µm",
        "sensitivity": "",
        "beam": "",
        "evidence": {
@@ -106816,17 +106826,34 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 11
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "H and K windows",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Table 1 footnote defines the H and K scan ranges (page image: H, 1.473-1.815 µm; K, 2.021-2.414 µm); FIGS spectra are listed in Table 1 as 'K(FIGS)' or 'H, K(FIGS)'. Per Table 1 the FIGS stars are HR Car, HD 316825, CD -42 11721, He 3-1359 and HD 326823, so the search's target list (which includes CPD -52 9243 and CPD -57 2874) looks wrong, but targets cannot be set via these fields; the CPD records correctly use only search 0. Record 7 (HR Car H2 not detected): Sect. 'Lines Not Detected' says H2 'is not seen in any of our spectra', and HR Car has a FIGS K spectrum, so add search 1 (He 3-1359 H2 already has [0,1]). p. 7: 'a Spectral scans: J, 1.056-1.346 /un. H, 1.473-1.815 /un. K, 2.021 2.414 /un.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "targets": {
+         "original": [
+          "HR Car",
+          "He 3-1359",
+          "CPD -57°2874",
+          "CPD -52°9243"
+         ],
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Table 1 (p. 7, read on the scan): FIGS spectra ('K(FIGS)', 'H, K(FIGS)') only for HR Car, HD 316825, CD -42 11721, He 3-1359 and HD 326823; none for CPD -52 9243 or CPD -57 2874. Of these, HR Car and He 3-1359 are targets of the atlas. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         166551.366,
-         199861.639
+         165174.908,
+         203525.09
         ],
         [
-         122364.269,
-         153739.722
+         124189.088,
+         148338.673
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -106883,39 +106910,6 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": []
-      },
-      {
-       "targets": [
-        "HR Car",
-        "He 3-1359",
-        "CPD -57°2874",
-        "CPD -52°9243"
-       ],
-       "facility": "AAT FIGS (H and K)",
-       "spectral_coverage": "H and K windows",
-       "sensitivity": "",
-       "beam": "",
-       "evidence": {
-        "page": 11,
-        "location": "Fig. 3 caption",
-        "quote": "Spectra in the H and K windows obtained with FIGS on the AAT."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 11
-       },
-       "ghz": [
-        [
-         166551.366,
-         199861.639
-        ],
-        [
-         122364.269,
-         153739.722
-        ]
-       ],
-       "ghz_from": "band",
-       "telescopes": []
       }
      ],
      "has_coverage": true,
@@ -106970,39 +106964,6 @@ window.ATLAS = {
         ]
        ],
        "ghz_from": "text",
-       "telescopes": []
-      },
-      {
-       "targets": [
-        "HR Car",
-        "He 3-1359",
-        "CPD -57°2874",
-        "CPD -52°9243"
-       ],
-       "facility": "AAT FIGS (H and K)",
-       "spectral_coverage": "H and K windows",
-       "sensitivity": "",
-       "beam": "",
-       "evidence": {
-        "page": 11,
-        "location": "Fig. 3 caption",
-        "quote": "Spectra in the H and K windows obtained with FIGS on the AAT."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 11
-       },
-       "ghz": [
-        [
-         166551.366,
-         199861.639
-        ],
-        [
-         122364.269,
-         153739.722
-        ]
-       ],
-       "ghz_from": "band",
        "telescopes": []
       }
      ],
@@ -107118,12 +107079,10 @@ window.ATLAS = {
       {
        "targets": [
         "HR Car",
-        "He 3-1359",
-        "CPD -57°2874",
-        "CPD -52°9243"
+        "He 3-1359"
        ],
        "facility": "AAT FIGS (H and K)",
-       "spectral_coverage": "H and K windows",
+       "spectral_coverage": "H, 1.473-1.815 µm; K, 2.021-2.414 µm",
        "sensitivity": "",
        "beam": "",
        "evidence": {
@@ -107135,17 +107094,34 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 11
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "H and K windows",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Table 1 footnote defines the H and K scan ranges (page image: H, 1.473-1.815 µm; K, 2.021-2.414 µm); FIGS spectra are listed in Table 1 as 'K(FIGS)' or 'H, K(FIGS)'. Per Table 1 the FIGS stars are HR Car, HD 316825, CD -42 11721, He 3-1359 and HD 326823, so the search's target list (which includes CPD -52 9243 and CPD -57 2874) looks wrong, but targets cannot be set via these fields; the CPD records correctly use only search 0. Record 7 (HR Car H2 not detected): Sect. 'Lines Not Detected' says H2 'is not seen in any of our spectra', and HR Car has a FIGS K spectrum, so add search 1 (He 3-1359 H2 already has [0,1]). p. 7: 'a Spectral scans: J, 1.056-1.346 /un. H, 1.473-1.815 /un. K, 2.021 2.414 /un.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "targets": {
+         "original": [
+          "HR Car",
+          "He 3-1359",
+          "CPD -57°2874",
+          "CPD -52°9243"
+         ],
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Table 1 (p. 7, read on the scan): FIGS spectra ('K(FIGS)', 'H, K(FIGS)') only for HR Car, HD 316825, CD -42 11721, He 3-1359 and HD 326823; none for CPD -52 9243 or CPD -57 2874. Of these, HR Car and He 3-1359 are targets of the atlas. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         166551.366,
-         199861.639
+         165174.908,
+         203525.09
         ],
         [
-         122364.269,
-         153739.722
+         124189.088,
+         148338.673
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -107496,9 +107472,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -107508,13 +107484,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -107557,9 +107545,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -107569,13 +107557,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -107618,9 +107618,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -107630,13 +107630,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -107679,9 +107691,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -107691,13 +107703,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -107740,9 +107764,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -107752,13 +107776,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -107801,9 +107837,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -107813,13 +107849,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -107862,9 +107910,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -107874,13 +107922,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -107923,9 +107983,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -107935,13 +107995,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -107984,9 +108056,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -107996,13 +108068,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -108045,9 +108129,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -108057,13 +108141,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -108106,9 +108202,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -108118,13 +108214,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -108167,9 +108275,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -108179,13 +108287,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -108228,9 +108348,9 @@ window.ATLAS = {
         "HD 269599s"
        ],
        "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-       "spectral_coverage": "2.0-2.4 pm",
+       "spectral_coverage": "2.0-2.4 µm",
        "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-       "beam": "3\"5 or 5'.'9 square aperture",
+       "beam": "3″.5 or 5″.9 square aperture",
        "evidence": {
         "page": 3,
         "location": "Sect. II b",
@@ -108240,13 +108360,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 3
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "2.0-2.4 pm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "3\"5 or 5'.'9 square aperture",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
-         122364.269,
-         153739.722
+         124913.524,
+         149896.229
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": []
       }
      ],
@@ -113195,7 +113327,7 @@ window.ATLAS = {
         "VX Sgr"
        ],
        "facility": "VLBA",
-       "spectral_coverage": "SiO (J = 1 + 0 v = 1)",
+       "spectral_coverage": "SiO (J = 1 → 0 v = 1)",
        "sensitivity": "",
        "beam": "",
        "evidence": {
@@ -113207,8 +113339,20 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 1
        },
-       "ghz": [],
-       "ghz_from": "",
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "SiO (J = 1 + 0 v = 1)",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image shows the transition as 'J = 1 → 0 v = 1' (the text layer's '+' is the arrow). The paper gives no frequency or sensitivity, so the lines tuned are the coverage. p. 1: 'SiO (J = 1 + 0 v = 1) maser emission lies in the extended stellar atmosphere'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
+       "ghz": [
+        [
+         43.424,
+         43.424
+        ]
+       ],
+       "ghz_from": "lines",
        "telescopes": [
         "VLBA"
        ]
@@ -124252,9 +124396,9 @@ window.ATLAS = {
         "η Carinae"
        ],
        "facility": "HST STIS E140M",
-       "spectral_coverage": "1150-1700 8",
+       "spectral_coverage": "1150-1700 Å",
        "sensitivity": "",
-       "beam": "0B03",
+       "beam": "~0″.03 spatial resolution (apertures 0″.2×0″.2 or 0″.3×0″.2)",
        "evidence": {
         "page": 2,
         "location": "Sect. 2",
@@ -124264,8 +124408,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "1150-1700 8",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image prints '1150-1700 Å' ('8' is OCR for Å). Beam: the page prints 'high spatial resolving power (~0″.03)' and apertures 0″.2×0″.2 or 0″.3×0″.2 (OCR '0B03'). H2 (Lyman-band lines, 1240-1700 Å) belongs to E140M, record 0 correct. Note: record 1 (CO not detected) has no support anywhere in the text (no mention of CO), so it may deserve a separate check. p. 2: 'This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "0B03",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image prints '1150-1700 Å' ('8' is OCR for Å). Beam: the page prints 'high spatial resolving power (~0″.03)' and apertures 0″.2×0″.2 or 0″.3×0″.2 (OCR '0B03'). H2 (Lyman-band lines, 1240-1700 Å) belongs to E140M, record 0 correct. Note: record 1 (CO not detected) has no support anywhere in the text (no mention of CO), so it may deserve a separate check. p. 2: 'This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
+       "ghz": [
+        [
+         1763485.047,
+         2606890.939
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": [
         "HST"
        ]
@@ -124275,9 +124436,9 @@ window.ATLAS = {
         "η Carinae"
        ],
        "facility": "HST STIS E230M",
-       "spectral_coverage": "1650-2360 8",
+       "spectral_coverage": "1650-2360 Å",
        "sensitivity": "",
-       "beam": "0B03",
+       "beam": "~0″.03 spatial resolution (apertures 0″.2×0″.2 or 0″.3×0″.2)",
        "evidence": {
         "page": 2,
         "location": "Sect. 2",
@@ -124287,8 +124448,25 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "1650-2360 8",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image prints '1650-2360 Å'; beam as for search 0 (OCR '0B03' = ~0″.03 resolution, apertures 0″.2×0″.2 or 0″.3×0″.2). The H2 Lyman bands lie in 1240-1700 Å (E140M), and no species is tied to E230M, so no record uses it. p. 2: 'This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "0B03",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image prints '1650-2360 Å'; beam as for search 0 (OCR '0B03' = ~0″.03 resolution, apertures 0″.2×0″.2 or 0″.3×0″.2). The H2 Lyman bands lie in 1240-1700 Å (E140M), and no species is tied to E230M, so no record uses it. p. 2: 'This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
+       "ghz": [
+        [
+         1270307.025,
+         1816923.988
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": [
         "HST"
        ]
@@ -128776,7 +128954,7 @@ window.ATLAS = {
         "VY CMa"
        ],
        "facility": "ARO 12-m telescope and Sub-Millimeter Telescope (SMT; ALMA Band 6 prototype receiver)",
-       "spectral_coverage": "1, 2 and 3mm (75270GHz)",
+       "spectral_coverage": "1, 2 and 3 mm (75–270 GHz)",
        "sensitivity": "",
        "beam": "",
        "evidence": {
@@ -128787,6 +128965,13 @@ window.ATLAS = {
        "audit": {
         "verdict": "exact",
         "page": 2
+       },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "1, 2 and 3mm (75270GHz)",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "The text layer merges the range ('75270GHz'); the paper prints 75–270 GHz. No sensitivity or beam given (only Tsys 120-140 K for the SMT receiver). All 14 records correctly use this search. p. 2: 'spectral survey of VY CMa at wavelengths of 1, 2 and 3 mm (75–'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
        },
        "ghz": [
         [
@@ -128800,6 +128985,10 @@ window.ATLAS = {
         [
          72.0,
          116.0
+        ],
+        [
+         75.0,
+         270.0
         ]
        ],
        "ghz_from": "text",
@@ -128865,9 +129054,9 @@ window.ATLAS = {
         "SUB Cas"
        ],
        "facility": "NAOJ 1.5 m telescope + NICE echelle spectrograph (K configuration)",
-       "spectral_coverage": "1.73-2.44SYNm",
-       "sensitivity": "S/N more than CAN 100",
-       "beam": "slit width 2 00",
+       "spectral_coverage": "1.73–2.44 µm",
+       "sensitivity": "S/N more than ~100 (except telluric absorption)",
+       "beam": "slit width 2″",
        "evidence": {
         "page": 2,
         "location": "Sect. 2",
@@ -128877,8 +129066,30 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "1.73-2.44SYNm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "'SYNm' is OCR for µm (page image: 1.73–2.44 µm). Sensitivity printed: 'signal-to-noise ratios of all the spectra became more than ∼100 over the whole wavelength range except for the telluric absorption'; slit width is 2″ (OCR '2 00'). The CO band record (2.3 µm, K configuration) is correct. p. 2: 'NICE has four configurations of wavelength coverage with overlaps: 0.92-1.19SYNm, 1.17-1.46SYNm, 1.44-1.80SYNm, and 1.73-2.44SYNm.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "sensitivity": {
+         "original": "S/N more than CAN 100",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "'SYNm' is OCR for µm (page image: 1.73–2.44 µm). Sensitivity printed: 'signal-to-noise ratios of all the spectra became more than ∼100 over the whole wavelength range except for the telluric absorption'; slit width is 2″ (OCR '2 00'). The CO band record (2.3 µm, K configuration) is correct. p. 2: 'NICE has four configurations of wavelength coverage with overlaps: 0.92-1.19SYNm, 1.17-1.46SYNm, 1.44-1.80SYNm, and 1.73-2.44SYNm.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        },
+        "beam": {
+         "original": "slit width 2 00",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "'SYNm' is OCR for µm (page image: 1.73–2.44 µm). Sensitivity printed: 'signal-to-noise ratios of all the spectra became more than ∼100 over the whole wavelength range except for the telluric absorption'; slit width is 2″ (OCR '2 00'). The CO band record (2.3 µm, K configuration) is correct. p. 2: 'NICE has four configurations of wavelength coverage with overlaps: 0.92-1.19SYNm, 1.17-1.46SYNm, 1.44-1.80SYNm, and 1.73-2.44SYNm.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
+       "ghz": [
+        [
+         122865.761,
+         173290.438
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": [
         "NAOJ 1.5 m"
        ]
@@ -131906,13 +132117,20 @@ window.ATLAS = {
       }
      ],
      "has_coverage": true,
-     "n_records": 8,
+     "n_records": 7,
      "notes": "The paper reports ARO 12 m and SMT observations of CO, HCN, CS, HNC, CN and HCO+ toward the red supergiant VY CMa, and of CO and HCN toward NML Cyg, with non-LTE modelling to get abundances for each of VY CMa's three outflows. The AGB comparison stars (TX Cam, IK Tau, W Hya) are excluded because they are not massive stars; SO2 and Na37Cl are recorded only as blended or contaminating lines in VY CMa.",
      "audit_summary": {
-      "exact": 8
+      "exact": 7
      },
      "skipped_species": [],
-     "dropped_records": [],
+     "dropped_records": [
+      {
+       "species": "SO2",
+       "status": "detected",
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "SO2 appears only as a contaminating blend on HCO+ J=3-2 and 4-3 and as a representative profile (244254 MHz line) from earlier observations (Ziurys et al. 2007); the paper does not report SO2 as its own detection or analysis (contract: species only blending another line is not a detection). p. 4: 'The other two transitions are contaminated by the JKa,Kc = 133,11-132,12 and 104,6-103,7 lines of SO2 near 267537 and 356755 MHz, respectively.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+      }
+     ],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132075,7 +132293,7 @@ window.ATLAS = {
     }
    },
    "extraction_status": "done",
-   "n_records": 10
+   "n_records": 9
   },
   {
    "bibcode": "2009ApJ...697..409D",
@@ -132633,13 +132851,20 @@ window.ATLAS = {
       }
      ],
      "has_coverage": true,
-     "n_records": 7,
+     "n_records": 6,
      "notes": "The paper analyses ISO LWS spectra (45–196 µm) of the red supergiant VY CMa and of several AGB stars, which are not evolved massive stars and are not extracted. For VY CMa it reports H2O (including tentative ν2=1 lines), CO, OH and NH3, a tentative H3O+ line and a non-detection of HCN, with rotation-diagram temperatures and column densities for H2O and CO.",
      "audit_summary": {
-      "exact": 7
+      "exact": 6
      },
      "skipped_species": [],
-     "dropped_records": [],
+     "dropped_records": [
+      {
+       "species": "HNC",
+       "status": "not_detected",
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "HNC J=20-19 is only a rejected alternative assignment of the feature attributed to NH3; the paper never states that HNC was searched for or not detected, and its rejection rests indirectly on the HCN non-detection and the high upper-level energy. Author policy decides whether this earns a not_detected record or should be removed. p. 9: 'the most likely two choices are HNC J=20-19 and H3O+ K=0, J=5-4. The HNC line has a high energy upper level at 913 K'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+      }
+     ],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132653,7 +132878,7 @@ window.ATLAS = {
     }
    },
    "extraction_status": "done",
-   "n_records": 7
+   "n_records": 6
   },
   {
    "bibcode": "2010A&A...511A..51C",
@@ -137587,7 +137812,7 @@ window.ATLAS = {
         "V838 Mon"
        ],
        "facility": "VLT UVES (red arm 580 setting)",
-       "spectral_coverage": "47706825 Å with an inter-chip gap between 5785 Å and 5820 Å",
+       "spectral_coverage": "4770–6825 Å with an inter-chip gap between 5785 Å and 5820 Å",
        "sensitivity": "S/N up to 120",
        "beam": "0.7 arcsec slit",
        "evidence": {
@@ -137599,8 +137824,20 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "47706825 Å with an inter-chip gap between 5785 Å and 5820 Å",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image prints '4770–6825 Å' (text layer lost the dash). Sensitivity (S/N up to 120) and slit (0.7 arcsec) fine; all 5 records use this search. p. 2: 'The observations were performed in the UVES standard red arm 580 setting, which gives a spectral coverage of 47706825 Å with an inter-chip gap between 5785 Å and 5820 Å.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
+       "ghz": [
+        [
+         439256.349,
+         628495.719
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": [
         "VLT"
        ]
@@ -138371,7 +138608,7 @@ window.ATLAS = {
         "VY CMa"
        ],
        "facility": "VLTI/AMBER Low-JHK",
-       "spectral_coverage": "1.22.5µm",
+       "spectral_coverage": "1.2–2.5 µm",
        "sensitivity": "",
        "beam": "",
        "evidence": {
@@ -138383,8 +138620,20 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [],
-       "ghz_from": "",
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "1.22.5µm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Text layer merges the range; the paper prints 1.2–2.5 µm (also correctly extracted in the duplicated Table 1 notes). Records H2O [0,1], CO [0,2] are consistent (H and K bands, Fig. 1 shows H2O and CO bands); 13CO only in MR-K 2.3. p. 2: 'The AMBER instrument modes are Low-JHK (range 1.22.5µm, spectral resolution R ∼ 30)'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
+       "ghz": [
+        [
+         119916.983,
+         249827.048
+        ]
+       ],
+       "ghz_from": "text",
        "telescopes": [
         "VLTI"
        ]
@@ -153473,7 +153722,7 @@ window.ATLAS = {
         "LHA 120-S 35"
        ],
        "facility": "VLT UT4 SINFONI K-band",
-       "spectral_coverage": "1.952.45 µm",
+       "spectral_coverage": "1.95-2.45 µm",
        "sensitivity": "",
        "beam": "",
        "evidence": {
@@ -153485,13 +153734,20 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
+       "amended_fields": {
+        "spectral_coverage": {
+         "original": "1.952.45 µm",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Page image prints '1.95-2.45 µm' (text layer merged). Records 12CO and 13CO correct. p. 2: 'K-band (1.952.45 µm) spectra using the Spectrograph for Integral Field Observation in the Near Infrared (SINFONI)'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
+       },
        "ghz": [
         [
          122364.269,
          153739.722
         ]
        ],
-       "ghz_from": "band",
+       "ghz_from": "text",
        "telescopes": [
         "VLT"
        ]
@@ -157776,13 +158032,26 @@ window.ATLAS = {
       }
      ],
      "has_coverage": true,
-     "n_records": 3,
+     "n_records": 1,
      "notes": "The paper presents two epochs (2003, 2007) of VLBA polarimetric imaging of the 28SiO v=1 J=1-0, v=2 J=1-0 and v=1 J=2-1 masers toward VY CMa. Only maser lines are reported, so the SiO record has no quantities. The 29SiO, 30SiO and v=0 lines were also observed but were not imaged or analysed, and the paper does not state whether they were detected, so they have no records.",
      "audit_summary": {
-      "exact": 3
+      "exact": 1
      },
      "skipped_species": [],
-     "dropped_records": [],
+     "dropped_records": [
+      {
+       "species": "30SiO",
+       "status": "tentative",
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "The paper says only that the 29SiO/30SiO lines were observed but not imaged, without stating a detection (or maser nature); 'tentative maser' is inferred and there are no searches; no record should exist. p. 3: 'The other transitions had significantly lower signal-to-noise ratio and could not be imaged at sufficient dynamic range and are accordingly not included in this analysis.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+      },
+      {
+       "species": "29SiO",
+       "status": "tentative",
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "The paper says only that the 29SiO/30SiO lines were observed but not imaged, without stating a detection (or maser nature); 'tentative maser' is inferred and there are no searches; no record should exist. p. 3: 'The other transitions had significantly lower signal-to-noise ratio and could not be imaged at sufficient dynamic range and are accordingly not included in this analysis.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+      }
+     ],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157796,7 +158065,7 @@ window.ATLAS = {
     }
    },
    "extraction_status": "done",
-   "n_records": 3
+   "n_records": 1
   },
   {
    "bibcode": "2014A&A...561A..47O",
@@ -161166,13 +161435,26 @@ window.ATLAS = {
       }
      ],
      "has_coverage": true,
-     "n_records": 6,
+     "n_records": 4,
      "notes": "The paper analyses ALMA band 7 (and band 9) Science Verification data of VY CMa, which resolve thermal NaCl emission into the NB, SB and SW clumps. Only NaCl gets a record. The H2O maser, TiO2 and SiS lines appear only as blends, and their analysis is taken from other papers. The paper gives no observationally derived NaCl column densities or abundances; its chemical-network abundances are theoretical.",
      "audit_summary": {
-      "exact": 6
+      "exact": 4
      },
      "skipped_species": [],
-     "dropped_records": [],
+     "dropped_records": [
+      {
+       "species": "TiO2",
+       "status": "detected",
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "TiO2 appears only as a blend on the NaCl v=1 line; its thermal emission is analysed in De Beck et al. (2015), not in this paper (paper is about NaCl). p. 3: 'The NaCl v=1 J=2524 is slightly blended with the TiO2(338,26 - 337,27) line at 322.613 GHz (De Beck et al. 2015)'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+      },
+      {
+       "species": "SiS",
+       "status": "detected",
+       "by": "claude-opus-5-5 (integration)",
+       "reason": "SiS v=1 J=18-17 appears only as a blend on the NaCl line, with its flux estimated from other observations (Kaminski et al.); the paper does not detect or analyse SiS itself. p. 3: 'while the NaCl v=0 J=25-24 lines is blended with the 325.153 GHz H2O maser line (Richards et al. 2014) and the SiS v=1 J=18-17 line at 325.059GHz'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+      }
+     ],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161186,7 +161468,7 @@ window.ATLAS = {
     }
    },
    "extraction_status": "done",
-   "n_records": 6
+   "n_records": 4
   },
   {
    "bibcode": "2016A&A...593A.112K",
@@ -165328,7 +165610,7 @@ window.ATLAS = {
        "facility": "HST STIS E230H (λc 2513)",
        "spectral_coverage": "2386-2649 Å",
        "sensitivity": "",
-       "beam": "",
+       "beam": "0.20×0.09 arcsec aperture",
        "evidence": {
         "page": 4,
         "location": "Table 1",
@@ -165337,6 +165619,13 @@ window.ATLAS = {
        "audit": {
         "verdict": "exact",
         "page": 4
+       },
+       "amended_fields": {
+        "beam": {
+         "original": "",
+         "by": "claude-opus-5-5 (integration)",
+         "reason": "Coverage matches. In the page image the aperture is printed once per grating block (E230H: 0.20×0.09), so this E230H row has the same aperture; beam can be set. No record uses this setting. p. 4: '|          |           |      2513 |                  | 2386-2649                |      10404 |                        5600.338 |'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+        }
        },
        "ghz": [
         [
@@ -185043,7 +185332,8 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [],
    "observations": [
-    0
+    0,
+    1
    ],
    "audit": {
     "quote": {
@@ -185053,7 +185343,16 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "observations": {
+     "original": [
+      0
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Table 1 footnote defines the H and K scan ranges (page image: H, 1.473-1.815 µm; K, 2.021-2.414 µm); FIGS spectra are listed in Table 1 as 'K(FIGS)' or 'H, K(FIGS)'. Per Table 1 the FIGS stars are HR Car, HD 316825, CD -42 11721, He 3-1359 and HD 326823, so the search's target list (which includes CPD -52 9243 and CPD -57 2874) looks wrong, but targets cannot be set via these fields; the CPD records correctly use only search 0. Record 7 (HR Car H2 not detected): Sect. 'Lines Not Detected' says H2 'is not seen in any of our spectra', and HR Car has a FIGS K spectrum, so add search 1 (He 3-1359 H2 already has [0,1]). p. 7: 'a Spectral scans: J, 1.056-1.346 /un. H, 1.473-1.815 /un. K, 2.021 2.414 /un.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "1988ApJ...324.1071M#cpd-52-9243#1",
@@ -193449,8 +193748,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "J = 1-0, v = 1",
-    "J = 2-1, v = 1"
+    "J = 1-0, v = 1"
    ],
    "region": "ringlike maser shell of radius ~1.3 R* in the extended atmosphere, inside the dust shell; strongest emission from a redshifted southern cluster",
    "facility": "VLBA",
@@ -193476,7 +193774,17 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "J = 1-0, v = 1",
+      "J = 2-1, v = 1"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Only the 7 mm J=1-0 v=1 VLBA data are the paper's imaged data (search 0); the v=1 J=2-1 observation is mentioned in passing without any analysis, so it should not be a listed transition. p. 5: 'recent VLBI observations by us at 3 mm wavelength of the J = 2 1, v = 1 transition'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "1995ApJ...450L..67M#vy-cma#1",
@@ -207548,8 +207856,7 @@ window.ATLAS = {
    "status": "detected",
    "transitions": [
     "J=2-1",
-    "J=1-0",
-    "J=6-5"
+    "J=1-0"
    ],
    "region": "two detached shells: an inner shell (2.5e16-1.24e17 cm) and an extended outer shell (2.2e17-5.2e17 cm), with a central brightness minimum, clumps and aspherical features",
    "facility": "IRAM PdBI + 30m",
@@ -207687,7 +207994,18 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "J=2-1",
+      "J=1-0",
+      "J=6-5"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Lines cited from other work and only compared with the paper's model are not its transitions (cbordiu, 2026-12-01). J=2-1 and 1-0 map to searches 0-2, but J=6-5 only enters as a literature line (Teyssier et al. 2006) the model is tuned to; keep it only if the atlas counts model fits to cited lines as reanalysis, else drop 'J=6-5'. p. 10: 'To improve the temperature estimate, we also tried to reproduce high-J CO lines from Teyssier et al. (2006).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2007A&A...465..457C#hd-179821#1",
@@ -209900,10 +210218,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "J=2-1",
-    "J=3-2",
-    "J=6-5",
-    "J=7-6"
+    "J=2-1"
    ],
    "region": "slowly expanding envelope (N-S elongated) plus east-west bipolar outflow; extends to ~7\"",
    "facility": "SMA",
@@ -210051,7 +210366,19 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "J=2-1",
+      "J=3-2",
+      "J=6-5",
+      "J=7-6"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Lines cited from other work and only compared with the paper's model are not its transitions (cbordiu, 2026-12-01). Only 12CO(2-1) is the paper's own SMA search (obs [0] correct); J=3-2, 6-5, 7-6 are JCMT lines of Kemper et al. (2003) compared with the model. Settle by atlas policy: drop those three transitions (and facility 'SMA' stays), or add a JCMT (Kemper et al. 2003) search. p. 14: 'Fig. 9.- Spectra of the CO(2-1), CO(3-2), CO(6-5) and CO(7-6) lines observed by Kemper et al. (2003) using JCMT are shown (full lines) together with the predicted CO line profiles from our model (dotted lines).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2007ApJ...656.1109M#vy-cma#2",
@@ -213470,7 +213797,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "J=21",
+    "J=2-1",
     "J=3-2",
     "J=5-4"
    ],
@@ -213546,7 +213873,18 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "J=21",
+      "J=3-2",
+      "J=5-4"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "SiO profiles reanalysed are those of QL07 (search 1); the transition 'J=21' is a garbled J=2-1 (the SiO lines in QL07 are 2-1, 3-2, 5-4). p. 8: 'We have calculated the new abundance values for 13 CO, C 18 O, HNC and SiO (see Table 2).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2008ApJ...676.1016D#oh-025-284-00-156#1",
@@ -217211,47 +217549,6 @@ window.ATLAS = {
    "star": "vy-cma",
    "bibcode": "2009ApJ...695.1604Z",
    "year": 2009,
-   "species": "SO2",
-   "species_raw": "SO2",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "13(3,11)-13(2,12)",
-    "10(4,6)-10(3,7)",
-    "244254 MHz line"
-   ],
-   "region": "",
-   "facility": "ARO SMT",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 4,
-    "location": "Sect. 3",
-    "quote": "The other two transitions are contaminated by the JKa,Kc = 133,11-132,12 and 104,6-103,7 lines of SO2 near 267537 and 356755 MHz, respectively."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ARO SMT / 12 m"
-   ],
-   "observations": [
-    2,
-    3
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 4
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2009ApJ...695.1604Z#vy-cma#8",
-   "star": "vy-cma",
-   "bibcode": "2009ApJ...695.1604Z",
-   "year": 2009,
    "species": "Na37Cl",
    "species_raw": "Na37Cl",
    "variant": "",
@@ -217499,11 +217796,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "J=2-1",
-    "J=1-0",
-    "J=3-2",
-    "J=4-3",
-    "J=6-5"
+    "J=2-1"
    ],
    "region": "inner shell (shell I), radius ~1\"-2\" (3.5e16-1.5e17 cm)",
    "facility": "SMA",
@@ -217580,7 +217873,20 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "J=2-1",
+      "J=1-0",
+      "J=3-2",
+      "J=4-3",
+      "J=6-5"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Lines cited from other work and only compared with the paper's model are not its transitions (cbordiu, 2026-12-01). J=2-1 maps are the paper's SMA searches 0 and 1 (links fine); J=1-0, 3-2, 4-3, 6-5 are literature single-dish/interferometer lines (Kemper 2003, Teyssier 2006) used only to test the model. Settle by atlas policy on literature lines used as model constraints; if not counted, transitions should be ['J=2-1']. p. 11: 'As shown in Figures 11-14, the results of our model are in reasonable agreement with both the strengths of CO lines measured by single dish telescopes'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2009ApJ...697..409D#irc-+10420#2",
@@ -217592,11 +217898,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "J=2-1",
-    "J=1-0",
-    "J=3-2",
-    "J=4-3",
-    "J=6-5"
+    "J=2-1"
    ],
    "region": "outer shell (shell II), radius 3\"-6\" (1.85e17-5e17 cm), clumpy, prominent to the South-West",
    "facility": "SMA",
@@ -217697,7 +217999,20 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "J=2-1",
+      "J=1-0",
+      "J=3-2",
+      "J=4-3",
+      "J=6-5"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Lines cited from other work and only compared with the paper's model are not its transitions (cbordiu, 2026-12-01). J=2-1 maps are the paper's SMA searches 0 and 1 (links fine); J=1-0, 3-2, 4-3, 6-5 are literature single-dish/interferometer lines (Kemper 2003, Teyssier 2006) used only to test the model. Settle by atlas policy on literature lines used as model constraints; if not counted, transitions should be ['J=2-1']. p. 11: 'As shown in Figures 11-14, the results of our model are in reasonable agreement with both the strengths of CO lines measured by single dish telescopes'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2009ApJ...697..409D#irc-+10420#3",
@@ -218986,8 +219301,7 @@ window.ATLAS = {
    "variant": "",
    "status": "tentative",
    "transitions": [
-    "K=1, J=2-2",
-    "K=0, J=5-4"
+    "K=1, J=2-2"
    ],
    "region": "",
    "facility": "ISO LWS",
@@ -219013,7 +219327,17 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "K=1, J=2-2",
+      "K=0, J=5-4"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "K=0, J=5-4 is an assignment of the 165.60 µm line that the paper rejects ('If the line was due to H3O+, there should have been other features present which are not observed'). HNC J=20-19 is only a rejected alternative assignment of the feature attributed to NH3; the paper never states that HNC was searched for or not detected, and its rejection rests indirectly on the HCN non-detection and the high upper-level energy. Author policy decides whether this earns a not_detected record or should be removed. p. 9: 'the most likely two choices are HNC J=20-19 and H3O+ K=0, J=5-4. The HNC line has a high energy upper level at 913 K'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2010A&A...510A..80P#vy-cma#6",
@@ -219035,44 +219359,6 @@ window.ATLAS = {
     "page": 9,
     "location": "Sect. 3.6",
     "quote": "the corresponding transition in HCN at 161.35 µm is not clearly detected"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ISO"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 9
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2010A&A...510A..80P#vy-cma#7",
-   "star": "vy-cma",
-   "bibcode": "2010A&A...510A..80P",
-   "year": 2010,
-   "species": "HNC",
-   "species_raw": "HNC",
-   "variant": "",
-   "status": "not_detected",
-   "transitions": [
-    "J=20-19"
-   ],
-   "region": "",
-   "facility": "ISO LWS",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 9,
-    "location": "Sect. 3.6",
-    "quote": "the most likely two choices are HNC J=20-19 and H3O+ K=0, J=5-4. The HNC line has a high energy upper level at 913 K and the corresponding transition in HCN at 161.35 µm is not clearly detected."
    },
    "emission": "thermal",
    "telescopes": [
@@ -220688,7 +220974,7 @@ window.ATLAS = {
     "J=7-6"
    ],
    "region": "circumstellar envelope; optically thin (wing peaks) and optically thick (central peak) components",
-   "facility": "JCMT",
+   "facility": "JCMT; SEST (J=1-0, literature data)",
    "quantities": [
     {
      "kind": "other",
@@ -220738,7 +221024,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "JCMT"
+    "JCMT",
+    "SEST"
    ],
    "observations": [
     0,
@@ -220790,7 +221077,14 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "facility": {
+     "original": "JCMT",
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "J=1-0 for VY CMa comes from SEST (Nyman et al. 1992; Table A.2), not JCMT/APEX, and is not in any listed search; make the facility reflect it (links to JCMT searches 3-8 for 2-1..7-6 are right). p. 2: 'Other data were obtained via private communication or retrieved from the literature.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2010A&A...523A..18D#vy-cma#2",
@@ -236058,10 +236352,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "J = 2 - 1",
-    "J = 6 - 5",
-    "J = 10 - 9",
-    "J = 16-15"
+    "J = 2 - 1"
    ],
    "region": "outer S2 flow, shell extending to ~17\" radius",
    "facility": "CARMA",
@@ -236085,7 +236376,19 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "transitions": {
+     "original": [
+      "J = 2 - 1",
+      "J = 6 - 5",
+      "J = 10 - 9",
+      "J = 16-15"
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "The S2 record rests on the CARMA J=2-1 data (search 0, correct); J=6-5, 10-9, 16-15 are archival Herschel profiles only inspected visually and said to be dominated by S1, and J=12-11 (SOFIA) is S1, so they do not belong to the S2 record. p. 1: 'We report radio interferometric observations of the 12C16O 1.3mm J = 2 - 1 emission line in the circumstellar envelope of the M supergiant α Ori and have detected and separated both the S1 and S2 flow components for the first time.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2012ApJ...744...23Z#vy-cma#1",
@@ -244391,7 +244694,8 @@ window.ATLAS = {
    "observations": [
     0,
     8,
-    3
+    3,
+    4
    ],
    "audit": {
     "quote": {
@@ -244401,7 +244705,18 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "observations": {
+     "original": [
+      0,
+      8,
+      3
+     ],
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Settings in Table 3 give J=13-12 (setting 14=search 0), J=26-25 (07=8), v=1 J=16-15 (17=3); the listed v=1 J=18-17 (~765.8 GHz from the paper's constants) lies in setting 11 = search 4, which is missing. p. 13: 'We also observed the v=1 J=18-17 line of 29 SiO, but this transition overlaps the strong 21,1-20,2 line of para-H2O'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2013A&A...559A..93A#vy-cma#13",
@@ -249409,86 +249724,6 @@ window.ATLAS = {
     "quote": {
      "verdict": "exact",
      "page": 1
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2013MNRAS.436.1708R#vy-cma#2",
-   "star": "vy-cma",
-   "bibcode": "2013MNRAS.436.1708R",
-   "year": 2013,
-   "species": "29SiO",
-   "species_raw": "29SiO",
-   "variant": "",
-   "status": "tentative",
-   "transitions": [
-    "v=0 J=1-0",
-    "v=1 J=1-0",
-    "v=2 J=1-0",
-    "v=0 J=2-1",
-    "v=1 J=2-1",
-    "v=2 J=2-1"
-   ],
-   "region": "",
-   "facility": "VLBA 43 and 86 GHz",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 3,
-    "location": "Sect. 2",
-    "quote": "The other transitions had significantly lower signal-to-noise ratio and could not be imaged at sufficient dynamic range and are accordingly not included in this analysis."
-   },
-   "emission": "maser",
-   "telescopes": [
-    "VLBA"
-   ],
-   "observations": [],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 3
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2013MNRAS.436.1708R#vy-cma#3",
-   "star": "vy-cma",
-   "bibcode": "2013MNRAS.436.1708R",
-   "year": 2013,
-   "species": "30SiO",
-   "species_raw": "30SiO",
-   "variant": "",
-   "status": "tentative",
-   "transitions": [
-    "v=0 J=1-0",
-    "v=1 J=1-0",
-    "v=0 J=2-1",
-    "v=1 J=2-1"
-   ],
-   "region": "",
-   "facility": "VLBA 43 and 86 GHz",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 3,
-    "location": "Sect. 2",
-    "quote": "The other transitions had significantly lower signal-to-noise ratio and could not be imaged at sufficient dynamic range and are accordingly not included in this analysis."
-   },
-   "emission": "maser",
-   "telescopes": [
-    "VLBA"
-   ],
-   "observations": [],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 3
     },
     "values": []
    },
@@ -257315,82 +257550,6 @@ window.ATLAS = {
    "star": "vy-cma",
    "bibcode": "2016A&A...592A..76D",
    "year": 2016,
-   "species": "SiS",
-   "species_raw": "SiS",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "v=1 J=18-17"
-   ],
-   "region": "unresolved; blended with NaCl v=0 J=25-24",
-   "facility": "ALMA Band 7",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 3,
-    "location": "Sect. 2",
-    "quote": "while the NaCl v=0 J=25-24 lines is blended with the 325.153 GHz H2O maser line (Richards et al. 2014) and the SiS v=1 J=18-17 line at 325.059GHz (see Sect. 3.1)."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 3
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2016A&A...592A..76D#vy-cma#4",
-   "star": "vy-cma",
-   "bibcode": "2016A&A...592A..76D",
-   "year": 2016,
-   "species": "TiO2",
-   "species_raw": "TiO2",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "338,26 - 337,27"
-   ],
-   "region": "",
-   "facility": "ALMA Band 7",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 3,
-    "location": "Sect. 2",
-    "quote": "The NaCl v=1 J=2524 is slightly blended with the TiO2(338,26 - 337,27) line at 322.613 GHz (De Beck et al. 2015)"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 3
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2016A&A...592A..76D#vy-cma#5",
-   "star": "vy-cma",
-   "bibcode": "2016A&A...592A..76D",
-   "year": 2016,
    "species": "SO2",
    "species_raw": "SO2",
    "variant": "",
@@ -257424,7 +257583,7 @@ window.ATLAS = {
    "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2016A&A...592A..76D#vy-cma#6",
+   "id": "2016A&A...592A..76D#vy-cma#4",
    "star": "vy-cma",
    "bibcode": "2016A&A...592A..76D",
    "year": 2016,
@@ -260601,7 +260760,7 @@ window.ATLAS = {
     "location": "Sect. 3.1",
     "quote": "The velocity structure of the circumstellar emission of Betelgeuse is visible in the 28 SiO(3=2, J=8-7) line channel map represented in Fig. 2."
    },
-   "emission": "thermal",
+   "emission": "thermal_and_maser",
    "telescopes": [
     "ALMA"
    ],
@@ -260616,7 +260775,14 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
+   "amended_fields": {
+    "emission": {
+     "original": "thermal",
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "Paper argues the 28SiO J=8-7 emission (v=1,2) is probably maser-pumped ('likely to be excited by maser pumping', 'brightness enhanced by the maser process'), while not excluding thermal; so the record should include maser, hedged. thermal_and_maser proposed (author may prefer to keep thermal given 'not definitive'). p. 4: 'This supports the conclusion that masing is present, but it is not definitive.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   },
   {
    "id": "2018A&A...609A..67K#alf-ori#2",

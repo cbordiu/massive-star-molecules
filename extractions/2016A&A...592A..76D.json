@@ -426,62 +426,6 @@
    },
    {
     "target": "VY CMa",
-    "species": "SiS",
-    "status": "detected",
-    "emission": "thermal",
-    "transitions": [
-     "v=1 J=18-17"
-    ],
-    "region": "unresolved; blended with NaCl v=0 J=25-24",
-    "facility": "ALMA Band 7",
-    "observations": [
-     0
-    ],
-    "quantities": [],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 3,
-     "location": "Sect. 2",
-     "quote": "while the NaCl v=0 J=25-24 lines is blended with the 325.153 GHz H2O maser line (Richards et al. 2014) and the SiS v=1 J=18-17 line at 325.059GHz (see Sect. 3.1)."
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 3
-     },
-     "values": []
-    }
-   },
-   {
-    "target": "VY CMa",
-    "species": "TiO2",
-    "status": "detected",
-    "emission": "thermal",
-    "transitions": [
-     "338,26 - 337,27"
-    ],
-    "region": "",
-    "facility": "ALMA Band 7",
-    "observations": [
-     0
-    ],
-    "quantities": [],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 3,
-     "location": "Sect. 2",
-     "quote": "The NaCl v=1 J=2524 is slightly blended with the TiO2(338,26 - 337,27) line at 322.613 GHz (De Beck et al. 2015)"
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 3
-     },
-     "values": []
-    }
-   },
-   {
-    "target": "VY CMa",
     "species": "SO2",
     "status": "detected",
     "emission": "thermal",
@@ -811,10 +755,76 @@
      "in_paper": true
     }
    }
+  ],
+  "dropped_records": [
+   {
+    "target": "VY CMa",
+    "species": "TiO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "338,26 - 337,27"
+    ],
+    "region": "",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The NaCl v=1 J=2524 is slightly blended with the TiO2(338,26 - 337,27) line at 322.613 GHz (De Beck et al. 2015)"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    },
+    "dropped": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "TiO2 appears only as a blend on the NaCl v=1 line; its thermal emission is analysed in De Beck et al. (2015), not in this paper (paper is about NaCl). p. 3: 'The NaCl v=1 J=2524 is slightly blended with the TiO2(338,26 - 337,27) line at 322.613 GHz (De Beck et al. 2015)'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "SiS",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "v=1 J=18-17"
+    ],
+    "region": "unresolved; blended with NaCl v=0 J=25-24",
+    "facility": "ALMA Band 7",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "while the NaCl v=0 J=25-24 lines is blended with the 325.153 GHz H2O maser line (Richards et al. 2014) and the SiS v=1 J=18-17 line at 325.059GHz (see Sect. 3.1)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    },
+    "dropped": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "SiS v=1 J=18-17 appears only as a blend on the NaCl line, with its flux estimated from other observations (Kaminski et al.); the paper does not detect or analyse SiS itself. p. 3: 'while the NaCl v=0 J=25-24 lines is blended with the 325.153 GHz H2O maser line (Richards et al. 2014) and the SiS v=1 J=18-17 line at 325.059GHz'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   ]
  },
  "year": 2016,
  "audit_summary": {
-  "exact": 6
+  "exact": 4
  }
 }

@@ -345,7 +345,7 @@
     "target": "Betelgeuse",
     "species": "28SiO",
     "status": "detected",
-    "emission": "thermal",
+    "emission": "thermal_and_maser",
     "transitions": [
      "v=7 J=8-7",
      "v=6 J=8-7",
@@ -370,6 +370,13 @@
       "page": 3
      },
      "values": []
+    },
+    "amended_fields": {
+     "emission": {
+      "original": "thermal",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Paper argues the 28SiO J=8-7 emission (v=1,2) is probably maser-pumped ('likely to be excited by maser pumping', 'brightness enhanced by the maser process'), while not excluding thermal; so the record should include maser, hedged. thermal_and_maser proposed (author may prefer to keep thermal given 'not definitive'). p. 4: 'This supports the conclusion that masing is present, but it is not definitive.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

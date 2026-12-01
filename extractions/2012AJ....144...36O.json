@@ -399,10 +399,7 @@
     "status": "detected",
     "emission": "thermal",
     "transitions": [
-     "J = 2 - 1",
-     "J = 6 - 5",
-     "J = 10 - 9",
-     "J = 16-15"
+     "J = 2 - 1"
     ],
     "region": "outer S2 flow, shell extending to ~17\" radius",
     "facility": "CARMA",
@@ -422,6 +419,18 @@
       "page": 10
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "J = 2 - 1",
+       "J = 6 - 5",
+       "J = 10 - 9",
+       "J = 16-15"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "The S2 record rests on the CARMA J=2-1 data (search 0, correct); J=6-5, 10-9, 16-15 are archival Herschel profiles only inspected visually and said to be dominated by S1, and J=12-11 (SOFIA) is S1, so they do not belong to the S2 record. p. 1: 'We report radio interferometric observations of the 12C16O 1.3mm J = 2 - 1 emission line in the circumstellar envelope of the M supergiant α Ori and have detected and separated both the S1 and S2 flow components for the first time.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

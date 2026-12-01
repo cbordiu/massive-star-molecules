@@ -796,9 +796,9 @@
      "HD 269599s"
     ],
     "facility": "AAT 3.9 m F.I.G.S. (K band, R~450)",
-    "spectral_coverage": "2.0-2.4 pm",
+    "spectral_coverage": "2.0-2.4 µm",
     "sensitivity": "Approximate 2σ limits 3e-21 W cm-2 (K~9 mag) to 1e-21 W cm-2 (K~12 mag)",
-    "beam": "3\"5 or 5'.'9 square aperture",
+    "beam": "3″.5 or 5″.9 square aperture",
     "evidence": {
      "page": 3,
      "location": "Sect. II b",
@@ -807,6 +807,18 @@
     "audit": {
      "verdict": "exact",
      "page": 3
+    },
+    "amended_fields": {
+     "spectral_coverage": {
+      "original": "2.0-2.4 pm",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     },
+     "beam": {
+      "original": "3\"5 or 5'.'9 square aperture",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Page image shows 'µm' (OCR 'pm'): coverage is 2.0-2.4 µm. The beam is printed '3″.5 or 5″.9' (OCR '3\"5 or 5\\'.\\'9'). All 13 records use this single search, correctly. p. 3: 'wavelength region 2.0-2.4 pm which contains the 2.3 pm CO'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

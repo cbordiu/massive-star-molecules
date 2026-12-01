@@ -1892,7 +1892,7 @@
      "J=7-6"
     ],
     "region": "circumstellar envelope; optically thin (wing peaks) and optically thick (central peak) components",
-    "facility": "JCMT",
+    "facility": "JCMT; SEST (J=1-0, literature data)",
     "observations": [
      3,
      4,
@@ -1988,6 +1988,13 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "facility": {
+      "original": "JCMT",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "J=1-0 for VY CMa comes from SEST (Nyman et al. 1992; Table A.2), not JCMT/APEX, and is not in any listed search; make the facility reflect it (links to JCMT searches 3-8 for 2-1..7-6 are right). p. 2: 'Other data were obtained via private communication or retrieved from the literature.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

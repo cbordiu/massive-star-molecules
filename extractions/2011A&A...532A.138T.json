@@ -486,7 +486,7 @@
      "V838 Mon"
     ],
     "facility": "VLT UVES (red arm 580 setting)",
-    "spectral_coverage": "47706825 Å with an inter-chip gap between 5785 Å and 5820 Å",
+    "spectral_coverage": "4770–6825 Å with an inter-chip gap between 5785 Å and 5820 Å",
     "sensitivity": "S/N up to 120",
     "beam": "0.7 arcsec slit",
     "evidence": {
@@ -497,6 +497,13 @@
     "audit": {
      "verdict": "exact",
      "page": 2
+    },
+    "amended_fields": {
+     "spectral_coverage": {
+      "original": "47706825 Å with an inter-chip gap between 5785 Å and 5820 Å",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Page image prints '4770–6825 Å' (text layer lost the dash). Sensitivity (S/N up to 120) and slit (0.7 arcsec) fine; all 5 records use this search. p. 2: 'The observations were performed in the UVES standard red arm 580 setting, which gives a spectral coverage of 47706825 Å with an inter-chip gap between 5785 Å and 5820 Å.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

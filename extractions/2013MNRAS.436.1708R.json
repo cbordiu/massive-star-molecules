@@ -404,66 +404,6 @@
      },
      "values": []
     }
-   },
-   {
-    "target": "VY CMa",
-    "species": "29SiO",
-    "status": "tentative",
-    "emission": "maser",
-    "transitions": [
-     "v=0 J=1-0",
-     "v=1 J=1-0",
-     "v=2 J=1-0",
-     "v=0 J=2-1",
-     "v=1 J=2-1",
-     "v=2 J=2-1"
-    ],
-    "region": "",
-    "facility": "VLBA 43 and 86 GHz",
-    "observations": [],
-    "quantities": [],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 3,
-     "location": "Sect. 2",
-     "quote": "The other transitions had significantly lower signal-to-noise ratio and could not be imaged at sufficient dynamic range and are accordingly not included in this analysis."
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 3
-     },
-     "values": []
-    }
-   },
-   {
-    "target": "VY CMa",
-    "species": "30SiO",
-    "status": "tentative",
-    "emission": "maser",
-    "transitions": [
-     "v=0 J=1-0",
-     "v=1 J=1-0",
-     "v=0 J=2-1",
-     "v=1 J=2-1"
-    ],
-    "region": "",
-    "facility": "VLBA 43 and 86 GHz",
-    "observations": [],
-    "quantities": [],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 3,
-     "location": "Sect. 2",
-     "quote": "The other transitions had significantly lower signal-to-noise ratio and could not be imaged at sufficient dynamic range and are accordingly not included in this analysis."
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 3
-     },
-     "values": []
-    }
    }
   ],
   "stellar_parameters": [
@@ -519,10 +459,80 @@
      "in_paper": true
     }
    }
+  ],
+  "dropped_records": [
+   {
+    "target": "VY CMa",
+    "species": "30SiO",
+    "status": "tentative",
+    "emission": "maser",
+    "transitions": [
+     "v=0 J=1-0",
+     "v=1 J=1-0",
+     "v=0 J=2-1",
+     "v=1 J=2-1"
+    ],
+    "region": "",
+    "facility": "VLBA 43 and 86 GHz",
+    "observations": [],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The other transitions had significantly lower signal-to-noise ratio and could not be imaged at sufficient dynamic range and are accordingly not included in this analysis."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    },
+    "dropped": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "The paper says only that the 29SiO/30SiO lines were observed but not imaged, without stating a detection (or maser nature); 'tentative maser' is inferred and there are no searches; no record should exist. p. 3: 'The other transitions had significantly lower signal-to-noise ratio and could not be imaged at sufficient dynamic range and are accordingly not included in this analysis.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   },
+   {
+    "target": "VY CMa",
+    "species": "29SiO",
+    "status": "tentative",
+    "emission": "maser",
+    "transitions": [
+     "v=0 J=1-0",
+     "v=1 J=1-0",
+     "v=2 J=1-0",
+     "v=0 J=2-1",
+     "v=1 J=2-1",
+     "v=2 J=2-1"
+    ],
+    "region": "",
+    "facility": "VLBA 43 and 86 GHz",
+    "observations": [],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "The other transitions had significantly lower signal-to-noise ratio and could not be imaged at sufficient dynamic range and are accordingly not included in this analysis."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 3
+     },
+     "values": []
+    },
+    "dropped": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "The paper says only that the 29SiO/30SiO lines were observed but not imaged, without stating a detection (or maser nature); 'tentative maser' is inferred and there are no searches; no record should exist. p. 3: 'The other transitions had significantly lower signal-to-noise ratio and could not be imaged at sufficient dynamic range and are accordingly not included in this analysis.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   ]
  },
  "year": 2013,
  "audit_summary": {
-  "exact": 3
+  "exact": 1
  }
 }

@@ -847,12 +847,10 @@
    {
     "targets": [
      "HR Car",
-     "He 3-1359",
-     "CPD -57°2874",
-     "CPD -52°9243"
+     "He 3-1359"
     ],
     "facility": "AAT FIGS (H and K)",
-    "spectral_coverage": "H and K windows",
+    "spectral_coverage": "H, 1.473-1.815 µm; K, 2.021-2.414 µm",
     "sensitivity": "",
     "beam": "",
     "evidence": {
@@ -863,6 +861,23 @@
     "audit": {
      "verdict": "exact",
      "page": 11
+    },
+    "amended_fields": {
+     "spectral_coverage": {
+      "original": "H and K windows",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 footnote defines the H and K scan ranges (page image: H, 1.473-1.815 µm; K, 2.021-2.414 µm); FIGS spectra are listed in Table 1 as 'K(FIGS)' or 'H, K(FIGS)'. Per Table 1 the FIGS stars are HR Car, HD 316825, CD -42 11721, He 3-1359 and HD 326823, so the search's target list (which includes CPD -52 9243 and CPD -57 2874) looks wrong, but targets cannot be set via these fields; the CPD records correctly use only search 0. Record 7 (HR Car H2 not detected): Sect. 'Lines Not Detected' says H2 'is not seen in any of our spectra', and HR Car has a FIGS K spectrum, so add search 1 (He 3-1359 H2 already has [0,1]). p. 7: 'a Spectral scans: J, 1.056-1.346 /un. H, 1.473-1.815 /un. K, 2.021 2.414 /un.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     },
+     "targets": {
+      "original": [
+       "HR Car",
+       "He 3-1359",
+       "CPD -57°2874",
+       "CPD -52°9243"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 (p. 7, read on the scan): FIGS spectra ('K(FIGS)', 'H, K(FIGS)') only for HR Car, HD 316825, CD -42 11721, He 3-1359 and HD 326823; none for CPD -52 9243 or CPD -57 2874. Of these, HR Car and He 3-1359 are targets of the atlas. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],
@@ -1844,7 +1859,8 @@
     "region": "",
     "facility": "MSO CIGS",
     "observations": [
-     0
+     0,
+     1
     ],
     "quantities": [],
     "first_detection_claim": false,
@@ -1859,6 +1875,15 @@
       "page": 16
      },
      "values": []
+    },
+    "amended_fields": {
+     "observations": {
+      "original": [
+       0
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Table 1 footnote defines the H and K scan ranges (page image: H, 1.473-1.815 µm; K, 2.021-2.414 µm); FIGS spectra are listed in Table 1 as 'K(FIGS)' or 'H, K(FIGS)'. Per Table 1 the FIGS stars are HR Car, HD 316825, CD -42 11721, He 3-1359 and HD 326823, so the search's target list (which includes CPD -52 9243 and CPD -57 2874) looks wrong, but targets cannot be set via these fields; the CPD records correctly use only search 0. Record 7 (HR Car H2 not detected): Sect. 'Lines Not Detected' says H2 'is not seen in any of our spectra', and HR Car has a FIGS K spectrum, so add search 1 (He 3-1359 H2 already has [0,1]). p. 7: 'a Spectral scans: J, 1.056-1.346 /un. H, 1.473-1.815 /un. K, 2.021 2.414 /un.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

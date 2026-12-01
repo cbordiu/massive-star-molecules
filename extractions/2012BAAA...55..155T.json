@@ -267,7 +267,7 @@
      "LHA 120-S 35"
     ],
     "facility": "VLT UT4 SINFONI K-band",
-    "spectral_coverage": "1.952.45 µm",
+    "spectral_coverage": "1.95-2.45 µm",
     "sensitivity": "",
     "beam": "",
     "evidence": {
@@ -278,6 +278,13 @@
     "audit": {
      "verdict": "exact",
      "page": 2
+    },
+    "amended_fields": {
+     "spectral_coverage": {
+      "original": "1.952.45 µm",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Page image prints '1.95-2.45 µm' (text layer merged). Records 12CO and 13CO correct. p. 2: 'K-band (1.952.45 µm) spectra using the Spectrograph for Integral Field Observation in the Near Infrared (SINFONI)'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

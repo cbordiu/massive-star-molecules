@@ -2373,7 +2373,8 @@
     "observations": [
      0,
      8,
-     3
+     3,
+     4
     ],
     "quantities": [],
     "first_detection_claim": false,
@@ -2388,6 +2389,17 @@
       "page": 13
      },
      "values": []
+    },
+    "amended_fields": {
+     "observations": {
+      "original": [
+       0,
+       8,
+       3
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Settings in Table 3 give J=13-12 (setting 14=search 0), J=26-25 (07=8), v=1 J=16-15 (17=3); the listed v=1 J=18-17 (~765.8 GHz from the paper's constants) lies in setting 11 = search 4, which is missing. p. 13: 'We also observed the v=1 J=18-17 line of 29 SiO, but this transition overlaps the strong 21,1-20,2 line of para-H2O'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

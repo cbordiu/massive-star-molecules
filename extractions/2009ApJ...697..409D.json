@@ -538,11 +538,7 @@
     "status": "detected",
     "emission": "thermal",
     "transitions": [
-     "J=2-1",
-     "J=1-0",
-     "J=3-2",
-     "J=4-3",
-     "J=6-5"
+     "J=2-1"
     ],
     "region": "inner shell (shell I), radius ~1\"-2\" (3.5e16-1.5e17 cm)",
     "facility": "SMA",
@@ -613,6 +609,19 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "J=2-1",
+       "J=1-0",
+       "J=3-2",
+       "J=4-3",
+       "J=6-5"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Lines cited from other work and only compared with the paper's model are not its transitions (cbordiu, 2026-12-01). J=2-1 maps are the paper's SMA searches 0 and 1 (links fine); J=1-0, 3-2, 4-3, 6-5 are literature single-dish/interferometer lines (Kemper 2003, Teyssier 2006) used only to test the model. Settle by atlas policy on literature lines used as model constraints; if not counted, transitions should be ['J=2-1']. p. 11: 'As shown in Figures 11-14, the results of our model are in reasonable agreement with both the strengths of CO lines measured by single dish telescopes'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {
@@ -621,11 +630,7 @@
     "status": "detected",
     "emission": "thermal",
     "transitions": [
-     "J=2-1",
-     "J=1-0",
-     "J=3-2",
-     "J=4-3",
-     "J=6-5"
+     "J=2-1"
     ],
     "region": "outer shell (shell II), radius 3\"-6\" (1.85e17-5e17 cm), clumpy, prominent to the South-West",
     "facility": "SMA",
@@ -720,6 +725,19 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "J=2-1",
+       "J=1-0",
+       "J=3-2",
+       "J=4-3",
+       "J=6-5"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Lines cited from other work and only compared with the paper's model are not its transitions (cbordiu, 2026-12-01). J=2-1 maps are the paper's SMA searches 0 and 1 (links fine); J=1-0, 3-2, 4-3, 6-5 are literature single-dish/interferometer lines (Kemper 2003, Teyssier 2006) used only to test the model. Settle by atlas policy on literature lines used as model constraints; if not counted, transitions should be ['J=2-1']. p. 11: 'As shown in Figures 11-14, the results of our model are in reasonable agreement with both the strengths of CO lines measured by single dish telescopes'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

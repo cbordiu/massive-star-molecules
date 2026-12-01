@@ -183,7 +183,7 @@
     "facility": "HST STIS E230H (λc 2513)",
     "spectral_coverage": "2386-2649 Å",
     "sensitivity": "",
-    "beam": "",
+    "beam": "0.20×0.09 arcsec aperture",
     "evidence": {
      "page": 4,
      "location": "Table 1",
@@ -192,6 +192,13 @@
     "audit": {
      "verdict": "exact",
      "page": 4
+    },
+    "amended_fields": {
+     "beam": {
+      "original": "",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Coverage matches. In the page image the aperture is printed once per grating block (E230H: 0.20×0.09), so this E230H row has the same aperture; beam can be set. No record uses this setting. p. 4: '|          |           |      2513 |                  | 2386-2649                |      10404 |                        5600.338 |'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

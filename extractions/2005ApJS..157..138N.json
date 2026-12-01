@@ -235,9 +235,9 @@
      "η Carinae"
     ],
     "facility": "HST STIS E140M",
-    "spectral_coverage": "1150-1700 8",
+    "spectral_coverage": "1150-1700 Å",
     "sensitivity": "",
-    "beam": "0B03",
+    "beam": "~0″.03 spatial resolution (apertures 0″.2×0″.2 or 0″.3×0″.2)",
     "evidence": {
      "page": 2,
      "location": "Sect. 2",
@@ -246,6 +246,18 @@
     "audit": {
      "verdict": "exact",
      "page": 2
+    },
+    "amended_fields": {
+     "spectral_coverage": {
+      "original": "1150-1700 8",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Page image prints '1150-1700 Å' ('8' is OCR for Å). Beam: the page prints 'high spatial resolving power (~0″.03)' and apertures 0″.2×0″.2 or 0″.3×0″.2 (OCR '0B03'). H2 (Lyman-band lines, 1240-1700 Å) belongs to E140M, record 0 correct. Note: record 1 (CO not detected) has no support anywhere in the text (no mention of CO), so it may deserve a separate check. p. 2: 'This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     },
+     "beam": {
+      "original": "0B03",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Page image prints '1150-1700 Å' ('8' is OCR for Å). Beam: the page prints 'high spatial resolving power (~0″.03)' and apertures 0″.2×0″.2 or 0″.3×0″.2 (OCR '0B03'). H2 (Lyman-band lines, 1240-1700 Å) belongs to E140M, record 0 correct. Note: record 1 (CO not detected) has no support anywhere in the text (no mention of CO), so it may deserve a separate check. p. 2: 'This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {
@@ -253,9 +265,9 @@
      "η Carinae"
     ],
     "facility": "HST STIS E230M",
-    "spectral_coverage": "1650-2360 8",
+    "spectral_coverage": "1650-2360 Å",
     "sensitivity": "",
-    "beam": "0B03",
+    "beam": "~0″.03 spatial resolution (apertures 0″.2×0″.2 or 0″.3×0″.2)",
     "evidence": {
      "page": 2,
      "location": "Sect. 2",
@@ -264,6 +276,18 @@
     "audit": {
      "verdict": "exact",
      "page": 2
+    },
+    "amended_fields": {
+     "spectral_coverage": {
+      "original": "1650-2360 8",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Page image prints '1650-2360 Å'; beam as for search 0 (OCR '0B03' = ~0″.03 resolution, apertures 0″.2×0″.2 or 0″.3×0″.2). The H2 Lyman bands lie in 1240-1700 Å (E140M), and no species is tied to E230M, so no record uses it. p. 2: 'This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     },
+     "beam": {
+      "original": "0B03",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Page image prints '1650-2360 Å'; beam as for search 0 (OCR '0B03' = ~0″.03 resolution, apertures 0″.2×0″.2 or 0″.3×0″.2). The H2 Lyman bands lie in 1240-1700 Å (E140M), and no species is tied to E230M, so no record uses it. p. 2: 'This analysis uses UV spectra between 2000 March and 2003 May acquired obtained with the E140M (1150-1700 8) and the E230M (1650-2360 8) gratings (Table 1).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

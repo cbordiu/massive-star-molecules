@@ -507,8 +507,7 @@
     "emission": "thermal",
     "transitions": [
      "J=2-1",
-     "J=1-0",
-     "J=6-5"
+     "J=1-0"
     ],
     "region": "two detached shells: an inner shell (2.5e16-1.24e17 cm) and an extended outer shell (2.2e17-5.2e17 cm), with a central brightness minimum, clumps and aspherical features",
     "facility": "IRAM PdBI + 30m",
@@ -639,6 +638,17 @@
        }
       }
      ]
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "J=2-1",
+       "J=1-0",
+       "J=6-5"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Lines cited from other work and only compared with the paper's model are not its transitions (cbordiu, 2026-12-01). J=2-1 and 1-0 map to searches 0-2, but J=6-5 only enters as a literature line (Teyssier et al. 2006) the model is tuned to; keep it only if the atlas counts model fits to cited lines as reanalysis, else drop 'J=6-5'. p. 10: 'To improve the temperature estimate, we also tried to reproduce high-J CO lines from Teyssier et al. (2006).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

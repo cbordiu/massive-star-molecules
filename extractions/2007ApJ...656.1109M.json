@@ -466,10 +466,7 @@
     "status": "detected",
     "emission": "thermal",
     "transitions": [
-     "J=2-1",
-     "J=3-2",
-     "J=6-5",
-     "J=7-6"
+     "J=2-1"
     ],
     "region": "slowly expanding envelope (N-S elongated) plus east-west bipolar outflow; extends to ~7\"",
     "facility": "SMA",
@@ -611,6 +608,18 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "J=2-1",
+       "J=3-2",
+       "J=6-5",
+       "J=7-6"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Lines cited from other work and only compared with the paper's model are not its transitions (cbordiu, 2026-12-01). Only 12CO(2-1) is the paper's own SMA search (obs [0] correct); J=3-2, 6-5, 7-6 are JCMT lines of Kemper et al. (2003) compared with the model. Settle by atlas policy: drop those three transitions (and facility 'SMA' stays), or add a JCMT (Kemper et al. 2003) search. p. 14: 'Fig. 9.- Spectra of the CO(2-1), CO(3-2), CO(6-5) and CO(7-6) lines observed by Kemper et al. (2003) using JCMT are shown (full lines) together with the predicted CO line profiles from our model (dotted lines).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

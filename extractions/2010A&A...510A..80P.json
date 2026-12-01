@@ -695,8 +695,7 @@
     "status": "tentative",
     "emission": "thermal",
     "transitions": [
-     "K=1, J=2-2",
-     "K=0, J=5-4"
+     "K=1, J=2-2"
     ],
     "region": "",
     "facility": "ISO LWS",
@@ -716,6 +715,16 @@
       "page": 11
      },
      "values": []
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "K=1, J=2-2",
+       "K=0, J=5-4"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "K=0, J=5-4 is an assignment of the 165.60 µm line that the paper rejects ('If the line was due to H3O+, there should have been other features present which are not observed'). HNC J=20-19 is only a rejected alternative assignment of the feature attributed to NH3; the paper never states that HNC was searched for or not detected, and its rejection rests indirectly on the HCN non-detection and the high upper-level energy. Author policy decides whether this earns a not_detected record or should be removed. p. 9: 'the most likely two choices are HNC J=20-19 and H3O+ K=0, J=5-4. The HNC line has a high energy upper level at 913 K'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {
@@ -737,34 +746,6 @@
      "page": 9,
      "location": "Sect. 3.6",
      "quote": "the corresponding transition in HCN at 161.35 µm is not clearly detected"
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 9
-     },
-     "values": []
-    }
-   },
-   {
-    "target": "VY CMa",
-    "species": "HNC",
-    "status": "not_detected",
-    "emission": "thermal",
-    "transitions": [
-     "J=20-19"
-    ],
-    "region": "",
-    "facility": "ISO LWS",
-    "observations": [
-     0
-    ],
-    "quantities": [],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 9,
-     "location": "Sect. 3.6",
-     "quote": "the most likely two choices are HNC J=20-19 and H3O+ K=0, J=5-4. The HNC line has a high energy upper level at 913 K and the corresponding transition in HCN at 161.35 µm is not clearly detected."
     },
     "audit": {
      "quote": {
@@ -811,10 +792,44 @@
      "in_paper": true
     }
    }
+  ],
+  "dropped_records": [
+   {
+    "target": "VY CMa",
+    "species": "HNC",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "J=20-19"
+    ],
+    "region": "",
+    "facility": "ISO LWS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.6",
+     "quote": "the most likely two choices are HNC J=20-19 and H3O+ K=0, J=5-4. The HNC line has a high energy upper level at 913 K and the corresponding transition in HCN at 161.35 µm is not clearly detected."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    },
+    "dropped": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "HNC J=20-19 is only a rejected alternative assignment of the feature attributed to NH3; the paper never states that HNC was searched for or not detected, and its rejection rests indirectly on the HCN non-detection and the high upper-level energy. Author policy decides whether this earns a not_detected record or should be removed. p. 9: 'the most likely two choices are HNC J=20-19 and H3O+ K=0, J=5-4. The HNC line has a high energy upper level at 913 K'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   ]
  },
  "year": 2010,
  "audit_summary": {
-  "exact": 7
+  "exact": 6
  }
 }

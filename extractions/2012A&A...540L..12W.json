@@ -321,7 +321,7 @@
      "VY CMa"
     ],
     "facility": "VLTI/AMBER Low-JHK",
-    "spectral_coverage": "1.22.5µm",
+    "spectral_coverage": "1.2–2.5 µm",
     "sensitivity": "",
     "beam": "",
     "evidence": {
@@ -332,6 +332,13 @@
     "audit": {
      "verdict": "exact",
      "page": 2
+    },
+    "amended_fields": {
+     "spectral_coverage": {
+      "original": "1.22.5µm",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "Text layer merges the range; the paper prints 1.2–2.5 µm (also correctly extracted in the duplicated Table 1 notes). Records H2O [0,1], CO [0,2] are consistent (H and K bands, Fig. 1 shows H2O and CO bands); 13CO only in MR-K 2.3. p. 2: 'The AMBER instrument modes are Low-JHK (range 1.22.5µm, spectral resolution R ∼ 30)'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    },
    {

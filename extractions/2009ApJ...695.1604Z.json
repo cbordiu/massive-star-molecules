@@ -1557,37 +1557,6 @@
    },
    {
     "target": "VY CMa",
-    "species": "SO2",
-    "status": "detected",
-    "emission": "thermal",
-    "transitions": [
-     "13(3,11)-13(2,12)",
-     "10(4,6)-10(3,7)",
-     "244254 MHz line"
-    ],
-    "region": "",
-    "facility": "ARO SMT",
-    "observations": [
-     2,
-     3
-    ],
-    "quantities": [],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 4,
-     "location": "Sect. 3",
-     "quote": "The other two transitions are contaminated by the JKa,Kc = 133,11-132,12 and 104,6-103,7 lines of SO2 near 267537 and 356755 MHz, respectively."
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 4
-     },
-     "values": []
-    }
-   },
-   {
-    "target": "VY CMa",
     "species": "Na37Cl",
     "status": "detected",
     "emission": "thermal",
@@ -2068,10 +2037,47 @@
      "in_paper": true
     }
    }
+  ],
+  "dropped_records": [
+   {
+    "target": "VY CMa",
+    "species": "SO2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "13(3,11)-13(2,12)",
+     "10(4,6)-10(3,7)",
+     "244254 MHz line"
+    ],
+    "region": "",
+    "facility": "ARO SMT",
+    "observations": [
+     2,
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 3",
+     "quote": "The other two transitions are contaminated by the JKa,Kc = 133,11-132,12 and 104,6-103,7 lines of SO2 near 267537 and 356755 MHz, respectively."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 4
+     },
+     "values": []
+    },
+    "dropped": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "SO2 appears only as a contaminating blend on HCO+ J=3-2 and 4-3 and as a representative profile (244254 MHz line) from earlier observations (Ziurys et al. 2007); the paper does not report SO2 as its own detection or analysis (contract: species only blending another line is not a detection). p. 4: 'The other two transitions are contaminated by the JKa,Kc = 133,11-132,12 and 104,6-103,7 lines of SO2 near 267537 and 356755 MHz, respectively.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+    }
+   }
   ]
  },
  "year": 2009,
  "audit_summary": {
-  "exact": 10
+  "exact": 9
  }
 }

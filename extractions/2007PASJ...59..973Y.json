@@ -313,9 +313,9 @@
      "SUB Cas"
     ],
     "facility": "NAOJ 1.5 m telescope + NICE echelle spectrograph (K configuration)",
-    "spectral_coverage": "1.73-2.44SYNm",
-    "sensitivity": "S/N more than CAN 100",
-    "beam": "slit width 2 00",
+    "spectral_coverage": "1.73–2.44 µm",
+    "sensitivity": "S/N more than ~100 (except telluric absorption)",
+    "beam": "slit width 2″",
     "evidence": {
      "page": 2,
      "location": "Sect. 2",
@@ -324,6 +324,23 @@
     "audit": {
      "verdict": "exact",
      "page": 2
+    },
+    "amended_fields": {
+     "spectral_coverage": {
+      "original": "1.73-2.44SYNm",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "'SYNm' is OCR for µm (page image: 1.73–2.44 µm). Sensitivity printed: 'signal-to-noise ratios of all the spectra became more than ∼100 over the whole wavelength range except for the telluric absorption'; slit width is 2″ (OCR '2 00'). The CO band record (2.3 µm, K configuration) is correct. p. 2: 'NICE has four configurations of wavelength coverage with overlaps: 0.92-1.19SYNm, 1.17-1.46SYNm, 1.44-1.80SYNm, and 1.73-2.44SYNm.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     },
+     "sensitivity": {
+      "original": "S/N more than CAN 100",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "'SYNm' is OCR for µm (page image: 1.73–2.44 µm). Sensitivity printed: 'signal-to-noise ratios of all the spectra became more than ∼100 over the whole wavelength range except for the telluric absorption'; slit width is 2″ (OCR '2 00'). The CO band record (2.3 µm, K configuration) is correct. p. 2: 'NICE has four configurations of wavelength coverage with overlaps: 0.92-1.19SYNm, 1.17-1.46SYNm, 1.44-1.80SYNm, and 1.73-2.44SYNm.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     },
+     "beam": {
+      "original": "slit width 2 00",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "'SYNm' is OCR for µm (page image: 1.73–2.44 µm). Sensitivity printed: 'signal-to-noise ratios of all the spectra became more than ∼100 over the whole wavelength range except for the telluric absorption'; slit width is 2″ (OCR '2 00'). The CO band record (2.3 µm, K configuration) is correct. p. 2: 'NICE has four configurations of wavelength coverage with overlaps: 0.92-1.19SYNm, 1.17-1.46SYNm, 1.44-1.80SYNm, and 1.73-2.44SYNm.'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

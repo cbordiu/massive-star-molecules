@@ -1333,7 +1333,7 @@
     "status": "detected",
     "emission": "thermal",
     "transitions": [
-     "J=21",
+     "J=2-1",
      "J=3-2",
      "J=5-4"
     ],
@@ -1405,6 +1405,17 @@
        "in_quote": true
       }
      ]
+    },
+    "amended_fields": {
+     "transitions": {
+      "original": [
+       "J=21",
+       "J=3-2",
+       "J=5-4"
+      ],
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "SiO profiles reanalysed are those of QL07 (search 1); the transition 'J=21' is a garbled J=2-1 (the SiO lines in QL07 are 2-1, 3-2, 5-4). p. 8: 'We have calculated the new abundance values for 13 CO, C 18 O, HNC and SiO (see Table 2).'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],

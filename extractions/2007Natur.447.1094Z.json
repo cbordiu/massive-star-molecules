@@ -715,7 +715,7 @@
      "VY CMa"
     ],
     "facility": "ARO 12-m telescope and Sub-Millimeter Telescope (SMT; ALMA Band 6 prototype receiver)",
-    "spectral_coverage": "1, 2 and 3mm (75270GHz)",
+    "spectral_coverage": "1, 2 and 3 mm (75–270 GHz)",
     "sensitivity": "",
     "beam": "",
     "evidence": {
@@ -726,6 +726,13 @@
     "audit": {
      "verdict": "exact",
      "page": 2
+    },
+    "amended_fields": {
+     "spectral_coverage": {
+      "original": "1, 2 and 3mm (75270GHz)",
+      "by": "claude-opus-5-5 (integration)",
+      "reason": "The text layer merges the range ('75270GHz'); the paper prints 75–270 GHz. No sensitivity or beam given (only Tsys 120-140 K for the SMT receiver). All 14 records correctly use this search. p. 2: 'spectral survey of VY CMa at wavelengths of 1, 2 and 3 mm (75–'. Round 1 of the 2026-11-30 consistency audit (docs/consistency-audit-2026-11-30/amendments-round1.md), approved by cbordiu on 2026-12-01."
+     }
     }
    }
   ],
