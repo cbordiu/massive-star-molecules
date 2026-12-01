@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-11-30T18:15:10+00:00",
+ "generated": "2026-12-01T14:58:10+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -3950,7 +3950,7 @@ window.ATLAS = {
      "value": "9.8E+13",
      "unit": "cm",
      "limit": "none",
-     "numeric": 98000000000000,
+     "numeric": 1408.7,
      "origin": "this_paper",
      "cited": "",
      "note": "from angular diameter and distance",
@@ -6719,7 +6719,7 @@ window.ATLAS = {
      "value": "43.56",
      "unit": "mas",
      "limit": "none",
-     "numeric": 43.56,
+     "numeric": null,
      "origin": "this_paper",
      "cited": "",
      "note": "limb-darkened disk angular diameter in K-band continuum (uniform disk 43.19 mas)",
@@ -6755,7 +6755,7 @@ window.ATLAS = {
      "value": "43.19",
      "unit": "mas",
      "limit": "none",
-     "numeric": 43.19,
+     "numeric": null,
      "origin": "this_paper",
      "cited": "",
      "note": "uniform-disk angular diameter, K-band continuum, AMBER HR K 2008",
@@ -6773,7 +6773,7 @@ window.ATLAS = {
      "value": "42.69",
      "unit": "mas",
      "limit": "none",
-     "numeric": 42.69,
+     "numeric": null,
      "origin": "this_paper",
      "cited": "",
      "note": "uniform-disk angular diameter, AMBER MR K 2006",
@@ -6791,7 +6791,7 @@ window.ATLAS = {
      "value": "42.02",
      "unit": "mas",
      "limit": "none",
-     "numeric": 42.02,
+     "numeric": null,
      "origin": "this_paper",
      "cited": "",
      "note": "uniform-disk angular diameter from VINCI data, first lobe, Dec 2002-Jan 2003",
@@ -6861,7 +6861,7 @@ window.ATLAS = {
      "value": "43.7",
      "unit": "mas",
      "limit": "none",
-     "numeric": 43.7,
+     "numeric": null,
      "origin": "adopted",
      "cited": "Perrin et al. 2004",
      "note": "limb-darkened photospheric angular diameter in K band (θLDK = 43.7 ± 0.10 mas), not a radius in physical units",
@@ -7243,7 +7243,7 @@ window.ATLAS = {
      "value": "4.0e13",
      "unit": "cm",
      "limit": "none",
-     "numeric": 40000000000000,
+     "numeric": 575.0,
      "origin": "adopted",
      "cited": "van Loon et al. 2005; Bujarrabal et al. 1994; Levesque et al. 2005",
      "note": "",
@@ -9129,7 +9129,7 @@ window.ATLAS = {
      "value": "11-15",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 13,
+     "numeric": 13000000.0,
      "origin": "this_paper",
      "cited": "",
      "note": "",
@@ -9293,7 +9293,7 @@ window.ATLAS = {
      "value": "12 +3 -1",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Pecaut et al. 2012",
      "note": "comparison value",
@@ -9673,7 +9673,7 @@ window.ATLAS = {
      "value": "12",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "M. J. Pecaut et al. (2012)",
      "note": "",
@@ -10846,7 +10846,7 @@ window.ATLAS = {
      "value": "6",
      "unit": "Myr",
      "limit": "approx",
-     "numeric": 6,
+     "numeric": 6000000.0,
      "origin": "this_paper",
      "cited": "",
      "note": "",
@@ -11626,7 +11626,7 @@ window.ATLAS = {
      "value": "6",
      "unit": "Myr",
      "limit": "upper",
-     "numeric": 6,
+     "numeric": 6000000.0,
      "origin": "adopted",
      "cited": "",
      "note": "cluster age below 6 Myr",
@@ -12121,7 +12121,7 @@ window.ATLAS = {
      "value": "29.6-31.3",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 30.45,
+     "numeric": 30450000.0,
      "origin": "this_paper",
      "cited": "",
      "note": "",
@@ -17984,7 +17984,7 @@ window.ATLAS = {
      "value": "8-13",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 10.5,
+     "numeric": 10500000.0,
      "origin": "adopted",
      "cited": "Figer et al. 2006",
      "note": "cluster age",
@@ -18057,7 +18057,7 @@ window.ATLAS = {
      "value": "12",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
      "note": "RSGC1 cluster age, ±2",
@@ -18289,7 +18289,7 @@ window.ATLAS = {
      "value": "12",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
      "note": "RSGC1 cluster age",
@@ -18815,7 +18815,7 @@ window.ATLAS = {
      "value": "10",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 10,
+     "numeric": 10000000.0,
      "origin": "this_paper",
      "cited": "",
      "note": "isochrone fit, pre blue-loop; 8 Myr if post blue-loop",
@@ -18849,7 +18849,7 @@ window.ATLAS = {
      "value": "8",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 8,
+     "numeric": 8000000.0,
      "origin": "this_paper",
      "cited": "",
      "note": "rotating Geneva isochrone fit, post blue-loop",
@@ -18867,7 +18867,7 @@ window.ATLAS = {
      "value": "12±2",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "this_paper",
      "cited": "",
      "note": "age of the host cluster RSGC1",
@@ -19181,7 +19181,7 @@ window.ATLAS = {
      "value": "8-13",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 10.5,
+     "numeric": 10500000.0,
      "origin": "adopted",
      "cited": "Figer et al. 2006",
      "note": "cluster age",
@@ -19396,7 +19396,7 @@ window.ATLAS = {
      "value": "12",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
      "note": "RSGC1 cluster age",
@@ -19550,7 +19550,7 @@ window.ATLAS = {
      "value": "12",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
      "note": "RSGC1 cluster age, ±2",
@@ -19782,7 +19782,7 @@ window.ATLAS = {
      "value": "12",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
      "note": "RSGC1 cluster age",
@@ -19919,7 +19919,7 @@ window.ATLAS = {
      "value": "8-13",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 10.5,
+     "numeric": 10500000.0,
      "origin": "adopted",
      "cited": "Figer et al. 2006",
      "note": "cluster age",
@@ -19992,7 +19992,7 @@ window.ATLAS = {
      "value": "12",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
      "note": "RSGC1 cluster age, ±2",
@@ -20188,7 +20188,7 @@ window.ATLAS = {
      "value": "12",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
      "note": "RSGC1 cluster age",
@@ -20899,7 +20899,7 @@ window.ATLAS = {
      "value": "6",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 6,
+     "numeric": 6000000.0,
      "origin": "adopted",
      "cited": "",
      "note": "formed 6 ± 2 Myr ago",
@@ -24469,98 +24469,6 @@ window.ATLAS = {
    },
    "simbad_type": "Yellow hypergiant",
    "sp_class": "G"
-  },
-  {
-   "id": "hd-193576",
-   "status": "queued",
-   "names_seen": [
-    "WR 139"
-   ],
-   "found_in": [
-    "1988PAZh...14..240L"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "HD 193576",
-   "resolved_by": "WR 139",
-   "name": "HD 193576",
-   "otype": "WR*",
-   "type": "Wolf-Rayet star",
-   "ra": "20 19 32.42",
-   "dec": "+38 43 53.9",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20193576",
-   "aliases": [
-    "2E 4358",
-    "2E 2017.7+3834",
-    "2MASS J20193242+3843541",
-    "2XMM J201932.4+384354",
-    "AG+38 2015",
-    "ALS 11163",
-    "BD+38 4010",
-    "CMC 208226",
-    "GCRV 12693",
-    "GEN# +1.00193576",
-    "GOS G076.60+01.43 01",
-    "GSC 03151-01250",
-    "Gaia DR1 2061291591475062912",
-    "Gaia DR2 2061291595788070656",
-    "Gaia DR3 2061291595788070656"
-   ],
-   "ascii": "HD 193576",
-   "params": [],
-   "type_source": {
-    "from": "simbad",
-    "otype": "WR*"
-   },
-   "simbad_type": "Wolf-Rayet star",
-   "sp_class": null
-  },
-  {
-   "id": "hd-195177",
-   "status": "queued",
-   "names_seen": [
-    "WR 143"
-   ],
-   "found_in": [
-    "1988PAZh...14..240L"
-   ],
-   "summary": "",
-   "distance_kpc": null,
-   "resolved": true,
-   "simbad_id": "HD 195177",
-   "resolved_by": "WR 143",
-   "name": "HD 195177",
-   "otype": "WR*",
-   "type": "Wolf-Rayet star",
-   "ra": "20 28 22.66",
-   "dec": "+38 37 18.9",
-   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20195177",
-   "aliases": [
-    "2MASS J20282266+3837188",
-    "ALS 11371",
-    "AP J20282266+3837188",
-    "CSI+38-20265",
-    "GEN# +1.00195177",
-    "GSC 03152-01081",
-    "Gaia DR1 2064136921403778816",
-    "Gaia DR2 2064136921403778816",
-    "Gaia DR3 2064136925704910080",
-    "HBHA 3704-13",
-    "HD 195177",
-    "Hen 3-1901",
-    "JP11 3242",
-    "LS II +38 90",
-    "MR 109"
-   ],
-   "ascii": "HD 195177",
-   "params": [],
-   "type_source": {
-    "from": "simbad",
-    "otype": "WR*"
-   },
-   "simbad_type": "Wolf-Rayet star",
-   "sp_class": null
   },
   {
    "id": "hd-211564",
@@ -28540,7 +28448,7 @@ window.ATLAS = {
      "value": "15.4",
      "unit": "Myr",
      "limit": "approx",
-     "numeric": 15.4,
+     "numeric": 15400000.0,
      "origin": "this_paper",
      "cited": "",
      "note": "BSE evolutionary model",
@@ -28685,7 +28593,7 @@ window.ATLAS = {
      "value": "13.6",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 13.6,
+     "numeric": 13600000.0,
      "origin": "adopted",
      "cited": "Vaidman et al. (2025)",
      "note": "alternative MESA evolutionary model; ±0.1 Myr",
@@ -33892,7 +33800,7 @@ window.ATLAS = {
      "value": "4.5",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 4.5,
+     "numeric": 4500000.0,
      "origin": "adopted",
      "cited": "Messineo et al. 2008, 2011",
      "note": "cluster age",
@@ -39621,7 +39529,7 @@ window.ATLAS = {
      "value": "7.5e13",
      "unit": "cm",
      "limit": "none",
-     "numeric": 75000000000000,
+     "numeric": 1078.1,
      "origin": "adopted",
      "cited": "Fong et al. 2006; Teyssier et al. 2006",
      "note": "",
@@ -42687,7 +42595,7 @@ window.ATLAS = {
      "value": "17",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 17,
+     "numeric": 17000000.0,
      "origin": "adopted",
      "cited": "",
      "note": "age of red supergiants of Stephenson #2 from fast-rotating Geneva isochrone fits",
@@ -42741,7 +42649,7 @@ window.ATLAS = {
      "value": "17",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 17,
+     "numeric": 17000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2007",
      "note": "RSGC2 cluster age ±3 (12±1 for non-rotating isochrones)",
@@ -43376,7 +43284,7 @@ window.ATLAS = {
      "value": "7.0E+13",
      "unit": "cm",
      "limit": "none",
-     "numeric": 70000000000000,
+     "numeric": 1006.2,
      "origin": "this_paper",
      "cited": "",
      "note": "from angular diameter and distance",
@@ -46351,7 +46259,7 @@ window.ATLAS = {
      "value": "log t = 7.2±0.24",
      "unit": "log yr",
      "limit": "none",
-     "numeric": 7.2,
+     "numeric": 15848932,
      "origin": "adopted",
      "cited": "van Loon et al. (2005)",
      "note": "age of host cluster SL 482",
@@ -46370,7 +46278,7 @@ window.ATLAS = {
      "value": "log t = 7.0",
      "unit": "log yr",
      "limit": "approx",
-     "numeric": 7,
+     "numeric": 10000000,
      "origin": "this_paper",
      "cited": "",
      "note": "isochrone from Ekström et al. (2012) solar-metallicity tracks consistent with post-RSG position",
@@ -47222,7 +47130,7 @@ window.ATLAS = {
      "value": "15-27",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 21,
+     "numeric": 21000000.0,
      "origin": "adopted",
      "cited": "Messineo et al. 2009",
      "note": "GLIMPSE9 cluster age",
@@ -47302,7 +47210,7 @@ window.ATLAS = {
      "value": "15-27",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 21,
+     "numeric": 21000000.0,
      "origin": "adopted",
      "cited": "Messineo et al. 2009",
      "note": "GLIMPSE9 cluster age",
@@ -47379,7 +47287,7 @@ window.ATLAS = {
      "value": "15-27",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 21,
+     "numeric": 21000000.0,
      "origin": "adopted",
      "cited": "Messineo et al. 2009",
      "note": "GLIMPSE9 cluster age",
@@ -47940,7 +47848,7 @@ window.ATLAS = {
      "value": "17",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 17,
+     "numeric": 17000000.0,
      "origin": "adopted",
      "cited": "",
      "note": "age of red supergiants of Stephenson #2 from fast-rotating Geneva isochrone fits",
@@ -50264,7 +50172,7 @@ window.ATLAS = {
      "value": "8.0-8.4",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 8.2,
+     "numeric": 8199999.999999999,
      "origin": "this_paper",
      "cited": "",
      "note": "",
@@ -50878,7 +50786,7 @@ window.ATLAS = {
      "value": "> 3",
      "unit": "Myr",
      "limit": "lower",
-     "numeric": 3,
+     "numeric": 3000000.0,
      "origin": "adopted",
      "cited": "Mehner et al. (2016)",
      "note": "cluster age",
@@ -51071,7 +50979,7 @@ window.ATLAS = {
      "value": "9.5-10.3",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 9.9,
+     "numeric": 9900000.0,
      "origin": "this_paper",
      "cited": "",
      "note": "",
@@ -51423,7 +51331,7 @@ window.ATLAS = {
      "value": "25",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 25,
+     "numeric": 25000000.0,
      "origin": "adopted",
      "cited": "Subramaniam et al. 2006",
      "note": "NGC 7419 cluster age, ±5",
@@ -55176,7 +55084,7 @@ window.ATLAS = {
      "value": "2.6e14",
      "unit": "cm",
      "limit": "none",
-     "numeric": 260000000000000,
+     "numeric": 3737.2,
      "origin": "adopted",
      "cited": "Zubko et al. 2004",
      "note": "",
@@ -55228,7 +55136,7 @@ window.ATLAS = {
      "value": "2.6e14",
      "unit": "cm",
      "limit": "none",
-     "numeric": 260000000000000,
+     "numeric": 3737.2,
      "origin": "adopted",
      "cited": "Monnier et al. (1997)",
      "note": "",
@@ -55512,7 +55420,7 @@ window.ATLAS = {
      "value": "2.6e14",
      "unit": "cm",
      "limit": "none",
-     "numeric": 260000000000000,
+     "numeric": 3737.2,
      "origin": "adopted",
      "cited": "Monnier et al. (1997)",
      "note": "",
@@ -55822,7 +55730,7 @@ window.ATLAS = {
      "value": "8",
      "unit": "Myr",
      "limit": "approx",
-     "numeric": 8,
+     "numeric": 8000000.0,
      "origin": "this_paper",
      "cited": "",
      "note": "from evolutionary track; possibly inappropriate",
@@ -56226,7 +56134,7 @@ window.ATLAS = {
      "value": "2.6×10 -14",
      "unit": "cm",
      "limit": "none",
-     "numeric": 260000000000000,
+     "numeric": 3737.2,
      "origin": "adopted",
      "cited": "Ziurys et al. (2009)",
      "note": "printed with a negative exponent in Table 1 (likely a typo for 10^14)",
@@ -57303,7 +57211,7 @@ window.ATLAS = {
      "value": "8-13",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 10.5,
+     "numeric": 10500000.0,
      "origin": "adopted",
      "cited": "Figer et al. 2006",
      "note": "cluster age",
@@ -57470,7 +57378,7 @@ window.ATLAS = {
      "value": "12±2",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "this_paper",
      "cited": "",
      "note": "cluster age",
@@ -57564,7 +57472,7 @@ window.ATLAS = {
      "value": "12",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
      "note": "RSGC1 cluster age, ±2",
@@ -57760,7 +57668,7 @@ window.ATLAS = {
      "value": "12",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 12,
+     "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
      "note": "RSGC1 cluster age",
@@ -58550,7 +58458,7 @@ window.ATLAS = {
      "value": "8",
      "unit": "Myr",
      "limit": "approx",
-     "numeric": 8,
+     "numeric": 8000000.0,
      "origin": "this_paper",
      "cited": "Meynet & Maeder (2003)",
      "note": "lifetime for a 25 M_sun initial mass",
@@ -58712,7 +58620,7 @@ window.ATLAS = {
      "value": "10",
      "unit": "Myr",
      "limit": "approx",
-     "numeric": 10,
+     "numeric": 10000000.0,
      "origin": "this_paper",
      "cited": "Meynet & Maeder (2003)",
      "note": "lifetime for a 20 M_sun initial mass",
@@ -60118,7 +60026,7 @@ window.ATLAS = {
      "value": "4 - 6",
      "unit": "Myr",
      "limit": "range",
-     "numeric": 5,
+     "numeric": 5000000.0,
      "origin": "adopted",
      "cited": "Gorlova et al. (2006)",
      "note": "",
@@ -63137,7 +63045,7 @@ window.ATLAS = {
      "value": "50",
      "unit": "Myr",
      "limit": "upper",
-     "numeric": 50,
+     "numeric": 50000000.0,
      "origin": "adopted",
      "cited": "Baba et al. (2009)",
      "note": "S Per and Per OB1 stated to be younger than 50 Myr",
@@ -63392,7 +63300,7 @@ window.ATLAS = {
      "value": "14",
      "unit": "Myr",
      "limit": "approx",
-     "numeric": 14,
+     "numeric": 14000000.0,
      "origin": "adopted",
      "cited": "Currie et al. 2010",
      "note": "age of h/χ Per clusters in Per OB1",
@@ -63480,7 +63388,7 @@ window.ATLAS = {
      "value": "8",
      "unit": "AU",
      "limit": "none",
-     "numeric": 8,
+     "numeric": 1720.3,
      "origin": "adopted",
      "cited": "H94, Levesque et al. (2005)",
      "note": "±3; average of values from spectral fits",
@@ -63826,7 +63734,7 @@ window.ATLAS = {
      "value": "17",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 17,
+     "numeric": 17000000.0,
      "origin": "adopted",
      "cited": "",
      "note": "age of red supergiants of Stephenson #2 from fast-rotating Geneva isochrone fits",
@@ -64596,7 +64504,7 @@ window.ATLAS = {
      "value": "17",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 17,
+     "numeric": 17000000.0,
      "origin": "adopted",
      "cited": "",
      "note": "age of red supergiants of Stephenson #2 from fast-rotating Geneva isochrone fits",
@@ -64650,7 +64558,7 @@ window.ATLAS = {
      "value": "17",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 17,
+     "numeric": 17000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2007",
      "note": "RSGC2 cluster age ±3 (12±1 for non-rotating isochrones)",
@@ -69032,7 +68940,7 @@ window.ATLAS = {
      "value": "≲ 25",
      "unit": "Myr",
      "limit": "upper",
-     "numeric": 25,
+     "numeric": 25000000.0,
      "origin": "adopted",
      "cited": "Afs,ar & Bond (2007)",
      "note": "age of the host open cluster",
@@ -69434,7 +69342,7 @@ window.ATLAS = {
      "value": "<25",
      "unit": "Myr",
      "limit": "upper",
-     "numeric": 25,
+     "numeric": 25000000.0,
      "origin": "adopted",
      "cited": "Kamiński 2008; Afşar & Bond 2007",
      "note": "age of the merging progenitor stars",
@@ -69895,7 +69803,7 @@ window.ATLAS = {
      "value": "14",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 14,
+     "numeric": 14000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2009a",
      "note": "SGR 1900+14 cluster age",
@@ -69990,7 +69898,7 @@ window.ATLAS = {
      "value": "14",
      "unit": "Myr",
      "limit": "none",
-     "numeric": 14,
+     "numeric": 14000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2009a",
      "note": "SGR 1900+14 cluster age",
@@ -71655,7 +71563,7 @@ window.ATLAS = {
      "value": "12 ± 2",
      "unit": "mas",
      "limit": "none",
-     "numeric": 12,
+     "numeric": null,
      "origin": "this_paper",
      "cited": "",
      "note": "at optical phase ~0.9, from IR interferometry modelling",
@@ -74827,7 +74735,7 @@ window.ATLAS = {
      "value": "7.4",
      "unit": "AU",
      "limit": "none",
-     "numeric": 7.4,
+     "numeric": 1591.2,
      "origin": "adopted",
      "cited": "Monnier et al. (2004)",
      "note": "±0.7",
@@ -76711,7 +76619,7 @@ window.ATLAS = {
      "value": "1.0E+14",
      "unit": "cm",
      "limit": "none",
-     "numeric": 100000000000000,
+     "numeric": 1437.4,
      "origin": "this_paper",
      "cited": "",
      "note": "from angular diameter and distance",
@@ -79761,7 +79669,7 @@ window.ATLAS = {
      "value": "1e14",
      "unit": "cm",
      "limit": "none",
-     "numeric": 100000000000000,
+     "numeric": 1437.4,
      "origin": "adopted",
      "cited": "",
      "note": "stellar radius adopted in the LVG maser calculations (printed as 10'* cm, i.e. 10^14 cm)",
@@ -84129,7 +84037,7 @@ window.ATLAS = {
      "value": "1.4e14",
      "unit": "cm",
      "limit": "none",
-     "numeric": 140000000000000,
+     "numeric": 2012.4,
      "origin": "adopted",
      "cited": "Humphreys et al. 2007",
      "note": "",
@@ -84303,7 +84211,7 @@ window.ATLAS = {
      "value": "2.0e14",
      "unit": "cm",
      "limit": "none",
-     "numeric": 200000000000000,
+     "numeric": 2874.8,
      "origin": "adopted",
      "cited": "Zubko et al. (2004)",
      "note": "",
@@ -84791,7 +84699,7 @@ window.ATLAS = {
      "value": "10",
      "unit": "AU",
      "limit": "approx",
-     "numeric": 10,
+     "numeric": 2150.3,
      "origin": "this_paper",
      "cited": "",
      "note": "Inferred from Teff, distance and luminosity",
@@ -84864,7 +84772,7 @@ window.ATLAS = {
      "value": "9.5-11",
      "unit": "mas",
      "limit": "range",
-     "numeric": 10.25,
+     "numeric": null,
      "origin": "adopted",
      "cited": "Danchi et al. (1994)",
      "note": "Variable photospheric radius at 11 µm; 10 mas corresponds to 10 AU",
@@ -87051,7 +86959,7 @@ window.ATLAS = {
      "value": "18.7",
      "unit": "mas (stellar diameter)",
      "limit": "none",
-     "numeric": 18.7,
+     "numeric": null,
      "origin": "adopted",
      "cited": "Danchi et al. 1994; Monnier et al. 2000",
      "note": "angular stellar diameter adopted",
@@ -88342,7 +88250,7 @@ window.ATLAS = {
      "value": "13",
      "unit": "au",
      "limit": "none",
-     "numeric": 13,
+     "numeric": 2795.4,
      "origin": "adopted",
      "cited": "Lipscy et al. 2005",
      "note": "radio photosphere",
@@ -88649,7 +88557,7 @@ window.ATLAS = {
      "value": "1.4e14",
      "unit": "cm",
      "limit": "none",
-     "numeric": 140000000000000,
+     "numeric": 2012.4,
      "origin": "adopted",
      "cited": "Matsuura et al. (2014)",
      "note": "",
@@ -90355,7 +90263,7 @@ window.ATLAS = {
      "value": "11.3",
      "unit": "mas (angular diameter of photosphere)",
      "limit": "none",
-     "numeric": 11.3,
+     "numeric": null,
      "origin": "adopted",
      "cited": "Wittkowski et al. 2012",
      "note": "angular diameter 11.3±0.3 mas, corresponding to a diameter of 14 au at the distance of the star",
@@ -90521,7 +90429,7 @@ window.ATLAS = {
      "value": "14",
      "unit": "Myr",
      "limit": "approx",
-     "numeric": 14,
+     "numeric": 14000000.0,
      "origin": "adopted",
      "cited": "Currie et al. 2010",
      "note": "age of h/χ Per clusters in Per OB1",
@@ -98062,6 +97970,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98143,6 +98052,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98192,6 +98102,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98352,6 +98263,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98414,6 +98326,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98476,6 +98389,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98557,6 +98471,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98649,6 +98564,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98707,6 +98623,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98765,6 +98682,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98849,6 +98767,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98899,6 +98818,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -98949,6 +98869,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99022,6 +98943,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99100,6 +99022,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99178,6 +99101,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99256,6 +99180,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99340,6 +99265,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99390,6 +99316,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99440,6 +99367,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99527,6 +99455,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99582,6 +99511,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99666,6 +99596,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99716,6 +99647,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99766,6 +99698,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99853,6 +99786,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99904,6 +99838,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -99955,6 +99890,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100006,6 +99942,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100114,6 +100051,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100195,6 +100133,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100244,6 +100183,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100322,6 +100262,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100430,6 +100371,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100564,6 +100506,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100652,6 +100595,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100706,6 +100650,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100760,6 +100705,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100838,6 +100784,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -100942,6 +100889,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101084,6 +101032,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101252,6 +101201,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101316,19 +101266,11 @@ window.ATLAS = {
        "ghz": [
         [
          34985.78,
-         34985.78
-        ],
-        [
-         37024.369,
          37024.369
         ],
         [
-         37011.415,
-         37011.415
-        ],
-        [
          34859.588,
-         34859.588
+         37011.415
         ]
        ],
        "ghz_from": "text",
@@ -101344,6 +101286,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101424,6 +101367,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101505,6 +101449,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101554,6 +101499,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101658,6 +101604,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101736,6 +101683,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101816,6 +101764,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101898,6 +101847,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -101994,6 +101944,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102056,6 +102007,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102118,6 +102070,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102198,6 +102151,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102279,6 +102233,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102328,6 +102283,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102412,6 +102368,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102520,6 +102477,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102628,6 +102586,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102709,6 +102668,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102758,6 +102718,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102864,6 +102825,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -102942,6 +102904,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -103022,6 +102985,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -103134,6 +103098,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -103322,6 +103287,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -103452,6 +103418,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -103534,6 +103501,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -103640,6 +103608,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -103723,6 +103692,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -103774,6 +103744,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -103903,6 +103874,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -103998,6 +103970,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104050,6 +104023,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104130,6 +104104,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104214,6 +104189,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104320,6 +104296,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104400,6 +104377,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104484,6 +104462,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104534,6 +104513,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104584,6 +104564,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104657,6 +104638,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104753,6 +104735,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104815,6 +104798,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104877,6 +104861,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -104989,6 +104974,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -105078,6 +105064,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -105131,6 +105118,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -105184,6 +105172,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -105237,6 +105226,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -105317,6 +105307,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -105395,6 +105386,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -105565,6 +105557,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -105647,6 +105640,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -105847,6 +105841,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -105977,6 +105972,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106057,6 +106053,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106209,6 +106206,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106327,6 +106325,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106387,6 +106386,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106474,6 +106474,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106525,6 +106526,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106576,6 +106578,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106627,6 +106630,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106705,6 +106709,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106832,6 +106837,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -106919,6 +106925,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107006,6 +107013,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107060,6 +107068,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107147,6 +107156,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107201,6 +107211,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107310,6 +107321,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107398,6 +107410,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107512,6 +107525,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107572,6 +107586,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107632,6 +107647,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107692,6 +107708,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107752,6 +107769,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107812,6 +107830,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107872,6 +107891,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107932,6 +107952,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -107992,6 +108013,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108052,6 +108074,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108112,6 +108135,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108172,6 +108196,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108232,6 +108257,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108393,6 +108419,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108518,6 +108545,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108643,6 +108671,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108700,6 +108729,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108783,6 +108813,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108834,6 +108865,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108918,6 +108950,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -108968,6 +109001,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109018,6 +109052,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109096,6 +109131,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109176,6 +109212,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109317,6 +109354,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109398,6 +109436,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109481,6 +109520,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109532,6 +109572,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109613,6 +109654,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109662,6 +109704,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109744,6 +109787,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109822,6 +109866,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109929,6 +109974,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -109978,6 +110024,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110058,6 +110105,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110144,6 +110192,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110196,6 +110245,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110248,6 +110298,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110377,6 +110428,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110469,6 +110521,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110587,6 +110640,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110675,6 +110729,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110767,6 +110822,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110855,6 +110911,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110939,6 +110996,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -110991,6 +111049,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -111103,6 +111162,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -111195,6 +111255,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -111343,6 +111404,7 @@ window.ATLAS = {
       "not_found": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -111486,6 +111548,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -111629,6 +111692,7 @@ window.ATLAS = {
       "exact": 8
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -111699,6 +111763,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -111842,6 +111907,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -111935,6 +112001,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -111988,6 +112055,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112041,6 +112109,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112094,6 +112163,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112147,6 +112217,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112200,6 +112271,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112278,6 +112350,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112358,6 +112431,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112466,6 +112540,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112544,6 +112619,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112630,6 +112706,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112682,6 +112759,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112734,6 +112812,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112823,6 +112902,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112876,6 +112956,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112929,6 +113010,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -112982,6 +113064,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113062,6 +113145,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113137,6 +113221,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113253,6 +113338,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113309,6 +113395,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113365,6 +113452,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113445,6 +113533,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113562,6 +113651,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113645,6 +113735,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113699,6 +113790,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113779,6 +113871,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.301 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113859,6 +113952,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -113939,6 +114033,7 @@ window.ATLAS = {
       "exact_moved": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114030,6 +114125,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114081,6 +114177,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114132,6 +114229,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114219,6 +114317,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114277,6 +114376,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114335,6 +114435,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114499,6 +114600,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.301 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114579,6 +114681,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114666,6 +114769,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114717,6 +114821,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114768,6 +114873,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114819,6 +114925,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114945,6 +115052,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -114998,6 +115106,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115088,6 +115197,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115141,6 +115251,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115249,6 +115360,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115369,6 +115481,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.301 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115449,6 +115562,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115611,6 +115725,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115695,6 +115810,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.301 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115775,6 +115891,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.301 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115861,6 +115978,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115909,6 +116027,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -115957,6 +116076,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116005,6 +116125,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116050,6 +116171,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116130,6 +116252,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116210,6 +116333,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116356,6 +116480,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116406,6 +116531,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116516,6 +116642,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116566,6 +116693,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.310 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116646,6 +116774,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116754,6 +116883,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116832,6 +116962,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -116920,6 +117051,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117000,6 +117132,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117116,6 +117249,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117196,6 +117330,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117336,6 +117471,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117421,6 +117557,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117474,6 +117611,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117569,6 +117707,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117632,6 +117771,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117715,6 +117855,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117766,6 +117907,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117902,6 +118044,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -117983,6 +118126,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -118119,6 +118263,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -118235,6 +118380,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -118541,6 +118687,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -118777,6 +118924,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -118924,6 +119072,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119009,6 +119158,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119064,6 +119214,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119119,6 +119270,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119237,6 +119389,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119317,6 +119470,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119397,6 +119551,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.322 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119477,6 +119632,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119597,6 +119753,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119685,6 +119842,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119801,6 +119959,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119891,6 +120050,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -119971,6 +120131,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120051,6 +120212,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120159,6 +120321,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120279,6 +120442,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120383,6 +120547,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120467,6 +120632,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120560,6 +120726,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120617,6 +120784,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120674,6 +120842,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120731,6 +120900,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120809,6 +120979,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120907,6 +121078,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -120971,6 +121143,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -121035,6 +121208,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -121143,6 +121317,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -121221,6 +121396,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -121319,6 +121495,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -121464,6 +121641,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -121520,6 +121698,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -121638,6 +121817,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -121756,6 +121936,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -121903,6 +122084,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -121991,6 +122173,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -122123,6 +122306,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -122259,6 +122443,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -122339,6 +122524,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.299 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -122488,6 +122674,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -122551,6 +122738,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -122685,6 +122873,7 @@ window.ATLAS = {
       "exact": 11
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -122769,6 +122958,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -122913,6 +123103,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -122934,6 +123125,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123014,6 +123206,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123122,6 +123315,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123202,6 +123396,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123285,6 +123480,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123336,6 +123532,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123416,6 +123613,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123496,6 +123694,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123576,6 +123775,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123666,6 +123866,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123730,19 +123931,11 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         128666.291,
+         127734.324,
          128666.291
         ],
         [
-         127734.324,
-         127734.324
-        ],
-        [
          127711.587,
-         127711.587
-        ],
-        [
-         128610.964,
          128610.964
         ]
        ],
@@ -123791,6 +123984,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -123871,6 +124065,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124007,6 +124202,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124105,6 +124301,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124191,6 +124388,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124243,6 +124441,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124295,6 +124494,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124431,6 +124631,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124511,6 +124712,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124619,6 +124821,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124732,6 +124935,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.292 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124840,6 +125044,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -124920,6 +125125,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -125040,6 +125246,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -125123,6 +125330,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -125174,6 +125382,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -125258,6 +125467,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -125338,6 +125548,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -125422,6 +125633,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -125580,6 +125792,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -125694,6 +125907,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -125778,6 +125992,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -125927,6 +126142,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126022,6 +126238,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126119,6 +126336,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126216,6 +126434,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126282,6 +126501,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126348,6 +126568,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126414,6 +126635,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126480,6 +126702,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126577,6 +126800,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126643,6 +126867,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126709,6 +126934,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126806,6 +127032,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -126872,6 +127099,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -127123,6 +127351,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -127174,6 +127403,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -127294,6 +127524,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -127438,6 +127669,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -127518,6 +127750,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -127735,6 +127968,7 @@ window.ATLAS = {
       "exact": 11
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -127920,6 +128154,7 @@ window.ATLAS = {
       "exact": 13
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -127983,12 +128218,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         39972.328,
-         39972.328
-        ],
-        [
          22206.849,
-         22206.849
+         39972.328
         ]
        ],
        "ghz_from": "text",
@@ -128004,6 +128235,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -128088,6 +128320,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -128197,6 +128430,7 @@ window.ATLAS = {
       "fuzzy": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -128301,6 +128535,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -128410,6 +128645,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -128490,6 +128726,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -128578,6 +128815,7 @@ window.ATLAS = {
       "exact": 14
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -128653,6 +128891,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -128817,6 +129056,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -128957,6 +129197,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129068,6 +129309,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129119,6 +129361,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129206,6 +129449,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129259,6 +129503,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129312,6 +129557,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129466,6 +129712,7 @@ window.ATLAS = {
       "exact": 8
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129549,6 +129796,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129600,6 +129848,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129736,6 +129985,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129816,6 +130066,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -129929,6 +130180,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130037,6 +130289,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130117,6 +130370,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130203,6 +130457,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130283,6 +130538,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130363,6 +130619,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130443,6 +130700,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130523,6 +130781,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130715,6 +130974,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130810,6 +131070,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130873,6 +131134,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -130993,6 +131255,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -131077,6 +131340,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -131161,6 +131425,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -131245,6 +131510,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -131323,6 +131589,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -131432,6 +131699,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -131644,6 +131912,7 @@ window.ATLAS = {
       "exact": 8
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -131792,6 +132061,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -131908,6 +132178,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132016,6 +132287,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132096,6 +132368,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132176,6 +132449,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132239,12 +132513,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         2398339.664,
-         2398339.664
-        ],
-        [
          948710.31,
-         948710.31
+         2398339.664
         ]
        ],
        "ghz_from": "text",
@@ -132288,6 +132558,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132368,6 +132639,7 @@ window.ATLAS = {
       "exact": 7
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132448,6 +132720,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132572,6 +132845,7 @@ window.ATLAS = {
       "exact": 20
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132659,6 +132933,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132746,6 +133021,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -132858,6 +133134,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -133086,6 +133363,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -133240,6 +133518,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -133452,6 +133731,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -133606,6 +133886,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -133760,6 +134041,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -133944,6 +134226,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -133995,6 +134278,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134102,6 +134386,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134187,6 +134472,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134240,6 +134526,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134320,6 +134607,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134436,6 +134724,7 @@ window.ATLAS = {
       "exact": 11
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134600,6 +134889,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134680,6 +134970,7 @@ window.ATLAS = {
       "exact": 23
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134760,6 +135051,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134841,6 +135133,7 @@ window.ATLAS = {
       "exact": 30
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134927,6 +135220,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -134979,6 +135273,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -135031,6 +135326,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -135111,6 +135407,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -135191,6 +135488,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -135274,6 +135572,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -135325,6 +135624,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -135493,6 +135793,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -135603,6 +135904,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -135713,6 +136015,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -135823,6 +136126,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -135933,6 +136237,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -136043,6 +136348,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -136153,6 +136459,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -136263,6 +136570,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -136373,6 +136681,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -136483,6 +136792,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -136593,6 +136903,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -136703,6 +137014,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -136813,6 +137125,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -136923,6 +137236,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -137033,6 +137347,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -137141,6 +137456,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -137221,6 +137537,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -137282,17 +137599,8 @@ window.ATLAS = {
         "verdict": "exact",
         "page": 2
        },
-       "ghz": [
-        [
-         518223.782,
-         518223.782
-        ],
-        [
-         515107.316,
-         515107.316
-        ]
-       ],
-       "ghz_from": "text",
+       "ghz": [],
+       "ghz_from": "",
        "telescopes": [
         "VLT"
        ]
@@ -137305,6 +137613,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -137385,6 +137694,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -137473,6 +137783,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -137678,6 +137989,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -137762,6 +138074,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -137846,6 +138159,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -137926,6 +138240,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -138006,6 +138321,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -138137,6 +138453,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -138475,6 +138792,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -138611,6 +138929,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -138747,6 +139066,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -138883,6 +139203,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -139019,6 +139340,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -139155,6 +139477,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -139291,6 +139614,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -139427,6 +139751,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -139563,6 +139888,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -139699,6 +140025,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -139835,6 +140162,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -139971,6 +140299,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -140107,6 +140436,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -140243,6 +140573,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -140379,6 +140710,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -140515,6 +140847,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -140651,6 +140984,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -140787,6 +141121,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -140923,6 +141258,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -141059,6 +141395,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -141195,6 +141532,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -141331,6 +141669,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -141467,6 +141806,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -141603,6 +141943,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -141739,6 +142080,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -141875,6 +142217,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -142011,6 +142354,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -142147,6 +142491,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -142283,6 +142628,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -142419,6 +142765,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -142555,6 +142902,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -142691,6 +143039,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -142827,6 +143176,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -142963,6 +143313,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -143099,6 +143450,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -143235,6 +143587,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -143371,6 +143724,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -143507,6 +143861,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -143643,6 +143998,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -143779,6 +144135,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -143915,6 +144272,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -144051,6 +144409,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -144187,6 +144546,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -144323,6 +144683,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -144459,6 +144820,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -144595,6 +144957,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -144731,6 +145094,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -144867,6 +145231,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -145003,6 +145368,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -145139,6 +145505,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -145275,6 +145642,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -145411,6 +145779,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -145547,6 +145916,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -145683,6 +146053,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -145819,6 +146190,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -145955,6 +146327,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -146091,6 +146464,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -146227,6 +146601,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -146363,6 +146738,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -146499,6 +146875,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -146635,6 +147012,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -146771,6 +147149,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -146907,6 +147286,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -147043,6 +147423,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -147179,6 +147560,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -147315,6 +147697,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -147451,6 +147834,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -147587,6 +147971,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -147723,6 +148108,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -147859,6 +148245,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -147995,6 +148382,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -148131,6 +148519,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -148267,6 +148656,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -148403,6 +148793,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -148539,6 +148930,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -148675,6 +149067,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -148811,6 +149204,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -148947,6 +149341,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -149083,6 +149478,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -149219,6 +149615,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -149355,6 +149752,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -149491,6 +149889,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -149627,6 +150026,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -149763,6 +150163,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -149899,6 +150300,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -150035,6 +150437,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -150171,6 +150574,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -150251,6 +150655,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -150359,6 +150764,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -150523,6 +150929,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -150659,6 +151066,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -150963,6 +151371,7 @@ window.ATLAS = {
       "exact": 13
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -151202,6 +151611,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -151470,6 +151880,7 @@ window.ATLAS = {
       "exact": 13
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -151709,6 +152120,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -151821,6 +152233,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -151901,6 +152314,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152009,6 +152423,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152119,6 +152534,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152227,6 +152643,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152311,6 +152728,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152451,6 +152869,7 @@ window.ATLAS = {
       "exact": 8
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152539,6 +152958,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152627,6 +153047,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152747,6 +153168,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152831,6 +153253,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152915,6 +153338,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -152999,6 +153423,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -153079,6 +153504,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -153187,6 +153613,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -153295,6 +153722,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -153379,6 +153807,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -153487,6 +153916,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -153595,6 +154025,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -153706,6 +154137,7 @@ window.ATLAS = {
       "TiO rare isotopologues",
       "TiO2 rare isotopologues"
      ],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -153822,6 +154254,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -153904,6 +154337,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -153986,6 +154420,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154066,6 +154501,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154218,6 +154654,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154292,6 +154729,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154366,6 +154804,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154440,6 +154879,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154514,6 +154954,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154588,6 +155029,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154662,6 +155104,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154736,6 +155179,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154810,6 +155254,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154884,6 +155329,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -154958,6 +155404,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155032,6 +155479,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155106,6 +155554,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155180,6 +155629,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155254,6 +155704,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155328,6 +155779,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155402,6 +155854,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155476,6 +155929,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155550,6 +156004,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155624,6 +156079,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155698,6 +156154,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155772,6 +156229,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155846,6 +156304,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155920,6 +156379,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -155994,6 +156454,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -156558,6 +157019,7 @@ window.ATLAS = {
       "exact": 23
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -156678,6 +157140,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -156786,6 +157249,7 @@ window.ATLAS = {
       "exact": 9
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -156866,6 +157330,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157015,6 +157480,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157095,6 +157561,7 @@ window.ATLAS = {
       "exact": 44
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.291 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157315,6 +157782,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157401,6 +157869,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157453,6 +157922,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157505,6 +157975,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157613,6 +158084,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157721,6 +158193,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157885,6 +158358,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -157965,6 +158439,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158054,6 +158529,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158107,6 +158583,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158160,6 +158637,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158213,6 +158691,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158326,6 +158805,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158402,6 +158882,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158482,6 +158963,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158562,6 +159044,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158706,6 +159189,7 @@ window.ATLAS = {
       "exact": 28
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158898,6 +159382,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -158978,6 +159463,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159067,6 +159553,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159120,6 +159607,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159201,6 +159689,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159254,6 +159743,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159362,6 +159852,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159474,6 +159965,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159554,6 +160046,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159662,6 +160155,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159751,6 +160245,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159804,6 +160299,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159857,6 +160353,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159910,6 +160407,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -159990,6 +160488,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -160126,6 +160625,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -160218,6 +160718,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -160272,6 +160773,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -160326,6 +160828,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -160380,6 +160883,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -160434,6 +160938,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -160542,6 +161047,7 @@ window.ATLAS = {
       "exact": 23
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -160666,6 +161172,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -160862,6 +161369,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161026,6 +161534,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161106,6 +161615,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161186,6 +161696,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161298,6 +161809,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161434,6 +161946,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161553,6 +162066,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161612,6 +162126,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161720,6 +162235,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161832,6 +162348,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161919,6 +162436,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -161974,6 +162492,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -162086,6 +162605,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -162230,6 +162750,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -162310,6 +162831,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -162450,6 +162972,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -162594,6 +163117,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -162715,6 +163239,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -162769,6 +163294,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -162823,6 +163349,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -162906,6 +163433,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -162960,6 +163488,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -163040,6 +163569,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -163120,6 +163650,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.300 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -163271,6 +163802,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -163354,6 +163886,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -163450,6 +163983,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -163623,6 +164157,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -163736,6 +164271,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -163827,12 +164363,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         239833.966,
-         239833.966
-        ],
-        [
          130344.547,
-         130344.547
+         239833.966
         ]
        ],
        "ghz_from": "text",
@@ -163932,6 +164464,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -164060,6 +164593,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -164154,6 +164688,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -164248,6 +164783,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -164329,6 +164865,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -164425,6 +164962,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -164517,6 +165055,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -164625,6 +165164,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -164845,6 +165385,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -164937,6 +165478,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165038,6 +165580,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165095,6 +165638,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165152,6 +165696,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165237,6 +165782,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165294,6 +165840,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165351,6 +165898,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165408,6 +165956,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165465,6 +166014,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165557,6 +166107,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165611,6 +166162,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165665,6 +166217,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165719,6 +166272,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165773,6 +166327,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -165957,6 +166512,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -166085,6 +166641,7 @@ window.ATLAS = {
       "exact": 7
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -166193,6 +166750,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -166336,6 +166894,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -166452,6 +167011,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -166532,6 +167092,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -166595,12 +167156,8 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         131487.92,
-         131487.92
-        ],
-        [
          129780.285,
-         129780.285
+         131487.92
         ]
        ],
        "ghz_from": "text",
@@ -166616,6 +167173,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -166708,6 +167266,7 @@ window.ATLAS = {
       "exact": 12
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -166832,6 +167391,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -166964,6 +167524,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -167123,6 +167684,7 @@ window.ATLAS = {
       "exact": 8
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -167271,6 +167833,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -167351,6 +167914,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -167491,6 +168055,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -167627,6 +168192,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -167771,6 +168337,7 @@ window.ATLAS = {
       "exact": 25
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -167851,6 +168418,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.325 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -167931,6 +168499,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168023,6 +168592,7 @@ window.ATLAS = {
       "exact": 10
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168183,6 +168753,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168264,6 +168835,7 @@ window.ATLAS = {
       "exact": 21
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168347,6 +168919,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168398,6 +168971,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168510,6 +169084,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168626,6 +169201,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168708,6 +169284,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168826,6 +169403,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168901,6 +169479,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -168981,6 +169560,7 @@ window.ATLAS = {
       "exact": 30
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -169101,6 +169681,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -169193,6 +169774,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -169277,6 +169859,7 @@ window.ATLAS = {
       "exact": 7
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -169357,6 +169940,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -169520,6 +170104,7 @@ window.ATLAS = {
       "exact": 17
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -169571,6 +170156,7 @@ window.ATLAS = {
       "exact": 14
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -169731,6 +170317,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -169827,6 +170414,7 @@ window.ATLAS = {
       "exact": 14
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -169914,6 +170502,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -169969,6 +170558,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170077,6 +170667,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170163,6 +170754,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170215,6 +170807,7 @@ window.ATLAS = {
       "exact": 4
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170267,6 +170860,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170379,6 +170973,7 @@ window.ATLAS = {
       "exact": 22
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170460,6 +171055,7 @@ window.ATLAS = {
       "exact": 10
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170628,6 +171224,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170748,6 +171345,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170828,6 +171426,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170878,6 +171477,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170928,6 +171528,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -170978,6 +171579,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -171028,6 +171630,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -171202,6 +171805,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -171312,6 +171916,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -171422,6 +172027,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -171532,6 +172138,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -171642,6 +172249,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -171752,6 +172360,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -171862,6 +172471,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -171972,6 +172582,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -172082,6 +172693,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -172192,6 +172804,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -172302,6 +172915,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -172412,6 +173026,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -172522,6 +173137,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -172632,6 +173248,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -172742,6 +173359,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -172802,6 +173420,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -172862,6 +173481,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -172922,6 +173542,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -173008,6 +173629,7 @@ window.ATLAS = {
       "exact": 13
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -173060,6 +173682,7 @@ window.ATLAS = {
       "exact": 27
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -173112,6 +173735,7 @@ window.ATLAS = {
       "exact": 31
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -173267,6 +173891,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -173385,6 +174010,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -173502,6 +174128,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -173619,6 +174246,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -173736,6 +174364,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -173816,6 +174445,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -173924,6 +174554,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174125,6 +174756,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174206,6 +174838,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174286,6 +174919,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174366,6 +175000,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174497,6 +175132,7 @@ window.ATLAS = {
       "exact": 25
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174609,6 +175245,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174689,6 +175326,7 @@ window.ATLAS = {
       "exact": 6
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174769,6 +175407,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174858,6 +175497,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174911,6 +175551,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -174964,6 +175605,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -175017,6 +175659,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -175097,6 +175740,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -175194,6 +175838,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.287 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -175390,6 +176035,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -175473,6 +176119,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -175524,6 +176171,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -175604,6 +176252,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -175776,6 +176425,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -175875,6 +176525,7 @@ window.ATLAS = {
       "exact": 5
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -175955,6 +176606,7 @@ window.ATLAS = {
       "exact": 3
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -176037,6 +176689,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -176082,6 +176735,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -176174,6 +176828,7 @@ window.ATLAS = {
       "exact": 11
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -176254,6 +176909,7 @@ window.ATLAS = {
       "exact": 1
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
@@ -176408,6 +177064,7 @@ window.ATLAS = {
       "exact": 2
      },
      "skipped_species": [],
+     "dropped_records": [],
      "provenance": {
       "extractor": "2.1.311 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
