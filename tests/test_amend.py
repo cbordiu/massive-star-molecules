@@ -105,6 +105,39 @@ class Amend(unittest.TestCase):
         amend.amend_field(rec, "facility", "GNIRS; APEX", "me", "APEX search added")
         self.assertEqual(rec["amended_fields"]["facility"]["original"], "GNIRS")
 
+    def test_search_field_keeps_the_extractors_value(self):
+        ext = {"observations": [{"targets": ["Star A"], "facility": "UVES", "spectral_coverage": "47706825 Å",
+                                 "sensitivity": "", "beam": ""}]}
+        entry = amend.amend_search(ext, 0, "spectral_coverage", "4770-6825 Å", "me", "OCR merged the range")
+        amend.amend_search(ext, 0, "spectral_coverage", "4770–6825 Å", "me", "en dash as printed")
+        obs = ext["observations"][0]
+        self.assertEqual((obs["spectral_coverage"], obs["amended_fields"]["spectral_coverage"]["original"]),
+                         ("4770–6825 Å", "47706825 Å"))
+        self.assertEqual((entry["observation"], entry["old"]), (0, "47706825 Å"))
+        with self.assertRaises(ValueError):
+            amend.amend_search(ext, 0, "targets", '["Star B"]', "me", "r")  # not a target of the paper
+        ext["targets"] = ["Star A", "Star B"]
+        ext["observations"][0]["targets"] = ["Star A", "Star B"]
+        amend.amend_search(ext, 0, "targets", '["Star B"]', "me", "Table 1: only Star B was observed with it")
+        self.assertEqual((obs["targets"], obs["amended_fields"]["targets"]["original"]), (["Star B"], ["Star A", "Star B"]))
+        with self.assertRaises(ValueError):
+            amend.amend_search(ext, 0, "rms", "1 mK", "me", "r")
+
+    def test_emission_on_a_record_made_before_v5(self):
+        rec = record()  # no `emission`: read as thermal
+        amend.amend_field(rec, "emission", "maser", "me", "the paper calls the v=1 lines masers")
+        self.assertEqual((rec["emission"], rec["amended_fields"]["emission"]["original"]), ("maser", ""))
+        with self.assertRaises(jsonschema.ValidationError):
+            amend.amend_field(rec, "emission", "both", "me", "r")
+
+    def test_dropped_record_keeps_the_extractors_record_and_reason(self):
+        ext = {"records": [record(), {**record(), "species": "SiS"}, {**record(), "species": "NaCl"}]}
+        entry = amend.drop_record(ext, 1, "me", "only a blend on a NaCl line")
+        self.assertEqual([r["species"] for r in ext["records"]], ["CO", "NaCl"])
+        self.assertEqual(ext["dropped_records"], [{**record(), "species": "SiS",
+                                                  "dropped": {"by": "me", "reason": "only a blend on a NaCl line"}}])
+        self.assertEqual((entry["record"], entry["species"], entry["new"]), (1, "SiS", None))
+
     def test_dropped_parameter_keeps_the_extractors_value_and_reason(self):
         sp = {"target": "Star A", "param": "current_mass", "value": "0.008-0.03", "unit": "M_sun", "limit": "range",
               "numeric": 0.019, "origin": "this_paper", "cited": "", "note": "mass of outer photosphere"}

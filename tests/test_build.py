@@ -224,6 +224,34 @@ class Parsing(unittest.TestCase):
         self.assertEqual(f("H2O maser line"), [22.235])  # the 22 GHz line, when no other is named
         self.assertEqual(f("NH3 aR(0,0) and aQ(2,2) (VY CMa)"), [])  # infrared rovibrational lines, not inversion lines
 
+    def test_radius_in_r_sun_and_age_in_years(self):
+        f = lambda param, unit, n: build_site.plot_numeric({"param": param, "unit": unit, "numeric": n})
+        self.assertEqual(f("radius", "cm", 9.8e13), 1408.7)
+        self.assertEqual(f("radius", "cm", 1738), 1738)  # converted by the extractor already
+        self.assertEqual(f("radius", "AU", 8), 1720.3)
+        self.assertIsNone(f("radius", "mas (stellar diameter)", 18.7))  # angular: no radius without a distance
+        self.assertEqual(f("radius", "10^3 R_sun", 2260), 2260)
+        self.assertEqual(f("age", "Myr", 5), 5e6)
+        self.assertEqual(f("age", "Myr", 200000), 200000)  # 0.2 Myr written in years
+        self.assertEqual(f("age", "log yr", 7.0), 10_000_000)
+        self.assertEqual(f("age", "yr", 570), 570)
+        self.assertEqual(f("teff", "K", 3500), 3500)  # kinds with a unit in the contract are left alone
+
+    def test_two_wavelengths_joined_by_and_bound_a_range(self):
+        f = build_site.coverage_ghz
+        self.assertEqual(f("7.5 and 13.5 µm"), [[22206.849, 39972.328]])
+        self.assertEqual(f("2.28µm and 2.31µm"), [[129780.285, 131487.92]])
+        self.assertEqual(f("12 500 and 23 000 Å"), [[130344.547, 239833.966]])
+        self.assertEqual(f("between 1167 cm-1 and 1235 cm-1 (8.1 µm and 8.6 µm), five intervals"),
+                         [[34985.78, 37024.369], [34859.588, 37011.415]])
+        self.assertEqual(f("4770-6825 Å with an inter-chip gap between 5785 Å and 5820 Å"), [[439256.349, 628495.719]])
+        # but two lines, bands or centres stay two points
+        self.assertEqual(len(f("1665 and 1667 MHz")), 2)
+        self.assertEqual(len(f("SiO(5-4) and CS(5-4) at 217.104980 and 244.935644 GHz")), 2)
+        self.assertEqual(len(f("H2O 1.4 and 1.9 µm bands")), 2)
+        self.assertEqual(len(f("centred on 2.312 µm and 2.36µm")), 2)
+        self.assertEqual(len(f("0.9, 1.1, 1.4 and 1.9 µm features")), 4)
+
     def test_letter_band_lists(self):
         b = build_site.letter_bands_ghz
         self.assertEqual(len(b("H and K windows")), 2)

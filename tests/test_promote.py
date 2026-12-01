@@ -102,6 +102,16 @@ class Main(unittest.TestCase):
         papers = json.loads((self.root / "corpus" / "papers.json").read_text())
         self.assertEqual((papers[0]["stars"], papers[0]["target_ids"]), (["a-sta"], {"Star A": "a-sta"}))
 
+    def test_a_star_whose_papers_were_all_excluded_since_leaves_the_atlas(self):
+        ghost = {"id": "hd-193576", "status": "queued", "names_seen": ["WR 139"], "found_in": ["1988PAZh...14..240L"],
+                 "summary": "", "distance_kpc": None, "resolved": True, "name": "HD 193576", "type": "Wolf-Rayet star",
+                 "aliases": []}
+        (self.root / "pipeline" / "stars.json").write_text(json.dumps([ghost]))
+        promote.main()
+        stars = {s["id"]: s for s in json.loads((self.root / "pipeline" / "stars.json").read_text())}
+        self.assertEqual(set(stars), {"a-sta", "star-b"})
+        self.assertEqual(stars["a-sta"]["found_in"], [F.BIB])
+
     def test_name_override_replaces_the_simbad_main_identifier(self):
         ov = {"name": "Nebula A", "reason": "test"}
         (self.root / "pipeline" / "star_overrides.json").write_text(json.dumps({"Star A": ov}))

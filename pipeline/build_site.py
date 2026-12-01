@@ -278,6 +278,21 @@ def _mm_windows(m: re.Match) -> str:
     return ", ".join(_MM_WINDOWS[w] for w in re.findall(r"[123]", m.group(1))) + " GHz;"
 
 
+# Two wavelengths joined by 'and' bound a range ('7.5 and 13.5 µm', '1250 and 3160Å'), but two frequencies are two
+# lines tuned ('1665 and 1667 MHz'), and so are wavelengths named as bands, features or lines ('H2O 1.4 and 1.9 µm
+# bands'), centres ('centred on 2.312 µm and 2.36µm') or the last two of a list ('0.9, 1.1, 1.4 and 1.9 µm').
+_WAVE = r"µm|μm|um|microns?|nm|å|kayser"
+_WAVE_PAIR = re.compile(rf"(?<![\d.])({_NUM})\s*({_WAVE})?\s+and\s+({_NUM})\s*({_WAVE})(?![a-z])"
+                        rf"(?!\s*(?:bands?|features?|lines?)\b)", re.I)
+
+
+def _wave_pair(m: re.Match) -> str:
+    before = m.string[max(0, m.start() - 16):m.start()]
+    if (m.group(2) and m.group(2).lower() != m.group(4).lower()) or re.search(r"cent(?:e?re)d\s+(?:on|at)\s*$|,\s*$", before, re.I):
+        return m.group(0)
+    return f"{m.group(1)}-{m.group(3)} {m.group(4)}"
+
+
 def coverage_ghz(text: str) -> list[list[float]]:
     """Frequency ranges in GHz from a coverage string as written, e.g.
     '211.4–215.2 and 226.8–230.6 GHz', '217.00..218.87 GHz', '2.29–2.45 µm',
@@ -309,7 +324,10 @@ def coverage_ghz(text: str) -> list[list[float]]:
     text = re.sub(rf"({_NUM})\s*({_UNIT})\s*([-–—−]|to)\s*({_NUM})\s*\2", r"\1 \3 \4 \2", text, flags=re.I)
     text = re.sub(rf"({_NUM})\s*<\s*[λν]\s*<\s*({_NUM})", r"\1-\2", text)  # '1.8 < λ < 2.4µm'
     text = re.sub(r"(?<![\d.])(\d{1,2}) (\d{3})(?![\d.])", r"\1\2", text)  # thousands written with a space: '12 500 Å'
+    text = re.sub(r"\b(?:inter-?chip\s+)?gaps?\s+between\b[^;)]*", " ", text, flags=re.I)  # a gap is not coverage
     text = re.sub(rf"\bbetween\s+({_NUM})\s+and\s+({_NUM})", r"\1-\2", text, flags=re.I)  # 'between 12500 and 23000 Å'
+    text = re.sub(rf"\bbetween\s+({_NUM})\s*({_UNIT})\s+and\s+({_NUM})\s*\2", r"\1-\3 \2", text, flags=re.I)  # '... cm-1 and ... cm-1'
+    text = _WAVE_PAIR.sub(_wave_pair, text)  # '7.5 and 13.5 µm', '2.28µm and 2.31µm': a range
     # quantum numbers are not frequencies: the 1 of 'J=2-1, 86.24 GHz' would otherwise join the list before 'GHz'
     text = re.sub(r"(?<![A-Za-z])v\s*=\s*\d+(?![\d.])(?:\s*(?:,|and|&)\s*\d+(?![\d.]))*", " ", text)  # 'v=1, 2'
     text = re.sub(r"(?<![A-Za-z])[JNFK]\s*=\s*\d+(?![\d.])(?:/\d+)?(?:\s*(?:[-–—−→]|->)\s*\d+(?![\d.])(?:/\d+)?)?", " ", text)
@@ -436,6 +454,34 @@ def letter_bands_ghz(text: str) -> list[list[float]]:
 
 # Telescopes named in a facility string as written ('IRAM 30m (A100/B100, filterbank + VESPA)', 'SMA, IRAM PdBI'),
 # in order; an instrument name stands for its telescope (SINFONI: VLT, HIFI: Herschel).
+R_SUN_CM, AU_R_SUN = 6.957e10, 215.032
+
+
+def plot_numeric(param: dict) -> float | None:
+    """A parameter's plot-ready number in one unit per kind. The contract fixes it for teff, luminosity, distance,
+    masses, mass-loss and velocities; radius and age it leaves open, and the extractor wrote them in the printed unit
+    or converted. Radius goes to R_sun (cm, m and au converted when the number is the printed one; an angular radius,
+    in mas, has none without a distance), age to years (Myr, log yr). Anything else is returned as given."""
+    n, unit, kind = param.get("numeric"), (param.get("unit") or "").strip().lower(), param.get("param")
+    if not isinstance(n, (int, float)) or kind not in ("radius", "age"):
+        return n
+    if kind == "radius":
+        if unit.startswith("mas"):
+            return None
+        if unit in ("cm", "m"):  # a number in R_sun already (1.21e14 cm written as 1738) is far below a stellar radius in cm
+            return round(n / (R_SUN_CM if unit == "cm" else R_SUN_CM / 100), 1) if n > 1e7 else n
+        if unit == "au":
+            return round(n * AU_R_SUN, 1) if n < 100 else n
+        return n if "r_sun" in unit or "r⊙" in unit else None
+    if unit in ("yr", "years", "a"):
+        return n
+    if unit == "myr":  # no star here is 1000 Myr old: a larger number is in years already (0.2 Myr written as 200000)
+        return n * 1e6 if n < 1e3 else n
+    if unit == "log yr":
+        return round(10 ** n) if n < 20 else n
+    return None
+
+
 _TELESCOPES = [
     ("ALMA", r"\bALMA\b"), ("IRAM 30 m", r"IRAM[- ]?30|\bEMIR\b|\bHERA\b|\+\s*30[- ]?m\b"), ("NOEMA / PdBI", r"\bNOEMA\b|\bPdBI\b|Plateau de Bure"),
     ("SMA", r"\bSMA\b"), ("Herschel", r"Herschel|\bHIFI\b|\bPACS\b|\bSPIRE\b"), ("JCMT", r"\bJCMT\b"),
@@ -672,6 +718,9 @@ def main() -> None:
                 "notes": ext.get("paper_notes", ""),
                 "audit_summary": summary if split or skipped else data.get("audit_summary", {}),
                 "skipped_species": skipped,
+                # records dropped during integration (amend.py --drop-record), shown with the reason
+                "dropped_records": [{"species": r["species"], "status": r["status"], **r["dropped"]}
+                                    for r in ext.get("dropped_records", []) if not split or r.get("target") in mine],
                 "provenance": {k: prov.get(k) for k in ("extractor", "model", "prompt_sha256", "prompt_template_sha256", "schema_sha256", "source_sha256", "finished", "conversation_id")},
             }
             for i, rec in enumerate(recs):
@@ -702,6 +751,9 @@ def main() -> None:
         s["status"] = "curated" if s["id"] in with_records else "queued"
         f = ROOT / "star_params" / f"{s['id']}.json"
         s["params"] = (json.loads(f.read_text())["parameters"] if f.exists() else []) + stellar_params.get(s["id"], [])
+        for x in s["params"]:
+            if x.get("param") in ("radius", "age"):
+                x["numeric"] = plot_numeric(x)  # R_sun, yr (the contract leaves these units open)
         if dropped_params.get(s["id"]):
             s["dropped_params"] = dropped_params[s["id"]]
         # class from the papers first (issue #4); SIMBAD's type is kept for the star page when it differs

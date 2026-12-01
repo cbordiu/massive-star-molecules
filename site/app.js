@@ -1041,7 +1041,7 @@
               ${p.text_source === "scan_ocr" || p.text_source === "scan_ocr_local" ? `<div class="small amend">${esc(SCAN[p.text_source].tip)}</div>` : ""}
               ${r.evidence.amended ? `<div class="small amend">Quote amended during integration: ${esc(r.evidence.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(r.evidence.original_quote)}”</span></div>` : ""}
               ${r.added ? `<div class="small amend">Record added during integration by ${esc(r.added.by)} (the extractor left it out): ${esc(r.added.reason)}</div>` : ""}
-              ${Object.entries(r.amended_fields || {}).map(([f, a]) => `<div class="small amend">${{ species: "Species", status: "Status", transitions: "Transitions", facility: "Facility", observations: "Searches" }[f] || esc(f)} corrected during integration by ${esc(a.by)}: ${esc(a.reason)}<br><span class="muted">Extractor’s original: ${esc([].concat(a.original).join("; "))}</span></div>`).join("")}
+              ${Object.entries(r.amended_fields || {}).map(([f, a]) => `<div class="small amend">${{ species: "Species", status: "Status", emission: "Emission", transitions: "Transitions", facility: "Facility", observations: "Searches" }[f] || esc(f)} corrected during integration by ${esc(a.by)}: ${esc(a.reason)}<br><span class="muted">Extractor’s original: ${a.original === "" && f === "emission" ? "none (a record made before maser lines were flagged, read as thermal)" : esc([].concat(a.original).join("; "))}</span></div>`).join("")}
               ${(r.dropped_quantities || []).map((x) => `<div class="small amend">Value removed during integration by ${esc(x.dropped.by)}: ${esc(x.dropped.reason)}<br><span class="muted">Extractor’s value: ${esc(x.kind.replace(/_/g, " "))} ${esc(x.value)} ${esc(x.unit)}</span></div>`).join("")}
               <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:13px">
                 ${pdf ? `<a href="${esc(pdf)}" target="_blank" rel="noopener">Open page ${esc(page)} in the arXiv PDF ↗</a>` : ""}
@@ -1479,7 +1479,7 @@
     return `<div class="card"><div class="table-wrap"><table>
       <thead><tr><th>Paper</th><th>Facility</th><th>Coverage</th><th>Sensitivity</th><th>Beam</th><th>Audit</th></tr></thead>
       <tbody>${rows.sort((a, b) => a.p.year - b.p.year).map(({ o, p }) => `<tr>
-        <td style="white-space:nowrap">${esc(p.label)}</td><td>${esc(o.facility) || "—"}${o.added ? `<div class="small amend" title="${esc(o.added.reason)}">Added during integration by ${esc(o.added.by)} (the extractor left it out)</div>` : ""}</td>
+        <td style="white-space:nowrap">${esc(p.label)}</td><td>${esc(o.facility) || "—"}${o.added ? `<div class="small amend" title="${esc(o.added.reason)}">Added during integration by ${esc(o.added.by)} (the extractor left it out)</div>` : ""}${Object.entries(o.amended_fields || {}).map(([f, a]) => `<div class="small amend" title="${esc(a.reason)}">${esc(f.replace(/_/g, " "))} corrected during integration; extractor’s original: ${esc(a.original) || "empty"}</div>`).join("")}</td>
         <td>${esc(o.spectral_coverage) || "—"}</td><td>${esc(o.sensitivity) || "—"}</td><td>${esc(o.beam) || "—"}</td>
         <td title="${esc(`${o.evidence?.location || ""}, p. ${o.evidence?.page}: “${o.evidence?.quote || ""}”`)}">${o.audit ? (quoteOk(o.audit) ? verified(p) : `<span class="badge warn">${ICON.warn}Check quote</span>`) : `<span class="badge neutral">Not audited</span>`}</td></tr>`).join("")}</tbody></table></div></div>${note}`;
   }
@@ -2585,7 +2585,8 @@
         const ok = (s.exact || 0) + (s.exact_moved || 0);
         return v.n_records ? `<span class="badge ${ok === v.n_records ? "ok" : "warn"}">${ok}/${v.n_records} verbatim</span>` : `<span class="badge neutral">No records</span>`;
       });
-      const notes = per.filter(([, v]) => v.notes).map(([sid, v]) => `<div class="small muted" style="margin-top:4px">${per.length > 1 ? `<b>${esc(starName(sid))}:</b> ` : ""}${esc(v.notes)}</div>`).join("");
+      const notes = per.filter(([, v]) => v.notes).map(([sid, v]) => `<div class="small muted" style="margin-top:4px">${per.length > 1 ? `<b>${esc(starName(sid))}:</b> ` : ""}${esc(v.notes)}</div>`).join("")
+        + per.flatMap(([sid, v]) => (v.dropped_records || []).map((d) => `<div class="small amend">${per.length > 1 ? `<b>${esc(starName(sid))}:</b> ` : ""}Record removed during integration by ${esc(d.by)}: ${esc(d.species)} (${esc(STATUS_SHORT[d.status] || d.status)}). ${esc(d.reason)}</div>`)).join("");
       const extractor = [...new Set(per.map(([, v]) => v.provenance?.model).filter(Boolean))].join(", ");
       // Collapsed rows get one summary badge and one star pill so every row keeps the same height.
       const done = per.filter(([, v]) => v.status === "done").map(([, v]) => v);
@@ -2810,7 +2811,7 @@
           <li>Target names are resolved in SIMBAD (${src("pipeline/promote.py")}); names SIMBAD does not resolve get a reasoned entry in ${src("pipeline/star_overrides.json", "star_overrides.json")}.</li>
           <li>A star's class comes from the papers (${src("pipeline/classify.py")}), first that applies: the paper's own class for the target (an override with its quote); the class implied by a cited spectral type (a class word such as YHG or LBV, or an MK type with a luminosity class: K/M I → RSG, F/G Ia0/Ia+ → YHG, F/G I → YSG, O/B/A I → BSG); SIMBAD's object type; the generic class. Each star page says where its class comes from, and what SIMBAD lists when it differs.</li>
           <li>A star whose nature the papers leave in doubt (V838 Mon, the remnant of a luminous red nova) carries a warning and is counted in no class group or total; it stays in the atlas for its molecules.</li>
-          <li>Stellar parameters are listed per paper. Where a single value is shown (cards, lists, the star colour), it is the first value a paper gives, never a combination across papers.</li>
+          <li>Stellar parameters are listed per paper. Where a single value is shown (cards, lists, the star colour), it is the first value a paper gives, never a combination across papers. In the data, each value is kept as printed, with a number in one unit per kind: T<sub>eff</sub> in K, luminosity as log L/L<sub>☉</sub>, distance in kpc, masses in M<sub>☉</sub>, mass-loss rates in M<sub>☉</sub> yr<sup>−1</sup>, velocities in km s<sup>−1</sup>, radius in R<sub>☉</sub> (none for an angular radius) and age in years.</li>
         </ul>
       </section>
 

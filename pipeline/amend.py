@@ -4,8 +4,11 @@ Three amendments, each appended to extractions/integration_log.jsonl with its re
 always shows what the extractor said and what the integrator changed:
 
 - a quote: the model's quote is preserved as `original_quote`;
-- a record field (species, status, transitions, facility or the searches it points to, e.g. an
-  isotopologue the OCR text lost): the old value is preserved in the record's `amended_fields`;
+- a record field (species, status, emission, transitions, facility or the searches it points to,
+  e.g. an isotopologue the OCR text lost): the old value is preserved in the record's `amended_fields`
+  (an `emission` absent from a record made before protocol v5 is preserved as "");
+- a search field (spectral coverage, facility, sensitivity, beam or targets, e.g. a range the OCR text merged):
+  the old value is preserved in the search's `amended_fields`;
 - a quantity the extractor left out (e.g. a table value the OCR text garbled): it is checked against
   the contract's quantity schema, appended to the record and marked `added`;
 - a quantity replaced (e.g. a single value that should be the paper's range): the extractor's
@@ -16,6 +19,8 @@ always shows what the extractor said and what the integrator changed:
   contract's record schema, appended and marked `added`;
 - a search added (e.g. one the extractor left out with gas it judged out of scope): it is checked
   against the contract's search schema, appended to `observations` and marked `added`;
+- a record dropped (e.g. a species the paper names only as a blend on another line): it moves, with
+  the reason, to the extraction's `dropped_records`; the records after it move up one index;
 - a cited stellar parameter dropped (e.g. a gas layer's mass filed as the star's mass, with no kind in
   the contract that fits): it moves, with the reason, to the extraction's `dropped_parameters`;
 - the eligibility decision changed (e.g. gas the paper does not tie to the star, EX-ISM): checked
@@ -29,7 +34,9 @@ Usage:
     python pipeline/amend.py FILE RECORD_INDEX QUANTITY_INDEX --drop-quantity --reason "..."
     python pipeline/amend.py FILE --add-record '{"target": ...}' --reason "..."
     python pipeline/amend.py FILE --add-observation '{"targets": ...}' --reason "..."
+    python pipeline/amend.py FILE --set-observation SEARCH_INDEX FIELD=VALUE --reason "..."
     python pipeline/amend.py FILE --drop-parameter PARAMETER_INDEX --reason "..."
+    python pipeline/amend.py FILE --drop-record RECORD_INDEX --reason "..."
     python pipeline/amend.py FILE --set-eligibility '{"decision": "exclude", ...}' --reason "..."
 --set transitions and --set observations take a JSON list, e.g. --set 'transitions=["616-523"]',
 --set 'observations=[1, 2]' (indices into the paper's searches).
@@ -47,7 +54,8 @@ import jsonschema
 LOG = Path(__file__).resolve().parent.parent / "extractions" / "integration_log.jsonl"
 SCHEMA = Path(__file__).resolve().parent / "schema.json"
 # record fields an amendment may correct; anything else is a re-extraction
-FIELDS = ("species", "status", "transitions", "facility", "observations")
+FIELDS = ("species", "status", "emission", "transitions", "facility", "observations")
+SEARCH_FIELDS = ("spectral_coverage", "facility", "sensitivity", "beam", "targets")  # search fields an amendment may correct
 JSON_FIELDS = ("transitions", "observations")  # given on the command line as JSON
 
 
@@ -114,6 +122,23 @@ def add_record(ext: dict, record: dict, by: str, reason: str) -> dict:
     return {"record": len(ext["records"]) - 1, "species": record["species"], "field": "record", "old": None, "new": record}
 
 
+def amend_search(ext: dict, index: int, field: str, value: str, by: str, reason: str) -> dict:
+    if field not in SEARCH_FIELDS:
+        raise ValueError(f"--set-observation amends only {', '.join(SEARCH_FIELDS)}, not {field!r}")
+    obs = ext["observations"][index]
+    if field == "targets":  # a JSON list of the paper's targets, as written
+        value = json.loads(value) if isinstance(value, str) else value
+        if not value or (unknown := [t for t in value if t not in ext.get("targets", [])]):
+            raise ValueError(f"targets {value} must be among the paper's targets {ext.get('targets')}")
+    old = obs[field]
+    if old == value:
+        raise ValueError(f"{field} is already {value!r}")
+    prev = obs.setdefault("amended_fields", {}).get(field, {})
+    obs["amended_fields"][field] = {"original": prev.get("original", old), "by": by, "reason": reason}
+    obs[field] = value
+    return {"record": None, "species": None, "observation": index, "field": field, "old": old, "new": value}
+
+
 def add_observation(ext: dict, obs: dict, by: str, reason: str) -> dict:
     jsonschema.validate(obs, json.loads(SCHEMA.read_text())["properties"]["observations"]["items"])
     if unknown := [t for t in obs["targets"] if t not in ext.get("targets", [])]:
@@ -121,6 +146,12 @@ def add_observation(ext: dict, obs: dict, by: str, reason: str) -> dict:
     ext.setdefault("observations", []).append({**obs, "added": {"by": by, "reason": reason}})
     return {"record": None, "species": None, "observation": len(ext["observations"]) - 1,
             "field": "observation", "old": None, "new": obs}
+
+
+def drop_record(ext: dict, index: int, by: str, reason: str) -> dict:
+    old = ext["records"].pop(index)
+    ext.setdefault("dropped_records", []).append({**old, "dropped": {"by": by, "reason": reason}})
+    return {"record": index, "species": old["species"], "field": "record", "old": old, "new": None}
 
 
 def drop_parameter(ext: dict, index: int, by: str, reason: str) -> dict:
@@ -153,6 +184,10 @@ def main() -> None:
     what.add_argument("--drop-quantity", action="store_true", help="drop quantity QUANTITY_INDEX")
     what.add_argument("--add-record", metavar="JSON", help="add a record the extractor left out (no RECORD_INDEX)")
     what.add_argument("--add-observation", metavar="JSON", help="add a search the extractor left out (no RECORD_INDEX)")
+    what.add_argument("--set-observation", nargs=2, metavar=("SEARCH_INDEX", "FIELD=VALUE"),
+                      help=f"correct a search field ({', '.join(SEARCH_FIELDS)}; no RECORD_INDEX)")
+    what.add_argument("--drop-record", metavar="RECORD_INDEX", type=int,
+                      help="drop a record that should not exist (no positional RECORD_INDEX)")
     what.add_argument("--drop-parameter", metavar="PARAMETER_INDEX", type=int,
                       help="drop a cited stellar parameter (index into stellar_parameters; no RECORD_INDEX)")
     what.add_argument("--set-eligibility", metavar="JSON", help="change the eligibility decision (no RECORD_INDEX)")
@@ -163,15 +198,19 @@ def main() -> None:
     path = Path(args.file)
     data = json.loads(path.read_text())
     ext = data["extraction"]
-    paper_level = bool(args.add_record or args.add_observation or args.set_eligibility) or args.drop_parameter is not None
+    paper_level = (bool(args.add_record or args.add_observation or args.set_observation or args.set_eligibility)
+                   or args.drop_parameter is not None or args.drop_record is not None)
     if paper_level != (args.record is None):
-        ap.error("--add-record, --add-observation, --drop-parameter and --set-eligibility take no RECORD_INDEX; "
-                 "every other amendment needs one")
+        ap.error("--add-record, --add-observation, --set-observation, --drop-record, --drop-parameter and "
+                 "--set-eligibility take no RECORD_INDEX; every other amendment needs one")
     if paper_level:
         try:
             entry = (add_record(ext, json.loads(args.add_record), args.by, args.reason) if args.add_record
                      else add_observation(ext, json.loads(args.add_observation), args.by, args.reason) if args.add_observation
+                     else amend_search(ext, int(args.set_observation[0]), *split_field(ap, args.set_observation[1]),
+                                       args.by, args.reason) if args.set_observation
                      else drop_parameter(ext, args.drop_parameter, args.by, args.reason) if args.drop_parameter is not None
+                     else drop_record(ext, args.drop_record, args.by, args.reason) if args.drop_record is not None
                      else set_eligibility(ext, json.loads(args.set_eligibility), args.by, args.reason))
         except (ValueError, IndexError, jsonschema.ValidationError) as e:
             ap.error(str(e).splitlines()[0])
@@ -189,9 +228,7 @@ def main() -> None:
         if args.quote is not None:
             entry = amend_quote(rec, args.quantity, args.max, args.quote, args.by, args.reason)
         elif args.set:
-            field, sep, value = args.set.partition("=")
-            if not sep:
-                ap.error("--set takes FIELD=VALUE")
+            field, value = split_field(ap, args.set)
             entry = amend_field(rec, field, json.loads(value) if field in JSON_FIELDS else value, args.by, args.reason,
                                 len(ext.get("observations", [])))
         elif args.add_quantity:
@@ -203,6 +240,13 @@ def main() -> None:
     except (ValueError, IndexError, jsonschema.ValidationError) as e:
         ap.error(str(e).splitlines()[0])
     write(path, data, {"record": args.record, "quantity": None, "species": species, **entry}, args)
+
+
+def split_field(ap, text: str) -> tuple[str, str]:
+    field, sep, value = text.partition("=")
+    if not sep:
+        ap.error("FIELD=VALUE expected")
+    return field, value
 
 
 def write(path: Path, data: dict, entry: dict, args) -> None:

@@ -111,6 +111,17 @@ def resolve(name: str) -> dict:
     return {}
 
 
+def prune_unreferenced(stars: dict[str, dict], included: set[str]) -> list[str]:
+    """Keep in each star's `found_in` only included papers, and remove the stars left with none (e.g. the targets
+    of a paper amended to an exclusion since the last run). Returns the removed ids."""
+    for star in stars.values():
+        star["found_in"] = sorted(set(star.get("found_in", [])) & included)
+    gone = sorted(sid for sid, star in stars.items() if not star["found_in"])
+    for sid in gone:
+        del stars[sid]
+    return gone
+
+
 def main() -> None:
     overrides = json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}
     included: dict[str, dict] = {}
@@ -193,6 +204,8 @@ def main() -> None:
                 star.setdefault("overrides", {}).update(given)
         star["ascii"] = star["name"]
 
+    for sid in prune_unreferenced(stars, set(included)):
+        log("promote", f"{sid}: no included paper names it any more; removed")
     STARS.write_text(json.dumps(sorted(stars.values(), key=lambda s: s["id"]), indent=1, ensure_ascii=False) + "\n")
     log("promote", f"ADS metadata for {len(paper_stars)} paper(s)")
     papers = fetch_corpus.fetch_metadata(sorted(paper_stars)) if paper_stars else []
