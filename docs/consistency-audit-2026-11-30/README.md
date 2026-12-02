@@ -140,3 +140,18 @@ selection.
 - A3: "TiO / TiO2 rare isotopologues" not detected (2013A&A...551A.113K) stay
   skipped: the paper does not name them.
 - A7: HCl in "O/H-bearing" (no halogen family).
+
+## The value audit, extended (2026-12-02, cbordiu's go-ahead)
+
+Of the 105 value quotes "not found", 104 were single table cells ("0.497", "<15"), which
+`verify.py` rejected for being under 8 characters: a bare number proves nothing. Such a quote
+is now checked as a cell (`check_cell`): a whole cell on its claimed page, in a row that names
+the record's target or species, is `cell` (verified); a whole cell in a row naming neither (a
+table broken one cell per line, rows labelled by component) is `cell_unattributed`, shown as
+"Table cell, row unchecked". `in_text` also accepts numbers as text layers print them: a
+decimal point as ":" or "�" (MNRAS fonts), an exponent's minus sign lost or mangled
+("10�4", "10~4"), "1.0 (14)" for 1.0×10¹⁴, "1, 000", and "1016−17" for 10¹⁶–10¹⁷;
+`value_tokens` keeps decimal exponents (10^19.2). Nothing here accepts a different digit.
+
+Result: value quotes not found 105 → 3 (73 `cell`, 29 `cell_unattributed`); values not in
+their quote 64 → 27; records needing a look 183 → 81 (102 verified, none moved the other way).

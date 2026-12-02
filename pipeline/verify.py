@@ -19,6 +19,12 @@ Quote verdicts:
   exact_moved   verbatim, but on a different page (page corrected)
   fuzzy         >= 90% of the quote matches a contiguous span on some page
   not_found     the quote could not be located: treat the record as unverified
+A value's quote under 8 characters (a single table cell, "0.497", "<15") proves nothing by
+itself; it is checked as a cell instead:
+  cell              a whole table cell on the claimed page, in a row that names the record's
+                    target or species: verified
+  cell_unattributed a whole cell on the claimed page, in a row that names neither (a table
+                    broken one cell per line, rows labelled by component): to check by hand
 """
 
 import difflib
@@ -62,6 +68,39 @@ def load_pages(bibcode: str) -> dict[int, list[str]]:
         for i in range(1, len(parts) - 1, 2):
             pages.setdefault(int(parts[i]), []).append(normalize(parts[i + 1]))
     return pages
+
+
+def load_lines(bibcode: str) -> dict[int, list[str]]:
+    """Each page's lines, normalized one by one (table rows stay whole), from every rendering."""
+    lines: dict[int, list[str]] = {}
+    for suffix in (".txt", ".layout.txt", ".md"):
+        path = TEXT_DIR / f"{bibcode}{suffix}"
+        if not path.exists():
+            continue
+        parts = re.split(r"\n=== PAGE (\d+) ===\n", path.read_text())
+        for i in range(1, len(parts) - 1, 2):
+            lines.setdefault(int(parts[i]), []).extend(normalize(l) for l in parts[i + 1].split("\n") if l.strip())
+    return lines
+
+
+def _squash(s: str) -> str:
+    return re.sub(r"[\s+]", "", s)
+
+
+def check_cell(quote: str, page: int, lines: dict[int, list[str]], names: list[str]) -> dict:
+    """A quote too short to stand alone (a table cell): it must be a whole cell on its claimed page, i.e. the
+    whole line or bounded by '|' or wide gaps, and the row should name the record's target or species."""
+    q = normalize(quote)
+    if not q:
+        return {"verdict": "not_found", "page": page, "note": "empty quote"}
+    cell = re.compile(rf"(?:^|\||\s{{2,}})\s*{re.escape(q)}\s*(?:\||\s{{2,}}|$)")
+    rows = [l for l in lines.get(page, []) if cell.search(l)]
+    if not rows:
+        return {"verdict": "not_found", "page": page, "note": "quote too short, and not a table cell on its page"}
+    keys = [_squash(normalize(n)) for n in names if n and len(_squash(normalize(n))) >= 2]
+    if any(k in _squash(r) for r in rows for k in keys):
+        return {"verdict": "cell", "page": page}
+    return {"verdict": "cell_unattributed", "page": page}
 
 
 def fuzzy_ratio(needle: str, hay: str) -> float:
@@ -112,7 +151,7 @@ def value_tokens(value: str) -> list[str]:
     value = re.sub(r"10\s*\^\s*([+-]?\d+(?:\.\d+)?)", lambda m: "10" + m.group(1).lstrip("+"), value or "")
     if re.fullmatch(r"10[+-]?\d+(?:\.\d+)?", value.strip()):
         return [value.strip()]
-    for mant, exp in re.findall(r"(\d+(?:\.\d+)?)(?:\s*[eE]\s*([+-]?\d+))?", value or ""):
+    for mant, exp in re.findall(r"(\d+(?:\.\d+)?)(?:\s*[eE]\s*([+-]?\d+(?:\.\d+)?))?", value or ""):
         if exp and mant in ("1", "1.0"):
             tokens.append("10" + exp.lstrip("+"))
         else:
@@ -120,16 +159,36 @@ def value_tokens(value: str) -> list[str]:
     return tokens
 
 
+_DECIMAL = r"[.:\ufffd]"  # a decimal point as some fonts are extracted: '2:7', '7\ufffd5' (MNRAS)
+
+
 def in_text(token: str, text: str) -> bool:
     if re.search(rf"(?<![\d.]){re.escape(token)}", text):
         return True
-    # a power of ten as the Markdown text prints a superscript, with a space: '10 13 cm', '10 -6'
+    text = re.sub(r"(?<=\d), (?=\d{3}(?!\d))", "", text)  # thousands written '1, 000'
+    if re.search(rf"(?<![\d.]){re.escape(token)}", text):
+        return True
+    decimal = re.fullmatch(r"(\d+)\.(\d+)", token)
+    if decimal and re.search(rf"(?<![\d.]){decimal.group(1)} ?{_DECIMAL} ?{decimal.group(2)}(?!\d)", text):
+        return True
     power = re.fullmatch(r"10([+-]?)(\d+(?:\.\d+)?)", token)
-    return bool(power) and re.search(
-        rf"(?<![\d.])10 ?\^? ?{re.escape(power.group(1))} ?{re.escape(power.group(2))}(?![\d.])", text) is not None
+    if not power:
+        return False
+    sign, exp = power.groups()
+    # a power of ten as the Markdown text prints a superscript, with a space: '10 13 cm', '10 -6'
+    if re.search(rf"(?<![\d.])10 ?\^? ?{re.escape(sign)} ?{re.escape(exp)}(?![\d.])", text):
+        return True
+    # the minus sign of the exponent lost or mangled by the text layer: '10\ufffd4', '10~4', '10" 4'
+    if sign == "-" and re.search(rf"(?<![\d.])10 ?[\ufffd~\"'] ?{re.escape(exp)}(?![\d.])", text):
+        return True
+    # '1.0 (14)': a mantissa with its exponent in parentheses, as some tables print 1.0 x 10^14
+    if not sign and re.search(rf"\d \({re.escape(exp)}\)", text):
+        return True
+    # '1016-17': a range of powers written once, as 10^16-10^17
+    return re.search(rf"(?<![\d.])10(\d+) ?- ?{re.escape(exp)}(?![\d.])", text) is not None
 
 
-def check_values(record: dict, pages: dict[int, list[str]]) -> list[dict]:
+def check_values(record: dict, pages: dict[int, list[str]], lines: dict[int, list[str]] | None = None) -> list[dict]:
     """A range built across components carries `evidence_max`: its minimum must
     then be in `evidence` and its maximum in `evidence_max`."""
     out = []
@@ -143,10 +202,12 @@ def check_values(record: dict, pages: dict[int, list[str]]) -> list[dict]:
             in_quote = in_text(tokens[0], q) and in_text(tokens[-1], q_max)
         else:
             in_quote = bool(tokens) and all(in_text(t, q) for t in tokens)
-        check = {"value": qty["value"], "tokens": tokens,
-                 "quote": check_quote(ev["quote"], ev["page"], pages), "in_quote": in_quote}
+        names = [record.get("target", ""), record.get("species", "")]
+        find = lambda e: (check_cell(e["quote"], e["page"], lines, names)
+                          if lines is not None and len(normalize(e["quote"])) < 8 else check_quote(e["quote"], e["page"], pages))
+        check = {"value": qty["value"], "tokens": tokens, "quote": find(ev), "in_quote": in_quote}
         if ev_max:
-            check["quote_max"] = check_quote(ev_max["quote"], ev_max["page"], pages)
+            check["quote_max"] = find(ev_max)
         out.append(check)
     return out
 
@@ -154,11 +215,11 @@ def check_values(record: dict, pages: dict[int, list[str]]) -> list[dict]:
 def audit_file(path: Path) -> dict:
     data = json.loads(path.read_text())
     ext = data.get("extraction") or {}
-    pages = load_pages(data["bibcode"])
+    pages, lines = load_pages(data["bibcode"]), load_lines(data["bibcode"])
     counts: dict[str, int] = {}
     for rec in ext.get("records", []):
         qa = check_quote(rec["evidence"]["quote"], rec["evidence"]["page"], pages)
-        rec["audit"] = {"quote": qa, "values": check_values(rec, pages)}
+        rec["audit"] = {"quote": qa, "values": check_values(rec, pages, lines)}
         counts[qa["verdict"]] = counts.get(qa["verdict"], 0) + 1
     # the searches behind the records (contract of 2026-09-30 onwards)
     for obs in ext.get("observations", []):

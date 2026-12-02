@@ -52,6 +52,32 @@ class QuoteAudit(unittest.TestCase):
         self.assertFalse(verify.in_text("1013", "between 10 130 and 200"))
         self.assertFalse(verify.in_text("1013", "~10\" 4 mq yr"))
 
+    def test_numbers_as_text_layers_print_them(self):
+        """Decimal points and exponent signs that fonts extract as other characters; nothing that changes a digit."""
+        n = lambda s: verify.normalize(s)
+        self.assertTrue(verify.in_text("2.7", n("the estimated co-h2 abundance is 2:7 � 10 �4")))
+        self.assertTrue(verify.in_text("10-4", n("the estimated co-h2 abundance is 2:7 � 10 �4")))
+        self.assertTrue(verify.in_text("10-4", n('~10" 4 Mq yr -1')))
+        self.assertTrue(verify.in_text("1014", n("| HCO+ | 1.0 (14) | Y |")))
+        self.assertTrue(verify.in_text("1000", n("a total mass of ∼ 1, 000 M⊙")))
+        self.assertTrue(verify.in_text("1017", n("density was found to be 1016−17 cm−2")))
+        self.assertTrue(verify.in_text("1019.2", n("NCO = 1021.5 - 1019.2mol/cm-2")))
+        self.assertEqual(verify.value_tokens("1e19.2 - 1e21.5"), ["1019.2", "1021.5"])
+        self.assertFalse(verify.in_text("2.7", n("2:8 x 10-4")))  # another digit is another number
+        self.assertFalse(verify.in_text("1014", n("1.0 (15)")))
+        self.assertFalse(verify.in_text("10-4", n("10�5")))
+
+    def test_a_table_cell_is_checked_by_its_row(self):
+        lines = {12: [verify.normalize(l) for l in (
+            "| Star | RA | Dec | I(SiO) |", "| FMR2006 12 | 18:38:03.30 | -06:52:45.1 | 0.497 |",
+            "| FMR2006 18 | 18:38:05.1 | -06:52:40 | 0.499 |", "0.13", "the 0.13 K line of OH")]}
+        cell = lambda q, names, page=12: verify.check_cell(q, page, lines, names)["verdict"]
+        self.assertEqual(cell("0.497", ["FMR2006 12", "SiO"]), "cell")
+        self.assertEqual(cell("0.499", ["FMR2006 12", "SiO"]), "cell_unattributed")  # the row of another star
+        self.assertEqual(cell("0.13", ["RW Cep", "OH"]), "cell_unattributed")  # a cell alone on its line
+        self.assertEqual(cell("0.497", ["FMR2006 12", "SiO"], page=13), "not_found")  # not on the claimed page
+        self.assertEqual(cell("0.49", ["FMR2006 12", "SiO"]), "not_found")  # part of a cell is not a cell
+
 
 class ExtractionAudit(unittest.TestCase):
     def setUp(self):

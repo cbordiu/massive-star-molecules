@@ -64,7 +64,8 @@
     return `<span class="qty"><span class="k">${KIND[q.kind] ?? esc(q.kind)}</span>${lim}${sci(q.value)}${err} ${unit(q.unit)}</span>`;
   }
 
-  const quoteOk = (q) => q && (q.verdict === "exact" || q.verdict === "exact_moved");
+  // "cell": a value quoted as a single table cell, found as a whole cell in a row naming the star or species (verify.py)
+  const quoteOk = (q) => q && (q.verdict === "exact" || q.verdict === "exact_moved" || q.verdict === "cell");
   // a range across components has a second quote for its maximum; the value is only as good as the worse of the two
   const worstQuote = (v) => (v.quote_max && !quoteOk(v.quote_max) ? v.quote_max : v.quote);
   const valueOk = (v) => v.in_quote && (!v.quote || quoteOk(v.quote)) && (!v.quote_max || quoteOk(v.quote_max));
@@ -90,6 +91,7 @@
     const q = worstQuote(v);
     if (q && q.verdict === "not_found") return `<span class="badge bad">${ICON.bad}Quote not found</span>`;
     if (q && q.verdict === "fuzzy") return `<span class="badge warn">${ICON.warn}Near-verbatim ${pct(q.similarity)}</span>`;
+    if (q && q.verdict === "cell_unattributed") return `<span class="badge warn" title="The quote is a single table cell on its page, but its row names neither the star nor the species">${ICON.warn}Table cell, row unchecked</span>`;
     if (!v.in_quote) return `<span class="badge warn">${ICON.warn}Number not in quote</span>`;
     return verified(p);
   }
