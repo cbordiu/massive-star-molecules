@@ -544,9 +544,8 @@
         "0.13"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 2,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 2
        },
        "in_quote": true
       }
@@ -599,9 +598,8 @@
         "0.12"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 2,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 2
        },
        "in_quote": true
       }

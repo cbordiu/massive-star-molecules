@@ -1748,9 +1748,8 @@
         "0.50"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 6,
-        "note": "quote too short"
+        "verdict": "cell",
+        "page": 6
        },
        "in_quote": true
       }
@@ -2060,7 +2059,7 @@
        "quote": {
         "verdict": "not_found",
         "page": 6,
-        "note": "quote too short"
+        "note": "quote too short, and not a table cell on its page"
        },
        "in_quote": true
       }

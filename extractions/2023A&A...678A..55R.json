@@ -1907,15 +1907,13 @@
         "24"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true,
        "quote_max": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        }
       },
       {
@@ -1941,15 +1939,13 @@
         "4.3"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true,
        "quote_max": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        }
       },
       {
@@ -2095,9 +2091,8 @@
         "19"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true
       },
@@ -2118,9 +2113,8 @@
         "9.6"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true
       },
@@ -2274,15 +2268,13 @@
         "24"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true,
        "quote_max": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        }
       }
      ]
@@ -2384,9 +2376,8 @@
         "19"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true
       }
@@ -2518,15 +2509,13 @@
         "24"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true,
        "quote_max": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        }
       }
      ]
@@ -2628,9 +2617,8 @@
         "19"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true
       }
@@ -3526,9 +3514,8 @@
         "1.4"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true
       },
@@ -3618,9 +3605,8 @@
         "0.76"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true
       },
@@ -4033,9 +4019,8 @@
         "1.2"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 12,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 12
        },
        "in_quote": true
       },

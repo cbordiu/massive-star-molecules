@@ -360,7 +360,7 @@
         "verdict": "exact",
         "page": 10
        },
-       "in_quote": false,
+       "in_quote": true,
        "quote_max": {
         "verdict": "exact",
         "page": 10

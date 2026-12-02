@@ -481,7 +481,7 @@
         "verdict": "exact",
         "page": 4
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "10",
@@ -686,7 +686,7 @@
      "tokens": [
       "1000"
      ],
-     "in_paper": false
+     "in_paper": true
     }
    },
    {
@@ -756,7 +756,7 @@
      "tokens": [
       "4800"
      ],
-     "in_paper": false
+     "in_paper": true
     }
    },
    {

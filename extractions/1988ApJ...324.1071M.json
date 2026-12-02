@@ -1789,7 +1789,7 @@
         "verdict": "exact",
         "page": 21
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }

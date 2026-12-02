@@ -2031,9 +2031,8 @@
         "2.0"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 5,
-        "note": "quote too short"
+        "verdict": "cell",
+        "page": 5
        },
        "in_quote": true
       },

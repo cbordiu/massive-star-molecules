@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-12-01T17:37:23+00:00",
+ "generated": "2026-12-02T17:21:21+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -2627,7 +2627,7 @@ window.ATLAS = {
       "tokens": [
        "1.55"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2021MNRAS.500.5500B"
     },
@@ -2645,7 +2645,7 @@ window.ATLAS = {
       "tokens": [
        "4.8"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2021MNRAS.500.5500B"
     },
@@ -2789,7 +2789,7 @@ window.ATLAS = {
       "tokens": [
        "6.6"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2021MNRAS.500.5500B"
     },
@@ -2807,7 +2807,7 @@ window.ATLAS = {
       "tokens": [
        "1.7"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2021MNRAS.500.5500B"
     },
@@ -3849,7 +3849,7 @@ window.ATLAS = {
       "tokens": [
        "10-6"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2023A&A...674A.125B"
     },
@@ -15696,7 +15696,7 @@ window.ATLAS = {
        "36000",
        "41000"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2014MNRAS.442.3316S"
     },
@@ -17743,7 +17743,7 @@ window.ATLAS = {
       "tokens": [
        "30000"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2022MNRAS.517...47A"
     },
@@ -23297,7 +23297,7 @@ window.ATLAS = {
        "1.3",
        "2.9"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2001MNRAS.328..301G"
     },
@@ -26105,7 +26105,7 @@ window.ATLAS = {
       "tokens": [
        "4.4"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2016A&A...593A.112K"
     },
@@ -34474,7 +34474,7 @@ window.ATLAS = {
       "tokens": [
        "9.6"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2019MNRAS.482.1651B"
     },
@@ -34492,7 +34492,7 @@ window.ATLAS = {
       "tokens": [
        "2.4"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2019MNRAS.482.1651B"
     }
@@ -42788,7 +42788,7 @@ window.ATLAS = {
       "tokens": [
        "47738"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1998Ap&SS.255..293T"
     },
@@ -57903,7 +57903,7 @@ window.ATLAS = {
       "tokens": [
        "10-3"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2016MNRAS.462.2995M"
     },
@@ -60928,7 +60928,7 @@ window.ATLAS = {
       "tokens": [
        "105"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1987A&A...174...95D"
     },
@@ -66483,7 +66483,7 @@ window.ATLAS = {
       "tokens": [
        "1000"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2012A&A...538A..14P"
     },
@@ -66557,7 +66557,7 @@ window.ATLAS = {
       "tokens": [
        "4800"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2012A&A...538A..14P"
     },
@@ -72198,7 +72198,7 @@ window.ATLAS = {
        "10-5",
        "10-4"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1998ApJ...494..400D"
     },
@@ -77872,7 +77872,7 @@ window.ATLAS = {
       "tokens": [
        "10-1"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1978ApJ...222..132R"
     },
@@ -78322,7 +78322,7 @@ window.ATLAS = {
       "tokens": [
        "10-5"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1982ApJ...253..199B"
     },
@@ -80352,7 +80352,7 @@ window.ATLAS = {
       "tokens": [
        "5.5"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "1998MNRAS.299..319R"
     },
@@ -83302,7 +83302,7 @@ window.ATLAS = {
       "tokens": [
        "1.36"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2008ApJ...684..618M"
     },
@@ -88018,7 +88018,7 @@ window.ATLAS = {
       "tokens": [
        "10-4"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2017A&A...603A..92V"
     },
@@ -92008,7 +92008,7 @@ window.ATLAS = {
       "tokens": [
        "2.3"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2016MNRAS.462.2995M"
     },
@@ -95512,7 +95512,7 @@ window.ATLAS = {
       "tokens": [
        "7000"
       ],
-      "in_paper": false
+      "in_paper": true
      },
      "bibcode": "2025MNRAS.543.3214A"
     },
@@ -177676,9 +177676,8 @@ window.ATLAS = {
        "0.13"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 2,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 2
       },
       "in_quote": true
      }
@@ -177739,9 +177738,8 @@ window.ATLAS = {
        "0.12"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 2,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 2
       },
       "in_quote": true
      }
@@ -181546,15 +181544,13 @@ window.ATLAS = {
        "12.0"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 6,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 6
       },
       "in_quote": true,
       "quote_max": {
-       "verdict": "not_found",
-       "page": 6,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 6
       }
      },
      {
@@ -181564,15 +181560,13 @@ window.ATLAS = {
        "23.0"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 6,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 6
       },
       "in_quote": true,
       "quote_max": {
-       "verdict": "not_found",
-       "page": 6,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 6
       }
      },
      {
@@ -181660,15 +181654,13 @@ window.ATLAS = {
        "12.0"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 6,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 6
       },
       "in_quote": true,
       "quote_max": {
-       "verdict": "not_found",
-       "page": 6,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 6
       }
      }
     ]
@@ -182980,9 +182972,8 @@ window.ATLAS = {
        "0.06"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 3,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 3
       },
       "in_quote": true
      }
@@ -183836,7 +183827,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 5
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -183897,9 +183888,8 @@ window.ATLAS = {
        "0.26"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 3,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 3
       },
       "in_quote": true
      }
@@ -184026,9 +184016,8 @@ window.ATLAS = {
        "0.20"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 3,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 3
       },
       "in_quote": true
      }
@@ -184970,9 +184959,8 @@ window.ATLAS = {
        "31.1"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 3,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 3
       },
       "in_quote": true
      }
@@ -189764,9 +189752,8 @@ window.ATLAS = {
        "15"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 5,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 5
       },
       "in_quote": true
      }
@@ -190492,9 +190479,8 @@ window.ATLAS = {
        "3.3"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 6,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 6
       },
       "in_quote": true
      }
@@ -191008,9 +190994,8 @@ window.ATLAS = {
        "5.4"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 19
       },
       "in_quote": true
      },
@@ -191186,9 +191171,8 @@ window.ATLAS = {
        "3.5"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 19
       },
       "in_quote": false
      },
@@ -191275,9 +191259,8 @@ window.ATLAS = {
        "1.3"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 19
       },
       "in_quote": false
      },
@@ -191366,9 +191349,8 @@ window.ATLAS = {
        "1.9"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 19
       },
       "in_quote": true
      },
@@ -191455,9 +191437,8 @@ window.ATLAS = {
        "1.1"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 19
       },
       "in_quote": true
      },
@@ -191544,9 +191525,8 @@ window.ATLAS = {
        "1.5"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 19
       },
       "in_quote": false
      },
@@ -191809,9 +191789,8 @@ window.ATLAS = {
        "2.7"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 19
       },
       "in_quote": false
      },
@@ -191898,9 +191877,8 @@ window.ATLAS = {
        "10-7"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 19
       },
       "in_quote": false
      },
@@ -191991,7 +191969,7 @@ window.ATLAS = {
       "quote": {
        "verdict": "not_found",
        "page": 19,
-       "note": "quote too short"
+       "note": "quote too short, and not a table cell on its page"
       },
       "in_quote": false
      },
@@ -192170,9 +192148,8 @@ window.ATLAS = {
        "6.5"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 19
       },
       "in_quote": false
      },
@@ -192259,9 +192236,8 @@ window.ATLAS = {
        "7.7"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 19
       },
       "in_quote": true
      },
@@ -192348,9 +192324,8 @@ window.ATLAS = {
        "2.1"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 19
       },
       "in_quote": false
      },
@@ -192437,9 +192412,8 @@ window.ATLAS = {
        "3.3"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 19
       },
       "in_quote": true
      },
@@ -192528,9 +192502,8 @@ window.ATLAS = {
        "8.2"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 19,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 19
       },
       "in_quote": false
      },
@@ -212486,7 +212459,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 7
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "5.1e24 - 8.2e24",
@@ -228434,7 +228407,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 4
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "10",
@@ -229269,9 +229242,8 @@ window.ATLAS = {
        "0.497"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229334,9 +229306,8 @@ window.ATLAS = {
        "0.499"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229399,9 +229370,8 @@ window.ATLAS = {
        "0.567"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229464,9 +229434,8 @@ window.ATLAS = {
        "0.590"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229529,9 +229498,8 @@ window.ATLAS = {
        "0.186"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229594,9 +229562,8 @@ window.ATLAS = {
        "0.192"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229659,9 +229626,8 @@ window.ATLAS = {
        "0.320"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229724,9 +229690,8 @@ window.ATLAS = {
        "0.325"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229789,9 +229754,8 @@ window.ATLAS = {
        "0.332"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229854,9 +229818,8 @@ window.ATLAS = {
        "0.338"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229919,9 +229882,8 @@ window.ATLAS = {
        "0.331"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -229984,9 +229946,8 @@ window.ATLAS = {
        "0.337"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230049,9 +230010,8 @@ window.ATLAS = {
        "0.339"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230114,9 +230074,8 @@ window.ATLAS = {
        "0.351"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230179,9 +230138,8 @@ window.ATLAS = {
        "0.352"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230244,9 +230202,8 @@ window.ATLAS = {
        "0.342"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230309,9 +230266,8 @@ window.ATLAS = {
        "0.363"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230374,9 +230330,8 @@ window.ATLAS = {
        "0.371"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230439,9 +230394,8 @@ window.ATLAS = {
        "0.378"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230504,9 +230458,8 @@ window.ATLAS = {
        "0.369"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230569,9 +230522,8 @@ window.ATLAS = {
        "0.396"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230634,9 +230586,8 @@ window.ATLAS = {
        "0.410"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230699,9 +230650,8 @@ window.ATLAS = {
        "0.431"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230764,9 +230714,8 @@ window.ATLAS = {
        "0.460"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230829,9 +230778,8 @@ window.ATLAS = {
        "0.489"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -230894,9 +230842,8 @@ window.ATLAS = {
        "0.527"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231087,9 +231034,8 @@ window.ATLAS = {
        "0.316"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231152,9 +231098,8 @@ window.ATLAS = {
        "0.196"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231217,9 +231162,8 @@ window.ATLAS = {
        "0.176"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231282,9 +231226,8 @@ window.ATLAS = {
        "0.155"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231347,9 +231290,8 @@ window.ATLAS = {
        "0.313"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231450,9 +231392,8 @@ window.ATLAS = {
        "0.303"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231681,9 +231622,8 @@ window.ATLAS = {
        "0.138"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231746,9 +231686,8 @@ window.ATLAS = {
        "0.146"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231811,9 +231750,8 @@ window.ATLAS = {
        "0.149"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231876,9 +231814,8 @@ window.ATLAS = {
        "0.154"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -231941,9 +231878,8 @@ window.ATLAS = {
        "0.158"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232006,9 +231942,8 @@ window.ATLAS = {
        "0.153"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232071,9 +232006,8 @@ window.ATLAS = {
        "0.151"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232136,9 +232070,8 @@ window.ATLAS = {
        "0.156"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232201,9 +232134,8 @@ window.ATLAS = {
        "0.152"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232266,9 +232198,8 @@ window.ATLAS = {
        "0.150"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232331,9 +232262,8 @@ window.ATLAS = {
        "0.140"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232396,9 +232326,8 @@ window.ATLAS = {
        "0.138"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232461,9 +232390,8 @@ window.ATLAS = {
        "0.143"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232768,9 +232696,8 @@ window.ATLAS = {
        "0.165"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232833,9 +232760,8 @@ window.ATLAS = {
        "0.165"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 12
       },
       "in_quote": true
      }
@@ -232898,9 +232824,8 @@ window.ATLAS = {
        "0.165"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -232963,9 +232888,8 @@ window.ATLAS = {
        "0.210"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233028,9 +232952,8 @@ window.ATLAS = {
        "0.206"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233093,9 +233016,8 @@ window.ATLAS = {
        "0.210"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233158,9 +233080,8 @@ window.ATLAS = {
        "0.217"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233223,9 +233144,8 @@ window.ATLAS = {
        "0.198"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233288,9 +233208,8 @@ window.ATLAS = {
        "0.205"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233353,9 +233272,8 @@ window.ATLAS = {
        "0.216"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233418,9 +233336,8 @@ window.ATLAS = {
        "0.155"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233483,9 +233400,8 @@ window.ATLAS = {
        "0.152"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233548,9 +233464,8 @@ window.ATLAS = {
        "0.151"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233613,9 +233528,8 @@ window.ATLAS = {
        "0.147"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233678,9 +233592,8 @@ window.ATLAS = {
        "0.151"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233743,9 +233656,8 @@ window.ATLAS = {
        "0.157"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233808,9 +233720,8 @@ window.ATLAS = {
        "0.160"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233873,9 +233784,8 @@ window.ATLAS = {
        "0.154"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -233938,9 +233848,8 @@ window.ATLAS = {
        "0.161"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 13,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 13
       },
       "in_quote": true
      }
@@ -244102,9 +244011,8 @@ window.ATLAS = {
        "0.50"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 6,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 6
       },
       "in_quote": true
      }
@@ -244454,7 +244362,7 @@ window.ATLAS = {
       "quote": {
        "verdict": "not_found",
        "page": 6,
-       "note": "quote too short"
+       "note": "quote too short, and not a table cell on its page"
       },
       "in_quote": true
      }
@@ -250260,7 +250168,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 9
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -258482,7 +258390,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 6
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "3e-4",
@@ -258898,7 +258806,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 5
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "0.2-2",
@@ -261284,7 +261192,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 27
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -264655,7 +264563,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 10
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "0.6",
@@ -265110,16 +265018,14 @@ window.ATLAS = {
      {
       "value": "1e19.2 - 1e21.5",
       "tokens": [
-       "1019",
-       "2",
-       "1021",
-       "5"
+       "1019.2",
+       "1021.5"
       ],
       "quote": {
        "verdict": "exact",
        "page": 12
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "1900 - 2350",
@@ -265234,7 +265140,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "exact",
        "page": 11
@@ -265329,7 +265235,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -265423,7 +265329,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "500",
@@ -265581,7 +265487,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "exact",
        "page": 11
@@ -265613,7 +265519,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "exact",
        "page": 11
@@ -265697,7 +265603,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -265824,7 +265730,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "0.89",
@@ -265925,7 +265831,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "exact",
        "page": 11
@@ -266009,7 +265915,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -266218,7 +266124,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "exact",
        "page": 11
@@ -266245,7 +266151,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "0.12 - 0.25",
@@ -266257,7 +266163,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "exact",
        "page": 11
@@ -266515,7 +266421,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "0.55",
@@ -266526,7 +266432,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 11
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "500",
@@ -266963,7 +266869,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 18
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "5e-4",
@@ -269077,7 +268983,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 16
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "200",
@@ -269451,7 +269357,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 16
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -269535,7 +269441,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 16
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "200",
@@ -270082,7 +269988,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 16
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "200",
@@ -271105,7 +271011,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 10
       },
-      "in_quote": false,
+      "in_quote": true,
       "quote_max": {
        "verdict": "exact",
        "page": 10
@@ -274296,7 +274202,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "20 - 100",
@@ -274411,7 +274317,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "50",
@@ -278559,7 +278465,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      },
      {
       "value": "3e-4",
@@ -278698,7 +278604,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -278766,7 +278672,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -278874,7 +278780,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -278983,7 +278889,7 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 8
       },
-      "in_quote": false
+      "in_quote": true
      }
     ]
    },
@@ -281656,15 +281562,13 @@ window.ATLAS = {
        "24"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true,
       "quote_max": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       }
      },
      {
@@ -281690,15 +281594,13 @@ window.ATLAS = {
        "4.3"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true,
       "quote_max": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       }
      },
      {
@@ -281854,9 +281756,8 @@ window.ATLAS = {
        "19"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true
      },
@@ -281877,9 +281778,8 @@ window.ATLAS = {
        "9.6"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true
      },
@@ -282043,15 +281943,13 @@ window.ATLAS = {
        "24"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true,
       "quote_max": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       }
      }
     ]
@@ -282163,9 +282061,8 @@ window.ATLAS = {
        "19"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true
      }
@@ -282307,15 +282204,13 @@ window.ATLAS = {
        "24"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true,
       "quote_max": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       }
      }
     ]
@@ -282427,9 +282322,8 @@ window.ATLAS = {
        "19"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true
      }
@@ -283415,9 +283309,8 @@ window.ATLAS = {
        "1.4"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true
      },
@@ -283517,9 +283410,8 @@ window.ATLAS = {
        "0.76"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true
      },
@@ -283972,9 +283864,8 @@ window.ATLAS = {
        "1.2"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 12,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 12
       },
       "in_quote": true
      },
@@ -285326,9 +285217,8 @@ window.ATLAS = {
        "2.0"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 5,
-       "note": "quote too short"
+       "verdict": "cell",
+       "page": 5
       },
       "in_quote": true
      },
@@ -293429,9 +293319,8 @@ window.ATLAS = {
        "20"
       ],
       "quote": {
-       "verdict": "not_found",
-       "page": 9,
-       "note": "quote too short"
+       "verdict": "cell_unattributed",
+       "page": 9
       },
       "in_quote": true
      }

@@ -629,9 +629,8 @@
         "20"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 9,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 9
        },
        "in_quote": true
       }

@@ -804,7 +804,7 @@
         "verdict": "exact",
         "page": 10
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "0.6",
@@ -1288,7 +1288,7 @@
      "tokens": [
       "9.6"
      ],
-     "in_paper": false
+     "in_paper": true
     }
    },
    {
@@ -1305,7 +1305,7 @@
      "tokens": [
       "2.4"
      ],
-     "in_paper": false
+     "in_paper": true
     }
    }
   ]

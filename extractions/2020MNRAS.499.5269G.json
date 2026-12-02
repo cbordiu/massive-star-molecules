@@ -1935,7 +1935,7 @@
         "verdict": "exact",
         "page": 16
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "200",
@@ -2259,7 +2259,7 @@
         "verdict": "exact",
         "page": 16
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }
@@ -2333,7 +2333,7 @@
         "verdict": "exact",
         "page": 16
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "200",
@@ -2820,7 +2820,7 @@
         "verdict": "exact",
         "page": 16
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "200",

@@ -702,7 +702,7 @@
         "verdict": "exact",
         "page": 27
        },
-       "in_quote": false
+       "in_quote": true
       }
      ]
     }

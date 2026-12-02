@@ -308,9 +308,8 @@
         "31.1"
        ],
        "quote": {
-        "verdict": "not_found",
-        "page": 3,
-        "note": "quote too short"
+        "verdict": "cell_unattributed",
+        "page": 3
        },
        "in_quote": true
       }

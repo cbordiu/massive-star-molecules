@@ -523,7 +523,7 @@
         "verdict": "exact",
         "page": 7
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "5.1e24 - 8.2e24",

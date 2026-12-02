@@ -498,7 +498,7 @@
         "verdict": "exact",
         "page": 18
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "5e-4",

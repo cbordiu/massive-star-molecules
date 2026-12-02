@@ -180,16 +180,14 @@
       {
        "value": "1e19.2 - 1e21.5",
        "tokens": [
-        "1019",
-        "2",
-        "1021",
-        "5"
+        "1019.2",
+        "1021.5"
        ],
        "quote": {
         "verdict": "exact",
         "page": 12
        },
-       "in_quote": false
+       "in_quote": true
       },
       {
        "value": "1900 - 2350",
