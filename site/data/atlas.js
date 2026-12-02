@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-12-02T17:21:21+00:00",
+ "generated": "2026-12-02T19:06:46+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -99767,7 +99767,7 @@ window.ATLAS = {
    },
    "search_year": 1978,
    "control": false,
-   "label": "Dickinson et al. 1978",
+   "label": "Dickinson et al. 1978a",
    "pdf_url": null,
    "fulltext": false,
    "text_source": "scan_ocr",
@@ -100116,7 +100116,7 @@ window.ATLAS = {
    },
    "search_year": 1978,
    "control": false,
-   "label": "Dickinson et al. 1978",
+   "label": "Dickinson et al. 1978b",
    "pdf_url": null,
    "fulltext": false,
    "text_source": "scan_ocr_local",
@@ -105091,7 +105091,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -105145,7 +105145,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -105199,7 +105199,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -105253,7 +105253,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -106080,7 +106080,7 @@ window.ATLAS = {
        ],
        "ghz_from": "lines",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -106175,7 +106175,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -106204,7 +106204,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -106233,7 +106233,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -106294,7 +106294,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -106323,7 +106323,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -106352,7 +106352,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -106413,7 +106413,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -106794,7 +106794,7 @@ window.ATLAS = {
    },
    "search_year": 1988,
    "control": false,
-   "label": "McGregor et al. 1988",
+   "label": "McGregor et al. 1988a",
    "pdf_url": null,
    "fulltext": false,
    "text_source": "scan_ocr",
@@ -107473,7 +107473,7 @@ window.ATLAS = {
    },
    "search_year": 1988,
    "control": false,
-   "label": "McGregor et al. 1988",
+   "label": "McGregor et al. 1988b",
    "pdf_url": null,
    "fulltext": false,
    "text_source": "scan_ocr",
@@ -110757,7 +110757,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -110844,7 +110844,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -113340,7 +113340,7 @@ window.ATLAS = {
    },
    "search_year": 1995,
    "control": false,
-   "label": "Greenhill et al. 1995",
+   "label": "Greenhill et al. 1995a",
    "pdf_url": null,
    "fulltext": false,
    "text_source": "scan_ocr_local",
@@ -113659,7 +113659,7 @@ window.ATLAS = {
    },
    "search_year": 1995,
    "control": false,
-   "label": "Greenhill et al. 1995",
+   "label": "Greenhill et al. 1995b",
    "pdf_url": null,
    "fulltext": false,
    "text_source": "scan_ocr_local",
@@ -117820,7 +117820,7 @@ window.ATLAS = {
    },
    "search_year": 2000,
    "control": false,
-   "label": "Tsuji 2000",
+   "label": "Tsuji 2000a",
    "pdf_url": null,
    "fulltext": false,
    "text_source": "text_layer",
@@ -117980,7 +117980,7 @@ window.ATLAS = {
    },
    "search_year": 2000,
    "control": false,
-   "label": "Tsuji 2000",
+   "label": "Tsuji 2000b",
    "pdf_url": "https://arxiv.org/pdf/astro-ph/0008058",
    "fulltext": false,
    "text_source": "text_layer",
@@ -118333,7 +118333,7 @@ window.ATLAS = {
    },
    "search_year": 2001,
    "control": false,
-   "label": "Rizzo et al. 2001",
+   "label": "Rizzo et al. 2001a",
    "pdf_url": "https://arxiv.org/pdf/astro-ph/0011163",
    "fulltext": false,
    "text_source": "text_layer",
@@ -118366,7 +118366,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -118394,7 +118394,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -118422,7 +118422,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -120257,7 +120257,7 @@ window.ATLAS = {
    },
    "search_year": 2001,
    "control": false,
-   "label": "Rizzo et al. 2001",
+   "label": "Rizzo et al. 2001b",
    "pdf_url": "https://arxiv.org/pdf/astro-ph/0104330",
    "fulltext": false,
    "text_source": "text_layer",
@@ -128594,7 +128594,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -128622,7 +128622,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -128809,7 +128809,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -128837,8 +128837,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ALMA",
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -129019,7 +129018,8 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT",
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -130155,7 +130155,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -130183,7 +130183,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -130211,7 +130211,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -130373,7 +130373,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -130406,7 +130406,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -131450,7 +131450,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -131481,7 +131481,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -131535,7 +131535,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -131566,7 +131566,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -131620,7 +131620,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -131651,7 +131651,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -131705,7 +131705,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -131736,7 +131736,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -131896,8 +131896,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ALMA",
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -131925,7 +131924,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -132025,7 +132024,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -132057,7 +132056,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -132110,7 +132109,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -132138,7 +132137,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -132213,7 +132212,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -132266,7 +132265,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -132294,7 +132293,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -134936,7 +134935,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -134964,7 +134963,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -135073,7 +135072,7 @@ window.ATLAS = {
        ],
        "ghz_from": "lines",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -135177,7 +135176,7 @@ window.ATLAS = {
    },
    "search_year": 2010,
    "control": false,
-   "label": "Tenenbaum et al. 2010",
+   "label": "Tenenbaum et al. 2010a",
    "pdf_url": "https://arxiv.org/pdf/1007.5149",
    "fulltext": false,
    "text_source": "text_layer",
@@ -135210,7 +135209,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -135339,7 +135338,7 @@ window.ATLAS = {
    },
    "search_year": 2010,
    "control": false,
-   "label": "Tenenbaum et al. 2010",
+   "label": "Tenenbaum et al. 2010b",
    "pdf_url": null,
    "fulltext": false,
    "text_source": "text_layer",
@@ -135372,8 +135371,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ALMA",
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -138120,7 +138118,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -138148,7 +138146,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -138184,8 +138182,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ALMA",
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -138213,7 +138210,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -138241,7 +138238,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -138374,7 +138371,7 @@ window.ATLAS = {
    },
    "search_year": 2012,
    "control": false,
-   "label": "Wheelwright et al. 2012",
+   "label": "Wheelwright et al. 2012a",
    "pdf_url": "https://arxiv.org/pdf/1201.2866",
    "fulltext": false,
    "text_source": "text_layer",
@@ -150967,7 +150964,7 @@ window.ATLAS = {
    },
    "search_year": 2012,
    "control": false,
-   "label": "Wheelwright et al. 2012",
+   "label": "Wheelwright et al. 2012b",
    "pdf_url": "https://arxiv.org/pdf/1206.6252",
    "fulltext": false,
    "text_source": "text_layer",
@@ -151076,7 +151073,7 @@ window.ATLAS = {
    },
    "search_year": 2012,
    "control": false,
-   "label": "Zhang et al. 2012",
+   "label": "Zhang et al. 2012a",
    "pdf_url": "https://arxiv.org/pdf/1207.1850",
    "fulltext": false,
    "text_source": "text_layer",
@@ -152846,7 +152843,7 @@ window.ATLAS = {
    },
    "search_year": 2012,
    "control": false,
-   "label": "Zhang et al. 2012",
+   "label": "Zhang et al. 2012b",
    "pdf_url": null,
    "fulltext": false,
    "text_source": "text_layer",
@@ -153735,7 +153732,7 @@ window.ATLAS = {
    },
    "search_year": 2012,
    "control": false,
-   "label": "Torres et al. 2012",
+   "label": "Torres et al. 2012a",
    "pdf_url": null,
    "fulltext": false,
    "text_source": "text_layer",
@@ -153932,7 +153929,7 @@ window.ATLAS = {
    },
    "search_year": 2012,
    "control": false,
-   "label": "Torres et al. 2012",
+   "label": "Torres et al. 2012b",
    "pdf_url": "https://arxiv.org/pdf/1209.2397",
    "fulltext": false,
    "text_source": "text_layer",
@@ -154041,7 +154038,7 @@ window.ATLAS = {
    },
    "search_year": 2013,
    "control": false,
-   "label": "Kamiński et al. 2013",
+   "label": "Kamiński et al. 2013a",
    "pdf_url": "https://arxiv.org/pdf/1211.4156",
    "fulltext": true,
    "text_source": "text_layer",
@@ -154344,7 +154341,7 @@ window.ATLAS = {
    },
    "search_year": 2013,
    "control": false,
-   "label": "Kamiński et al. 2013",
+   "label": "Kamiński et al. 2013b",
    "pdf_url": "https://arxiv.org/pdf/1301.4344",
    "fulltext": true,
    "text_source": "text_layer",
@@ -157682,8 +157679,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ALMA",
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -157723,7 +157719,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       },
       {
@@ -157751,7 +157747,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -157799,7 +157795,7 @@ window.ATLAS = {
    },
    "search_year": 2013,
    "control": false,
-   "label": "Kamiński et al. 2013",
+   "label": "Kamiński et al. 2013c",
    "pdf_url": "https://arxiv.org/pdf/1309.7360",
    "fulltext": true,
    "text_source": "text_layer",
@@ -165258,8 +165254,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ALMA",
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -165323,8 +165318,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ALMA",
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       },
       {
@@ -165352,7 +165346,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "Kitt Peak 12 m"
        ]
       }
      ],
@@ -169139,7 +169133,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -169864,7 +169858,7 @@ window.ATLAS = {
        ],
        "ghz_from": "text",
        "telescopes": [
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -171359,7 +171353,7 @@ window.ATLAS = {
        "ghz_from": "text",
        "telescopes": [
         "ALMA",
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -175142,7 +175136,7 @@ window.ATLAS = {
        "ghz_from": "text",
        "telescopes": [
         "ALMA",
-        "ARO SMT / 12 m"
+        "ARO SMT"
        ]
       }
      ],
@@ -183807,7 +183801,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -183871,7 +183865,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -183935,7 +183929,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -183999,7 +183993,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -184678,7 +184672,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -184774,7 +184768,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -184815,7 +184809,7 @@ window.ATLAS = {
    },
    "emission": "maser",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -184871,7 +184865,7 @@ window.ATLAS = {
    },
    "emission": "maser",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -184942,7 +184936,7 @@ window.ATLAS = {
    },
    "emission": "maser",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -190209,7 +190203,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -190274,7 +190268,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -190342,7 +190336,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "IRAM 30 m",
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -190407,7 +190401,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "IRAM 30 m",
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -197615,7 +197609,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -197793,7 +197787,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     2
@@ -210714,7 +210708,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0,
@@ -210798,7 +210792,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     1
@@ -210836,7 +210830,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -210875,7 +210869,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     1
@@ -211047,7 +211041,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -211154,7 +211149,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO (SMT or 12 m)"
    ],
    "observations": [],
    "audit": {
@@ -211214,7 +211209,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO (SMT or 12 m)"
    ],
    "observations": [],
    "audit": {
@@ -211274,7 +211269,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO (SMT or 12 m)"
    ],
    "observations": [],
    "audit": {
@@ -211373,7 +211368,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -211436,7 +211432,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -211499,7 +211496,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -211563,7 +211561,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -211628,7 +211627,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -211691,7 +211690,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -211769,7 +211769,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -211842,7 +211842,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -211905,7 +211905,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -211968,7 +211969,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -212030,7 +212031,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -212092,7 +212093,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -212155,7 +212156,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0
@@ -212234,7 +212236,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -214158,7 +214160,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0,
@@ -214306,7 +214308,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     1
@@ -214424,7 +214426,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -215524,7 +215527,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -215612,7 +215616,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -215744,7 +215749,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -215832,7 +215838,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -215953,7 +215960,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -216066,7 +216074,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     1
@@ -216172,7 +216180,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -216233,7 +216242,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -216317,7 +216327,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -216404,7 +216415,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     1
@@ -216518,7 +216529,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -216579,7 +216591,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -216709,7 +216722,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -216807,7 +216821,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -216871,7 +216885,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -216935,7 +216949,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -216983,7 +216997,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -217056,7 +217070,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -217179,7 +217194,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -217294,7 +217310,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -217385,7 +217402,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     1,
@@ -217490,7 +217508,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -217607,7 +217626,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -217681,7 +217701,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     2
@@ -217748,7 +217768,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -217852,7 +217873,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -222087,7 +222109,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -222195,7 +222218,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO (SMT or 12 m)"
    ],
    "observations": [],
    "audit": {
@@ -222274,7 +222297,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO (SMT or 12 m)"
    ],
    "observations": [],
    "audit": {
@@ -222353,7 +222376,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO (SMT or 12 m)"
    ],
    "observations": [],
    "audit": {
@@ -222432,7 +222455,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO (SMT or 12 m)"
    ],
    "observations": [],
    "audit": {
@@ -222526,7 +222549,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO (SMT or 12 m)"
    ],
    "observations": [],
    "audit": {
@@ -222610,7 +222633,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO (SMT or 12 m)"
    ],
    "observations": [],
    "audit": {
@@ -222669,7 +222692,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -222707,7 +222730,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -222745,7 +222768,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -222783,7 +222806,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -222823,7 +222846,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "IRAM 30 m",
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0,
@@ -222901,7 +222924,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -222937,7 +222960,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -222973,7 +222996,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223011,7 +223034,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223047,7 +223070,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223083,7 +223106,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223121,7 +223144,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223157,7 +223180,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223214,7 +223237,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223264,7 +223287,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223300,7 +223323,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223338,7 +223361,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223374,7 +223397,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223410,7 +223433,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223446,7 +223469,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223482,7 +223505,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223518,7 +223541,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223554,7 +223577,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223590,7 +223613,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223626,7 +223649,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223666,7 +223689,7 @@ window.ATLAS = {
    },
    "emission": "thermal_and_maser",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223702,7 +223725,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223738,7 +223761,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223814,7 +223837,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223850,7 +223873,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223890,7 +223913,7 @@ window.ATLAS = {
    },
    "emission": "thermal_and_maser",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223930,7 +223953,7 @@ window.ATLAS = {
    },
    "emission": "thermal_and_maser",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -223969,7 +223992,7 @@ window.ATLAS = {
    },
    "emission": "thermal_and_maser",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224005,7 +224028,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224046,7 +224069,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224082,7 +224105,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224118,7 +224141,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224154,7 +224177,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224193,7 +224216,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224231,7 +224254,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224267,7 +224290,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224303,7 +224326,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224339,7 +224362,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224378,7 +224401,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224416,7 +224439,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224452,7 +224475,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224488,7 +224511,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224524,7 +224547,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224560,7 +224583,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224599,7 +224622,7 @@ window.ATLAS = {
    },
    "emission": "thermal_and_maser",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224637,7 +224660,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224676,7 +224699,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224712,7 +224735,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224748,7 +224771,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224784,7 +224807,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224825,7 +224848,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224861,7 +224884,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -224897,7 +224920,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -228064,7 +228087,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -228142,7 +228166,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     2,
@@ -228181,7 +228205,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     4
@@ -246376,7 +246400,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -246529,7 +246554,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -246596,7 +246622,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -261775,7 +261801,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -261880,7 +261906,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -261952,7 +261978,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -261988,7 +262014,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -262055,7 +262081,8 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT",
+    "Kitt Peak 12 m"
    ],
    "observations": [
     0,
@@ -262161,7 +262188,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -262233,7 +262260,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -262269,7 +262296,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -271743,7 +271770,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -271845,7 +271872,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -271955,7 +271982,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272041,7 +272068,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272114,7 +272141,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272214,7 +272241,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272312,7 +272339,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272416,7 +272443,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272510,7 +272537,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272605,7 +272632,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272707,7 +272734,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272793,7 +272820,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272879,7 +272906,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -272965,7 +272992,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -273051,7 +273078,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -273137,7 +273164,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -273223,7 +273250,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -273311,7 +273338,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -273397,7 +273424,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -273503,7 +273530,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -273578,7 +273605,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275009,7 +275036,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275070,7 +275097,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275152,7 +275179,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275225,7 +275252,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275263,7 +275290,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275302,7 +275329,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275385,7 +275412,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275474,7 +275501,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275539,7 +275566,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275605,7 +275632,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275686,7 +275713,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275748,7 +275775,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275840,7 +275867,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275902,7 +275929,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -275940,7 +275967,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276005,7 +276032,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276093,7 +276120,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276181,7 +276208,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276240,7 +276267,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276324,7 +276351,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276401,7 +276428,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276467,7 +276494,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276558,7 +276585,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276646,7 +276673,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276708,7 +276735,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276773,7 +276800,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276888,7 +276915,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -276971,7 +276998,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -277036,7 +277063,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -277111,7 +277138,7 @@ window.ATLAS = {
    },
    "emission": "thermal",
    "telescopes": [
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -284182,7 +284209,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "ALMA",
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -284288,7 +284315,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "ALMA",
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -290551,7 +290578,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "ALMA",
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -290616,7 +290643,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "ALMA",
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -290687,7 +290714,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "ALMA",
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -290743,7 +290770,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "ALMA",
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -290782,7 +290809,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "ALMA",
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -290821,7 +290848,7 @@ window.ATLAS = {
    "emission": "thermal",
    "telescopes": [
     "ALMA",
-    "ARO SMT / 12 m"
+    "ARO SMT"
    ],
    "observations": [
     0
@@ -296921,7 +296948,7 @@ window.ATLAS = {
     "outcomes": {
      "included": 9,
      "excluded": 1,
-     "no_fulltext": 1
+     "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 2,
@@ -300369,8 +300396,8 @@ window.ATLAS = {
      "A": {},
      "B": {}
     },
-    "check": "not drawn yet",
-    "check_passed": false,
+    "check": "no hits",
+    "check_passed": true,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
     "sampled": null,
@@ -300380,7 +300407,7 @@ window.ATLAS = {
     "fulltext_codes": {},
     "included": 0,
     "pending": 0,
-    "done": false,
+    "done": true,
     "either": 0,
     "joint": 0,
     "outcomes": {
@@ -300475,8 +300502,8 @@ window.ATLAS = {
      "A": {},
      "B": {}
     },
-    "check": "not drawn yet",
-    "check_passed": false,
+    "check": "no hits",
+    "check_passed": true,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
     "sampled": null,
@@ -300486,7 +300513,7 @@ window.ATLAS = {
     "fulltext_codes": {},
     "included": 0,
     "pending": 0,
-    "done": false,
+    "done": true,
     "either": 0,
     "joint": 0,
     "outcomes": {
@@ -300525,8 +300552,8 @@ window.ATLAS = {
      "A": {},
      "B": {}
     },
-    "check": "not drawn yet",
-    "check_passed": false,
+    "check": "no hits",
+    "check_passed": true,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
     "sampled": null,
@@ -300536,7 +300563,7 @@ window.ATLAS = {
     "fulltext_codes": {},
     "included": 0,
     "pending": 0,
-    "done": false,
+    "done": true,
     "either": 0,
     "joint": 0,
     "outcomes": {
@@ -301084,7 +301111,9 @@ window.ATLAS = {
   "IRAM 30 m": "mm",
   "NOEMA / PdBI": "mm",
   "SMA": "mm",
-  "ARO SMT / 12 m": "mm",
+  "ARO SMT": "mm",
+  "Kitt Peak 12 m": "mm",
+  "ARO (SMT or 12 m)": "mm",
   "Nobeyama 45 m": "mm",
   "OSO 20 m": "mm",
   "SEST": "mm",
