@@ -1,4 +1,4 @@
-# Atlas of Circumstellar Chemistry (CSE Atlas)
+# Atlas of Circumstellar Molecules around Evolved Massive Stars (CSE Atlas)
 
 A curated, auditable atlas of molecular detections in the circumstellar
 environments of evolved massive stars (RSGs, YHGs, LBVs, B[e] supergiants, WRs).

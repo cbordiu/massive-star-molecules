@@ -53,6 +53,12 @@ class Gate(unittest.TestCase):
         self.assertFalse(gate.write_check(ydir))
         self.assertFalse(gate.status(ydir)["passed"])
 
+    def test_year_without_hits_passes_with_nothing_to_read(self):
+        ydir = F.write_year(F.tempdir(), YEAR, {})
+        st = gate.status(ydir)
+        self.assertTrue(st["passed"])
+        self.assertEqual((st["state"], st["to_fulltext"]), ("no hits", []))
+
     def test_pending_until_every_row_has_a_verdict(self):
         F.fill_check(self.ydir, {}, default="")
         st = gate.status(self.ydir)

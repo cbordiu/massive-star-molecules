@@ -485,7 +485,9 @@ def plot_numeric(param: dict) -> float | None:
 _TELESCOPES = [
     ("ALMA", r"\bALMA\b"), ("IRAM 30 m", r"IRAM[- ]?30|\bEMIR\b|\bHERA\b|\+\s*30[- ]?m\b"), ("NOEMA / PdBI", r"\bNOEMA\b|\bPdBI\b|Plateau de Bure"),
     ("SMA", r"\bSMA\b"), ("Herschel", r"Herschel|\bHIFI\b|\bPACS\b|\bSPIRE\b"), ("JCMT", r"\bJCMT\b"),
-    ("APEX", r"\bAPEX\b|\bSEPIA|\bFLASH"), ("ARO SMT / 12 m", r"\bARO\b|\bSMT\b|NRAO 12\s*m"), ("Nobeyama 45 m", r"Nobeyama|\bNRO 45"),
+    ("APEX", r"\bAPEX\b|\bSEPIA|\bFLASH"), ("ARO SMT", r"\bSMT\b|Sub-?Millimeter Telescope"),
+    ("Kitt Peak 12 m", r"(?:\bARO\b|\bNRAO\b|Kitt Peak)[^,;()]*?\b12\s*-?\s*m\b"),
+    ("ARO (SMT or 12 m)", r"^(?!.*(?:\bSMT\b|\b12\s*-?\s*m\b)).*\bARO\b"), ("Nobeyama 45 m", r"Nobeyama|\bNRO 45"),
     ("OSO 20 m", r"\bOSO\b"), ("SEST", r"\bSEST\b"), ("Yebes 40 m", r"\bYebes\b"), ("NANTEN", r"\bNANTEN\b"),
     ("FCRAO 14 m", r"\bFCRAO\b"), ("CfA 1.2 m", r"\bCfA\b|Dame et al"), ("PMO 13.7 m", r"\bPMO\b"), ("Mopra", r"\bMopra\b"),
     ("ASTE", r"\bASTE\b"), ("OVRO", r"\bOVRO\b"), ("Parkes", r"\bParkes\b"), ("Effelsberg", r"\bEffelsberg\b"),
@@ -508,13 +510,13 @@ TELESCOPE_DOMAIN = {
     **dict.fromkeys(["ISO", "Spitzer", "ISI"], "mir"),
     **dict.fromkeys(["Herschel", "SOFIA"], "fir"),
     **dict.fromkeys(["JCMT", "APEX", "ASTE"], "submm"),
-    **dict.fromkeys(["ALMA", "IRAM 30 m", "NOEMA / PdBI", "SMA", "ARO SMT / 12 m", "Nobeyama 45 m", "OSO 20 m", "SEST", "NANTEN",
+    **dict.fromkeys(["ALMA", "IRAM 30 m", "NOEMA / PdBI", "SMA", "ARO SMT", "Kitt Peak 12 m", "ARO (SMT or 12 m)", "Nobeyama 45 m", "OSO 20 m", "SEST", "NANTEN",
                      "FCRAO 14 m", "CfA 1.2 m", "PMO 13.7 m", "Mopra", "OVRO"], "mm"),
     **dict.fromkeys(["Yebes 40 m", "Parkes", "Effelsberg", "Pushchino RT-22", "KVN / KaVA", "VERA", "JVN", "VLBA", "VLA", "MERLIN",
                      "ATCA"], "radio"),
 }
 # a receiver built for ALMA bands is not ALMA ('ARO SMT 1 mm (ALMA Band 6 receiver)', 'ALMA Band 9 mixers')
-_ALMA_RECEIVER = re.compile(r"ALMA Band \d+(?: (?:SBS|prototype))?(?: SIS)? (?:receiver|mixers)", re.I)
+_ALMA_RECEIVER = re.compile(r"ALMA(?:-type)? Band \d+[^,;()]*?(?:receiver|mixers?|\bSBS\b)", re.I)
 
 
 def telescopes(facility: str) -> list[str]:
@@ -609,6 +611,12 @@ def method_block() -> dict:
             verdict = {bb: (v if v in ("agree", "overturn") else None, sec) for bb, (v, _, sec) in rows.items()}
             confirmed = [bb for bb, (v, sec) in verdict.items() if v and gate.kept(v, sec)]
             passed = set(F["passed"])
+            # a paper the check dropped is not a full-text outcome, even if a file was made for it before the verdict
+            for bb, (v, sec) in verdict.items():
+                if v and not gate.kept(v, sec) and bb in outcome and outcome[bb][0] == y["year"] and outcome[bb][1] != "included":
+                    y["outcomes"][outcome[bb][1]] -= 1
+                    if outcome[bb][2]:
+                        y["fulltext_codes"][outcome[bb][2]] -= 1
             y |= {"awaiting_verdict": sum(1 for bb in passed if verdict.get(bb, (None,))[0] is None),
                   "dropped": sum(1 for bb in passed if verdict.get(bb, (None, None)) == ("overturn", "pass")),
                   "kept_out": sum(1 for bb in passed if verdict.get(bb, (None, None)) == ("agree", "exclusion")),
@@ -646,6 +654,17 @@ def author_label(p: dict) -> str:
     return f"{last} et al. {p['year']}"
 
 
+def disambiguate_labels(papers: list[dict]) -> None:
+    """Papers sharing a label get a letter after the year, in bibcode order ('Kamiński et al. 2013a', '… 2013b')."""
+    groups: dict[str, list[dict]] = {}
+    for p in papers:
+        groups.setdefault(p["label"], []).append(p)
+    for same in groups.values():
+        if len(same) > 1:
+            for i, p in enumerate(sorted(same, key=lambda q: q["bibcode"])):
+                p["label"] += "abcdefghijklmnopqrstuvwxyz"[i] if i < 26 else f"-{i + 1}"
+
+
 def main() -> None:
     papers = json.loads((ROOT / "corpus" / "papers.json").read_text())
     Q = json.loads((ROOT / "pipeline" / "queries.json").read_text())
@@ -658,6 +677,8 @@ def main() -> None:
     sources = text_source.load()
     for p in papers:
         p["label"] = author_label(p)
+    disambiguate_labels(papers)
+    for p in papers:
         p["pdf_url"] = f"https://arxiv.org/pdf/{p['arxiv']}" if p["arxiv"] else None
         p["fulltext"] = (ROOT / "corpus" / "text" / f"{p['bibcode']}.txt").exists()
         # a scan's text layer is OCR: its quotes are checked against that, not against the print

@@ -1,4 +1,4 @@
-# Atlas of Circumstellar Chemistry — prototype pipeline
+# Atlas of Circumstellar Molecules around Evolved Massive Stars — prototype pipeline
 PY ?= .venv/bin/python
 
 venv:          ## create the local environment (exact versions: requirements.lock)

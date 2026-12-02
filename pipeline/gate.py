@@ -217,6 +217,8 @@ def status(ydir: Path) -> dict:
     inc = incomplete(scr, hits)
     if inc:
         return {"passed": False, "state": "screening incomplete (" + "; ".join(inc) + ")", "to_fulltext": []}
+    if not hits:  # nothing found, so nothing to check or read
+        return {"passed": True, "state": "no hits", "to_fulltext": []}
     rows = check_rows(ydir)
     verdicts = {b: (v, n) for b, (v, n, _) in rows.items()}
     if not verdicts:

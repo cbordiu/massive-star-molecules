@@ -268,6 +268,11 @@ class Parsing(unittest.TestCase):
         self.assertEqual(s("tunings e, f", "ALMA Band 6")[0], [[211.0, 275.0]])
         self.assertEqual(s("Band 6", "SMA"), ([], ""))  # a band number means an ALMA band only with ALMA named
 
+    def test_same_label_gets_a_letter(self):
+        ps = [{"bibcode": b, "label": l} for b, l in (("2013A&A...2", "K et al. 2013"), ("2013A&A...1", "K et al. 2013"), ("2014X", "K 2014"))]
+        build_site.disambiguate_labels(ps)
+        self.assertEqual([p["label"] for p in ps], ["K et al. 2013b", "K et al. 2013a", "K 2014"])
+
     def test_telescopes(self):
         t = build_site.telescopes
         self.assertEqual(t("IRAM 30m (A100/B100, filterbank + VESPA)"), ["IRAM 30 m"])
@@ -278,8 +283,16 @@ class Parsing(unittest.TestCase):
         self.assertEqual(t("VLBA; VLA"), ["VLBA", "VLA"])
         self.assertEqual(t("KPNO 2.1m Phoenix echelle spectrograph"), [])  # Phoenix at Kitt Peak, before Gemini
         self.assertEqual(t("Gemini South Phoenix (K band)"), ["Gemini"])
-        self.assertEqual(t("ARO SMT 1 mm (ALMA Band 6 receiver)"), ["ARO SMT / 12 m"])  # a receiver, not ALMA
-        self.assertEqual(t("ALMA Band 6 (combined with ARO SMT via feathering)"), ["ALMA", "ARO SMT / 12 m"])
+        self.assertEqual(t("ARO SMT 1 mm (ALMA Band 6 receiver)"), ["ARO SMT"])  # a receiver, not ALMA
+        self.assertEqual(t("ALMA Band 6 (combined with ARO SMT via feathering)"), ["ALMA", "ARO SMT"])
+        # the 10 m SMT on Mt Graham and the 12 m on Kitt Peak are two telescopes
+        self.assertEqual(t("ARO 12 m, ARO SMT"), ["ARO SMT", "Kitt Peak 12 m"])
+        self.assertEqual(t("NRAO 12m Kitt Peak, CO J=1-0 OTF map"), ["Kitt Peak 12 m"])
+        self.assertEqual(t("ARO 10 m SMT, 1 mm ALMA Band 6 sideband-separating receiver"), ["ARO SMT"])
+        self.assertEqual(t("ARO"), ["ARO (SMT or 12 m)"])
+        for f in ("ARO SMT (1 mm, ALMA Band 6 mixer)", "ARO SMT 1 mm (ALMA Band 6 SBS)", "ARO SMT 1 mm (ALMA-type Band 6 receiver)",
+                  "ARO SMT 10 m, 1 mm (ALMA Band 6 sideband-separating receiver)"):
+            self.assertEqual(t(f), ["ARO SMT"], f)  # an ALMA receiver on the SMT
         self.assertEqual(t("Single-dish line profiles from QL07 (reanalysed)"), [])  # no telescope named
         self.assertEqual({n for n, _ in build_site._TELESCOPES} - set(build_site.TELESCOPE_DOMAIN), set())  # each has a domain
 
