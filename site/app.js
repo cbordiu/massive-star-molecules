@@ -244,6 +244,9 @@
   }
 
   function viewHome() {
+
+    const plainSp = (k) => sp(k).html.replace(/<sup>(.*?)<\/sup>/g, (_, t) => [...t].map((c) => "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻"["0123456789+-".indexOf(c)] || c).join(""))
+      .replace(/<sub>(.*?)<\/sub>/g, (_, t) => [...t].map((c) => "₀₁₂₃₄₅₆₇₈₉"["0123456789".indexOf(c)] || c).join("")).replace(/<[^>]+>/g, "");
     const curated = A.stars.filter((s) => s.status === "curated");
     const queued = A.stars.filter((s) => s.status !== "curated");
     const agg = aggregate(A.records);
@@ -284,13 +287,35 @@
         </table></div></div>
         ${queued.length ? `<div class="card pad" style="background:var(--surface-2);margin-top:12px">${queueHTML}</div>` : ""}`;
     app.innerHTML = `
-      <div class="hero">
-        <div class="eyebrow">Evolved massive stars · molecular inventories</div>
-        <h1>What molecules survive around the most massive stars?</h1>
-        <p class="lede">A curated atlas of refereed molecular detections in circumstellar environments. Every value traces back to a verbatim quote and page in its source paper.</p>
-        ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO”")}
-        <div class="search-hints">Try ${ranked.slice(0, 3).map(({ s }) => s).map((s) => `<a href="#/star/${s.id}">${esc(s.name)}</a>`).join("")}${sample.map((k) => `<a href="#/molecule/${encodeURIComponent(k)}">${sp(k).html}</a>`).join("")}</div>
-      </div>
+      <div class="bleed">${((mode) => {
+          const LINES = [["OH", 1.61223, 1], ["OH", 1.66540, 1], ["H2O", 22.23508, 1], ["NH3", 23.69450], ["SiO", 43.12208, 1], ["SiO", 86.84696], ["HCN", 88.63160], ["HCO+", 89.18852],
+            ["CS", 97.98095], ["SO", 99.29987], ["13CO", 110.20135], ["CO", 115.27120], ["H2S", 168.76276], ["SiO", 217.10498], ["CO", 230.53800], ["HCN", 265.88643], ["CO", 345.79599]];
+          const W = 1200, lo = Math.log(1.3), hi = Math.log(420), X = (f) => 20 + ((W - 40) * (Math.log(f) - lo)) / (hi - lo);
+          const rows = ranked.map(({ s, det }) => ({ s, has: new Set(det.map((x) => x.key)) }))
+            .filter((r) => LINES.some(([k]) => r.has.has(k))).slice(0, 14);
+          const gap = 17, top = 84, H = top + gap * rows.length + 12, N = 420, dx = (W - 40) / N;
+          let g = "";
+          rows.forEach((r, i) => {
+            let seed = 0; for (const c of r.s.id) seed = (seed * 31 + c.charCodeAt(0)) >>> 0;
+            const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+            const gauss = () => Math.sqrt(-2 * Math.log(rnd() + 1e-12)) * Math.cos(2 * Math.PI * rnd());
+            const peaks = LINES.filter(([k]) => r.has.has(k)).map(([, f, maser]) => ({ x: X(f), a: maser ? 46 + 30 * rnd() : 14 + 30 * rnd(), w: maser ? 1.6 : 3.2 }));
+            const yb = top + i * gap;
+            let d = `M20,${yb}`;
+            for (let j = 0; j <= N; j++) {
+              const x = 20 + j * dx; let y = 0.9 * gauss();
+              for (const p of peaks) y += p.a * Math.exp(-0.5 * ((x - p.x) / p.w) ** 2);
+              d += `L${x.toFixed(1)},${(yb - y).toFixed(1)}`;
+            }
+            const c = mode === "temp" ? starColor(r.s) : "#ecebe6";
+            g += `<a href="#/star/${r.s.id}"><title>${esc(r.s.name)}: peaks at lines of ${[...new Set(LINES.filter(([k]) => r.has.has(k)).map(([k]) => plainSp(k)))].join(", ")}</title>
+              <path class="ridge-fill" d="${d}L${W - 20},${yb + 30}L20,${yb + 30}Z"/><path class="ridge" d="${d}" style="stroke:${c};--c:${c}"/></a>`;
+          });
+          return `<svg class="ridges ${mode}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Stylised spectra of the richest inventories">${g}</svg>`;
+        })("temp")}</div><div class="hero hero-under"><h1>What molecules survive around the most massive stars?</h1>
+<p class="lede">A curated atlas of refereed molecular detections in circumstellar environments. Every value traces back to a verbatim quote and page in its source paper.</p>
+${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO”")}
+<div class="search-hints">Try ${ranked.slice(0, 3).map(({ s }) => s).map((s) => `<a href="#/star/${s.id}">${esc(s.name)}</a>`).join("")}${sample.map((k) => `<a href="#/molecule/${encodeURIComponent(k)}">${sp(k).html}</a>`).join("")}</div><p class="hero-cap">One trace per star, for the richest inventories. Peaks sit at the rest frequencies of lines of species detected around that star, from OH at 1.6 GHz to CO at 345 GHz; their heights are illustrative.</p></div>
 
       <section>
         <div class="tiles">
@@ -2859,7 +2884,7 @@
 
   function viewMethod() {
     const M = A.method || {};
-    const REPO = "https://github.com/cbordiu/cse-atlas/blob/main/";
+    const REPO = "https://github.com/cbordiu/massive-star-molecules/blob/main/";
     const src = (path, label = path) => `<a href="${REPO}${path}" target="_blank" rel="noopener"><code>${esc(label)}</code></a>`;
     const years = M.years || [];
     const both = years.filter((y) => y.either != null);  // years screened by both screeners

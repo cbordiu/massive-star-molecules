@@ -811,3 +811,18 @@ table.co-grid td.co-empty { border-bottom-color: transparent; }
 .cc-grid .cc-split { border-left: 2px solid var(--border); }
 .cc-grid thead th .fam-swatch { display: inline-block; vertical-align: -1px; }
 .co-pct { font-size: 10px; opacity: .8; }
+
+.bleed { width: 100vw; margin-left: calc(50% - 50vw); margin-top: 6px; overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 22%, #000 78%, transparent), linear-gradient(transparent, #000 30%);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent, #000 22%, #000 78%, transparent), linear-gradient(transparent, #000 30%); mask-composite: intersect; }
+.hero-under { padding-top: 4px; }
+.hero-under .hero-cap { margin-top: 18px; }
+.ridges { display: block; width: min(1400px, 100%); margin: 0 auto; }
+html, body { overflow-x: clip; }
+.ridges .ridge-fill { fill: var(--page); }
+.ridges .ridge { fill: none; stroke-width: 1.1; stroke-linejoin: round; }
+/* the trace under the pointer glows; the others step back */
+.ridges .ridge { transition: opacity .2s, stroke-width .2s; }
+.ridges:hover .ridge { opacity: .5; }
+.ridges a:hover .ridge { opacity: 1; stroke-width: 1.8; filter: drop-shadow(0 0 3px var(--c)) drop-shadow(0 0 8px color-mix(in srgb, var(--c) 50%, transparent)); }
+.hero-cap { font-size: 12px; color: var(--muted); text-align: center; margin: 6px auto 0; max-width: 640px; }
