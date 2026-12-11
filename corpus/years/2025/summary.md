@@ -60,12 +60,12 @@ Screening quotes: A {'exact': 68}; B {'exact': 68}. Eligibility quotes: {'exact'
 
 | Bibcode | Title | Targets | Records | Stellar parameters |
 |---|---|---|---:|---:|
-| 2025A&A...698A.179D | The circumstellar environment around the extreme Galactic red supergia | NML Cyg | 25 | 17 |
-| 2025A&A...700L..11S | Stephenson 2 DFK 52: Discovery of an exotic red supergiant in the mass | DFK 52 | 3 | 20 |
+| 2025A&A...698A.179D | The circumstellar environment around the extreme Galactic red supergia | NML Cyg | 25 | 13 |
+| 2025A&A...700L..11S | Stephenson 2 DFK 52: Discovery of an exotic red supergiant in the mass | DFK 52 | 3 | 16 |
 | 2025AJ....169..230H | The Infrared-bright SW Knots in the Complex Ejecta of VY CMa | VY CMa | 6 | 5 |
-| 2025MNRAS.540L..28K | HD 144812: a transition-phase massive star in a binary system | HD 144812 | 2 | 5 |
-| 2025MNRAS.541.4049K | Near-infrared characterization of evolved massive stars in M31 and M33 | J004320.97+414039.6, J004621.08+421308.2, J004229.87+410551.8, J004415.00+420156.2 | 6 | 13 |
-| 2025MNRAS.543.3214A | Discovery of fullerenes in the shell of candidate luminous blue variab | WRAY 16-232 | 3 | 10 |
+| 2025MNRAS.540L..28K | HD 144812: a transition-phase massive star in a binary system | HD144812 | 2 | 8 |
+| 2025MNRAS.541.4049K | Near-infrared characterization of evolved massive stars in M31 and M33 | J004320.97+414039.6, J004621.08+421308.2, J004229.87+410551.8 | 5 | 12 |
+| 2025MNRAS.543.3214A | Discovery of fullerenes in the shell of candidate luminous blue variab | WRAY 16-232 | 3 | 9 |
 | 2025PASJ...77..459S | First VLBI imaging of SiO v = 0, J = 1→0 masers in VY Canis Majoris | VY CMa | 2 | 6 |
 
 ## Excluded at full text
@@ -79,4 +79,4 @@ No prototype-corpus papers from 2025 to test against.
 
 ## Cost
 
-Screening: A (claude-sonnet-5-5) 219,296 tokens, $0.82; B (gpt-6.1-sol) 744,415 tokens, no list price. Extraction: 791,266 tokens, $6.28. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed; the Codex CLI reports tokens only), failed attempts included.
+Screening: A (claude-sonnet-5-5) 219,296 tokens, $0.82; B (gpt-6.1-sol) 744,415 tokens, no list price. Extraction: 872,308 tokens, $6.26. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed; the Codex CLI reports tokens only), failed attempts included.

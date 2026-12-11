@@ -60,15 +60,15 @@ Screening quotes: A {'exact': 68, 'not_found': 1}; B {'exact': 69}. Eligibility 
 
 | Bibcode | Title | Targets | Records | Stellar parameters |
 |---|---|---|---:|---:|
-| 2024A&A...681A..17D | ALMA detection of CO rotational line emission in red supergiant stars  | F01, F02, F03, F04, F13, F05, F06, F07, F08, F09, F10, F11, F12, F14, F15, α Ori, µ Cep, VX Sgr | 33 | 92 |
-| 2024A&A...681A..50W | ATOMIUM: Molecular inventory of 17 oxygen-rich evolved stars observed  | KW Sgr, AH Sco, VX Sgr | 71 | 23 |
+| 2024A&A...681A..17D | ALMA detection of CO rotational line emission in red supergiant stars  | F01, F02, F03, F04, F13, F05, F06, F07, F08, F09, F10, F11, F12, F14, F15, α Ori, µ Cep, VX Sgr | 33 | 111 |
+| 2024A&A...681A..50W | ATOMIUM: Molecular inventory of 17 oxygen-rich evolved stars observed  | KW Sgr, AH Sco, VX Sgr | 104 | 24 |
 | 2024A&A...683A..19G | The effect of winds on atmospheric layers of red supergiants II. Model | AH Sco, KW Sgr, V602 Car, CK Car, V460 Car | 15 | 30 |
 | 2024A&A...688A.143M | SiO maser polarization and magnetic field in evolved cool stars | µ Cep | 1 | 7 |
-| 2024AJ....167...94H | The Hidden Clumps in VY CMa Uncovered by the Atacama Large Millimeter/ | VY CMa | 2 | 14 |
+| 2024AJ....167...94H | The Hidden Clumps in VY CMa Uncovered by the Atacama Large Millimeter/ | VY CMa | 2 | 15 |
 | 2024AJ....168...53Y | Investigating Asymmetry Development from SiO to H<SUB>2</SUB>O Maser R | VX Sgr | 2 | 10 |
-| 2024ApJ...971L..43R | PO and PN in the Envelope of VY Canis Majoris: Elucidating the Chemist | VY CMa | 6 | 8 |
-| 2024ApJ...974..113A | CHARA Near-infrared Imaging of the Yellow Hypergiant Star ρ Cassiopeia | ρ Cas | 1 | 20 |
-| 2024MNRAS.527L..88D | Images of Betelgeuse with VLTI/MATISSE across the Great Dimming | Betelgeuse | 1 | 7 |
+| 2024ApJ...971L..43R | PO and PN in the Envelope of VY Canis Majoris: Elucidating the Chemist | VY CMa | 5 | 9 |
+| 2024ApJ...974..113A | CHARA Near-infrared Imaging of the Yellow Hypergiant Star ρ Cassiopeia | ρ Cas | 1 | 16 |
+| 2024MNRAS.527L..88D | Images of Betelgeuse with VLTI/MATISSE across the Great Dimming | Betelgeuse | 1 | 9 |
 
 ## Excluded at full text
 
@@ -80,4 +80,4 @@ Screening quotes: A {'exact': 68, 'not_found': 1}; B {'exact': 69}. Eligibility 
 
 ## Cost
 
-Screening: A (claude-sonnet-5-5) 227,049 tokens, $0.84; B (gpt-6.1-sol) 762,857 tokens, no list price. Extraction: 1,267,492 tokens, $10.50. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed; the Codex CLI reports tokens only), failed attempts included.
+Screening: A (claude-sonnet-5-5) 227,049 tokens, $0.84; B (gpt-6.1-sol) 762,857 tokens, no list price. Extraction: 1,395,217 tokens, $11.29. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed; the Codex CLI reports tokens only), failed attempts included.

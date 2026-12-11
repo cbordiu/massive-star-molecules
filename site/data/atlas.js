@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-12-03T16:22:14+00:00",
+ "generated": "2026-12-11T20:43:24+00:00",
  "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
  "stars": [
   {
@@ -3950,10 +3950,10 @@ window.ATLAS = {
      "value": "9.8E+13",
      "unit": "cm",
      "limit": "none",
-     "numeric": 1408.7,
+     "numeric": null,
      "origin": "this_paper",
      "cited": "",
-     "note": "from angular diameter and distance",
+     "note": "from angular diameter 5.8 mas and distance",
      "audit": {
       "tokens": [
        "9.8"
@@ -3966,7 +3966,7 @@ window.ATLAS = {
      "target": "AH Sco",
      "param": "mass_loss_rate",
      "value": "1.0E-05",
-     "unit": "M_sun/yr",
+     "unit": "M⊙/yr",
      "limit": "none",
      "numeric": 1e-05,
      "origin": "adopted",
@@ -4025,7 +4025,7 @@ window.ATLAS = {
      "numeric": null,
      "origin": "adopted",
      "cited": "",
-     "note": "Stellar type, Table 1",
+     "note": "stellar type in Table 1; pulsation type SRc",
      "audit": {
       "tokens": [],
       "in_paper": true
@@ -4036,12 +4036,12 @@ window.ATLAS = {
      "target": "AH Sco",
      "param": "mass_loss_rate",
      "value": "8.0E-06",
-     "unit": "M_sun/yr",
+     "unit": "M⊙/yr",
      "limit": "none",
      "numeric": 8e-06,
      "origin": "adopted",
      "cited": "Jura & Kleinmann (1990)",
-     "note": "original literature value at D=2000 pc (Table 3), 60 um empirical formula",
+     "note": "literature value at old distance 2000 pc (Table 3), empirical 60 µm flux formula",
      "audit": {
       "tokens": [
        "8.0"
@@ -4059,7 +4059,7 @@ window.ATLAS = {
      "numeric": 2,
      "origin": "adopted",
      "cited": "Jura & Kleinmann (1990)",
-     "note": "old distance assumed in literature mass-loss rate (Table 3)",
+     "note": "old distance used in literature mass-loss rate (Table 3)",
      "audit": {
       "tokens": [
        "2000"
@@ -4131,7 +4131,7 @@ window.ATLAS = {
      "numeric": 1411,
      "origin": "adopted",
      "cited": "",
-     "note": "photospheric radius of the model at τRoss = 2/3",
+     "note": "photospheric radius of the MARCS model (Table 5)",
      "audit": {
       "tokens": [
        "1411"
@@ -4149,7 +4149,7 @@ window.ATLAS = {
      "numeric": 0.0001,
      "origin": "this_paper",
      "cited": "",
-     "note": "best fit from the MARCS+wind model",
+     "note": "best fit of MARCS+wind model",
      "audit": {
       "tokens": [
        "4.0",
@@ -4163,12 +4163,12 @@ window.ATLAS = {
      "target": "AH Sco",
      "param": "expansion_velocity",
      "value": "25 ± 5",
-     "unit": "km s-1",
+     "unit": "km/s",
      "limit": "none",
      "numeric": 25,
      "origin": "adopted",
-     "cited": "Richards & Yates (1998), van Loon et al. (2005), and Beasor & Davies (2017)",
-     "note": "fiducial wind terminal velocity v∞ assumed in the MARCS+wind model for all sources",
+     "cited": "Richards & Yates (1998), van Loon et al. (2005), Beasor & Davies (2017)",
+     "note": "fiducial wind terminal velocity v∞ assumed for the MARCS+wind model, all targets",
      "audit": {
       "tokens": [
        "25",
@@ -8371,6 +8371,42 @@ window.ATLAS = {
     },
     {
      "target": "α Ori",
+     "param": "radius",
+     "value": "764",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 764,
+     "origin": "adopted",
+     "cited": "Joyce et al. (2020)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "764"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "α Ori",
+     "param": "initial_mass",
+     "value": "19.5",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 19.5,
+     "origin": "adopted",
+     "cited": "Joyce et al. (2020)",
+     "note": "range 18-21",
+     "audit": {
+      "tokens": [
+       "19.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "α Ori",
      "param": "distance",
      "value": "168",
      "unit": "pc",
@@ -8389,17 +8425,17 @@ window.ATLAS = {
     },
     {
      "target": "α Ori",
-     "param": "initial_mass",
-     "value": "19.5",
-     "unit": "M_sun",
+     "param": "systemic_velocity",
+     "value": "3.4",
+     "unit": "km s-1",
      "limit": "none",
-     "numeric": 19.5,
-     "origin": "adopted",
-     "cited": "Joyce et al. (2020)",
+     "numeric": 3.4,
+     "origin": "this_paper",
+     "cited": "",
      "note": "",
      "audit": {
       "tokens": [
-       "19.5"
+       "3.4"
       ],
       "in_paper": true
      },
@@ -8432,46 +8468,10 @@ window.ATLAS = {
      "numeric": 4e-07,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "CO",
      "audit": {
       "tokens": [
        "0.4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "α Ori",
-     "param": "radius",
-     "value": "764",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 764,
-     "origin": "adopted",
-     "cited": "Joyce et al. (2020)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "764"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "α Ori",
-     "param": "systemic_velocity",
-     "value": "3.4",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 3.4,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "vLSR",
-     "audit": {
-      "tokens": [
-       "3.4"
       ],
       "in_paper": true
      },
@@ -8483,10 +8483,10 @@ window.ATLAS = {
      "value": "800",
      "unit": "R_star",
      "limit": "none",
-     "numeric": null,
+     "numeric": 800,
      "origin": "adopted",
      "cited": "O'Gorman et al. (2012)",
-     "note": "CO envelope radius Rout",
+     "note": "CO envelope radius Rout used in model",
      "audit": {
       "tokens": [
        "800"
@@ -8494,6 +8494,24 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "Betelgeuse",
+     "param": "mass_loss_rate",
+     "value": "1.2e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 1.2e-06,
+     "origin": "adopted",
+     "cited": "Le Bertre et al. 2012",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024MNRAS.527L..88D"
     },
     {
      "target": "Betelgeuse",
@@ -8513,32 +8531,14 @@ window.ATLAS = {
     },
     {
      "target": "Betelgeuse",
-     "param": "mass_loss_rate",
-     "value": "1.2e-6",
-     "unit": "M⊙yr-1",
-     "limit": "none",
-     "numeric": 1.2e-06,
-     "origin": "adopted",
-     "cited": "Le Bertre et al. 2012",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "1.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024MNRAS.527L..88D"
-    },
-    {
-     "target": "Betelgeuse",
      "param": "current_mass",
      "value": "16.5-19",
-     "unit": "M⊙",
+     "unit": "M_sun",
      "limit": "range",
      "numeric": 17.75,
      "origin": "adopted",
      "cited": "Joyce et al. (2020)",
-     "note": "the paper says 'mass estimated between'; it does not say whether this is the initial or current mass",
+     "note": "mass estimated between 16.5 and 19 M_sun",
      "audit": {
       "tokens": [
        "16.5",
@@ -8575,7 +8575,7 @@ window.ATLAS = {
      "numeric": 0.222,
      "origin": "adopted",
      "cited": "Harper et al. (2017)",
-     "note": "+48 -34 pc, radio astrometry combined with Hipparcos",
+     "note": "+48 -34 pc",
      "audit": {
       "tokens": [
        "222"
@@ -8615,6 +8615,42 @@ window.ATLAS = {
      "audit": {
       "tokens": [
        "3690"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024MNRAS.527L..88D"
+    },
+    {
+     "target": "Betelgeuse",
+     "param": "radius",
+     "value": "42.5",
+     "unit": "mas",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "uniform disk angular DIAMETER in the L-band pseudo-continuum, Dec. 2018 (VLTI/MATISSE); ≈46.0 mas in the SiO 2-0 band",
+     "audit": {
+      "tokens": [
+       "42.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024MNRAS.527L..88D"
+    },
+    {
+     "target": "Betelgeuse",
+     "param": "radius",
+     "value": "43.8",
+     "unit": "mas",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "uniform disk angular DIAMETER in the L-band pseudo-continuum, Feb. 2020 (during the Great Dimming); 47.4 mas in the SiO (2-0) band",
+     "audit": {
+      "tokens": [
+       "43.8"
       ],
       "in_paper": true
      },
@@ -10447,7 +10483,7 @@ window.ATLAS = {
    "overrides": {
     "J004320.97+414039.6": {
      "type": "B[e] supergiant",
-     "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+     "reason": "2025MNRAS.541.4049K (abstract): 'two M31 objects, J004320.97+414039.6 and J004621.08+421308.2, which we classify as B[e] supergiants, with J004320.97+414039.6 being most likely in a post-red supergiant stage'; SIMBAD lists a blue supergiant."
     }
    },
    "ascii": "BA 1-558",
@@ -10488,6 +10524,25 @@ window.ATLAS = {
     },
     {
      "target": "J004320.97+414039.6",
+     "param": "luminosity",
+     "value": "5.0 - 5.1",
+     "unit": "log L/L_sun",
+     "limit": "range",
+     "numeric": 5.05,
+     "origin": "adopted",
+     "cited": "Humphreys et al. 2014; Gordon et al. 2016",
+     "note": "range given for both CO-emitting objects",
+     "audit": {
+      "tokens": [
+       "5.0",
+       "5.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.541.4049K"
+    },
+    {
+     "target": "J004320.97+414039.6",
      "param": "initial_mass",
      "value": "20",
      "unit": "M_sun",
@@ -10495,7 +10550,7 @@ window.ATLAS = {
      "numeric": 20,
      "origin": "adopted",
      "cited": "Ekström et al. 2012",
-     "note": "tracks for a 20 M_sun star said to approximately represent the evolution of the object",
+     "note": "the paper says the 20 M_sun tracks approximately represent the evolution of both CO-emitting objects",
      "audit": {
       "tokens": [
        "20"
@@ -10515,7 +10570,7 @@ window.ATLAS = {
   },
   {
    "id": "ba-1-621",
-   "status": "curated",
+   "status": "queued",
    "names_seen": [
     "J004415.00+420156.2"
    ],
@@ -10529,7 +10584,7 @@ window.ATLAS = {
    "resolved_by": "LGGS J004415.00+420156.2",
    "name": "BA 1-621",
    "otype": "s*b",
-   "type": "B[e] supergiant",
+   "type": "Blue supergiant",
    "ra": "00 44 14.98",
    "dec": "+42 01 56.1",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=BA%201-621",
@@ -10546,46 +10601,10 @@ window.ATLAS = {
     "[PAV78] 843"
    ],
    "ascii": "BA 1-621",
-   "params": [
-    {
-     "target": "J004415.00+420156.2",
-     "param": "luminosity",
-     "value": "5.73",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 5.73,
-     "origin": "adopted",
-     "cited": "Humphreys et al. 2014",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "5.73"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025MNRAS.541.4049K"
-    },
-    {
-     "target": "J004415.00+420156.2",
-     "param": "spectral_type",
-     "value": "B[e]SG",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "new classification",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2025MNRAS.541.4049K"
-    }
-   ],
+   "params": [],
    "type_source": {
-    "from": "spectral_type",
-    "value": "B[e]SG",
-    "bibcode": "2025MNRAS.541.4049K"
+    "from": "simbad",
+    "otype": "s*b"
    },
    "simbad_type": "Blue supergiant",
    "sp_class": null
@@ -12306,7 +12325,7 @@ window.ATLAS = {
      "numeric": 690,
      "origin": "adopted",
      "cited": "",
-     "note": "photospheric radius of the model at τRoss = 2/3",
+     "note": "photospheric radius of the MARCS model (Table 5)",
      "audit": {
       "tokens": [
        "690"
@@ -12324,7 +12343,7 @@ window.ATLAS = {
      "numeric": 1e-05,
      "origin": "this_paper",
      "cited": "",
-     "note": "best fit from the MARCS+wind model",
+     "note": "best fit of MARCS+wind model",
      "audit": {
       "tokens": [
        "5.0",
@@ -12338,12 +12357,12 @@ window.ATLAS = {
      "target": "CK Car",
      "param": "expansion_velocity",
      "value": "25 ± 5",
-     "unit": "km s-1",
+     "unit": "km/s",
      "limit": "none",
      "numeric": 25,
      "origin": "adopted",
-     "cited": "Richards & Yates (1998), van Loon et al. (2005), and Beasor & Davies (2017)",
-     "note": "fiducial wind terminal velocity v∞ assumed in the MARCS+wind model for all sources",
+     "cited": "Richards & Yates (1998), van Loon et al. (2005), Beasor & Davies (2017)",
+     "note": "fiducial wind terminal velocity v∞ assumed for the MARCS+wind model, all targets",
      "audit": {
       "tokens": [
        "25",
@@ -18109,7 +18128,7 @@ window.ATLAS = {
      "numeric": 5.42,
      "origin": "adopted",
      "cited": "Davies et al. (2008)",
-     "note": "",
+     "note": "Beasor et al. (2020) give 5.58",
      "audit": {
       "tokens": [
        "5.42"
@@ -18233,7 +18252,7 @@ window.ATLAS = {
      "numeric": 6.6,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
-     "note": "RSGC1 distance",
+     "note": "RSGC1",
      "audit": {
       "tokens": [
        "6600"
@@ -18262,6 +18281,24 @@ window.ATLAS = {
     },
     {
      "target": "F01",
+     "param": "shell_size",
+     "value": "350",
+     "unit": "R_star",
+     "limit": "approx",
+     "numeric": 350,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO envelope outer radius from ALMA CO(2-1)",
+     "audit": {
+      "tokens": [
+       "350"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F01",
      "param": "luminosity",
      "value": "5.58",
      "unit": "log L/L_sun",
@@ -18269,7 +18306,7 @@ window.ATLAS = {
      "numeric": 5.58,
      "origin": "adopted",
      "cited": "Beasor et al. (2020)",
-     "note": "updated luminosity, alternative to Davies et al. 2008",
+     "note": "updated luminosity",
      "audit": {
       "tokens": [
        "5.58"
@@ -18287,7 +18324,7 @@ window.ATLAS = {
      "numeric": 5.57e-06,
      "origin": "adopted",
      "cited": "Beasor et al. (2020)",
-     "note": "SED-based Ṁ_SED",
+     "note": "SED-based (dust) mass-loss rate",
      "audit": {
       "tokens": [
        "5.57"
@@ -18305,28 +18342,10 @@ window.ATLAS = {
      "numeric": 12000000.0,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
-     "note": "RSGC1 cluster age",
+     "note": "RSGC1 cluster age; 12±2 Myr per Beasor et al.",
      "audit": {
       "tokens": [
        "12"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F01",
-     "param": "shell_size",
-     "value": "350",
-     "unit": "R_star",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "CO envelope radius",
-     "audit": {
-      "tokens": [
-       "350"
       ],
       "in_paper": true
      },
@@ -18411,6 +18430,60 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2006ApJ...647L.139N"
+    },
+    {
+     "target": "F10",
+     "param": "mass_loss_rate",
+     "value": "7e-7",
+     "unit": "M_sun yr-1",
+     "limit": "upper",
+     "numeric": 7e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO(2-1) non-detection",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F10",
+     "param": "luminosity",
+     "value": "5.28",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.28,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "Table E.1",
+     "audit": {
+      "tokens": [
+       "5.28"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F10",
+     "param": "mass_loss_rate",
+     "value": "0.87e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 8.7e-07,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "SED-based, Table E.1",
+     "audit": {
+      "tokens": [
+       "0.87"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
     }
    ],
    "type_source": {
@@ -18493,6 +18566,24 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2006ApJ...647L.139N"
+    },
+    {
+     "target": "F11",
+     "param": "mass_loss_rate",
+     "value": "7e-7",
+     "unit": "M_sun yr-1",
+     "limit": "upper",
+     "numeric": 7e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO(2-1) non-detection",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
     }
    ],
    "type_source": {
@@ -18576,6 +18667,60 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2006ApJ...647L.139N"
+    },
+    {
+     "target": "F12",
+     "param": "mass_loss_rate",
+     "value": "7e-7",
+     "unit": "M_sun yr-1",
+     "limit": "upper",
+     "numeric": 7e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO(2-1) non-detection",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F12",
+     "param": "luminosity",
+     "value": "5.22",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.22,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "Table E.1",
+     "audit": {
+      "tokens": [
+       "5.22"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F12",
+     "param": "mass_loss_rate",
+     "value": "0.18e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 1.8e-07,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "SED-based, Table E.1",
+     "audit": {
+      "tokens": [
+       "0.18"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
     }
    ],
    "type_source": {
@@ -18659,6 +18804,24 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2006ApJ...647L.139N"
+    },
+    {
+     "target": "F14",
+     "param": "mass_loss_rate",
+     "value": "7e-7",
+     "unit": "M_sun yr-1",
+     "limit": "upper",
+     "numeric": 7e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO(2-1) non-detection",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
     }
    ],
    "type_source": {
@@ -19081,7 +19244,7 @@ window.ATLAS = {
      "numeric": 6850,
      "origin": "adopted",
      "cited": "Davies et al. (2008)",
-     "note": "",
+     "note": "post-RSG",
      "audit": {
       "tokens": [
        "6850"
@@ -19304,7 +19467,7 @@ window.ATLAS = {
      "numeric": 120.5,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "vLSR from ALMA CO(2-1)",
      "audit": {
       "tokens": [
        "120.5"
@@ -19322,7 +19485,7 @@ window.ATLAS = {
      "numeric": 10,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "terminal velocity",
      "audit": {
       "tokens": [
        "10"
@@ -19340,28 +19503,10 @@ window.ATLAS = {
      "numeric": 1.8e-06,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "from CO(2-1)",
      "audit": {
       "tokens": [
        "1.8"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F02",
-     "param": "mass_loss_rate",
-     "value": "5.18e-6",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 5.18e-06,
-     "origin": "adopted",
-     "cited": "Beasor et al. (2020)",
-     "note": "SED-based Ṁ_SED",
-     "audit": {
-      "tokens": [
-       "5.18"
       ],
       "in_paper": true
      },
@@ -19376,7 +19521,7 @@ window.ATLAS = {
      "numeric": 6.6,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
-     "note": "RSGC1 distance",
+     "note": "RSGC1",
      "audit": {
       "tokens": [
        "6600"
@@ -19405,17 +19550,17 @@ window.ATLAS = {
     },
     {
      "target": "F02",
-     "param": "age",
-     "value": "12",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 12000000.0,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 cluster age",
+     "param": "shell_size",
+     "value": "400",
+     "unit": "R_star",
+     "limit": "approx",
+     "numeric": 400,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO envelope outer radius from ALMA CO(2-1)",
      "audit": {
       "tokens": [
-       "12"
+       "400"
       ],
       "in_paper": true
      },
@@ -19423,17 +19568,35 @@ window.ATLAS = {
     },
     {
      "target": "F02",
-     "param": "shell_size",
-     "value": "400",
-     "unit": "R_star",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "CO envelope radius",
+     "param": "mass_loss_rate",
+     "value": "5.18e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 5.18e-06,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "SED-based (dust) mass-loss rate",
      "audit": {
       "tokens": [
-       "400"
+       "5.18"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F02",
+     "param": "age",
+     "value": "12",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 12000000.0,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 cluster age; 12±2 Myr per Beasor et al.",
+     "audit": {
+      "tokens": [
+       "12"
       ],
       "in_paper": true
      },
@@ -19602,7 +19765,7 @@ window.ATLAS = {
      "numeric": 5.24,
      "origin": "adopted",
      "cited": "Davies et al. (2008)",
-     "note": "",
+     "note": "Beasor et al. (2020) give 5.33",
      "audit": {
       "tokens": [
        "5.24"
@@ -19672,7 +19835,7 @@ window.ATLAS = {
      "numeric": 123.5,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "vLSR from ALMA CO(2-1)",
      "audit": {
       "tokens": [
        "123.5"
@@ -19690,7 +19853,7 @@ window.ATLAS = {
      "numeric": 13,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "terminal velocity",
      "audit": {
       "tokens": [
        "13"
@@ -19708,46 +19871,10 @@ window.ATLAS = {
      "numeric": 3.2e-06,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "from CO(2-1)",
      "audit": {
       "tokens": [
        "3.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "luminosity",
-     "value": "5.33",
-     "unit": "log L/L_sun",
-     "limit": "none",
-     "numeric": 5.33,
-     "origin": "adopted",
-     "cited": "Beasor et al. (2020)",
-     "note": "updated luminosity, alternative to Davies et al. 2008",
-     "audit": {
-      "tokens": [
-       "5.33"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "F03",
-     "param": "mass_loss_rate",
-     "value": "4.18e-6",
-     "unit": "M_sun yr-1",
-     "limit": "none",
-     "numeric": 4.18e-06,
-     "origin": "adopted",
-     "cited": "Beasor et al. (2020)",
-     "note": "SED-based Ṁ_SED",
-     "audit": {
-      "tokens": [
-       "4.18"
       ],
       "in_paper": true
      },
@@ -19762,7 +19889,7 @@ window.ATLAS = {
      "numeric": 6.6,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
-     "note": "RSGC1 distance",
+     "note": "RSGC1",
      "audit": {
       "tokens": [
        "6600"
@@ -19791,17 +19918,17 @@ window.ATLAS = {
     },
     {
      "target": "F03",
-     "param": "age",
-     "value": "12",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 12000000.0,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 cluster age",
+     "param": "shell_size",
+     "value": "600",
+     "unit": "R_star",
+     "limit": "approx",
+     "numeric": 600,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO envelope outer radius from ALMA CO(2-1)",
      "audit": {
       "tokens": [
-       "12"
+       "600"
       ],
       "in_paper": true
      },
@@ -19809,17 +19936,53 @@ window.ATLAS = {
     },
     {
      "target": "F03",
-     "param": "shell_size",
-     "value": "600",
-     "unit": "R_star",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "CO envelope radius",
+     "param": "luminosity",
+     "value": "5.33",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.33,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "updated luminosity",
      "audit": {
       "tokens": [
-       "600"
+       "5.33"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "mass_loss_rate",
+     "value": "4.18e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 4.18e-06,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "SED-based (dust) mass-loss rate",
+     "audit": {
+      "tokens": [
+       "4.18"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F03",
+     "param": "age",
+     "value": "12",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 12000000.0,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 cluster age; 12±2 Myr per Beasor et al.",
+     "audit": {
+      "tokens": [
+       "12"
       ],
       "in_paper": true
      },
@@ -20114,7 +20277,7 @@ window.ATLAS = {
      "numeric": 123.5,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "vLSR from ALMA CO(2-1)",
      "audit": {
       "tokens": [
        "123.5"
@@ -20132,7 +20295,7 @@ window.ATLAS = {
      "numeric": 15,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "terminal velocity",
      "audit": {
       "tokens": [
        "15"
@@ -20150,7 +20313,7 @@ window.ATLAS = {
      "numeric": 4e-06,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "from CO(2-1)",
      "audit": {
       "tokens": [
        "4.0"
@@ -20168,7 +20331,7 @@ window.ATLAS = {
      "numeric": 6.6,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
-     "note": "RSGC1 distance",
+     "note": "RSGC1",
      "audit": {
       "tokens": [
        "6600"
@@ -20197,17 +20360,17 @@ window.ATLAS = {
     },
     {
      "target": "F04",
-     "param": "age",
-     "value": "12",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 12000000.0,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 cluster age",
+     "param": "shell_size",
+     "value": "600",
+     "unit": "R_star",
+     "limit": "approx",
+     "numeric": 600,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO envelope outer radius from ALMA CO(2-1)",
      "audit": {
       "tokens": [
-       "12"
+       "600"
       ],
       "in_paper": true
      },
@@ -20215,17 +20378,17 @@ window.ATLAS = {
     },
     {
      "target": "F04",
-     "param": "shell_size",
-     "value": "600",
-     "unit": "R_star",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "CO envelope radius",
+     "param": "age",
+     "value": "12",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 12000000.0,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 cluster age; 12±2 Myr per Beasor et al.",
      "audit": {
       "tokens": [
-       "600"
+       "12"
       ],
       "in_paper": true
      },
@@ -20310,6 +20473,24 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2006ApJ...647L.139N"
+    },
+    {
+     "target": "F05",
+     "param": "mass_loss_rate",
+     "value": "7e-7",
+     "unit": "M_sun yr-1",
+     "limit": "upper",
+     "numeric": 7e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO(2-1) non-detection",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
     }
    ],
    "type_source": {
@@ -20390,6 +20571,60 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2006ApJ...647L.139N"
+    },
+    {
+     "target": "F06",
+     "param": "mass_loss_rate",
+     "value": "7e-7",
+     "unit": "M_sun yr-1",
+     "limit": "upper",
+     "numeric": 7e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO(2-1) non-detection",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F06",
+     "param": "luminosity",
+     "value": "5.32",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.32,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "Table E.1",
+     "audit": {
+      "tokens": [
+       "5.32"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F06",
+     "param": "mass_loss_rate",
+     "value": "0.68e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 6.8e-07,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "SED-based, Table E.1",
+     "audit": {
+      "tokens": [
+       "0.68"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
     }
    ],
    "type_source": {
@@ -20470,6 +20705,60 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2006ApJ...647L.139N"
+    },
+    {
+     "target": "F07",
+     "param": "mass_loss_rate",
+     "value": "7e-7",
+     "unit": "M_sun yr-1",
+     "limit": "upper",
+     "numeric": 7e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO(2-1) non-detection",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F07",
+     "param": "luminosity",
+     "value": "5.31",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.31,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "Table E.1",
+     "audit": {
+      "tokens": [
+       "5.31"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F07",
+     "param": "mass_loss_rate",
+     "value": "0.28e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 2.8e-07,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "SED-based, Table E.1",
+     "audit": {
+      "tokens": [
+       "0.28"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
     }
    ],
    "type_source": {
@@ -20515,7 +20804,26 @@ window.ATLAS = {
     }
    },
    "ascii": "[FMR2006] 8",
-   "params": [],
+   "params": [
+    {
+     "target": "F08",
+     "param": "mass_loss_rate",
+     "value": "7e-7",
+     "unit": "M_sun yr-1",
+     "limit": "upper",
+     "numeric": 7e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO(2-1) non-detection",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    }
+   ],
    "type_source": {
     "from": "paper",
     "name": "F08",
@@ -20594,6 +20902,60 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2006ApJ...647L.139N"
+    },
+    {
+     "target": "F09",
+     "param": "mass_loss_rate",
+     "value": "7e-7",
+     "unit": "M_sun yr-1",
+     "limit": "upper",
+     "numeric": 7e-07,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO(2-1) non-detection",
+     "audit": {
+      "tokens": [
+       "7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F09",
+     "param": "luminosity",
+     "value": "5.30",
+     "unit": "log L/L_sun",
+     "limit": "none",
+     "numeric": 5.3,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "Table E.1",
+     "audit": {
+      "tokens": [
+       "5.30"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "F09",
+     "param": "mass_loss_rate",
+     "value": "0.52e-6",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 5.2e-07,
+     "origin": "adopted",
+     "cited": "Beasor et al. (2020)",
+     "note": "SED-based, Table E.1",
+     "audit": {
+      "tokens": [
+       "0.52"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
     }
    ],
    "type_source": {
@@ -22040,7 +22402,7 @@ window.ATLAS = {
    "resolved_by": "HD144812",
    "name": "HD 144812",
    "otype": "s*y",
-   "type": "Yellow hypergiant",
+   "type": "Post-red supergiant",
    "ra": "16 09 59.14",
    "dec": "-48 34 27.9",
    "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD%20144812",
@@ -22064,7 +22426,7 @@ window.ATLAS = {
    "ascii": "HD 144812",
    "params": [
     {
-     "target": "HD 144812",
+     "target": "HD144812",
      "param": "spectral_type",
      "value": "F3Iae",
      "unit": "",
@@ -22072,7 +22434,7 @@ window.ATLAS = {
      "numeric": null,
      "origin": "adopted",
      "cited": "Houk 1978",
-     "note": "",
+     "note": "documented classification",
      "audit": {
       "tokens": [],
       "in_paper": true
@@ -22080,7 +22442,23 @@ window.ATLAS = {
      "bibcode": "2025MNRAS.540L..28K"
     },
     {
-     "target": "HD 144812",
+     "target": "HD144812",
+     "param": "spectral_type",
+     "value": "mid F-type",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "from best-fit MARCS model",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.540L..28K"
+    },
+    {
+     "target": "HD144812",
      "param": "teff",
      "value": "6400",
      "unit": "K",
@@ -22088,7 +22466,7 @@ window.ATLAS = {
      "numeric": 6400,
      "origin": "this_paper",
      "cited": "",
-     "note": "best-fit MARCS model",
+     "note": "best-fit MARCS model to IGRINS spectra",
      "audit": {
       "tokens": [
        "6400"
@@ -22098,7 +22476,7 @@ window.ATLAS = {
      "bibcode": "2025MNRAS.540L..28K"
     },
     {
-     "target": "HD 144812",
+     "target": "HD144812",
      "param": "distance",
      "value": "1336",
      "unit": "pc",
@@ -22106,7 +22484,7 @@ window.ATLAS = {
      "numeric": 1.336,
      "origin": "adopted",
      "cited": "Bailer-Jones et al. 2021",
-     "note": "Gaia distance; RUWE 1.4, to be taken with caution",
+     "note": "Gaia distance; RUWE 1.4, so treat with caution",
      "audit": {
       "tokens": [
        "1336"
@@ -22116,15 +22494,15 @@ window.ATLAS = {
      "bibcode": "2025MNRAS.540L..28K"
     },
     {
-     "target": "HD 144812",
+     "target": "HD144812",
      "param": "binarity",
-     "value": "proposed binary with a hot, disk-hosting companion",
+     "value": "binary with a disk-hosting (hot, earlier than B2.5) companion",
      "unit": "",
      "limit": "none",
      "numeric": null,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "proposed from double-peaked emission lines",
      "audit": {
       "tokens": [],
       "in_paper": true
@@ -22134,25 +22512,66 @@ window.ATLAS = {
      "key_number": null
     },
     {
-     "target": "HD 144812",
+     "target": "HD144812",
      "param": "spectral_type",
-     "value": "mid F-type",
+     "value": "post-RSG yellow super(hyper)giant",
      "unit": "",
      "limit": "none",
      "numeric": null,
      "origin": "this_paper",
-     "cited": "Lyubimkov et al. 2010",
-     "note": "from best-fit 6400 K MARCS model to IGRINS spectra",
+     "cited": "",
+     "note": "evolutionary classification concluded by the paper",
      "audit": {
       "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.540L..28K"
+    },
+    {
+     "target": "HD144812",
+     "param": "systemic_velocity",
+     "value": "-48 ± 9 to -39 ± 9",
+     "unit": "km s-1",
+     "limit": "range",
+     "numeric": -43.5,
+     "origin": "adopted",
+     "cited": "Steinmetz et al. 2020",
+     "note": "RAVE radial velocities, 07-10 May 2004; variable (binarity)",
+     "audit": {
+      "tokens": [
+       "48",
+       "9",
+       "39",
+       "9"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.540L..28K"
+    },
+    {
+     "target": "HD144812",
+     "param": "systemic_velocity",
+     "value": "+76 ± 18",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 76,
+     "origin": "adopted",
+     "cited": "Steinmetz et al. 2020",
+     "note": "RAVE radial velocity on 6 August 2003; epoch value, flagged for possible binarity",
+     "audit": {
+      "tokens": [
+       "76",
+       "18"
+      ],
       "in_paper": true
      },
      "bibcode": "2025MNRAS.540L..28K"
     }
    ],
    "type_source": {
-    "from": "simbad",
-    "otype": "s*y"
+    "from": "spectral_type",
+    "value": "post-RSG yellow super(hyper)giant",
+    "bibcode": "2025MNRAS.540L..28K"
    },
    "simbad_type": "Yellow hypergiant",
    "sp_class": "F"
@@ -22783,6 +23202,151 @@ window.ATLAS = {
      "bibcode": "2001A&A...367..826J"
     },
     {
+     "target": "HD 179821",
+     "param": "teff",
+     "value": "6750",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 6750,
+     "origin": "adopted",
+     "cited": "Reddy & Hrivnak (1999)",
+     "note": "LTE analysis of high-resolution spectra",
+     "audit": {
+      "tokens": [
+       "6750"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...367..826J"
+    },
+    {
+     "target": "HD 179821",
+     "param": "teff",
+     "value": "5660",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 5660,
+     "origin": "adopted",
+     "cited": "Thévenin et al. (2000)",
+     "note": "corresponds to spectral type G0",
+     "audit": {
+      "tokens": [
+       "5660"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...367..826J"
+    },
+    {
+     "target": "HD 179821",
+     "param": "initial_mass",
+     "value": "3-4",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 3.5,
+     "origin": "adopted",
+     "cited": "Reddy & Hrivnak 1999",
+     "note": "post-AGB hypothesis",
+     "audit": {
+      "tokens": [
+       "3",
+       "4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...367..826J"
+    },
+    {
+     "target": "HD 179821",
+     "param": "initial_mass",
+     "value": "30",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 30,
+     "origin": "adopted",
+     "cited": "Jura & Werner 1999",
+     "note": "massive supergiant hypothesis",
+     "audit": {
+      "tokens": [
+       "30"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...367..826J"
+    },
+    {
+     "target": "HD 179821",
+     "param": "distance",
+     "value": "6",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 6,
+     "origin": "adopted",
+     "cited": "Zuckerman & Dyck 1986",
+     "note": "kinematic distance, considered doubtful by the authors",
+     "audit": {
+      "tokens": [
+       "6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...367..826J"
+    },
+    {
+     "target": "HD 179821",
+     "param": "mass_loss_rate",
+     "value": "4e-4",
+     "unit": "M_sun yr-1",
+     "limit": "approx",
+     "numeric": 0.0004,
+     "origin": "adopted",
+     "cited": "Jura & Werner (1999)",
+     "note": "total mass-loss rate about 1800 yr ago, d=6 kpc, gas-to-dust 100",
+     "audit": {
+      "tokens": [
+       "4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...367..826J"
+    },
+    {
+     "target": "HD 179821",
+     "param": "mass_loss_rate",
+     "value": "1e-3",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.001,
+     "origin": "adopted",
+     "cited": "Bujarrabal et al. (1992)",
+     "note": "for d=1.5 kpc",
+     "audit": {
+      "tokens": [
+       "10-3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...367..826J"
+    },
+    {
+     "target": "HD 179821",
+     "param": "systemic_velocity",
+     "value": "99",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 99,
+     "origin": "adopted",
+     "cited": "Zuckerman & Dyck 1986; Bujarrabal et al. 1992",
+     "note": "LSR velocity",
+     "audit": {
+      "tokens": [
+       "99"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...367..826J"
+    },
+    {
      "target": "AFGL 2343",
      "param": "spectral_type",
      "value": "G5Ia",
@@ -22919,6 +23483,78 @@ window.ATLAS = {
      "audit": {
       "tokens": [
        "2.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...377..868B"
+    },
+    {
+     "target": "AFGL 2343",
+     "param": "systemic_velocity",
+     "value": "98",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 98,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Vsys LSR listed in Table 1, deduced from CO profiles",
+     "audit": {
+      "tokens": [
+       "98"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...377..868B"
+    },
+    {
+     "target": "AFGL 2343",
+     "param": "age",
+     "value": "1000",
+     "unit": "yr",
+     "limit": "approx",
+     "numeric": 1000,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "tppn, time elapsed since end of copious mass loss (Sect. 6)",
+     "audit": {
+      "tokens": [
+       "1000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...377..868B"
+    },
+    {
+     "target": "AFGL 2343",
+     "param": "age",
+     "value": "1000",
+     "unit": "yr",
+     "limit": "none",
+     "numeric": 1000,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "ts, formation time of the shell, Table 6",
+     "audit": {
+      "tokens": [
+       "1000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...377..868B"
+    },
+    {
+     "target": "AFGL 2343",
+     "param": "shell_size",
+     "value": "1.1e17",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Hawkins et al. (1995)",
+     "note": "inner radius rid of detached shell, Table 5 (table layout garbled)",
+     "audit": {
+      "tokens": [
+       "1.1"
       ],
       "in_paper": true
      },
@@ -35922,6 +36558,10 @@ window.ATLAS = {
     "IRC 10420": {
      "simbad_query": "IRC +10420",
      "reason": "The text layer of 1987MNRAS.225..491C drops the sign: 'the supergiant OH-IR sources VY CMa, VX Sgr, IRC 10420 and NML Cyg'; the IRC catalogue has no zone without a sign, and IRC +10420 is the known OH/IR supergiant."
+    },
+    "IRC +10420": {
+     "type": "Yellow hypergiant",
+     "reason": "2016A&A...592A..51Q: 'the prototypical yellow hypergiant star, IRC+10420'; 2009ApJ...697..409D (title): 'the yellow hypergiant IRC+10420'. The F8 Ia of 1976ApJ...207L.195G implied a yellow supergiant. Yellow hypergiant by cbordiu, 2026-11-30."
     }
    },
    "params": [
@@ -38914,6 +39554,76 @@ window.ATLAS = {
      "bibcode": "2001A&A...368L..34C"
     },
     {
+     "target": "IRC+10420",
+     "param": "spectral_type",
+     "value": "A5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Klochkova et al. 1997",
+     "note": "indicated recent increase in temperature, up to A5 type",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...368L..34C"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "shell_mass",
+     "value": "5",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 5,
+     "origin": "adopted",
+     "cited": "Kastner & Weintraub (1995); Neri et al. (1998)",
+     "note": "envelope mass from earlier CO data",
+     "audit": {
+      "tokens": [
+       "5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...368L..34C"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "mass_loss_rate",
+     "value": "7.7e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 7.7e-05,
+     "origin": "adopted",
+     "cited": "Loup et al. (1993)",
+     "note": "for an adopted distance of 1.9 kpc",
+     "audit": {
+      "tokens": [
+       "7.7"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...368L..34C"
+    },
+    {
+     "target": "IRC+10420",
+     "param": "distance",
+     "value": "1.9",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.9,
+     "origin": "adopted",
+     "cited": "Loup et al. (1993)",
+     "note": "lower distance adopted by Loup et al., not by this paper",
+     "audit": {
+      "tokens": [
+       "1.9"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...368L..34C"
+    },
+    {
      "target": "IRC +10420",
      "param": "spectral_type",
      "value": "F8Ia",
@@ -39050,6 +39760,78 @@ window.ATLAS = {
      "audit": {
       "tokens": [
        "4.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...377..868B"
+    },
+    {
+     "target": "IRC +10420",
+     "param": "systemic_velocity",
+     "value": "76",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 76,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Vsys LSR listed in Table 1, deduced from CO profiles",
+     "audit": {
+      "tokens": [
+       "76"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...377..868B"
+    },
+    {
+     "target": "IRC +10420",
+     "param": "age",
+     "value": "1000",
+     "unit": "yr",
+     "limit": "approx",
+     "numeric": 1000,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "tppn, time elapsed since end of copious mass loss (Sect. 6)",
+     "audit": {
+      "tokens": [
+       "1000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...377..868B"
+    },
+    {
+     "target": "IRC +10420",
+     "param": "age",
+     "value": "4000",
+     "unit": "yr",
+     "limit": "none",
+     "numeric": 4000,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "ts, formation time of the shell, Table 6",
+     "audit": {
+      "tokens": [
+       "4000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2001A&A...377..868B"
+    },
+    {
+     "target": "IRC +10420",
+     "param": "shell_size",
+     "value": "1e17",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Castro-Carrizo et al. (2001)",
+     "note": "inner radius rid of detached shell, Table 5 (table layout garbled)",
+     "audit": {
+      "tokens": [
+       "1017"
       ],
       "in_paper": true
      },
@@ -41203,7 +41985,7 @@ window.ATLAS = {
     "name": "IRC +10420",
     "reason": "2016A&A...592A..51Q: 'the prototypical yellow hypergiant star, IRC+10420'; 2009ApJ...697..409D (title): 'the yellow hypergiant IRC+10420'. The F8 Ia of 1976ApJ...207L.195G implied a yellow supergiant. Yellow hypergiant by cbordiu, 2026-11-30."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "Yellow hypergiant",
    "sp_class": "F"
   },
   {
@@ -43297,10 +44079,10 @@ window.ATLAS = {
      "value": "7.0E+13",
      "unit": "cm",
      "limit": "none",
-     "numeric": 1006.2,
+     "numeric": null,
      "origin": "this_paper",
      "cited": "",
-     "note": "from angular diameter and distance",
+     "note": "from angular diameter 3.9 mas and distance",
      "audit": {
       "tokens": [
        "7.0"
@@ -43313,7 +44095,7 @@ window.ATLAS = {
      "target": "KW Sgr",
      "param": "mass_loss_rate",
      "value": "3.6E-06",
-     "unit": "M_sun/yr",
+     "unit": "M⊙/yr",
      "limit": "none",
      "numeric": 3.6e-06,
      "origin": "adopted",
@@ -43367,12 +44149,12 @@ window.ATLAS = {
      "target": "KW Sgr",
      "param": "mass_loss_rate",
      "value": "5.6E-06",
-     "unit": "M_sun/yr",
+     "unit": "M⊙/yr",
      "limit": "none",
      "numeric": 5.6e-06,
      "origin": "adopted",
      "cited": "Mauron & Josselin (2011)",
-     "note": "original literature value at D=3000 pc (Table 3), 60 um empirical formula",
+     "note": "literature value at old distance 3000 pc (Table 3), empirical 60 µm flux formula",
      "audit": {
       "tokens": [
        "5.6"
@@ -43390,7 +44172,7 @@ window.ATLAS = {
      "numeric": 3,
      "origin": "adopted",
      "cited": "Mauron & Josselin (2011)",
-     "note": "old distance assumed in literature mass-loss rate (Table 3)",
+     "note": "old distance used in literature mass-loss rate (Table 3)",
      "audit": {
       "tokens": [
        "3000"
@@ -43462,7 +44244,7 @@ window.ATLAS = {
      "numeric": 1009,
      "origin": "adopted",
      "cited": "",
-     "note": "photospheric radius of the model at τRoss = 2/3",
+     "note": "photospheric radius of the MARCS model (Table 5)",
      "audit": {
       "tokens": [
        "1009"
@@ -43480,7 +44262,7 @@ window.ATLAS = {
      "numeric": 3.16e-05,
      "origin": "this_paper",
      "cited": "",
-     "note": "best fit from the MARCS+wind model",
+     "note": "best fit of MARCS+wind model",
      "audit": {
       "tokens": [
        "4.5",
@@ -43494,12 +44276,12 @@ window.ATLAS = {
      "target": "KW Sgr",
      "param": "expansion_velocity",
      "value": "25 ± 5",
-     "unit": "km s-1",
+     "unit": "km/s",
      "limit": "none",
      "numeric": 25,
      "origin": "adopted",
-     "cited": "Richards & Yates (1998), van Loon et al. (2005), and Beasor & Davies (2017)",
-     "note": "fiducial wind terminal velocity v∞ assumed in the MARCS+wind model for all sources",
+     "cited": "Richards & Yates (1998), van Loon et al. (2005), Beasor & Davies (2017)",
+     "note": "fiducial wind terminal velocity v∞ assumed for the MARCS+wind model, all targets",
      "audit": {
       "tokens": [
        "25",
@@ -44113,7 +44895,7 @@ window.ATLAS = {
      "numeric": null,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "new classification",
      "audit": {
       "tokens": [],
       "in_paper": true
@@ -46350,6 +47132,12 @@ window.ATLAS = {
     "[RP2006] 294"
    ],
    "ascii": "LHA 120-S 59",
+   "overrides": {
+    "LHA 120-S 59": {
+     "type": "B[e] supergiant candidate",
+     "reason": "2013A&A...558A..17O, Table 1: type 'B[e]SG', spectral type 'B5 II'; Sect. 2.5: 'Of the LMC B[e]SGs, we find 6 of the 10 do not show CO emission, three of which are below this \"luminosity limit\" (LHA 120-S 59, LHA 120-S 93, and LHA 120-137)'. A bright giant by its spectral type; B[e] supergiant candidate by cbordiu, 2026-11-30."
+    }
+   },
    "params": [
     {
      "target": "LHA 120-S 59",
@@ -46445,7 +47233,7 @@ window.ATLAS = {
     "name": "LHA 120-S 59",
     "reason": "2013A&A...558A..17O, Table 1: type 'B[e]SG', spectral type 'B5 II'; Sect. 2.5: 'Of the LMC B[e]SGs, we find 6 of the 10 do not show CO emission, three of which are below this \"luminosity limit\" (LHA 120-S 59, LHA 120-S 93, and LHA 120-137)'. A bright giant by its spectral type; B[e] supergiant candidate by cbordiu, 2026-11-30."
    },
-   "simbad_type": "Evolved massive star",
+   "simbad_type": "B[e] supergiant candidate",
    "sp_class": "B"
   },
   {
@@ -49683,17 +50471,71 @@ window.ATLAS = {
     },
     {
      "target": "µ Cep",
+     "param": "radius",
+     "value": "974",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 974,
+     "origin": "adopted",
+     "cited": "Montargès et al. (2019)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "974"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "µ Cep",
+     "param": "initial_mass",
+     "value": "17.5",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 17.5,
+     "origin": "adopted",
+     "cited": "Montargès et al. (2019)",
+     "note": "range 15-20",
+     "audit": {
+      "tokens": [
+       "17.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "µ Cep",
      "param": "distance",
      "value": "790",
      "unit": "pc",
      "limit": "none",
      "numeric": 0.79,
-     "origin": "adopted",
-     "cited": "Montargès et al. 2021; Davies & Beasor 2020",
-     "note": "average",
+     "origin": "this_paper",
+     "cited": "",
+     "note": "average of Montargès et al. 2021 and Davies & Beasor 2020",
      "audit": {
       "tokens": [
        "790"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "µ Cep",
+     "param": "systemic_velocity",
+     "value": "31",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 31,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "31"
       ],
       "in_paper": true
      },
@@ -49726,64 +50568,10 @@ window.ATLAS = {
      "numeric": 3e-06,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "CO",
      "audit": {
       "tokens": [
        "3.0"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "µ Cep",
-     "param": "radius",
-     "value": "974",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 974,
-     "origin": "adopted",
-     "cited": "Montargès et al. (2019)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "974"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "µ Cep",
-     "param": "initial_mass",
-     "value": "17.5",
-     "unit": "M_sun",
-     "limit": "none",
-     "numeric": 17.5,
-     "origin": "adopted",
-     "cited": "Montargès et al. (2019)",
-     "note": "range 15-20 M_sun",
-     "audit": {
-      "tokens": [
-       "17.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "µ Cep",
-     "param": "systemic_velocity",
-     "value": "31",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 31,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "vLSR",
-     "audit": {
-      "tokens": [
-       "31"
       ],
       "in_paper": true
      },
@@ -49795,10 +50583,10 @@ window.ATLAS = {
      "value": "600",
      "unit": "R_star",
      "limit": "none",
-     "numeric": null,
+     "numeric": 600,
      "origin": "adopted",
      "cited": "Montargès et al. (2019)",
-     "note": "CO envelope radius Rout",
+     "note": "CO envelope radius Rout used in model",
      "audit": {
       "tokens": [
        "600"
@@ -56813,22 +57601,6 @@ window.ATLAS = {
     },
     {
      "target": "NML Cyg",
-     "param": "spectral_type",
-     "value": "red supergiant",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2025A&A...698A.179D"
-    },
-    {
-     "target": "NML Cyg",
      "param": "distance",
      "value": "1.6",
      "unit": "kpc",
@@ -56872,7 +57644,7 @@ window.ATLAS = {
      "numeric": 2500,
      "origin": "adopted",
      "cited": "Zhang et al. 2012b",
-     "note": "",
+     "note": "stellar temperature used for dust heating",
      "audit": {
       "tokens": [
        "2500"
@@ -56908,7 +57680,7 @@ window.ATLAS = {
      "numeric": null,
      "origin": "adopted",
      "cited": "Zhang et al. 2012b",
-     "note": "for an assumed 25 M_sun initial mass",
+     "note": "for an assumed initial mass of 25 M_sun",
      "audit": {
       "tokens": [
        "8"
@@ -56956,16 +57728,16 @@ window.ATLAS = {
     {
      "target": "NML Cyg",
      "param": "expansion_velocity",
-     "value": "35",
+     "value": "30",
      "unit": "km s-1",
      "limit": "approx",
-     "numeric": 35,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "spherical shell out to 1\" from CO PV diagram; outer arcs slower (22 km/s at 7.5\")",
+     "numeric": 30,
+     "origin": "adopted",
+     "cited": "Andrews et al. 2022; Singh et al. 2021",
+     "note": "previously reported wind velocity",
      "audit": {
       "tokens": [
-       "35"
+       "30"
       ],
       "in_paper": true
      },
@@ -56974,16 +57746,35 @@ window.ATLAS = {
     {
      "target": "NML Cyg",
      "param": "expansion_velocity",
-     "value": "60",
+     "value": "22-35",
      "unit": "km s-1",
-     "limit": "approx",
-     "numeric": 60,
+     "limit": "range",
+     "numeric": 28.5,
      "origin": "this_paper",
+     "note": "by-eye shell velocities from CO PV diagrams; inner wind possibly up to ~60 km s-1",
      "cited": "",
-     "note": "possible fast inner-wind component",
      "audit": {
       "tokens": [
-       "60"
+       "22",
+       "35"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2025A&A...698A.179D"
+    },
+    {
+     "target": "NML Cyg",
+     "param": "shell_mass",
+     "value": "2e-3",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 0.002,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "total dust mass of continuum components A and B",
+     "audit": {
+      "tokens": [
+       "2"
       ],
       "in_paper": true
      },
@@ -56998,7 +57789,7 @@ window.ATLAS = {
      "numeric": null,
      "origin": "this_paper",
      "cited": "",
-     "note": "maximum projected CO(2-1) extent (11.4\", SE)",
+     "note": "maximum projected CO(2-1) extent (11.4 arcsec, SE)",
      "audit": {
       "tokens": [
        "2.7"
@@ -57010,13 +57801,13 @@ window.ATLAS = {
     {
      "target": "NML Cyg",
      "param": "binarity",
-     "value": "hypothetical binary companion proposed to explain arcs",
+     "value": "possible hitherto unknown binary companion proposed",
      "unit": "",
      "limit": "none",
      "numeric": null,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "inferred from arcs/shells",
      "audit": {
       "tokens": [],
       "in_paper": true
@@ -57027,42 +57818,6 @@ window.ATLAS = {
     },
     {
      "target": "NML Cyg",
-     "param": "shell_mass",
-     "value": "2e-3",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 0.002,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "total dust mass of continuum components A and B (dust, not gas)",
-     "audit": {
-      "tokens": [
-       "2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025A&A...698A.179D"
-    },
-    {
-     "target": "NML Cyg",
-     "param": "expansion_velocity",
-     "value": "30",
-     "unit": "km s-1",
-     "limit": "approx",
-     "numeric": 30,
-     "origin": "adopted",
-     "cited": "Andrews et al. 2022; Singh et al. 2021",
-     "note": "previously reported wind velocity; also assumed as typical terminal velocity for timescale estimates",
-     "audit": {
-      "tokens": [
-       "30"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025A&A...698A.179D"
-    },
-    {
-     "target": "NML Cyg",
      "param": "mass_loss_rate",
      "value": "several 1e-4",
      "unit": "M_sun yr-1",
@@ -57070,46 +57825,10 @@ window.ATLAS = {
      "numeric": 0.0003,
      "origin": "this_paper",
      "cited": "",
-     "note": "supported by the detected CO extent (abstract)",
+     "note": "supported by the observed CO extent (abstract)",
      "audit": {
       "tokens": [
        "10-4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025A&A...698A.179D"
-    },
-    {
-     "target": "NML Cyg",
-     "param": "radius",
-     "value": "40",
-     "unit": "mas",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "expected stellar angular diameter at 230 GHz, based on stellar parameters of Zhang et al. (2012b)",
-     "audit": {
-      "tokens": [
-       "40"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025A&A...698A.179D"
-    },
-    {
-     "target": "NML Cyg",
-     "param": "shell_size",
-     "value": "1.5e17",
-     "unit": "cm",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "smallest projected CO(2-1) extent (6.1\", NW)",
-     "audit": {
-      "tokens": [
-       "1.5"
       ],
       "in_paper": true
      },
@@ -57524,7 +58243,7 @@ window.ATLAS = {
      "numeric": 5.45,
      "origin": "adopted",
      "cited": "Davies et al. (2008)",
-     "note": "",
+     "note": "true luminosity uncertain",
      "audit": {
       "tokens": [
        "5.45"
@@ -57560,7 +58279,7 @@ window.ATLAS = {
      "numeric": null,
      "origin": "adopted",
      "cited": "Messineo et al. (2021)",
-     "note": "classified K2 by Davies et al. 2008",
+     "note": "classified K2 by Davies et al. (2008)",
      "audit": {
       "tokens": [],
       "in_paper": true
@@ -57594,7 +58313,7 @@ window.ATLAS = {
      "numeric": 123.5,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "vLSR from ALMA CO(2-1)",
      "audit": {
       "tokens": [
        "123.5"
@@ -57612,7 +58331,7 @@ window.ATLAS = {
      "numeric": 22,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "terminal velocity",
      "audit": {
       "tokens": [
        "22"
@@ -57630,7 +58349,7 @@ window.ATLAS = {
      "numeric": 4.2e-05,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "from CO(2-1)",
      "audit": {
       "tokens": [
        "42"
@@ -57648,7 +58367,7 @@ window.ATLAS = {
      "numeric": 6.6,
      "origin": "adopted",
      "cited": "Davies et al. 2008",
-     "note": "RSGC1 distance",
+     "note": "RSGC1",
      "audit": {
       "tokens": [
        "6600"
@@ -57677,17 +58396,17 @@ window.ATLAS = {
     },
     {
      "target": "F13",
-     "param": "age",
-     "value": "12",
-     "unit": "Myr",
-     "limit": "none",
-     "numeric": 12000000.0,
-     "origin": "adopted",
-     "cited": "Davies et al. 2008",
-     "note": "RSGC1 cluster age",
+     "param": "shell_size",
+     "value": "350",
+     "unit": "R_star",
+     "limit": "approx",
+     "numeric": 350,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "CO envelope outer radius from ALMA CO(2-1)",
      "audit": {
       "tokens": [
-       "12"
+       "350"
       ],
       "in_paper": true
      },
@@ -57695,17 +58414,17 @@ window.ATLAS = {
     },
     {
      "target": "F13",
-     "param": "shell_size",
-     "value": "350",
-     "unit": "R_star",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "CO envelope radius",
+     "param": "age",
+     "value": "12",
+     "unit": "Myr",
+     "limit": "none",
+     "numeric": 12000000.0,
+     "origin": "adopted",
+     "cited": "Davies et al. 2008",
+     "note": "RSGC1 cluster age; 12±2 Myr per Beasor et al.",
      "audit": {
       "tokens": [
-       "350"
+       "12"
       ],
       "in_paper": true
      },
@@ -59891,7 +60610,7 @@ window.ATLAS = {
      "target": "ρ Cas",
      "param": "radius",
      "value": "564-700",
-     "unit": "R_sun",
+     "unit": "R⊙",
      "limit": "range",
      "numeric": 632,
      "origin": "this_paper",
@@ -59910,12 +60629,12 @@ window.ATLAS = {
      "target": "ρ Cas",
      "param": "shell_size",
      "value": "780-970",
-     "unit": "R_sun",
+     "unit": "R⊙",
      "limit": "range",
      "numeric": 875,
      "origin": "this_paper",
      "cited": "",
-     "note": "circumstellar envelope radius (1.45 mas) from CO-band imaging",
+     "note": "radius of the CO circumstellar envelope (1.45 mas)",
      "audit": {
       "tokens": [
        "780",
@@ -59963,13 +60682,32 @@ window.ATLAS = {
     {
      "target": "ρ Cas",
      "param": "teff",
-     "value": "∼ 7000",
+     "value": "5000 - 7250",
+     "unit": "K",
+     "limit": "range",
+     "numeric": 6125,
+     "origin": "adopted",
+     "cited": "Lobel et al. (1998)",
+     "note": "temperature range",
+     "audit": {
+      "tokens": [
+       "5000",
+       "7250"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024ApJ...974..113A"
+    },
+    {
+     "target": "ρ Cas",
+     "param": "teff",
+     "value": "7000",
      "unit": "K",
      "limit": "approx",
      "numeric": 7000,
      "origin": "adopted",
      "cited": "Kraus et al. (2019) van Genderen et al. (2019)",
-     "note": "mean temperature; range 5000-7250 K (Lobel et al. 1998)",
+     "note": "mean temperature",
      "audit": {
       "tokens": [
        "7000"
@@ -59982,12 +60720,12 @@ window.ATLAS = {
      "target": "ρ Cas",
      "param": "luminosity",
      "value": "302-530",
-     "unit": "L/L_sun × 10^3",
+     "unit": "L/L⊙ × 10^3",
      "limit": "range",
      "numeric": 5.62,
      "origin": "adopted",
      "cited": "van Genderen et al. (2019)",
-     "note": "log(L/L_sun) ~5.48-5.72",
+     "note": "log L ~5.48-5.72",
      "audit": {
       "tokens": [
        "302",
@@ -60000,7 +60738,7 @@ window.ATLAS = {
     {
      "target": "ρ Cas",
      "param": "current_mass",
-     "value": "∼ 40",
+     "value": "40",
      "unit": "M_sun",
      "limit": "approx",
      "numeric": 40,
@@ -60061,7 +60799,7 @@ window.ATLAS = {
      "numeric": 0.03,
      "origin": "adopted",
      "cited": "Lobel et al. (2003)",
-     "note": "gas shell formed within 200 days after 2000-2001 outburst",
+     "note": "gas shell formed within 200 days of the 2000-2001 outburst",
      "audit": {
       "tokens": [
        "3"
@@ -60087,44 +60825,6 @@ window.ATLAS = {
      "bibcode": "2024ApJ...974..113A",
      "multiplicity": "none_found",
      "key_number": null
-    },
-    {
-     "target": "ρ Cas",
-     "param": "teff",
-     "value": "5000 - 7250",
-     "unit": "K",
-     "limit": "range",
-     "numeric": 6125,
-     "origin": "adopted",
-     "cited": "Lobel et al. (1998)",
-     "note": "temperature range, Table 1",
-     "audit": {
-      "tokens": [
-       "5000",
-       "7250"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024ApJ...974..113A"
-    },
-    {
-     "target": "ρ Cas",
-     "param": "luminosity",
-     "value": "5.48 - 5.72",
-     "unit": "log L/L_sun",
-     "limit": "range",
-     "numeric": 5.6,
-     "origin": "adopted",
-     "cited": "",
-     "note": "stated in text (Sect. 1)",
-     "audit": {
-      "tokens": [
-       "5.48",
-       "5.72"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024ApJ...974..113A"
     },
     {
      "target": "ρ Cas",
@@ -60154,7 +60854,7 @@ window.ATLAS = {
      "numeric": 2.81,
      "origin": "adopted",
      "cited": "Kusuno et al. (2013)",
-     "note": "Cas OB5 membership",
+     "note": "Cas OB5 association membership",
      "audit": {
       "tokens": [
        "2810",
@@ -60174,7 +60874,7 @@ window.ATLAS = {
      "numeric": 2.5,
      "origin": "adopted",
      "cited": "van Genderen et al. (2019)",
-     "note": "",
+     "note": "from monitoring of the stellar radius during the 2000 eruption",
      "audit": {
       "tokens": [
        "2.5",
@@ -60186,75 +60886,14 @@ window.ATLAS = {
     },
     {
      "target": "ρ Cas",
-     "param": "distance",
-     "value": "1.1 +0.4 -0.2",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 1.1,
-     "origin": "adopted",
-     "cited": "Bailer-Jones et al. 2018",
-     "note": "Gaia DR2; disregarded by the paper",
-     "audit": {
-      "tokens": [
-       "1.1",
-       "0.4",
-       "0.2"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024ApJ...974..113A"
-    },
-    {
-     "target": "ρ Cas",
-     "param": "distance",
-     "value": "6.7 +1.9 -1.6",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 6.7,
-     "origin": "adopted",
-     "cited": "Bailer-Jones et al. 2021",
-     "note": "Gaia EDR3; disregarded by the paper",
-     "audit": {
-      "tokens": [
-       "6.7",
-       "1.9",
-       "1.6"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024ApJ...974..113A"
-    },
-    {
-     "target": "ρ Cas",
-     "param": "radius",
-     "value": "2.6±0.3 to 3.3±0.5",
-     "unit": "au",
-     "limit": "range",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "equivalent to 564-700 R_sun for 2.5-3.1 kpc",
-     "audit": {
-      "tokens": [
-       "2.6",
-       "0.3",
-       "3.3",
-       "0.5"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024ApJ...974..113A"
-    },
-    {
-     "target": "ρ Cas",
      "param": "radius",
      "value": "450",
-     "unit": "R_sun",
+     "unit": "R⊙",
      "limit": "none",
      "numeric": 450,
      "origin": "adopted",
      "cited": "Stothers 2012",
-     "note": "earlier estimate from luminosity and Teff",
+     "note": "earlier estimate from luminosity and effective temperature",
      "audit": {
       "tokens": [
        "450"
@@ -64739,22 +65378,6 @@ window.ATLAS = {
    "params": [
     {
      "target": "DFK 52",
-     "param": "spectral_type",
-     "value": "M0",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Davies et al. 2007",
-     "note": "from CO band strength",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2025A&A...700L..11S"
-    },
-    {
-     "target": "DFK 52",
      "param": "distance",
      "value": "5.8",
      "unit": "kpc",
@@ -64773,10 +65396,26 @@ window.ATLAS = {
     },
     {
      "target": "DFK 52",
+     "param": "spectral_type",
+     "value": "M0",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Davies et al. 2007",
+     "note": "from CO band strength",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2025A&A...700L..11S"
+    },
+    {
+     "target": "DFK 52",
      "param": "luminosity",
      "value": "2e4",
      "unit": "L_sun",
-     "limit": "none",
+     "limit": "approx",
      "numeric": 4.3,
      "origin": "adopted",
      "cited": "Humphreys et al. 2020",
@@ -64798,7 +65437,7 @@ window.ATLAS = {
      "numeric": 4.38,
      "origin": "adopted",
      "cited": "Humphreys et al. 2020",
-     "note": "value used in the RT model, Table B.1",
+     "note": "RT model input",
      "audit": {
       "tokens": [
        "2.4"
@@ -64852,7 +65491,7 @@ window.ATLAS = {
      "numeric": 3e-06,
      "origin": "this_paper",
      "cited": "",
-     "note": "present-day slow spherical component",
+     "note": "present-day slow central component",
      "audit": {
       "tokens": [
        "3"
@@ -64870,7 +65509,7 @@ window.ATLAS = {
      "numeric": 5e-05,
      "origin": "this_paper",
      "cited": "",
-     "note": "average for the EDE ejection ~4000 yr ago",
+     "note": "average for equatorial ejection ~4000 yr ago",
      "audit": {
       "tokens": [
        "5"
@@ -64888,7 +65527,7 @@ window.ATLAS = {
      "numeric": 10,
      "origin": "this_paper",
      "cited": "",
-     "note": "slow central component",
+     "note": "central spherical component",
      "audit": {
       "tokens": [
        "10"
@@ -64918,13 +65557,13 @@ window.ATLAS = {
     {
      "target": "DFK 52",
      "param": "shell_mass",
-     "value": "0.1-1",
+     "value": "0.1 - 1",
      "unit": "M_sun",
      "limit": "range",
      "numeric": 0.55,
      "origin": "this_paper",
      "cited": "",
-     "note": "total mass in the extended outflow",
+     "note": "total mass in extended outflow",
      "audit": {
       "tokens": [
        "0.1",
@@ -64936,53 +65575,17 @@ window.ATLAS = {
     },
     {
      "target": "DFK 52",
-     "param": "shell_mass",
-     "value": "0.05",
-     "unit": "M_sun",
-     "limit": "approx",
-     "numeric": 0.05,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "equatorial component",
-     "audit": {
-      "tokens": [
-       "0.05"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025A&A...700L..11S"
-    },
-    {
-     "target": "DFK 52",
      "param": "shell_size",
      "value": "50000",
      "unit": "au",
      "limit": "approx",
-     "numeric": 50000,
+     "numeric": null,
      "origin": "this_paper",
      "cited": "",
-     "note": "radius of the outflow",
+     "note": "maximum radius of outflow",
      "audit": {
       "tokens": [
        "50000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025A&A...700L..11S"
-    },
-    {
-     "target": "DFK 52",
-     "param": "age",
-     "value": "4000",
-     "unit": "yr",
-     "limit": "approx",
-     "numeric": 4000,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "age of the equatorial ejection",
-     "audit": {
-      "tokens": [
-       "4000"
       ],
       "in_paper": true
      },
@@ -64997,7 +65600,7 @@ window.ATLAS = {
      "numeric": null,
      "origin": "this_paper",
      "cited": "",
-     "note": "suggested, not confirmed",
+     "note": "",
      "audit": {
       "tokens": [],
       "in_paper": true
@@ -65008,24 +65611,6 @@ window.ATLAS = {
     },
     {
      "target": "DFK 52",
-     "param": "mass_loss_rate",
-     "value": "> 1e-4",
-     "unit": "M_sun yr-1",
-     "limit": "lower",
-     "numeric": 0.0001,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "dramatic mass-loss event ~4000 yr ago, inferred from CO",
-     "audit": {
-      "tokens": [
-       "10-4"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025A&A...700L..11S"
-    },
-    {
-     "target": "DFK 52",
      "param": "shell_mass",
      "value": "0.35",
      "unit": "M_sun",
@@ -65033,7 +65618,7 @@ window.ATLAS = {
      "numeric": 0.35,
      "origin": "this_paper",
      "cited": "",
-     "note": "cumulative mass in detached high-velocity components from scaled CO RT model",
+     "note": "cumulative mass of detached high-velocity components, CO RT model scaled to total flux",
      "audit": {
       "tokens": [
        "0.35"
@@ -65051,7 +65636,7 @@ window.ATLAS = {
      "numeric": 1.3,
      "origin": "this_paper",
      "cited": "",
-     "note": "total envelope mass from continuum dust mass 6.6e-3 M_sun and gas-to-dust ratio 200",
+     "note": "total envelope mass from continuum dust mass (6.6e-3 M_sun) with gas-to-dust ratio 200",
      "audit": {
       "tokens": [
        "1.3"
@@ -65063,31 +65648,13 @@ window.ATLAS = {
     {
      "target": "DFK 52",
      "param": "shell_size",
-     "value": "23000",
-     "unit": "au",
-     "limit": "none",
-     "numeric": 23000,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "centre radius of the equatorial density enhancement in the RT model",
-     "audit": {
-      "tokens": [
-       "23000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025A&A...700L..11S"
-    },
-    {
-     "target": "DFK 52",
-     "param": "shell_size",
      "value": "45,000",
      "unit": "au",
      "limit": "none",
-     "numeric": 45000,
+     "numeric": null,
      "origin": "this_paper",
      "cited": "",
-     "note": "radial extent of 12CO J=2-1 structures",
+     "note": "physical radial extent of 12CO J=2-1 structures",
      "audit": {
       "tokens": [
        "45000"
@@ -66145,7 +66712,7 @@ window.ATLAS = {
      "numeric": 539,
      "origin": "adopted",
      "cited": "",
-     "note": "photospheric radius of the model at τRoss = 2/3",
+     "note": "photospheric radius of the MARCS model (Table 5)",
      "audit": {
       "tokens": [
        "539"
@@ -66163,7 +66730,7 @@ window.ATLAS = {
      "numeric": 3.16e-07,
      "origin": "this_paper",
      "cited": "",
-     "note": "best fit from the MARCS+wind model",
+     "note": "best fit of MARCS+wind model",
      "audit": {
       "tokens": [
        "6.5",
@@ -66177,12 +66744,12 @@ window.ATLAS = {
      "target": "V460 Car",
      "param": "expansion_velocity",
      "value": "25 ± 5",
-     "unit": "km s-1",
+     "unit": "km/s",
      "limit": "none",
      "numeric": 25,
      "origin": "adopted",
-     "cited": "Richards & Yates (1998), van Loon et al. (2005), and Beasor & Davies (2017)",
-     "note": "fiducial wind terminal velocity v∞ assumed in the MARCS+wind model for all sources",
+     "cited": "Richards & Yates (1998), van Loon et al. (2005), Beasor & Davies (2017)",
+     "note": "fiducial wind terminal velocity v∞ assumed for the MARCS+wind model, all targets",
      "audit": {
       "tokens": [
        "25",
@@ -67804,7 +68371,7 @@ window.ATLAS = {
      "numeric": 1015,
      "origin": "adopted",
      "cited": "",
-     "note": "photospheric radius of the model at τRoss = 2/3",
+     "note": "photospheric radius of the MARCS model (Table 5)",
      "audit": {
       "tokens": [
        "1015"
@@ -67822,7 +68389,7 @@ window.ATLAS = {
      "numeric": 1e-05,
      "origin": "this_paper",
      "cited": "",
-     "note": "best fit from the MARCS+wind model",
+     "note": "best fit of MARCS+wind model",
      "audit": {
       "tokens": [
        "5.0",
@@ -67836,12 +68403,12 @@ window.ATLAS = {
      "target": "V602 Car",
      "param": "expansion_velocity",
      "value": "25 ± 5",
-     "unit": "km s-1",
+     "unit": "km/s",
      "limit": "none",
      "numeric": 25,
      "origin": "adopted",
-     "cited": "Richards & Yates (1998), van Loon et al. (2005), and Beasor & Davies (2017)",
-     "note": "fiducial wind terminal velocity v∞ assumed in the MARCS+wind model for all sources",
+     "cited": "Richards & Yates (1998), van Loon et al. (2005), Beasor & Davies (2017)",
+     "note": "fiducial wind terminal velocity v∞ assumed for the MARCS+wind model, all targets",
      "audit": {
       "tokens": [
        "25",
@@ -67907,7 +68474,9 @@ window.ATLAS = {
    "overrides": {
     "V838 Mon": {
      "type": "Luminous red nova remnant",
-     "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant."
+     "caveat": "Nature uncertain: the remnant of the 2002 luminous red nova, probably a stellar merger (Kamiński et al. 2021; Liimets et al. 2023), not an evolved massive star of the classes compared here. Listed for its molecules, and left out of class groups and totals.",
+     "class_statistics": false,
+     "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant. Kept outside class statistics by cbordiu, 2026-11-30."
     }
    },
    "params": [
@@ -76490,6 +77059,42 @@ window.ATLAS = {
     },
     {
      "target": "VX Sgr",
+     "param": "radius",
+     "value": "855",
+     "unit": "R_sun",
+     "limit": "none",
+     "numeric": 855,
+     "origin": "adopted",
+     "cited": "De Beck et al. (2010)",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "855"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "initial_mass",
+     "value": "11",
+     "unit": "M_sun",
+     "limit": "none",
+     "numeric": 11,
+     "origin": "adopted",
+     "cited": "Tabernero et al. (2021)",
+     "note": "range 10-12",
+     "audit": {
+      "tokens": [
+       "11"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "VX Sgr",
      "param": "distance",
      "value": "1570",
      "unit": "pc",
@@ -76508,17 +77113,17 @@ window.ATLAS = {
     },
     {
      "target": "VX Sgr",
-     "param": "initial_mass",
-     "value": "11",
-     "unit": "M_sun",
+     "param": "systemic_velocity",
+     "value": "6.5",
+     "unit": "km s-1",
      "limit": "none",
-     "numeric": 11,
-     "origin": "adopted",
-     "cited": "Tabernero et al. (2021)",
+     "numeric": 6.5,
+     "origin": "this_paper",
+     "cited": "",
      "note": "",
      "audit": {
       "tokens": [
-       "11"
+       "6.5"
       ],
       "in_paper": true
      },
@@ -76551,46 +77156,10 @@ window.ATLAS = {
      "numeric": 2.5e-05,
      "origin": "this_paper",
      "cited": "",
-     "note": "",
+     "note": "CO",
      "audit": {
       "tokens": [
        "25"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "VX Sgr",
-     "param": "radius",
-     "value": "855",
-     "unit": "R_sun",
-     "limit": "none",
-     "numeric": 855,
-     "origin": "adopted",
-     "cited": "De Beck et al. (2010)",
-     "note": "",
-     "audit": {
-      "tokens": [
-       "855"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024A&A...681A..17D"
-    },
-    {
-     "target": "VX Sgr",
-     "param": "systemic_velocity",
-     "value": "6.5",
-     "unit": "km s-1",
-     "limit": "none",
-     "numeric": 6.5,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "vLSR",
-     "audit": {
-      "tokens": [
-       "6.5"
       ],
       "in_paper": true
      },
@@ -76602,10 +77171,10 @@ window.ATLAS = {
      "value": "3400",
      "unit": "R_star",
      "limit": "none",
-     "numeric": null,
+     "numeric": 3400,
      "origin": "adopted",
      "cited": "Groenewegen & Saberi (2021)",
-     "note": "CO envelope radius Rout",
+     "note": "CO envelope radius Rout used in model (photodissociation radius)",
      "audit": {
       "tokens": [
        "3400"
@@ -76638,10 +77207,10 @@ window.ATLAS = {
      "value": "1.0E+14",
      "unit": "cm",
      "limit": "none",
-     "numeric": 1437.4,
+     "numeric": null,
      "origin": "this_paper",
      "cited": "",
-     "note": "from angular diameter and distance",
+     "note": "from angular diameter 8.8 mas and distance",
      "audit": {
       "tokens": [
        "1014"
@@ -76654,7 +77223,7 @@ window.ATLAS = {
      "target": "VX Sgr",
      "param": "mass_loss_rate",
      "value": "6.0E-05",
-     "unit": "M_sun/yr",
+     "unit": "M⊙/yr",
      "limit": "none",
      "numeric": 6e-05,
      "origin": "adopted",
@@ -76713,7 +77282,7 @@ window.ATLAS = {
      "numeric": null,
      "origin": "adopted",
      "cited": "",
-     "note": "Stellar type, Table 1",
+     "note": "stellar type in Table 1; pulsation type SRc",
      "audit": {
       "tokens": [],
       "in_paper": true
@@ -76724,15 +77293,33 @@ window.ATLAS = {
      "target": "VX Sgr",
      "param": "mass_loss_rate",
      "value": "6.1E-05",
-     "unit": "M_sun/yr",
+     "unit": "M⊙/yr",
      "limit": "none",
      "numeric": 6.1e-05,
      "origin": "adopted",
      "cited": "De Beck et al. (2010)",
-     "note": "original literature value at D=1570 pc (Table 3), CO empirical formula",
+     "note": "literature value at old distance 1570 pc (Table 3), empirical CO flux formula",
      "audit": {
       "tokens": [
        "6.1"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024A&A...681A..50W"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "distance",
+     "value": "1570",
+     "unit": "pc",
+     "limit": "none",
+     "numeric": 1.57,
+     "origin": "adopted",
+     "cited": "De Beck et al. (2010)",
+     "note": "old distance used in literature mass-loss rate (Table 3)",
+     "audit": {
+      "tokens": [
+       "1570"
       ],
       "in_paper": true
      },
@@ -89727,7 +90314,7 @@ window.ATLAS = {
      "numeric": 1.15,
      "origin": "adopted",
      "cited": "Choi et al. (2008); Zhang et al. (2017)",
-     "note": "weighted average of the two, uncertainty ≈ ± 0.08 kpc",
+     "note": "weighted average, uncertainty ≈ ± 0.08 kpc",
      "audit": {
       "tokens": [
        "1.15"
@@ -89745,7 +90332,7 @@ window.ATLAS = {
      "numeric": 22,
      "origin": "adopted",
      "cited": "",
-     "note": "LSR velocity from OH and SiO masers",
+     "note": "LSR, from OH and SiO masers",
      "audit": {
       "tokens": [
        "22",
@@ -89797,7 +90384,7 @@ window.ATLAS = {
      "value": "3e5",
      "unit": "L_sun",
      "limit": "none",
-     "numeric": 5.477,
+     "numeric": 5.48,
      "origin": "adopted",
      "cited": "",
      "note": "",
@@ -89856,7 +90443,7 @@ window.ATLAS = {
      "numeric": 0.001,
      "origin": "this_paper",
      "cited": "",
-     "note": "effective rate from clumps and knots (≥0.07 M_sun) over 25–30 yr",
+     "note": "effective rate from clumps and knots over 25-30 yr",
      "audit": {
       "tokens": [
        "10-3"
@@ -89874,7 +90461,7 @@ window.ATLAS = {
      "numeric": 35,
      "origin": "this_paper",
      "cited": "",
-     "note": "outer CO ejecta at 5–6 arcsec",
+     "note": "outer CO ejecta",
      "audit": {
       "tokens": [
        "30",
@@ -89893,50 +90480,10 @@ window.ATLAS = {
      "numeric": 0.07,
      "origin": "this_paper",
      "cited": "",
-     "note": "total mass lost in six outflows during the 20th-century active period",
+     "note": "total mass lost in six outflows in about 30 yr",
      "audit": {
       "tokens": [
        "0.07"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024AJ....167...94H"
-    },
-    {
-     "target": "VY CMa",
-     "param": "distance",
-     "value": "1.14 (+0.11 -0.09)",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 1.14,
-     "origin": "adopted",
-     "cited": "Choi et al. (2008)",
-     "note": "one of the two distances in the adopted weighted average",
-     "audit": {
-      "tokens": [
-       "1.14",
-       "0.11",
-       "0.09"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2024AJ....167...94H"
-    },
-    {
-     "target": "VY CMa",
-     "param": "distance",
-     "value": "1.20 (+0.13 -0.10)",
-     "unit": "kpc",
-     "limit": "none",
-     "numeric": 1.2,
-     "origin": "adopted",
-     "cited": "Zhang et al. (2017)",
-     "note": "one of the two distances in the adopted weighted average",
-     "audit": {
-      "tokens": [
-       "1.20",
-       "0.13",
-       "0.10"
       ],
       "in_paper": true
      },
@@ -89951,7 +90498,7 @@ window.ATLAS = {
      "numeric": 0.05,
      "origin": "this_paper",
      "cited": "",
-     "note": "total mass (dust + gas, gas-to-dust ratio 200) shed by the four ALMA clumps during the active period",
+     "note": "total mass shed by the four ALMA clumps (dust + gas, gas-to-dust 200)",
      "audit": {
       "tokens": [
        "0.05"
@@ -89959,6 +90506,77 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2024AJ....167...94H"
+    },
+    {
+     "target": "VY CMa",
+     "param": "shell_size",
+     "value": "3000 to 8000",
+     "unit": "AU",
+     "limit": "range",
+     "numeric": 5500,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "older outer cirrus-like 12CO ejecta, ages ≳ 800 yr",
+     "audit": {
+      "tokens": [
+       "3000",
+       "8000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024AJ....167...94H"
+    },
+    {
+     "target": "VY CMa",
+     "param": "distance",
+     "value": "1.14",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.14,
+     "origin": "adopted",
+     "cited": "Choi et al. (2008)",
+     "note": "+0.11 -0.09 kpc; one input to the adopted weighted-average distance of 1.15 kpc",
+     "audit": {
+      "tokens": [
+       "1.14"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024AJ....167...94H"
+    },
+    {
+     "target": "VY CMa",
+     "param": "distance",
+     "value": "1.20",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.2,
+     "origin": "adopted",
+     "cited": "Zhang et al. (2017)",
+     "note": "+0.13 -0.10 kpc; one input to the adopted weighted-average distance of 1.15 kpc",
+     "audit": {
+      "tokens": [
+       "1.20"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2024AJ....167...94H"
+    },
+    {
+     "target": "VY CMa",
+     "param": "spectral_type",
+     "value": "hypergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2024ApJ...971L..43R"
     },
     {
      "target": "VY CMa",
@@ -89987,7 +90605,7 @@ window.ATLAS = {
      "numeric": null,
      "origin": "adopted",
      "cited": "Decin et al. 2006; Shenoy et al. 2016; Dinh-VTrung et al. 2022",
-     "note": "R* = 1.4e14 cm; no conversion to R_sun is given",
+     "note": "",
      "audit": {
       "tokens": [
        "1.4"
@@ -90059,7 +90677,7 @@ window.ATLAS = {
      "numeric": 20,
      "origin": "adopted",
      "cited": "",
-     "note": "VLSR based on CO spectra",
+     "note": "assumed, based on CO spectra",
      "audit": {
       "tokens": [
        "20.0"
@@ -90092,11 +90710,11 @@ window.ATLAS = {
      "param": "systemic_velocity",
      "value": "20-21",
      "unit": "km s-1",
-     "limit": "range",
+     "limit": "approx",
      "numeric": 20.5,
      "origin": "this_paper",
      "cited": "",
-     "note": "LSR velocity of PO and PN lines, stated as the systemic velocity of the star",
+     "note": "LSR velocity of the PO and PN lines, stated to be the systemic velocity of the star",
      "audit": {
       "tokens": [
        "20",
@@ -90508,23 +91126,26 @@ window.ATLAS = {
    "overrides": {
     "J004621.08+421308.2": {
      "type": "B[e] supergiant",
-     "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+     "reason": "2025MNRAS.541.4049K (abstract): 'two M31 objects, J004320.97+414039.6 and J004621.08+421308.2, which we classify as B[e] supergiants'; SIMBAD lists a blue supergiant."
     }
    },
    "ascii": "[WB92a] 895",
    "params": [
     {
      "target": "J004621.08+421308.2",
-     "param": "spectral_type",
-     "value": "B[e]SG",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "tentative new classification",
+     "param": "luminosity",
+     "value": "5.0 - 5.1",
+     "unit": "log L/L_sun",
+     "limit": "range",
+     "numeric": 5.05,
+     "origin": "adopted",
+     "cited": "Gordon et al. 2016",
+     "note": "range quoted for both CO-emitting objects",
      "audit": {
-      "tokens": [],
+      "tokens": [
+       "5.0",
+       "5.1"
+      ],
       "in_paper": true
      },
      "bibcode": "2025MNRAS.541.4049K"
@@ -90550,19 +91171,16 @@ window.ATLAS = {
     },
     {
      "target": "J004621.08+421308.2",
-     "param": "luminosity",
-     "value": "5.0 - 5.1",
-     "unit": "log L/L_sun",
-     "limit": "range",
-     "numeric": 5.05,
-     "origin": "adopted",
-     "cited": "Humphreys et al. 2014; Gordon et al. 2016",
-     "note": "range quoted jointly for the two CO-emitting objects",
+     "param": "spectral_type",
+     "value": "B[e]SG",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "tentative classification",
      "audit": {
-      "tokens": [
-       "5.0",
-       "5.1"
-      ],
+      "tokens": [],
       "in_paper": true
      },
      "bibcode": "2025MNRAS.541.4049K"
@@ -90576,7 +91194,7 @@ window.ATLAS = {
      "numeric": 9000,
      "origin": "adopted",
      "cited": "Gordon et al. (2016)",
-     "note": "earlier estimate, superseded by Sarkisyan et al. (2020)",
+     "note": "earlier estimate, later revised by Sarkisyan et al. (2020)",
      "audit": {
       "tokens": [
        "9000"
@@ -90594,7 +91212,7 @@ window.ATLAS = {
      "numeric": null,
      "origin": "adopted",
      "cited": "Gordon et al. (2016)",
-     "note": "literature spectral type",
+     "note": "literature spectral type; the paper reclassifies the star as a B[e]SG",
      "audit": {
       "tokens": [],
       "in_paper": true
@@ -90610,7 +91228,7 @@ window.ATLAS = {
      "numeric": 20,
      "origin": "adopted",
      "cited": "Ekström et al. 2012",
-     "note": "tracks for a 20 M_sun star said to approximately represent the evolution of the object",
+     "note": "the paper says the 20 M_sun tracks approximately represent the evolution of both CO-emitting objects",
      "audit": {
       "tokens": [
        "20"
@@ -95392,22 +96010,6 @@ window.ATLAS = {
    "params": [
     {
      "target": "WRAY 16-232",
-     "param": "spectral_type",
-     "value": "candidate LBV",
-     "unit": "",
-     "limit": "none",
-     "numeric": null,
-     "origin": "adopted",
-     "cited": "Gvaramadze et al. (2010)",
-     "note": "",
-     "audit": {
-      "tokens": [],
-      "in_paper": true
-     },
-     "bibcode": "2025MNRAS.543.3214A"
-    },
-    {
-     "target": "WRAY 16-232",
      "param": "distance",
      "value": "2.1 ± 0.5",
      "unit": "kpc",
@@ -95434,7 +96036,7 @@ window.ATLAS = {
      "numeric": 244,
      "origin": "this_paper",
      "cited": "",
-     "note": "upper limit on the wind terminal velocity, from the blue edge of the H-alpha P Cygni absorption in May 2016",
+     "note": "Terminal wind velocity from the blue edge of the Hα P Cygni absorption in 2016; 244-289 km/s across the epochs",
      "audit": {
       "tokens": [
        "244"
@@ -95449,10 +96051,10 @@ window.ATLAS = {
      "value": "0.70",
      "unit": "pc",
      "limit": "none",
-     "numeric": null,
+     "numeric": 0.7,
      "origin": "this_paper",
      "cited": "",
-     "note": "shell radius of 1.2 arcmin from the MIPS 24 um image",
+     "note": "Shell radius (1.2 arcmin) measured on the MIPS 24 µm image",
      "audit": {
       "tokens": [
        "0.70"
@@ -95467,10 +96069,10 @@ window.ATLAS = {
      "value": "0.49 x 0.49",
      "unit": "pc",
      "limit": "none",
-     "numeric": null,
+     "numeric": 0.49,
      "origin": "adopted",
      "cited": "Gvaramadze et al. 2010; Mahy et al. 2022",
-     "note": "size of the 24 um nebula",
+     "note": "Size of the 24 µm nebula",
      "audit": {
       "tokens": [
        "0.49",
@@ -95488,7 +96090,7 @@ window.ATLAS = {
      "limit": "none",
      "numeric": null,
      "origin": "adopted",
-     "cited": "Mahy et al. (2022)",
+     "cited": "Mahy et al. 2022",
      "note": "",
      "audit": {
       "tokens": [],
@@ -95500,24 +96102,6 @@ window.ATLAS = {
     },
     {
      "target": "WRAY 16-232",
-     "param": "age",
-     "value": "7,000",
-     "unit": "yr",
-     "limit": "approx",
-     "numeric": null,
-     "origin": "this_paper",
-     "cited": "",
-     "note": "shell expansion timescale, assuming a wind velocity of 100 km/s and a 0.7 pc radius",
-     "audit": {
-      "tokens": [
-       "7000"
-      ],
-      "in_paper": true
-     },
-     "bibcode": "2025MNRAS.543.3214A"
-    },
-    {
-     "target": "WRAY 16-232",
      "param": "teff",
      "value": "12,000-30,000",
      "unit": "K",
@@ -95525,7 +96109,7 @@ window.ATLAS = {
      "numeric": 21000,
      "origin": "adopted",
      "cited": "Kogure & Leung 2007",
-     "note": "typical LBV quiescent-phase temperature assumed for WRAY 16-232 to estimate G0",
+     "note": "Typical range for a quiescent LBV, assumed",
      "audit": {
       "tokens": [
        "12000",
@@ -95538,13 +96122,13 @@ window.ATLAS = {
     {
      "target": "WRAY 16-232",
      "param": "luminosity",
-     "value": "1e5 - 1e6",
+     "value": "1e5-1e6",
      "unit": "L_sun",
      "limit": "range",
      "numeric": 5.5,
      "origin": "adopted",
      "cited": "Humphreys & Davidson 1994",
-     "note": "typical L_bol range for LBV candidates, used to estimate G0 at the shell radius",
+     "note": "Typical LBV range, used to estimate G0",
      "audit": {
       "tokens": [
        "105",
@@ -95556,18 +96140,36 @@ window.ATLAS = {
     },
     {
      "target": "WRAY 16-232",
-     "param": "expansion_velocity",
-     "value": "244-289",
-     "unit": "km s-1",
-     "limit": "range",
-     "numeric": 266.5,
+     "param": "age",
+     "value": "7,000",
+     "unit": "yr",
+     "limit": "approx",
+     "numeric": 7000,
      "origin": "this_paper",
      "cited": "",
-     "note": "H-alpha terminal velocity over seven SALT epochs, 2016-2022 (Table 2)",
+     "note": "Shell expansion timescale assuming 100 km/s and a 0.7 pc radius",
      "audit": {
       "tokens": [
-       "244",
-       "289"
+       "7000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2025MNRAS.543.3214A"
+    },
+    {
+     "target": "WRAY 16-232",
+     "param": "expansion_velocity",
+     "value": "75 - 160",
+     "unit": "km s-1",
+     "limit": "range",
+     "numeric": 117.5,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Wind velocities from unblended optical P Cygni lines (SALT HRS, May 2016) across species; averages H I 97, He I 161, N I 86, Fe II 105 km/s",
+     "audit": {
+      "tokens": [
+       "75",
+       "160"
       ],
       "in_paper": true
      },
@@ -96504,6 +97106,61 @@ window.ATLAS = {
    "charge": 0,
    "cyclic": false
   },
+  "CaO": {
+   "key": "CaO",
+   "parent": "CaO",
+   "html": "CaO",
+   "name": "calcium monoxide",
+   "family": "Metal-bearing",
+   "isotopologue": false,
+   "mass": 55.9575,
+   "n_atoms": 2,
+   "shape": "diatomic",
+   "elements": [
+    "Ca",
+    "O"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
+  "CaOH": {
+   "key": "CaOH",
+   "parent": "CaOH",
+   "html": "CaOH",
+   "name": "",
+   "family": "Metal-bearing",
+   "isotopologue": false,
+   "mass": 56.9653,
+   "n_atoms": 3,
+   "shape": "triatomic",
+   "elements": [
+    "Ca",
+    "O",
+    "H"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
+  "CaS": {
+   "key": "CaS",
+   "parent": "CaS",
+   "html": "CaS",
+   "name": "",
+   "family": "Metal-bearing",
+   "isotopologue": false,
+   "mass": 71.9347,
+   "n_atoms": 2,
+   "shape": "diatomic",
+   "elements": [
+    "Ca",
+    "S"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
   "FeH": {
    "key": "FeH",
    "parent": "FeH",
@@ -96517,6 +97174,24 @@ window.ATLAS = {
    "elements": [
     "Fe",
     "H"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
+  "FeO": {
+   "key": "FeO",
+   "parent": "FeO",
+   "html": "FeO",
+   "name": "iron monoxide",
+   "family": "Metal-bearing",
+   "isotopologue": false,
+   "mass": 71.9299,
+   "n_atoms": 2,
+   "shape": "diatomic",
+   "elements": [
+    "Fe",
+    "O"
    ],
    "isotopes": [],
    "charge": 0,
@@ -97134,6 +97809,61 @@ window.ATLAS = {
    "charge": 0,
    "cyclic": false
   },
+  "MgO": {
+   "key": "MgO",
+   "parent": "MgO",
+   "html": "MgO",
+   "name": "magnesium monoxide",
+   "family": "Metal-bearing",
+   "isotopologue": false,
+   "mass": 39.98,
+   "n_atoms": 2,
+   "shape": "diatomic",
+   "elements": [
+    "Mg",
+    "O"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
+  "MgOH": {
+   "key": "MgOH",
+   "parent": "MgOH",
+   "html": "MgOH",
+   "name": "",
+   "family": "Metal-bearing",
+   "isotopologue": false,
+   "mass": 40.9878,
+   "n_atoms": 3,
+   "shape": "triatomic",
+   "elements": [
+    "Mg",
+    "O",
+    "H"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
+  "MgS": {
+   "key": "MgS",
+   "parent": "MgS",
+   "html": "MgS",
+   "name": "",
+   "family": "Metal-bearing",
+   "isotopologue": false,
+   "mass": 55.9571,
+   "n_atoms": 2,
+   "shape": "diatomic",
+   "elements": [
+    "Mg",
+    "S"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
   "N2H+": {
    "key": "N2H+",
    "parent": "N2H+",
@@ -97330,6 +98060,24 @@ window.ATLAS = {
    "elements": [
     "Na",
     "F"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
+  "NaO": {
+   "key": "NaO",
+   "parent": "NaO",
+   "html": "NaO",
+   "name": "",
+   "family": "Metal-bearing",
+   "isotopologue": false,
+   "mass": 38.9847,
+   "n_atoms": 2,
+   "shape": "diatomic",
+   "elements": [
+    "Na",
+    "O"
    ],
    "isotopes": [],
    "charge": 0,
@@ -97913,6 +98661,42 @@ window.ATLAS = {
    "charge": 0,
    "cyclic": false
   },
+  "ZrO": {
+   "key": "ZrO",
+   "parent": "ZrO",
+   "html": "ZrO",
+   "name": "",
+   "family": "Metal-bearing",
+   "isotopologue": false,
+   "mass": null,
+   "n_atoms": 2,
+   "shape": "diatomic",
+   "elements": [
+    "Zr",
+    "O"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
+  "ZrS": {
+   "key": "ZrS",
+   "parent": "ZrS",
+   "html": "ZrS",
+   "name": "",
+   "family": "Metal-bearing",
+   "isotopologue": false,
+   "mass": null,
+   "n_atoms": 2,
+   "shape": "diatomic",
+   "elements": [
+    "Zr",
+    "S"
+   ],
+   "isotopes": [],
+   "charge": 0,
+   "cyclic": false
+  },
   "c-C3H2": {
    "key": "c-C3H2",
    "parent": "c-C3H2",
@@ -98156,7 +98940,7 @@ window.ATLAS = {
    "page": "L195",
    "doi": "10.1086/182211",
    "arxiv": null,
-   "citations": 50,
+   "citations": 51,
    "stars": [
     "irc-+10420",
     "rw-cep",
@@ -113988,7 +114772,7 @@ window.ATLAS = {
    "page": "L29",
    "doi": "10.48550/arXiv.astro-ph/9601041",
    "arxiv": "astro-ph/9601041",
-   "citations": 34,
+   "citations": 35,
    "stars": [
     "woh-g-64"
    ],
@@ -114633,7 +115417,7 @@ window.ATLAS = {
    "page": "1062",
    "doi": "10.1093/mnras/280.4.1062",
    "arxiv": null,
-   "citations": 99,
+   "citations": 100,
    "stars": [
     "irc-+10420"
    ],
@@ -117160,7 +117944,7 @@ window.ATLAS = {
    "page": "888",
    "doi": null,
    "arxiv": null,
-   "citations": 68,
+   "citations": 69,
    "stars": [
     "ci-cam"
    ],
@@ -123071,7 +123855,7 @@ window.ATLAS = {
    "page": "480",
    "doi": "10.1086/386541",
    "arxiv": "astro-ph/0403217",
-   "citations": 27,
+   "citations": 28,
    "stars": [
     "nml-cyg"
    ],
@@ -123156,7 +123940,7 @@ window.ATLAS = {
    "page": "427",
    "doi": "10.1086/421700",
    "arxiv": "astro-ph/0405044",
-   "citations": 18,
+   "citations": 19,
    "stars": [
     "nml-cyg",
     "vy-cma"
@@ -125699,7 +126483,7 @@ window.ATLAS = {
    "page": "982",
    "doi": "10.1086/500168",
    "arxiv": "astro-ph/0512011",
-   "citations": 25,
+   "citations": 26,
    "stars": [
     "vx-sgr"
    ],
@@ -126224,7 +127008,7 @@ window.ATLAS = {
    "page": "L139",
    "doi": "10.1086/507466",
    "arxiv": null,
-   "citations": 14,
+   "citations": 15,
    "stars": [
     "fmr2006-1",
     "fmr2006-2",
@@ -127756,7 +128540,7 @@ window.ATLAS = {
    "page": "457",
    "doi": "10.1051/0004-6361:20066169",
    "arxiv": "astro-ph/0702400",
-   "citations": 51,
+   "citations": 52,
    "stars": [
     "irc-+10420",
     "hd-179821"
@@ -128552,7 +129336,7 @@ window.ATLAS = {
    "page": "L29",
    "doi": "10.1086/521361",
    "arxiv": null,
-   "citations": 150,
+   "citations": 151,
    "stars": [
     "vy-cma"
    ],
@@ -129321,7 +130105,7 @@ window.ATLAS = {
    "page": "371",
    "doi": "10.1051/0004-6361:200809469",
    "arxiv": "0803.3823",
-   "citations": 62,
+   "citations": 63,
    "stars": [
     "woh-g-64"
    ],
@@ -129626,7 +130410,7 @@ window.ATLAS = {
    "page": "1055",
    "doi": "10.1051/0004-6361:200810036",
    "arxiv": "0806.3557",
-   "citations": 112,
+   "citations": 114,
    "stars": [
     "pmmr-41",
     "sv-hv-2084",
@@ -129977,7 +130761,7 @@ window.ATLAS = {
    "page": "1016",
    "doi": "10.1086/527350",
    "arxiv": "0711.4757",
-   "citations": 103,
+   "citations": 104,
    "stars": [
     "oh-025-284-00-156",
     "fmr2006-15"
@@ -130331,7 +131115,7 @@ window.ATLAS = {
    "page": "618",
    "doi": "10.1086/589135",
    "arxiv": null,
-   "citations": 104,
+   "citations": 105,
    "stars": [
     "vy-cma"
    ],
@@ -130554,7 +131338,7 @@ window.ATLAS = {
    "page": "1007",
    "doi": "10.1093/pasj/60.5.1007",
    "arxiv": "0808.0641",
-   "citations": 86,
+   "citations": 87,
    "stars": [
     "vy-cma"
    ],
@@ -130884,7 +131668,7 @@ window.ATLAS = {
    "page": "183",
    "doi": "10.1051/0004-6361/200912247",
    "arxiv": "0906.4792",
-   "citations": 81,
+   "citations": 82,
    "stars": [
     "alf-ori"
    ],
@@ -131239,7 +132023,7 @@ window.ATLAS = {
    "page": "3558",
    "doi": "10.1088/0004-6256/137/3/3558",
    "arxiv": "0811.3037",
-   "citations": 182,
+   "citations": 183,
    "stars": [
     "alf-ori",
     "vy-cma"
@@ -131854,7 +132638,7 @@ window.ATLAS = {
    "page": "L59",
    "doi": "10.1088/0004-637X/694/1/L59",
    "arxiv": null,
-   "citations": 107,
+   "citations": 108,
    "stars": [
     "vy-cma"
    ],
@@ -132332,7 +133116,7 @@ window.ATLAS = {
    "page": "409",
    "doi": "10.1088/0004-637X/697/1/409",
    "arxiv": "0903.3714",
-   "citations": 17,
+   "citations": 18,
    "stars": [
     "irc-+10420"
    ],
@@ -132917,7 +133701,7 @@ window.ATLAS = {
    "page": "A51",
    "doi": "10.1051/0004-6361/200913288",
    "arxiv": "0911.4422",
-   "citations": 70,
+   "citations": 71,
    "stars": [
     "vx-sgr"
    ],
@@ -133412,7 +134196,7 @@ window.ATLAS = {
    "page": "A18",
    "doi": "10.1051/0004-6361/200913771",
    "arxiv": "1008.1083",
-   "citations": 245,
+   "citations": 246,
    "stars": [
     "nml-cyg",
     "alf-ori",
@@ -134885,7 +135669,7 @@ window.ATLAS = {
    "page": "L93",
    "doi": "10.1088/2041-8205/712/1/L93",
    "arxiv": null,
-   "citations": 94,
+   "citations": 95,
    "stars": [
     "vy-cma"
    ],
@@ -135002,7 +135786,7 @@ window.ATLAS = {
    "page": "429",
    "doi": "10.1088/0004-637X/713/1/429",
    "arxiv": "1003.4455",
-   "citations": 26,
+   "citations": 27,
    "stars": [
     "iras-20298+4011"
    ],
@@ -135167,7 +135951,7 @@ window.ATLAS = {
    "page": "L102",
    "doi": "10.1088/2041-8205/720/1/L102",
    "arxiv": "1007.5149",
-   "citations": 59,
+   "citations": 60,
    "stars": [
     "vy-cma"
    ],
@@ -135248,7 +136032,7 @@ window.ATLAS = {
    "page": "267",
    "doi": "10.1088/0004-637X/721/1/267",
    "arxiv": "1007.4874",
-   "citations": 53,
+   "citations": 54,
    "stars": [
     "s-per"
    ],
@@ -135901,7 +136685,7 @@ window.ATLAS = {
    "page": "391",
    "doi": "10.1093/pasj/62.2.391",
    "arxiv": "1002.2492",
-   "citations": 12,
+   "citations": 13,
    "stars": [
     "cl-stephenson-2-4",
     "stephenson-2-dfk-11",
@@ -137733,7 +138517,7 @@ window.ATLAS = {
    "page": "A163",
    "doi": "10.1051/0004-6361/201016279",
    "arxiv": "1104.0958",
-   "citations": 117,
+   "citations": 118,
    "stars": [
     "alf-ori"
    ],
@@ -138609,7 +139393,7 @@ window.ATLAS = {
    "page": "L12",
    "doi": "10.1051/0004-6361/201219126",
    "arxiv": "1203.5194",
-   "citations": 78,
+   "citations": 79,
    "stars": [
     "vy-cma"
    ],
@@ -138753,7 +139537,7 @@ window.ATLAS = {
    "page": "A36",
    "doi": "10.1051/0004-6361/201118265",
    "arxiv": "1203.4727",
-   "citations": 27,
+   "citations": 28,
    "stars": [
     "fmr2006-1",
     "fmr2006-3",
@@ -150955,7 +151739,7 @@ window.ATLAS = {
    "page": "A77",
    "doi": "10.1051/0004-6361/201219325",
    "arxiv": "1206.6252",
-   "citations": 38,
+   "citations": 39,
    "stars": [
     "hd-327083"
    ],
@@ -151064,7 +151848,7 @@ window.ATLAS = {
    "page": "A42",
    "doi": "10.1051/0004-6361/201219587",
    "arxiv": "1207.1850",
-   "citations": 42,
+   "citations": 43,
    "stars": [
     "nml-cyg"
    ],
@@ -152614,7 +153398,7 @@ window.ATLAS = {
    "page": "A72",
    "doi": "10.1051/0004-6361/201220120",
    "arxiv": null,
-   "citations": 40,
+   "citations": 41,
    "stars": [
     "cpd-52-9243"
    ],
@@ -152834,7 +153618,7 @@ window.ATLAS = {
    "page": "23",
    "doi": "10.1088/0004-637X/744/1/23",
    "arxiv": null,
-   "citations": 80,
+   "citations": 81,
    "stars": [
     "vy-cma"
    ],
@@ -153347,7 +154131,7 @@ window.ATLAS = {
    "page": "65",
    "doi": "10.1088/0004-637X/760/1/65",
    "arxiv": "1209.6427",
-   "citations": 17,
+   "citations": 18,
    "stars": [
     "2mass-j16470540-4550367",
     "westerlund-1-w-237",
@@ -154029,7 +154813,7 @@ window.ATLAS = {
    "page": "A6",
    "doi": "10.1051/0004-6361/201220650",
    "arxiv": "1211.4156",
-   "citations": 37,
+   "citations": 38,
    "stars": [
     "vy-cma"
    ],
@@ -154727,7 +155511,7 @@ window.ATLAS = {
    "page": "A24",
    "doi": "10.1051/0004-6361/201321063",
    "arxiv": "1304.4800",
-   "citations": 65,
+   "citations": 66,
    "stars": [
     "alf-sco"
    ],
@@ -157637,7 +158421,7 @@ window.ATLAS = {
    "page": "22",
    "doi": "10.1088/0004-637X/778/1/22",
    "arxiv": null,
-   "citations": 24,
+   "citations": 25,
    "stars": [
     "vy-cma"
    ],
@@ -157786,7 +158570,7 @@ window.ATLAS = {
    "page": "38",
    "doi": "10.1088/0067-0049/209/2/38",
    "arxiv": "1309.7360",
-   "citations": 62,
+   "citations": 64,
    "stars": [
     "vy-cma"
    ],
@@ -157867,7 +158651,7 @@ window.ATLAS = {
    "page": "1708",
    "doi": "10.1093/mnras/stt1686",
    "arxiv": "1309.2260",
-   "citations": 16,
+   "citations": 17,
    "stars": [
     "vy-cma"
    ],
@@ -159363,7 +160147,7 @@ window.ATLAS = {
    "page": "532",
    "doi": "10.1093/mnras/stt1906",
    "arxiv": "1310.2947",
-   "citations": 27,
+   "citations": 29,
    "stars": [
     "vy-cma"
    ],
@@ -159701,7 +160485,7 @@ window.ATLAS = {
    "page": "3316",
    "doi": "10.1093/mnras/stu1088",
    "arxiv": "1407.4096",
-   "citations": 34,
+   "citations": 35,
    "stars": [
     "eta-car"
    ],
@@ -160365,7 +161149,7 @@ window.ATLAS = {
    "page": "13",
    "doi": "10.1088/0004-6256/149/1/13",
    "arxiv": "1409.7550",
-   "citations": 33,
+   "citations": 34,
    "stars": [
     "mwc-137"
    ],
@@ -163082,7 +163866,7 @@ window.ATLAS = {
    "page": "79",
    "doi": "10.3847/1538-4357/aa71b3",
    "arxiv": "1706.05112",
-   "citations": 44,
+   "citations": 45,
    "stars": [
     "eta-car"
    ],
@@ -165385,7 +166169,7 @@ window.ATLAS = {
    "page": "14",
    "doi": "10.3847/1538-4357/aabba6",
    "arxiv": "1804.00894",
-   "citations": 19,
+   "citations": 20,
    "stars": [
     "vx-sgr"
    ],
@@ -166849,7 +167633,7 @@ window.ATLAS = {
    "page": "A114",
    "doi": "10.1051/0004-6361/201935408",
    "arxiv": "1903.09558",
-   "citations": 32,
+   "citations": 33,
    "stars": [
     "vy-cma"
    ],
@@ -167603,7 +168387,7 @@ window.ATLAS = {
    "page": "A17",
    "doi": "10.1051/0004-6361/202037712",
    "arxiv": "2004.01488",
-   "citations": 22,
+   "citations": 23,
    "stars": [
     "v838-mon"
    ],
@@ -168170,7 +168954,7 @@ window.ATLAS = {
    "page": "110",
    "doi": "10.3847/1538-4357/abc079",
    "arxiv": "2010.06485",
-   "citations": 22,
+   "citations": 23,
    "stars": [
     "vy-cma"
    ],
@@ -168251,7 +169035,7 @@ window.ATLAS = {
    "page": "4308",
    "doi": "10.1093/mnras/staa519",
    "arxiv": "2002.07780",
-   "citations": 18,
+   "citations": 19,
    "stars": [
     "mwc-349a"
    ],
@@ -169090,7 +169874,7 @@ window.ATLAS = {
    "page": "L38",
    "doi": "10.3847/2041-8213/ac2c7c",
    "arxiv": null,
-   "citations": 10,
+   "citations": 11,
    "stars": [
     "nml-cyg"
    ],
@@ -169308,7 +170092,7 @@ window.ATLAS = {
    "page": "5500",
    "doi": "10.1093/mnras/staa3606",
    "arxiv": "2011.08161",
-   "citations": 7,
+   "citations": 8,
    "stars": [
     "ag-car"
    ],
@@ -169816,7 +170600,7 @@ window.ATLAS = {
    "page": "230",
    "doi": "10.3847/1538-3881/ac8df0",
    "arxiv": null,
-   "citations": 14,
+   "citations": 15,
    "stars": [
     "nml-cyg"
    ],
@@ -170111,7 +170895,7 @@ window.ATLAS = {
    "page": "L30",
    "doi": "10.3847/2041-8213/ac9b10",
    "arxiv": "2210.09774",
-   "citations": 10,
+   "citations": 11,
    "stars": [
     "eta-car"
    ],
@@ -171310,7 +172094,7 @@ window.ATLAS = {
    "page": "L1",
    "doi": "10.3847/2041-8213/ace7cb",
    "arxiv": null,
-   "citations": 20,
+   "citations": 21,
    "stars": [
     "vy-cma"
    ],
@@ -172024,6 +172808,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172032,18 +172817,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -172053,6 +172837,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -172066,6 +172854,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172074,7 +172863,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -172083,13 +172871,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -172109,21 +172897,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-2": {
@@ -172135,6 +172923,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172143,18 +172932,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -172164,6 +172952,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -172177,6 +172969,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172185,7 +172978,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -172194,13 +172986,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -172220,21 +173012,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-3": {
@@ -172246,6 +173038,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172254,18 +173047,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -172275,6 +173067,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -172288,6 +173084,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172296,7 +173093,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -172305,13 +173101,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -172331,21 +173127,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-4": {
@@ -172357,6 +173153,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172365,18 +173162,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -172386,6 +173182,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -172399,6 +173199,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172407,7 +173208,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -172416,13 +173216,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -172442,21 +173242,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "oh-025-284-00-156": {
@@ -172468,6 +173268,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172476,18 +173277,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -172497,6 +173297,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -172510,6 +173314,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172518,7 +173323,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -172527,13 +173331,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -172553,21 +173357,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-5": {
@@ -172579,6 +173383,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172587,18 +173392,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -172608,6 +173412,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -172621,6 +173429,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172629,7 +173438,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -172638,13 +173446,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -172664,21 +173472,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-6": {
@@ -172690,6 +173498,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172698,18 +173507,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -172719,6 +173527,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -172732,6 +173544,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172740,7 +173553,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -172749,13 +173561,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -172775,21 +173587,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-7": {
@@ -172801,6 +173613,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172809,18 +173622,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -172830,6 +173642,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -172843,6 +173659,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172851,7 +173668,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -172860,13 +173676,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -172886,21 +173702,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-8": {
@@ -172912,6 +173728,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172920,18 +173737,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -172941,6 +173757,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -172954,6 +173774,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -172962,7 +173783,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -172971,13 +173791,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -172997,21 +173817,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-9": {
@@ -173023,6 +173843,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173031,18 +173852,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -173052,6 +173872,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -173065,6 +173889,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173073,7 +173898,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -173082,13 +173906,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -173108,21 +173932,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-10": {
@@ -173134,6 +173958,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173142,18 +173967,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -173163,6 +173987,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -173176,6 +174004,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173184,7 +174013,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -173193,13 +174021,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -173219,21 +174047,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-11": {
@@ -173245,6 +174073,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173253,18 +174082,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -173274,6 +174102,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -173287,6 +174119,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173295,7 +174128,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -173304,13 +174136,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -173330,21 +174162,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-12": {
@@ -173356,6 +174188,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173364,18 +174197,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -173385,6 +174217,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -173398,6 +174234,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173406,7 +174243,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -173415,13 +174251,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -173441,21 +174277,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-14": {
@@ -173467,6 +174303,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173475,18 +174312,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -173496,6 +174332,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -173509,6 +174349,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173517,7 +174358,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -173526,13 +174366,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -173552,21 +174392,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "fmr2006-15": {
@@ -173578,6 +174418,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173586,18 +174427,17 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
        "facility": "ALMA Band 6 (line spw, CO(2-1))",
-       "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-       "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+       "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+       "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
         "page": 3,
         "location": "Sect. 2",
-        "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+        "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
        },
        "audit": {
         "verdict": "exact",
@@ -173607,6 +174447,10 @@ window.ATLAS = {
         [
          230.538,
          230.538
+        ],
+        [
+         1.875,
+         1.875
         ]
        ],
        "ghz_from": "text",
@@ -173620,6 +174464,7 @@ window.ATLAS = {
         "F02",
         "F03",
         "F04",
+        "F13",
         "F05",
         "F06",
         "F07",
@@ -173628,7 +174473,6 @@ window.ATLAS = {
         "F10",
         "F11",
         "F12",
-        "F13",
         "F14",
         "F15"
        ],
@@ -173637,13 +174481,13 @@ window.ATLAS = {
        "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
        "beam": "0.49\" x 0.37\"",
        "evidence": {
-        "page": 2,
+        "page": 3,
         "location": "Sect. 2",
-        "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+        "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
        },
        "audit": {
         "verdict": "exact",
-        "page": 2
+        "page": 3
        },
        "ghz": [
         [
@@ -173663,21 +174507,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "alf-ori": {
@@ -173689,7 +174533,7 @@ window.ATLAS = {
         "µ Cep",
         "VX Sgr"
        ],
-       "facility": "JCMT",
+       "facility": "JCMT (archival data from De Beck et al. 2010)",
        "spectral_coverage": "CO(2-1), CO(3-2), CO(4-3)",
        "sensitivity": "",
        "beam": "19.7\", 13.2\", 10.8\"",
@@ -173724,21 +174568,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 1,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 1
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "mu-cep": {
@@ -173750,7 +174594,7 @@ window.ATLAS = {
         "µ Cep",
         "VX Sgr"
        ],
-       "facility": "JCMT",
+       "facility": "JCMT (archival data from De Beck et al. 2010)",
        "spectral_coverage": "CO(2-1), CO(3-2), CO(4-3)",
        "sensitivity": "",
        "beam": "19.7\", 13.2\", 10.8\"",
@@ -173785,21 +174629,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 1,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 1
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     },
     "vx-sgr": {
@@ -173811,7 +174655,7 @@ window.ATLAS = {
         "µ Cep",
         "VX Sgr"
        ],
-       "facility": "JCMT",
+       "facility": "JCMT (archival data from De Beck et al. 2010)",
        "spectral_coverage": "CO(2-1), CO(3-2), CO(4-3)",
        "sensitivity": "",
        "beam": "19.7\", 13.2\", 10.8\"",
@@ -173846,21 +174690,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 1,
-     "notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+     "notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
      "audit_summary": {
       "exact": 1
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-      "finished": "2026-09-30T22:18:39+00:00",
-      "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe"
+      "finished": "2026-12-11T20:26:02+00:00",
+      "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6"
      }
     }
    },
@@ -173879,7 +174723,7 @@ window.ATLAS = {
    "page": "A50",
    "doi": "10.1051/0004-6361/202347632",
    "arxiv": "2312.03467",
-   "citations": 26,
+   "citations": 27,
    "stars": [
     "kw-sgr",
     "ah-sco",
@@ -173906,14 +174750,14 @@ window.ATLAS = {
         "AH Sco",
         "VX Sgr"
        ],
-       "facility": "ALMA Band 6 (ATOMIUM, 16 tunings, three array configurations)",
+       "facility": "ALMA Band 6 (16 tunings; high, medium and low resolution)",
        "spectral_coverage": "∼213-270 GHz",
-       "sensitivity": "∼ 1-5 mJy per spectral channel (0.9765625 MHz, 1.1-1.4 km s-1)",
+       "sensitivity": "∼ 1-5 mJy per spectral channel",
        "beam": "∼0.02″-0.05″ (high), ∼0.2″-0.5″ (medium), ∼0.8″-1.4″ (low)",
        "evidence": {
         "page": 3,
-        "location": "Sect. 2.1",
-        "quote": "The ATOMIUM ALMA Large Programme covers a frequency range of ∼213-270 GHz in 16 spectral tunings, with a total bandwidth of 27 GHz."
+        "quote": "The ATOMIUM ALMA Large Programme covers a frequency range of ∼213-270 GHz in 16 spectral tunings, with a total bandwidth of 27 GHz.",
+        "location": "Sect. 2.1"
        },
        "audit": {
         "verdict": "exact",
@@ -173932,22 +174776,22 @@ window.ATLAS = {
       }
      ],
      "has_coverage": true,
-     "n_records": 13,
-     "notes": "The paper gives the molecular inventory from ALMA Band 6 (ATOMIUM) for 17 O-rich AGB stars and red supergiants. Records were extracted only for the three RSGs (KW Sgr, AH Sco, VX Sgr), using the detections the paper assigns to them in Fig. 1 and the text, plus the 29Si/30Si ratio from SiS isotopologues in VX Sgr. The AGB stars are outside the atlas scope.",
+     "n_records": 24,
+     "notes": "ATOMIUM ALMA Band 6 (213-270 GHz) molecular inventory of 17 O-rich/S-type AGB stars and red supergiants. Records are given only for the three RSGs (KW Sgr, AH Sco, VX Sgr); the AGB stars are not massive stars. The only quantity extracted is the 29Si/30Si ratio from SiS in VX Sgr.",
      "audit_summary": {
-      "exact": 13
+      "exact": 24
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "3098e395804a75c6538f3350bb9604c95cee022899db4a3cb8b267f7e1aef28e",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "3dd39458310a959cb4cc0d9f316bb38f6993e11b326d3e54b80f1acdb067d5d1",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "d4b4ea9e5a1307c61e2bbca9a8c1a0643675a12b4bea1b23b6036aea8ff94a26",
-      "finished": "2026-09-30T22:19:30+00:00",
-      "conversation_id": "5faca5fc-183a-4b1d-a967-799888615eef"
+      "finished": "2026-12-11T20:27:47+00:00",
+      "conversation_id": "584f835c-104e-4771-8c5a-89649ad38489"
      }
     },
     "ah-sco": {
@@ -173959,14 +174803,14 @@ window.ATLAS = {
         "AH Sco",
         "VX Sgr"
        ],
-       "facility": "ALMA Band 6 (ATOMIUM, 16 tunings, three array configurations)",
+       "facility": "ALMA Band 6 (16 tunings; high, medium and low resolution)",
        "spectral_coverage": "∼213-270 GHz",
-       "sensitivity": "∼ 1-5 mJy per spectral channel (0.9765625 MHz, 1.1-1.4 km s-1)",
+       "sensitivity": "∼ 1-5 mJy per spectral channel",
        "beam": "∼0.02″-0.05″ (high), ∼0.2″-0.5″ (medium), ∼0.8″-1.4″ (low)",
        "evidence": {
         "page": 3,
-        "location": "Sect. 2.1",
-        "quote": "The ATOMIUM ALMA Large Programme covers a frequency range of ∼213-270 GHz in 16 spectral tunings, with a total bandwidth of 27 GHz."
+        "quote": "The ATOMIUM ALMA Large Programme covers a frequency range of ∼213-270 GHz in 16 spectral tunings, with a total bandwidth of 27 GHz.",
+        "location": "Sect. 2.1"
        },
        "audit": {
         "verdict": "exact",
@@ -173985,22 +174829,22 @@ window.ATLAS = {
       }
      ],
      "has_coverage": true,
-     "n_records": 27,
-     "notes": "The paper gives the molecular inventory from ALMA Band 6 (ATOMIUM) for 17 O-rich AGB stars and red supergiants. Records were extracted only for the three RSGs (KW Sgr, AH Sco, VX Sgr), using the detections the paper assigns to them in Fig. 1 and the text, plus the 29Si/30Si ratio from SiS isotopologues in VX Sgr. The AGB stars are outside the atlas scope.",
+     "n_records": 38,
+     "notes": "ATOMIUM ALMA Band 6 (213-270 GHz) molecular inventory of 17 O-rich/S-type AGB stars and red supergiants. Records are given only for the three RSGs (KW Sgr, AH Sco, VX Sgr); the AGB stars are not massive stars. The only quantity extracted is the 29Si/30Si ratio from SiS in VX Sgr.",
      "audit_summary": {
-      "exact": 27
+      "exact": 38
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "3098e395804a75c6538f3350bb9604c95cee022899db4a3cb8b267f7e1aef28e",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "3dd39458310a959cb4cc0d9f316bb38f6993e11b326d3e54b80f1acdb067d5d1",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "d4b4ea9e5a1307c61e2bbca9a8c1a0643675a12b4bea1b23b6036aea8ff94a26",
-      "finished": "2026-09-30T22:19:30+00:00",
-      "conversation_id": "5faca5fc-183a-4b1d-a967-799888615eef"
+      "finished": "2026-12-11T20:27:47+00:00",
+      "conversation_id": "584f835c-104e-4771-8c5a-89649ad38489"
      }
     },
     "vx-sgr": {
@@ -174012,14 +174856,14 @@ window.ATLAS = {
         "AH Sco",
         "VX Sgr"
        ],
-       "facility": "ALMA Band 6 (ATOMIUM, 16 tunings, three array configurations)",
+       "facility": "ALMA Band 6 (16 tunings; high, medium and low resolution)",
        "spectral_coverage": "∼213-270 GHz",
-       "sensitivity": "∼ 1-5 mJy per spectral channel (0.9765625 MHz, 1.1-1.4 km s-1)",
+       "sensitivity": "∼ 1-5 mJy per spectral channel",
        "beam": "∼0.02″-0.05″ (high), ∼0.2″-0.5″ (medium), ∼0.8″-1.4″ (low)",
        "evidence": {
         "page": 3,
-        "location": "Sect. 2.1",
-        "quote": "The ATOMIUM ALMA Large Programme covers a frequency range of ∼213-270 GHz in 16 spectral tunings, with a total bandwidth of 27 GHz."
+        "quote": "The ATOMIUM ALMA Large Programme covers a frequency range of ∼213-270 GHz in 16 spectral tunings, with a total bandwidth of 27 GHz.",
+        "location": "Sect. 2.1"
        },
        "audit": {
         "verdict": "exact",
@@ -174038,27 +174882,27 @@ window.ATLAS = {
       }
      ],
      "has_coverage": true,
-     "n_records": 31,
-     "notes": "The paper gives the molecular inventory from ALMA Band 6 (ATOMIUM) for 17 O-rich AGB stars and red supergiants. Records were extracted only for the three RSGs (KW Sgr, AH Sco, VX Sgr), using the detections the paper assigns to them in Fig. 1 and the text, plus the 29Si/30Si ratio from SiS isotopologues in VX Sgr. The AGB stars are outside the atlas scope.",
+     "n_records": 42,
+     "notes": "ATOMIUM ALMA Band 6 (213-270 GHz) molecular inventory of 17 O-rich/S-type AGB stars and red supergiants. Records are given only for the three RSGs (KW Sgr, AH Sco, VX Sgr); the AGB stars are not massive stars. The only quantity extracted is the 29Si/30Si ratio from SiS in VX Sgr.",
      "audit_summary": {
-      "exact": 31
+      "exact": 42
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "3098e395804a75c6538f3350bb9604c95cee022899db4a3cb8b267f7e1aef28e",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "3dd39458310a959cb4cc0d9f316bb38f6993e11b326d3e54b80f1acdb067d5d1",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "d4b4ea9e5a1307c61e2bbca9a8c1a0643675a12b4bea1b23b6036aea8ff94a26",
-      "finished": "2026-09-30T22:19:30+00:00",
-      "conversation_id": "5faca5fc-183a-4b1d-a967-799888615eef"
+      "finished": "2026-12-11T20:27:47+00:00",
+      "conversation_id": "584f835c-104e-4771-8c5a-89649ad38489"
      }
     }
    },
    "extraction_status": "done",
-   "n_records": 71
+   "n_records": 104
   },
   {
    "bibcode": "2024A&A...683A..19G",
@@ -174104,7 +174948,7 @@ window.ATLAS = {
         "CK Car",
         "V460 Car"
        ],
-       "facility": "VLTI/GRAVITY K band (HIGH resolution R~4000)",
+       "facility": "VLTI/GRAVITY K band",
        "spectral_coverage": "1.8 < λ < 2.4µm",
        "sensitivity": "",
        "beam": "",
@@ -174136,7 +174980,7 @@ window.ATLAS = {
         "CK Car",
         "V460 Car"
        ],
-       "facility": "VLTI/MATISSE L and M bands (GRA4MAT, MED R~500)",
+       "facility": "VLTI/MATISSE L and M bands (GRA4MAT)",
        "spectral_coverage": "2.8 < λ < 5µm",
        "sensitivity": "",
        "beam": "",
@@ -174195,21 +175039,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 3,
-     "notes": "The paper uses VLTI GRAVITY (K band), MATISSE (L, M and N bands) and archival AMBER (KW Sgr) spectro-interferometry of five RSGs, fitted with a MARCS+wind model. From the extended atmospheric (MOLsphere) layers, CO, H2O and SiO were extracted per target. No column densities or temperatures are derived for individual species, so the records carry no quantities; only the mass-loss rates and adopted model parameters are recorded as stellar parameters.",
+     "notes": "The paper uses VLTI/GRAVITY (K band), VLTI/MATISSE (L, M and N bands) and archival AMBER K-band data to study five RSGs. It models them with MARCS plus a wind. Extended CO, H2O and SiO layers are recorded for each target; the paper gives no column densities or abundances, so the records carry no quantities.",
      "audit_summary": {
       "exact": 3
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "0afb9707574cea5e6c2c27b15018af4686d2a82e5cebf6440ab7df7c78f41908",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "6768e8e71a7b0fac7d9f781961b74a841fa780f41942d72f8f32b5b75b68f773",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "d74abacd0f71518a7fba07ba498c36a8e8dd5ab3344e0e0feaec5eba81f1e183",
-      "finished": "2026-09-30T22:15:57+00:00",
-      "conversation_id": "3c96425e-6008-4c63-9457-6587d88672d0"
+      "finished": "2026-12-11T20:24:11+00:00",
+      "conversation_id": "d1802d70-f0e3-4c88-992c-7697c6ee4f9a"
      }
     },
     "kw-sgr": {
@@ -174223,7 +175067,7 @@ window.ATLAS = {
         "CK Car",
         "V460 Car"
        ],
-       "facility": "VLTI/MATISSE L and M bands (GRA4MAT, MED R~500)",
+       "facility": "VLTI/MATISSE L and M bands (GRA4MAT)",
        "spectral_coverage": "2.8 < λ < 5µm",
        "sensitivity": "",
        "beam": "",
@@ -174283,7 +175127,7 @@ window.ATLAS = {
        "targets": [
         "KW Sgr"
        ],
-       "facility": "VLTI/AMBER K band (medium resolution R~1500, archival)",
+       "facility": "VLTI/AMBER K band (archival)",
        "spectral_coverage": "K - 2.1 µm and K - 2.3 µm bands",
        "sensitivity": "",
        "beam": "",
@@ -174314,21 +175158,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 3,
-     "notes": "The paper uses VLTI GRAVITY (K band), MATISSE (L, M and N bands) and archival AMBER (KW Sgr) spectro-interferometry of five RSGs, fitted with a MARCS+wind model. From the extended atmospheric (MOLsphere) layers, CO, H2O and SiO were extracted per target. No column densities or temperatures are derived for individual species, so the records carry no quantities; only the mass-loss rates and adopted model parameters are recorded as stellar parameters.",
+     "notes": "The paper uses VLTI/GRAVITY (K band), VLTI/MATISSE (L, M and N bands) and archival AMBER K-band data to study five RSGs. It models them with MARCS plus a wind. Extended CO, H2O and SiO layers are recorded for each target; the paper gives no column densities or abundances, so the records carry no quantities.",
      "audit_summary": {
       "exact": 3
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "0afb9707574cea5e6c2c27b15018af4686d2a82e5cebf6440ab7df7c78f41908",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "6768e8e71a7b0fac7d9f781961b74a841fa780f41942d72f8f32b5b75b68f773",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "d74abacd0f71518a7fba07ba498c36a8e8dd5ab3344e0e0feaec5eba81f1e183",
-      "finished": "2026-09-30T22:15:57+00:00",
-      "conversation_id": "3c96425e-6008-4c63-9457-6587d88672d0"
+      "finished": "2026-12-11T20:24:11+00:00",
+      "conversation_id": "d1802d70-f0e3-4c88-992c-7697c6ee4f9a"
      }
     },
     "v602-car": {
@@ -174341,7 +175185,7 @@ window.ATLAS = {
         "CK Car",
         "V460 Car"
        ],
-       "facility": "VLTI/GRAVITY K band (HIGH resolution R~4000)",
+       "facility": "VLTI/GRAVITY K band",
        "spectral_coverage": "1.8 < λ < 2.4µm",
        "sensitivity": "",
        "beam": "",
@@ -174373,7 +175217,7 @@ window.ATLAS = {
         "CK Car",
         "V460 Car"
        ],
-       "facility": "VLTI/MATISSE L and M bands (GRA4MAT, MED R~500)",
+       "facility": "VLTI/MATISSE L and M bands (GRA4MAT)",
        "spectral_coverage": "2.8 < λ < 5µm",
        "sensitivity": "",
        "beam": "",
@@ -174432,21 +175276,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 3,
-     "notes": "The paper uses VLTI GRAVITY (K band), MATISSE (L, M and N bands) and archival AMBER (KW Sgr) spectro-interferometry of five RSGs, fitted with a MARCS+wind model. From the extended atmospheric (MOLsphere) layers, CO, H2O and SiO were extracted per target. No column densities or temperatures are derived for individual species, so the records carry no quantities; only the mass-loss rates and adopted model parameters are recorded as stellar parameters.",
+     "notes": "The paper uses VLTI/GRAVITY (K band), VLTI/MATISSE (L, M and N bands) and archival AMBER K-band data to study five RSGs. It models them with MARCS plus a wind. Extended CO, H2O and SiO layers are recorded for each target; the paper gives no column densities or abundances, so the records carry no quantities.",
      "audit_summary": {
       "exact": 3
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "0afb9707574cea5e6c2c27b15018af4686d2a82e5cebf6440ab7df7c78f41908",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "6768e8e71a7b0fac7d9f781961b74a841fa780f41942d72f8f32b5b75b68f773",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "d74abacd0f71518a7fba07ba498c36a8e8dd5ab3344e0e0feaec5eba81f1e183",
-      "finished": "2026-09-30T22:15:57+00:00",
-      "conversation_id": "3c96425e-6008-4c63-9457-6587d88672d0"
+      "finished": "2026-12-11T20:24:11+00:00",
+      "conversation_id": "d1802d70-f0e3-4c88-992c-7697c6ee4f9a"
      }
     },
     "ck-car": {
@@ -174459,7 +175303,7 @@ window.ATLAS = {
         "CK Car",
         "V460 Car"
        ],
-       "facility": "VLTI/GRAVITY K band (HIGH resolution R~4000)",
+       "facility": "VLTI/GRAVITY K band",
        "spectral_coverage": "1.8 < λ < 2.4µm",
        "sensitivity": "",
        "beam": "",
@@ -174491,7 +175335,7 @@ window.ATLAS = {
         "CK Car",
         "V460 Car"
        ],
-       "facility": "VLTI/MATISSE L and M bands (GRA4MAT, MED R~500)",
+       "facility": "VLTI/MATISSE L and M bands (GRA4MAT)",
        "spectral_coverage": "2.8 < λ < 5µm",
        "sensitivity": "",
        "beam": "",
@@ -174550,21 +175394,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 3,
-     "notes": "The paper uses VLTI GRAVITY (K band), MATISSE (L, M and N bands) and archival AMBER (KW Sgr) spectro-interferometry of five RSGs, fitted with a MARCS+wind model. From the extended atmospheric (MOLsphere) layers, CO, H2O and SiO were extracted per target. No column densities or temperatures are derived for individual species, so the records carry no quantities; only the mass-loss rates and adopted model parameters are recorded as stellar parameters.",
+     "notes": "The paper uses VLTI/GRAVITY (K band), VLTI/MATISSE (L, M and N bands) and archival AMBER K-band data to study five RSGs. It models them with MARCS plus a wind. Extended CO, H2O and SiO layers are recorded for each target; the paper gives no column densities or abundances, so the records carry no quantities.",
      "audit_summary": {
       "exact": 3
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "0afb9707574cea5e6c2c27b15018af4686d2a82e5cebf6440ab7df7c78f41908",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "6768e8e71a7b0fac7d9f781961b74a841fa780f41942d72f8f32b5b75b68f773",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "d74abacd0f71518a7fba07ba498c36a8e8dd5ab3344e0e0feaec5eba81f1e183",
-      "finished": "2026-09-30T22:15:57+00:00",
-      "conversation_id": "3c96425e-6008-4c63-9457-6587d88672d0"
+      "finished": "2026-12-11T20:24:11+00:00",
+      "conversation_id": "d1802d70-f0e3-4c88-992c-7697c6ee4f9a"
      }
     },
     "v460-car": {
@@ -174577,7 +175421,7 @@ window.ATLAS = {
         "CK Car",
         "V460 Car"
        ],
-       "facility": "VLTI/GRAVITY K band (HIGH resolution R~4000)",
+       "facility": "VLTI/GRAVITY K band",
        "spectral_coverage": "1.8 < λ < 2.4µm",
        "sensitivity": "",
        "beam": "",
@@ -174609,7 +175453,7 @@ window.ATLAS = {
         "CK Car",
         "V460 Car"
        ],
-       "facility": "VLTI/MATISSE L and M bands (GRA4MAT, MED R~500)",
+       "facility": "VLTI/MATISSE L and M bands (GRA4MAT)",
        "spectral_coverage": "2.8 < λ < 5µm",
        "sensitivity": "",
        "beam": "",
@@ -174668,21 +175512,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 3,
-     "notes": "The paper uses VLTI GRAVITY (K band), MATISSE (L, M and N bands) and archival AMBER (KW Sgr) spectro-interferometry of five RSGs, fitted with a MARCS+wind model. From the extended atmospheric (MOLsphere) layers, CO, H2O and SiO were extracted per target. No column densities or temperatures are derived for individual species, so the records carry no quantities; only the mass-loss rates and adopted model parameters are recorded as stellar parameters.",
+     "notes": "The paper uses VLTI/GRAVITY (K band), VLTI/MATISSE (L, M and N bands) and archival AMBER K-band data to study five RSGs. It models them with MARCS plus a wind. Extended CO, H2O and SiO layers are recorded for each target; the paper gives no column densities or abundances, so the records carry no quantities.",
      "audit_summary": {
       "exact": 3
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "0afb9707574cea5e6c2c27b15018af4686d2a82e5cebf6440ab7df7c78f41908",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "6768e8e71a7b0fac7d9f781961b74a841fa780f41942d72f8f32b5b75b68f773",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "d74abacd0f71518a7fba07ba498c36a8e8dd5ab3344e0e0feaec5eba81f1e183",
-      "finished": "2026-09-30T22:15:57+00:00",
-      "conversation_id": "3c96425e-6008-4c63-9457-6587d88672d0"
+      "finished": "2026-12-11T20:24:11+00:00",
+      "conversation_id": "d1802d70-f0e3-4c88-992c-7697c6ee4f9a"
      }
     }
    },
@@ -174805,8 +175649,8 @@ window.ATLAS = {
        ],
        "facility": "ALMA Band 6 (12CO J=2-1 cube)",
        "spectral_coverage": "12CO J=2-1, center 230.513 GHz, VLSR -58.74 to +140.63 km s-1",
-       "sensitivity": "σrms 0.9 mJy per 1.27 km s-1 channel",
-       "beam": "265×251 mas 11◦",
+       "sensitivity": "0.9 mJy per 1.27 km s-1 channel",
+       "beam": "265×251 mas, 11°",
        "evidence": {
         "page": 18,
         "location": "Table A1",
@@ -174833,8 +175677,8 @@ window.ATLAS = {
        ],
        "facility": "ALMA Band 6 (13CO J=2-1 cube)",
        "spectral_coverage": "13CO J=2-1, center 220.379 GHz, VLSR -68.58 to +121.38 km s-1",
-       "sensitivity": "σrms 1.0 mJy per 1.33 km s-1 channel",
-       "beam": "257×241 mas 11◦",
+       "sensitivity": "1.0 mJy per 1.33 km s-1 channel",
+       "beam": "257×241 mas, 11°",
        "evidence": {
         "page": 18,
         "location": "Table A1",
@@ -174858,21 +175702,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper uses ALMA Band 6 continuum images and 12CO and 13CO J=2-1 cubes of VY CMa to study the proper motions, CO kinematics and masses of four dusty clumps, and the opaque outer CO ejecta. There are records for 12CO and 13CO only. HCN cubes are mentioned but no HCN results are given, and the 12C/13C ratios are cited from Paper I, so neither was extracted.",
+     "notes": "The paper uses ALMA Band 6 continuum images and 12CO/13CO J=2-1 cubes to study the proper motions, line-of-sight velocities, ages and masses of four dusty clumps near VY CMa, and an opaque 12CO outer shell. 12CO and 13CO are the only molecular records; HCN cubes are only mentioned as made, with no results. No molecular column densities or abundances are derived.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "6d4a0eb56ba19c1765fffa442001afb77658b1a85b979d719f613af7e10d6c26",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "a1752cddf91e01e394d1fd74949af5ae2b4b15988e72ba90d45705ed1664496b",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "089b869338d11ecbf50ffa2e418ad17d1f1bffbe3357781a7c01beb923fa1988",
-      "finished": "2026-09-30T22:18:05+00:00",
-      "conversation_id": "ba76a39e-3855-4523-9fa9-236802fe59a4"
+      "finished": "2026-12-11T20:24:50+00:00",
+      "conversation_id": "6566108e-79af-47c0-bd69-ddf0b5b5beff"
      }
     }
    },
@@ -174891,7 +175735,7 @@ window.ATLAS = {
    "page": "53",
    "doi": "10.3847/1538-3881/ad5005",
    "arxiv": null,
-   "citations": 2,
+   "citations": 3,
    "stars": [
     "vx-sgr"
    ],
@@ -175093,7 +175937,7 @@ window.ATLAS = {
    "page": "L43",
    "doi": "10.3847/2041-8213/ad6660",
    "arxiv": null,
-   "citations": 5,
+   "citations": 6,
    "stars": [
     "vy-cma"
    ],
@@ -175115,7 +175959,7 @@ window.ATLAS = {
         "VY CMa"
        ],
        "facility": "ALMA Band 6 (two configurations) combined with ARO SMT",
-       "spectral_coverage": "216.0–269.3 GHz",
+       "spectral_coverage": "216.0 and 269.3 GHz",
        "sensitivity": "off-source rms noise per channel <1mJy",
        "beam": "0.2\" and 1.5\"",
        "evidence": {
@@ -175130,6 +175974,10 @@ window.ATLAS = {
        "ghz": [
         [
          216.0,
+         216.0
+        ],
+        [
+         269.3,
          269.3
         ]
        ],
@@ -175141,27 +175989,27 @@ window.ATLAS = {
       }
      ],
      "has_coverage": true,
-     "n_records": 6,
-     "notes": "The paper combines ALMA Band 6 images with ARO SMT data to map PO and PN (plus NS and SiO) in the VY CMa envelope, and derives ESCAPADE non-LTE abundances for PO and PN. PN is split into two records, because the paper assigns the star-centred spherical emission (LTE chemistry) and the SW Fan/cloudlet emission (shock formation) different origins; HCN and the 12C/13C ratio are cited from Singh et al. 2023, so they are not extracted.",
+     "n_records": 5,
+     "notes": "ALMA Band 6 images combined with ARO SMT data of PO, PN, NS and SiO toward VY CMa, with abundances for PO and PN from ESCAPADE non-LTE modelling. Na37Cl appears only as a blend in the PO f line. HCN, the 12C/13C ratio, NH3 and H2O masers are cited from other works and were not extracted.",
      "audit_summary": {
-      "exact": 6
+      "exact": 5
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "4a28ed9a4a2c1993d3d678b7ee73870255deae9d98700d9bb265371a7f2e88ec",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "4dfee5801931468adf33f89ad879a20394a03c6c228289c59b2676b2a68ab5a9",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "d3e44e9f227f3a4a643e3af940708ed61c472d184df476ee77f4f17819193b4a",
-      "finished": "2026-09-30T22:19:10+00:00",
-      "conversation_id": "9ab60ddc-c500-4456-ae3c-7680a36a2655"
+      "finished": "2026-12-11T20:25:28+00:00",
+      "conversation_id": "7e869668-dd9d-46f7-aec6-865746308850"
      }
     }
    },
    "extraction_status": "done",
-   "n_records": 6
+   "n_records": 5
   },
   {
    "bibcode": "2024ApJ...974..113A",
@@ -175196,10 +176044,10 @@ window.ATLAS = {
        "targets": [
         "ρ Cas"
        ],
-       "facility": "CHARA MYSTIC K-band (R=278)",
+       "facility": "CHARA MYSTIC K-band (R = 278)",
        "spectral_coverage": "2.00 - 2.38 µm",
        "sensitivity": "",
-       "beam": "~0.6 mas",
+       "beam": "λ/2B ∼ 0.6 mas",
        "evidence": {
         "page": 5,
         "location": "Sect. 2",
@@ -175223,21 +176071,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 1,
-     "notes": "CHARA MIRC-X (H-band) and MYSTIC (K-band) interferometric imaging of the yellow hypergiant ρ Cas. CO first-overtone bandhead emission (2.3–2.38 µm) is detected and imaged as an extended circumstellar envelope, so one CO record is extracted; the H-band continuum data carry no molecular information.",
+     "notes": "The paper reports CHARA MIRC-X (H-band) and MYSTIC (K-band) interferometric imaging of ρ Cas. CO first-overtone bandhead emission at 2.3–2.38 µm is detected, and images made in these lines show an extended circumstellar CO envelope 2.91 mas across. No other molecules are reported, so CO is the only record.",
      "audit_summary": {
       "exact": 1
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "10f323d17dfa0731e8b67400495da2af5eb066ebe8801951ca8bbd53675de72d",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "10a5f04db1923f545dfb3404034359fad77b3cf09521d6d8461fa33837a2a0b2",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "be4e80ef4d82f74e8d23bd36b6e71548f322e262b9ca3171fdfffa0b4b01a264",
-      "finished": "2026-09-30T22:20:12+00:00",
-      "conversation_id": "70e25763-ceca-4173-8e84-59e02fe487dc"
+      "finished": "2026-12-11T20:26:00+00:00",
+      "conversation_id": "20bb36a9-d075-4254-8a7f-41fb9e827f1e"
      }
     }
    },
@@ -175277,18 +176125,18 @@ window.ATLAS = {
        "targets": [
         "Betelgeuse"
        ],
-       "facility": "VLTI/MATISSE L-band (R≈500)",
-       "spectral_coverage": "3.98-4.15 𝜇m",
+       "facility": "VLTI/MATISSE L-band (medium resolution, R≈500)",
+       "spectral_coverage": "3.98 to 4.15 𝜇m",
        "sensitivity": "",
-       "beam": "≈ 4 mas",
+       "beam": "≈ 4 mas (equivalent circular interferometric beam)",
        "evidence": {
-        "page": 3,
-        "location": "Sect. 3",
-        "quote": "Figure 1 top panel shows a comparison between the three epochs of the Betelgeuse spectrum in the 3.98-4.15 𝜇m range."
+        "page": 1,
+        "location": "Abstract",
+        "quote": "We present data in the 3.98 to 4.15 𝜇m range to cover SiO spectral features molecules as well as adjacent continuum."
        },
        "audit": {
         "verdict": "exact",
-        "page": 3
+        "page": 1
        },
        "ghz": [
         [
@@ -175304,21 +176152,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 1,
-     "notes": "The paper presents VLTI/MATISSE L-band (3.98–4.15 µm) spectro-interferometry and reconstructed images of Betelgeuse before, during and after the Great Dimming. It extracts one record: first-overtone SiO absorption in a layer above the photosphere. No column densities or temperatures are derived; the only SiO result is an optical-depth map, which is not a supported quantity kind.",
+     "notes": "The paper uses VLTI/MATISSE L-band spectro-interferometry and image reconstruction of Betelgeuse before, during and after the Great Dimming. It detects SiO first-overtone absorption from a layer about 2 mas above the photosphere. Only one SiO record was extracted, with no quantities: the paper gives only relative opacity variations and no column densities or temperatures.",
      "audit_summary": {
       "exact": 1
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "70df17ec94d1ba5697b2913f9ed64278c7758d248a11f7cb734febbb41a64484",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "03c972f4451ee66d8fb5692b966c9e9ccd414ea086602fcb7e01d9c6ed5fd15c",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "d70e4aa8c556e79fc574ec9f518dabb834d19ec8817c4847a89e6f1d53450596",
-      "finished": "2026-09-30T22:20:10+00:00",
-      "conversation_id": "617eccee-64b0-4bfc-a3c5-72b1164fbc3e"
+      "finished": "2026-12-11T20:26:29+00:00",
+      "conversation_id": "5b5e845e-80db-40a8-ad46-7a1910a076c8"
      }
     }
    },
@@ -175358,14 +176206,14 @@ window.ATLAS = {
        "targets": [
         "NML Cyg"
        ],
-       "facility": "NOEMA 1.3 mm (lower sideband)",
-       "spectral_coverage": "214.4 - 222.6GHz",
-       "sensitivity": "2mJy at 3kms -1 resolution (0.4\" aperture)",
-       "beam": "420 × 310 mas",
+       "facility": "NOEMA 230 GHz (LSB+USB)",
+       "spectral_coverage": "214.4 - 222.6GHz (LSB) and 229.6 - 237.8 GHz (USB)",
+       "sensitivity": "2mJy at 3kms -1 resolution (0.4\" aperture spectra)",
+       "beam": "420 × 310 mas (LSB), 384 × 274 mas (USB)",
        "evidence": {
         "page": 2,
         "location": "Sect. 2",
-        "quote": "The observations were obtained with a local oscillator frequency of 226.013GHz resulting in measurements of the lower sideband (LSB) at 214.4 - 222.6GHz"
+        "quote": "The observations were obtained with a local oscillator frequency of 226.013GHz resulting in measurements of the lower sideband (LSB) at 214.4 - 222.6GHz and the upper sideband (USB) at 229.6 - 237.8 GHz."
        },
        "audit": {
         "verdict": "exact",
@@ -175375,31 +176223,7 @@ window.ATLAS = {
         [
          214.4,
          222.6
-        ]
-       ],
-       "ghz_from": "text",
-       "telescopes": [
-        "NOEMA / PdBI"
-       ]
-      },
-      {
-       "targets": [
-        "NML Cyg"
-       ],
-       "facility": "NOEMA 1.3 mm (upper sideband)",
-       "spectral_coverage": "229.6 - 237.8 GHz",
-       "sensitivity": "2mJy at 3kms -1 resolution (0.4\" aperture)",
-       "beam": "384 × 274 mas",
-       "evidence": {
-        "page": 2,
-        "location": "Sect. 2",
-        "quote": "the upper sideband (USB) at 229.6 - 237.8 GHz. Both LSB and USB were observed at a spectral resolution of 2MHz, corresponding to a velocity resolution of ∼3 km s -1 ."
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 2
-       },
-       "ghz": [
+        ],
         [
          229.6,
          237.8
@@ -175414,8 +176238,8 @@ window.ATLAS = {
        "targets": [
         "NML Cyg"
        ],
-       "facility": "IRAM 30m OTF map (short spacings)",
-       "spectral_coverage": "CO, 13CO, SO2, and SO lines",
+       "facility": "IRAM 30m on-the-fly map (short spacings)",
+       "spectral_coverage": "CO, 13 CO, SO2, and SO lines",
        "sensitivity": "",
        "beam": "",
        "evidence": {
@@ -175436,21 +176260,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 25,
-     "notes": "NOEMA 1.3 mm observations (LSB 214.4–222.6 GHz, USB 229.6–237.8 GHz), with IRAM 30m short spacings for CO, 13CO, SO and SO2, of the RSG NML Cyg. The paper maps CO, SiO, SO, SO2 and H2S; the other identified species are taken from the line labels of Fig. A.1. The paper derives no column densities for any species; only an assumed CO abundance is recorded.",
+     "notes": "The paper presents NOEMA 230 GHz observations of the red supergiant NML Cyg, combined with IRAM 30m short-spacing data for CO, 13CO, SO and SO2. It maps the dust continuum and the CO, SiO, SO, SO2 and H2S emission, and identifies about 25 species and isotopologues in the line labels of the spectra. Records were extracted for every identified species. The paper derives no molecular column densities, abundances or temperatures.",
      "audit_summary": {
       "exact": 25
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "db0c42677908ae0306da22a3ec5e52490189facaeb3f7668f0cd7a5fd488df2b",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "68f4b4e69b3739fb5866ee518ee37390740fc1beef0b207411ea07bbb1af7428",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "e2ec51cf2f417b0c82f784ee9057007fd6dbd0d61a8ec803602083f1733b2177",
-      "finished": "2026-09-30T22:00:04+00:00",
-      "conversation_id": "437331ed-5d5b-4bd4-b86d-2569c5622b6a"
+      "finished": "2026-12-11T20:29:09+00:00",
+      "conversation_id": "61d0482d-cde2-4df3-9b45-333ac01ac01c"
      }
     }
    },
@@ -175491,9 +176315,9 @@ window.ATLAS = {
         "DFK 52"
        ],
        "facility": "ALMA 12m array Band 6",
-       "spectral_coverage": "214 - 233GHz",
-       "sensitivity": "1mJy/beam for spectral line data",
-       "beam": "0.35\"",
+       "spectral_coverage": "214 - 233GHz (12 CO J = 2 - 1, SiO J = 5 - 4)",
+       "sensitivity": "1mJy/beam for spectral line data; spectral resolution 1.27 kms -1",
+       "beam": "0.35\" at 230GHz",
        "evidence": {
         "page": 1,
         "location": "Sect. 2",
@@ -175519,7 +176343,7 @@ window.ATLAS = {
         "DFK 52"
        ],
        "facility": "ALMA ACA Band 6",
-       "spectral_coverage": "214 - 233GHz (same as 12m data) plus 13CO J = 2 - 1 at 220.399GHz",
+       "spectral_coverage": "same as 12m data plus 13 CO J = 2 - 1 at 220.399GHz",
        "sensitivity": "1mJy/beam for spectral line data",
        "beam": "",
        "evidence": {
@@ -175533,10 +176357,6 @@ window.ATLAS = {
        },
        "ghz": [
         [
-         214.0,
-         233.0
-        ],
-        [
          220.399,
          220.399
         ]
@@ -175549,21 +176369,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 3,
-     "notes": "ALMA 12m and ACA Band 6 observations of the red supergiant DFK 52 in RSGC2 detect circumstellar 12CO J=2-1, 13CO J=2-1 and SiO J=5-4. The 12CO emission is modelled with LIME as a detached equatorial component plus a slow spherical wind. Records were extracted for all three species; ISM-contaminated CO channels were excluded by the authors.",
+     "notes": "ALMA 12m and ACA Band 6 observations of the RSG DFK 52 in RSGC2 reveal a very extended, complex CO outflow and compact SiO emission; a LIME two-component model gives an equatorial mass and present-day mass-loss rate. Records extracted for 12CO, 13CO and SiO; ISM CO contamination excluded.",
      "audit_summary": {
       "exact": 3
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "5afe1829bfbf0d3742bd0433be03f91dfcf6abe1e7a53910a8060e7d2ff2254a",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "4949badafc10d415ae2eed3c5a3b99c6f0afb3478fc291ebefc4c29e08e89a02",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "1fc4c8e057a1e6779047d55580bae13d8107d8c1a739a4b9284bcd784ac7a3d2",
-      "finished": "2026-09-30T21:59:27+00:00",
-      "conversation_id": "6774342e-5b48-4c2f-b1cc-c4d9cac53e71"
+      "finished": "2026-12-11T20:28:55+00:00",
+      "conversation_id": "cd7c60a7-6220-4240-ac6c-837b276f2645"
      }
     }
    },
@@ -175582,7 +176402,7 @@ window.ATLAS = {
    "page": "230",
    "doi": "10.3847/1538-3881/adbbf1",
    "arxiv": "2503.01995",
-   "citations": 5,
+   "citations": 6,
    "stars": [
     "vy-cma"
    ],
@@ -175668,7 +176488,7 @@ window.ATLAS = {
     "hd-144812"
    ],
    "target_ids": {
-    "HD 144812": "hd-144812"
+    "HD144812": "hd-144812"
    },
    "search_year": 2025,
    "control": false,
@@ -175682,11 +176502,11 @@ window.ATLAS = {
      "observations": [
       {
        "targets": [
-        "HD 144812"
+        "HD144812"
        ],
        "facility": "Gemini South IGRINS (H and K band)",
        "spectral_coverage": "1.45 - 2.45 𝜇m",
-       "sensitivity": "mean S/N 150",
+       "sensitivity": "mean signal-to-noise 150",
        "beam": "",
        "evidence": {
         "page": 2,
@@ -175711,21 +176531,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper uses Gemini-South/IGRINS H- and K-band spectroscopy of the yellow supergiant HD 144812 and detects first-overtone 12CO and 13CO band-head emission, which an LTE disk/ring model fits with T_CO = 3500 K, N_CO = 8e20 cm^-2 and 12C/13C = 2.5. There are two records, one for 12CO and one for 13CO; atomic lines were not extracted.",
+     "notes": "The paper presents Gemini South/IGRINS H- and K-band spectra of the yellow supergiant HD 144812. It detects 12CO and 13CO first-overtone band-head emission and fits it with an LTE disk/ring model, giving the temperature, the CO column density and 12C/13C. The archival imaging provides no molecular data.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "b5a046816cd3d5cba58eaeb4d77c43a783d386d968b287deadb4bfc65be748cd",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "061f2170b6548db26cec1a666aa680103ef0ddf1907b1733c537d7b01bc66ff4",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "75e7913e0eea8eb852a35ec10de4342731a3f97c2b7e9bae1710cf4b18a8dcd0",
-      "finished": "2026-09-30T21:58:49+00:00",
-      "conversation_id": "7594cd45-14f6-491f-9ccf-b486dd7c9f96"
+      "finished": "2026-12-11T20:28:25+00:00",
+      "conversation_id": "06133e88-4dcd-4d60-8f0d-98e218e55da2"
      }
     }
    },
@@ -175748,14 +176568,12 @@ window.ATLAS = {
    "stars": [
     "ba-1-558",
     "wb92a-895",
-    "lggs-j004229-87+410551-8",
-    "ba-1-621"
+    "lggs-j004229-87+410551-8"
    ],
    "target_ids": {
     "J004320.97+414039.6": "ba-1-558",
     "J004621.08+421308.2": "wb92a-895",
-    "J004229.87+410551.8": "lggs-j004229-87+410551-8",
-    "J004415.00+420156.2": "ba-1-621"
+    "J004229.87+410551.8": "lggs-j004229-87+410551-8"
    },
    "search_year": 2025,
    "control": false,
@@ -175771,12 +176589,11 @@ window.ATLAS = {
        "targets": [
         "J004320.97+414039.6",
         "J004621.08+421308.2",
-        "J004229.87+410551.8",
-        "J004415.00+420156.2"
+        "J004229.87+410551.8"
        ],
        "facility": "Gemini North GNIRS K-band (R~5900)",
-       "spectral_coverage": "2.2 𝜇m - 2.4 𝜇m",
-       "sensitivity": "S/N 16-90 depending on target",
+       "spectral_coverage": "2.2 µm - 2.4 µm",
+       "sensitivity": "S/N 16 (J004320.97+414039.6), 52 (J004621.08+421308.2), 33 (J004229.87+410551.8)",
        "beam": "slit width 0.3\"",
        "evidence": {
         "page": 2,
@@ -175801,21 +176618,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper presents GNIRS K-band spectra (2.2–2.4 µm) of six evolved massive stars in M31 and M33. It detects CO band emission from circumstellar rings around two B[e]SGs in M31 and models it in LTE (temperature, column density, 12CO/13CO), so records were extracted for these two stars. It also reports that CO emission is absent in J004229.87+410551.8 and J004415.00+420156.2, which gives two non-detection records. The CO absorption in J013242.26+302114.1 is photospheric (from a red supergiant) and was not extracted.",
+     "notes": "GNIRS K-band (2.2–2.4 µm) spectra of six evolved massive stars in M31/M33. Two B[e]SGs show circumstellar 12CO/13CO band emission, which was modelled with an LTE rotating-ring model. The paper explicitly states that CO is absent in the featureless spectrum of J004229.87+410551.8. The CO absorption in J013242.26+302114.1 is photospheric (from the RSG) and Pfund lines are atomic, so neither was extracted.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "6802cc5384ee17c5c4aa1db6bd931ca9f8bc417e4f9987563980bd529b248d8e",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "36c776a9c914cf91f970a54cf61ef8ac72101276b465ef5b2db25a61a9546993",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "06291ec75c421bcb441dc036295ec2d12176e9f5200b4adc68e89ad55ac77848",
-      "finished": "2026-09-30T21:59:45+00:00",
-      "conversation_id": "ff195ded-23bb-4831-99bc-0b521da7f205"
+      "finished": "2026-12-11T20:29:51+00:00",
+      "conversation_id": "ed18913c-2ab7-42d3-ad20-6847127d8326"
      }
     },
     "wb92a-895": {
@@ -175825,12 +176642,11 @@ window.ATLAS = {
        "targets": [
         "J004320.97+414039.6",
         "J004621.08+421308.2",
-        "J004229.87+410551.8",
-        "J004415.00+420156.2"
+        "J004229.87+410551.8"
        ],
        "facility": "Gemini North GNIRS K-band (R~5900)",
-       "spectral_coverage": "2.2 𝜇m - 2.4 𝜇m",
-       "sensitivity": "S/N 16-90 depending on target",
+       "spectral_coverage": "2.2 µm - 2.4 µm",
+       "sensitivity": "S/N 16 (J004320.97+414039.6), 52 (J004621.08+421308.2), 33 (J004229.87+410551.8)",
        "beam": "slit width 0.3\"",
        "evidence": {
         "page": 2,
@@ -175855,21 +176671,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 2,
-     "notes": "The paper presents GNIRS K-band spectra (2.2–2.4 µm) of six evolved massive stars in M31 and M33. It detects CO band emission from circumstellar rings around two B[e]SGs in M31 and models it in LTE (temperature, column density, 12CO/13CO), so records were extracted for these two stars. It also reports that CO emission is absent in J004229.87+410551.8 and J004415.00+420156.2, which gives two non-detection records. The CO absorption in J013242.26+302114.1 is photospheric (from a red supergiant) and was not extracted.",
+     "notes": "GNIRS K-band (2.2–2.4 µm) spectra of six evolved massive stars in M31/M33. Two B[e]SGs show circumstellar 12CO/13CO band emission, which was modelled with an LTE rotating-ring model. The paper explicitly states that CO is absent in the featureless spectrum of J004229.87+410551.8. The CO absorption in J013242.26+302114.1 is photospheric (from the RSG) and Pfund lines are atomic, so neither was extracted.",
      "audit_summary": {
       "exact": 2
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "6802cc5384ee17c5c4aa1db6bd931ca9f8bc417e4f9987563980bd529b248d8e",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "36c776a9c914cf91f970a54cf61ef8ac72101276b465ef5b2db25a61a9546993",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "06291ec75c421bcb441dc036295ec2d12176e9f5200b4adc68e89ad55ac77848",
-      "finished": "2026-09-30T21:59:45+00:00",
-      "conversation_id": "ff195ded-23bb-4831-99bc-0b521da7f205"
+      "finished": "2026-12-11T20:29:51+00:00",
+      "conversation_id": "ed18913c-2ab7-42d3-ad20-6847127d8326"
      }
     },
     "lggs-j004229-87+410551-8": {
@@ -175879,12 +176695,11 @@ window.ATLAS = {
        "targets": [
         "J004320.97+414039.6",
         "J004621.08+421308.2",
-        "J004229.87+410551.8",
-        "J004415.00+420156.2"
+        "J004229.87+410551.8"
        ],
        "facility": "Gemini North GNIRS K-band (R~5900)",
-       "spectral_coverage": "2.2 𝜇m - 2.4 𝜇m",
-       "sensitivity": "S/N 16-90 depending on target",
+       "spectral_coverage": "2.2 µm - 2.4 µm",
+       "sensitivity": "S/N 16 (J004320.97+414039.6), 52 (J004621.08+421308.2), 33 (J004229.87+410551.8)",
        "beam": "slit width 0.3\"",
        "evidence": {
         "page": 2,
@@ -175909,80 +176724,26 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 1,
-     "notes": "The paper presents GNIRS K-band spectra (2.2–2.4 µm) of six evolved massive stars in M31 and M33. It detects CO band emission from circumstellar rings around two B[e]SGs in M31 and models it in LTE (temperature, column density, 12CO/13CO), so records were extracted for these two stars. It also reports that CO emission is absent in J004229.87+410551.8 and J004415.00+420156.2, which gives two non-detection records. The CO absorption in J013242.26+302114.1 is photospheric (from a red supergiant) and was not extracted.",
+     "notes": "GNIRS K-band (2.2–2.4 µm) spectra of six evolved massive stars in M31/M33. Two B[e]SGs show circumstellar 12CO/13CO band emission, which was modelled with an LTE rotating-ring model. The paper explicitly states that CO is absent in the featureless spectrum of J004229.87+410551.8. The CO absorption in J013242.26+302114.1 is photospheric (from the RSG) and Pfund lines are atomic, so neither was extracted.",
      "audit_summary": {
       "exact": 1
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "6802cc5384ee17c5c4aa1db6bd931ca9f8bc417e4f9987563980bd529b248d8e",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "36c776a9c914cf91f970a54cf61ef8ac72101276b465ef5b2db25a61a9546993",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "06291ec75c421bcb441dc036295ec2d12176e9f5200b4adc68e89ad55ac77848",
-      "finished": "2026-09-30T21:59:45+00:00",
-      "conversation_id": "ff195ded-23bb-4831-99bc-0b521da7f205"
-     }
-    },
-    "ba-1-621": {
-     "status": "done",
-     "observations": [
-      {
-       "targets": [
-        "J004320.97+414039.6",
-        "J004621.08+421308.2",
-        "J004229.87+410551.8",
-        "J004415.00+420156.2"
-       ],
-       "facility": "Gemini North GNIRS K-band (R~5900)",
-       "spectral_coverage": "2.2 𝜇m - 2.4 𝜇m",
-       "sensitivity": "S/N 16-90 depending on target",
-       "beam": "slit width 0.3\"",
-       "evidence": {
-        "page": 2,
-        "location": "Sect. 2",
-        "quote": "the 111 l/mm grating centred at 2.3 𝜇m for a wavelength coverage of 2.2 𝜇m - 2.4 𝜇m"
-       },
-       "audit": {
-        "verdict": "exact",
-        "page": 2
-       },
-       "ghz": [
-        [
-         124913.524,
-         136269.299
-        ]
-       ],
-       "ghz_from": "text",
-       "telescopes": [
-        "Gemini"
-       ]
-      }
-     ],
-     "has_coverage": true,
-     "n_records": 1,
-     "notes": "The paper presents GNIRS K-band spectra (2.2–2.4 µm) of six evolved massive stars in M31 and M33. It detects CO band emission from circumstellar rings around two B[e]SGs in M31 and models it in LTE (temperature, column density, 12CO/13CO), so records were extracted for these two stars. It also reports that CO emission is absent in J004229.87+410551.8 and J004415.00+420156.2, which gives two non-detection records. The CO absorption in J013242.26+302114.1 is photospheric (from a red supergiant) and was not extracted.",
-     "audit_summary": {
-      "exact": 1
-     },
-     "skipped_species": [],
-     "dropped_records": [],
-     "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
-      "model": "claude-opus-5-5",
-      "prompt_sha256": "6802cc5384ee17c5c4aa1db6bd931ca9f8bc417e4f9987563980bd529b248d8e",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
-      "source_sha256": "06291ec75c421bcb441dc036295ec2d12176e9f5200b4adc68e89ad55ac77848",
-      "finished": "2026-09-30T21:59:45+00:00",
-      "conversation_id": "ff195ded-23bb-4831-99bc-0b521da7f205"
+      "finished": "2026-12-11T20:29:51+00:00",
+      "conversation_id": "ed18913c-2ab7-42d3-ad20-6847127d8326"
      }
     }
    },
    "extraction_status": "done",
-   "n_records": 6
+   "n_records": 5
   },
   {
    "bibcode": "2025MNRAS.543.3214A",
@@ -175996,7 +176757,7 @@ window.ATLAS = {
    "page": "3214",
    "doi": "10.1093/mnras/staf1676",
    "arxiv": "2509.23264",
-   "citations": 2,
+   "citations": 3,
    "stars": [
     "wray-16-232"
    ],
@@ -176044,21 +176805,21 @@ window.ATLAS = {
      ],
      "has_coverage": true,
      "n_records": 3,
-     "notes": "The paper reanalyses archival Spitzer IRS low-resolution spectra at three pointings (centre, north and south envelope) of the cLBV WRAY 16-232. It reports C60 and PAH emission in the envelope and H2 pure rotational lines at all pointings. The SALT optical spectra contain only atomic lines and DIBs, so no records were taken from them.",
+     "notes": "The paper reanalyses archival Spitzer IRS low-resolution spectra of the candidate LBV WRAY 16-232, taken at three pointings (centre, north and south envelope). It reports C60 (claimed first detection in an LBV environment), H2 pure rotational lines and PAH bands; no molecular quantities are derived. The SALT optical spectra and photometry contain only atomic and ionic lines.",
      "audit_summary": {
       "exact": 3
      },
      "skipped_species": [],
      "dropped_records": [],
      "provenance": {
-      "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
       "model": "claude-opus-5-5",
-      "prompt_sha256": "6f6426f25bd319d196595aa01f6613b755ea86f0fb242f8cc31d6f8336bd9fee",
-      "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-      "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+      "prompt_sha256": "13d75e118e2659bfb9b11f21a986d433a5596e870275dea32b9eff2fea00c83b",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
       "source_sha256": "b3bf848afa0c9bb81d0a4438c5388ff20eee50e5dc5499e25c5b9f96567052ee",
-      "finished": "2026-09-30T22:00:07+00:00",
-      "conversation_id": "8c3d9684-19ea-4a99-a834-40fab2b3f182"
+      "finished": "2026-12-11T20:29:38+00:00",
+      "conversation_id": "e98c8a91-6a11-4df3-88ec-46f42d885ae8"
      }
     }
    },
@@ -177246,7 +178007,7 @@ window.ATLAS = {
    "page": "stag012",
    "doi": "10.1093/mnras/stag012",
    "arxiv": "2601.02057",
-   "citations": 10,
+   "citations": 11,
    "stars": [
     "woh-g-64"
    ],
@@ -197866,6 +198627,19 @@ window.ATLAS = {
       "location": "Sect. 4.2",
       "quote": "We thus obtain an upper limit of ∼5 for the 12C/13C abundance ratio."
      }
+    },
+    {
+     "kind": "abundance",
+     "value": "5e-4",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "adopted typical value for O-rich medium (input to Loup et al. 1993 mass-loss formula)",
+     "evidence": {
+      "page": 3,
+      "location": "Sect. 4.1",
+      "quote": "A typical value for fco is 510-4 for an oxygen-rich medium, assuming that all C is in form of CO within the photodissociation radius."
+     }
     }
    ],
    "first_detection_claim": false,
@@ -197907,6 +198681,17 @@ window.ATLAS = {
       "quote": {
        "verdict": "exact",
        "page": 4
+      },
+      "in_quote": true
+     },
+     {
+      "value": "5e-4",
+      "tokens": [
+       "5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 3
       },
       "in_quote": true
      }
@@ -236923,6 +237708,20 @@ window.ATLAS = {
       "location": "Sect. 4",
       "quote": "while the [CO]/[ 13 CO] ratio is of order 5"
      }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "40 - 90",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "myXCLASS LTE fit, per velocity component",
+     "components": "4 velocity components (vlsr = -76.2, -8.9, +30.5, +63.5 km s-1)",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3",
+      "quote": "found reasonable fits to all the lines for excitation temperatures of 40, 50, 40, and 90 K, respectively for the four components"
+     }
     }
    ],
    "first_detection_claim": true,
@@ -236987,6 +237786,18 @@ window.ATLAS = {
       "quote": {
        "verdict": "exact",
        "page": 8
+      },
+      "in_quote": true
+     },
+     {
+      "value": "40 - 90",
+      "tokens": [
+       "40",
+       "90"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
       },
       "in_quote": true
      }
@@ -237062,6 +237873,20 @@ window.ATLAS = {
       "location": "Sect. 3",
       "quote": "we find that all the CO and 13 CO lines can be reproduced for an excitation temperature of order 70 K and a source size of order 1′′"
      }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "40 - 90",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "myXCLASS LTE fit, per velocity component",
+     "components": "4 velocity components",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3",
+      "quote": "found reasonable fits to all the lines for excitation temperatures of 40, 50, 40, and 90 K, respectively for the four components"
+     }
     }
    ],
    "first_detection_claim": true,
@@ -237121,6 +237946,18 @@ window.ATLAS = {
       "value": "70",
       "tokens": [
        "70"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "40 - 90",
+      "tokens": [
+       "40",
+       "90"
       ],
       "quote": {
        "verdict": "exact",
@@ -237199,6 +238036,20 @@ window.ATLAS = {
       "location": "Sect. 3",
       "quote": "where the gas is at a temperature of order 70 K"
      }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "40 - 90",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "myXCLASS LTE fit, per velocity component",
+     "components": "4 velocity components",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3",
+      "quote": "found reasonable fits to all the lines for excitation temperatures of 40, 50, 40, and 90 K, respectively for the four components"
+     }
     }
    ],
    "first_detection_claim": true,
@@ -237257,6 +238108,18 @@ window.ATLAS = {
       "value": "70",
       "tokens": [
        "70"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "40 - 90",
+      "tokens": [
+       "40",
+       "90"
       ],
       "quote": {
        "verdict": "exact",
@@ -237335,6 +238198,20 @@ window.ATLAS = {
       "location": "Sect. 3",
       "quote": "where the gas is at a temperature of order 70 K"
      }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "40 - 90",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "myXCLASS LTE fit, per velocity component",
+     "components": "4 velocity components",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3",
+      "quote": "found reasonable fits to all the lines for excitation temperatures of 40, 50, 40, and 90 K, respectively for the four components"
+     }
     }
    ],
    "first_detection_claim": true,
@@ -237393,6 +238270,18 @@ window.ATLAS = {
       "value": "70",
       "tokens": [
        "70"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "40 - 90",
+      "tokens": [
+       "40",
+       "90"
       ],
       "quote": {
        "verdict": "exact",
@@ -237484,6 +238373,20 @@ window.ATLAS = {
       "location": "Sect. 3",
       "quote": "where the gas is at a temperature of order 70 K"
      }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "40 - 90",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "myXCLASS LTE fit, per velocity component",
+     "components": "4 velocity components",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3",
+      "quote": "found reasonable fits to all the lines for excitation temperatures of 40, 50, 40, and 90 K, respectively for the four components"
+     }
     }
    ],
    "first_detection_claim": true,
@@ -237553,6 +238456,18 @@ window.ATLAS = {
       "value": "70",
       "tokens": [
        "70"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "40 - 90",
+      "tokens": [
+       "40",
+       "90"
       ],
       "quote": {
        "verdict": "exact",
@@ -237631,6 +238546,20 @@ window.ATLAS = {
       "location": "Sect. 3",
       "quote": "where the gas is at a temperature of order 70 K"
      }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "40 - 90",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "myXCLASS LTE fit, per velocity component",
+     "components": "4 velocity components",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3",
+      "quote": "found reasonable fits to all the lines for excitation temperatures of 40, 50, 40, and 90 K, respectively for the four components"
+     }
     }
    ],
    "first_detection_claim": true,
@@ -237689,6 +238618,18 @@ window.ATLAS = {
       "value": "70",
       "tokens": [
        "70"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "40 - 90",
+      "tokens": [
+       "40",
+       "90"
       ],
       "quote": {
        "verdict": "exact",
@@ -237767,6 +238708,20 @@ window.ATLAS = {
       "location": "Sect. 3",
       "quote": "where the gas is at a temperature of order 70 K"
      }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "40 - 90",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "myXCLASS LTE fit, per velocity component",
+     "components": "4 velocity components",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3",
+      "quote": "found reasonable fits to all the lines for excitation temperatures of 40, 50, 40, and 90 K, respectively for the four components"
+     }
     }
    ],
    "first_detection_claim": true,
@@ -237825,6 +238780,18 @@ window.ATLAS = {
       "value": "70",
       "tokens": [
        "70"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "40 - 90",
+      "tokens": [
+       "40",
+       "90"
       ],
       "quote": {
        "verdict": "exact",
@@ -237903,6 +238870,20 @@ window.ATLAS = {
       "location": "Sect. 3",
       "quote": "where the gas is at a temperature of order 70 K"
      }
+    },
+    {
+     "kind": "excitation_temperature",
+     "value": "40 - 90",
+     "error": "",
+     "limit": "range",
+     "unit": "K",
+     "method": "myXCLASS LTE fit, per velocity component",
+     "components": "4 velocity components",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 3",
+      "quote": "found reasonable fits to all the lines for excitation temperatures of 40, 50, 40, and 90 K, respectively for the four components"
+     }
     }
    ],
    "first_detection_claim": true,
@@ -237961,6 +238942,18 @@ window.ATLAS = {
       "value": "70",
       "tokens": [
        "70"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "40 - 90",
+      "tokens": [
+       "40",
+       "90"
       ],
       "quote": {
        "verdict": "exact",
@@ -285195,14 +286188,14 @@ window.ATLAS = {
     {
      "kind": "other",
      "value": "2.0e-6",
-     "error": "",
+     "error": "factor ~1.4",
      "limit": "none",
      "unit": "M_sun/yr (gas mass-loss rate)",
      "method": "GASTRONOOM non-LTE radiative transfer",
      "evidence": {
       "page": 5,
       "location": "Table 1",
-      "quote": "2.0(e)"
+      "quote": "8 | 2.0(e)"
      }
     },
     {
@@ -285215,11 +286208,11 @@ window.ATLAS = {
      "evidence": {
       "page": 4,
       "location": "Sect. 3.1",
-      "quote": "this yields a CO fractional abundance of 8.9×10-5"
+      "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 2",
@@ -285244,7 +286237,7 @@ window.ATLAS = {
        "2.0"
       ],
       "quote": {
-       "verdict": "cell",
+       "verdict": "exact",
        "page": 5
       },
       "in_quote": true
@@ -285263,7 +286256,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-1#2",
@@ -285277,7 +286270,7 @@ window.ATLAS = {
    "transitions": [
     "v=3 J=5-4"
    ],
-   "region": "compact, at stellar position",
+   "region": "compact, at the star",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
@@ -285301,7 +286294,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-2#1",
@@ -285321,14 +286314,14 @@ window.ATLAS = {
     {
      "kind": "other",
      "value": "1.8e-6",
-     "error": "",
+     "error": "factor ~1.4",
      "limit": "none",
      "unit": "M_sun/yr (gas mass-loss rate)",
      "method": "GASTRONOOM non-LTE radiative transfer",
      "evidence": {
-      "page": 4,
-      "location": "Sect. 3.1",
-      "quote": "range between 1.8-42×10-6 M⊙/yr"
+      "page": 5,
+      "location": "Table 1",
+      "quote": "10 | 1.8"
      }
     },
     {
@@ -285341,11 +286334,11 @@ window.ATLAS = {
      "evidence": {
       "page": 4,
       "location": "Sect. 3.1",
-      "quote": "this yields a CO fractional abundance of 8.9×10-5"
+      "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 2",
@@ -285371,7 +286364,7 @@ window.ATLAS = {
       ],
       "quote": {
        "verdict": "exact",
-       "page": 4
+       "page": 5
       },
       "in_quote": true
      },
@@ -285389,7 +286382,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-2#2",
@@ -285403,7 +286396,7 @@ window.ATLAS = {
    "transitions": [
     "v=3 J=5-4"
    ],
-   "region": "compact, at stellar position",
+   "region": "compact, at the star",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
@@ -285427,7 +286420,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-3#1",
@@ -285441,20 +286434,20 @@ window.ATLAS = {
    "transitions": [
     "v=0 J=2-1"
    ],
-   "region": "stellar wind, spatially resolved",
+   "region": "stellar wind, spatially resolved, extent <~1\"",
    "facility": "ALMA Band 6",
    "quantities": [
     {
      "kind": "other",
      "value": "3.2e-6",
-     "error": "",
+     "error": "factor ~1.4",
      "limit": "none",
      "unit": "M_sun/yr (gas mass-loss rate)",
      "method": "GASTRONOOM non-LTE radiative transfer",
      "evidence": {
-      "page": 23,
-      "location": "App. C",
-      "quote": "˙MCO of 3.2×10-6 M⊙/yr"
+      "page": 5,
+      "location": "Table 1",
+      "quote": "13 | 3.2(e)"
      }
     },
     {
@@ -285467,11 +286460,11 @@ window.ATLAS = {
      "evidence": {
       "page": 4,
       "location": "Sect. 3.1",
-      "quote": "this yields a CO fractional abundance of 8.9×10-5"
+      "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 2",
@@ -285497,7 +286490,7 @@ window.ATLAS = {
       ],
       "quote": {
        "verdict": "exact",
-       "page": 23
+       "page": 5
       },
       "in_quote": true
      },
@@ -285515,7 +286508,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-3#2",
@@ -285529,7 +286522,7 @@ window.ATLAS = {
    "transitions": [
     "v=3 J=5-4"
    ],
-   "region": "compact, at stellar position",
+   "region": "compact, at the star",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
@@ -285553,7 +286546,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-4#1",
@@ -285567,20 +286560,20 @@ window.ATLAS = {
    "transitions": [
     "v=0 J=2-1"
    ],
-   "region": "stellar wind, spatially resolved",
+   "region": "stellar wind, spatially resolved, extent <~1\"",
    "facility": "ALMA Band 6",
    "quantities": [
     {
      "kind": "other",
      "value": "4.0e-6",
-     "error": "",
+     "error": "factor ~1.4",
      "limit": "none",
      "unit": "M_sun/yr (gas mass-loss rate)",
      "method": "GASTRONOOM non-LTE radiative transfer",
      "evidence": {
       "page": 5,
       "location": "Table 1",
-      "quote": "| 4.0                                     | -"
+      "quote": "15 | 4.0"
      }
     },
     {
@@ -285593,11 +286586,11 @@ window.ATLAS = {
      "evidence": {
       "page": 4,
       "location": "Sect. 3.1",
-      "quote": "this yields a CO fractional abundance of 8.9×10-5"
+      "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 2",
@@ -285641,7 +286634,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-4#2",
@@ -285655,7 +286648,7 @@ window.ATLAS = {
    "transitions": [
     "v=3 J=5-4"
    ],
-   "region": "compact, at stellar position",
+   "region": "compact, at the star",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
@@ -285679,7 +286672,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#oh-025-284-00-156#1",
@@ -285699,14 +286692,14 @@ window.ATLAS = {
     {
      "kind": "other",
      "value": "42e-6",
-     "error": "",
+     "error": "factor ~1.4",
      "limit": "none",
      "unit": "M_sun/yr (gas mass-loss rate)",
      "method": "GASTRONOOM non-LTE radiative transfer",
      "evidence": {
-      "page": 4,
-      "location": "Sect. 3.1",
-      "quote": "range between 1.8-42×10-6 M⊙/yr"
+      "page": 5,
+      "location": "Table 1",
+      "quote": "22 | 42"
      }
     },
     {
@@ -285719,11 +286712,11 @@ window.ATLAS = {
      "evidence": {
       "page": 4,
       "location": "Sect. 3.1",
-      "quote": "this yields a CO fractional abundance of 8.9×10-5"
+      "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
      }
     }
    ],
-   "first_detection_claim": true,
+   "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 2",
@@ -285748,8 +286741,8 @@ window.ATLAS = {
        "42"
       ],
       "quote": {
-       "verdict": "exact",
-       "page": 4
+       "verdict": "cell",
+       "page": 5
       },
       "in_quote": true
      },
@@ -285767,7 +286760,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#oh-025-284-00-156#2",
@@ -285781,7 +286774,7 @@ window.ATLAS = {
    "transitions": [
     "v=3 J=5-4"
    ],
-   "region": "compact, at stellar position",
+   "region": "compact, at the star",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
@@ -285805,7 +286798,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-5#1",
@@ -285832,7 +286825,7 @@ window.ATLAS = {
      "evidence": {
       "page": 5,
       "location": "Sect. 3.1",
-      "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+      "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
      }
     }
    ],
@@ -285869,7 +286862,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-5#2",
@@ -285907,7 +286900,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-6#1",
@@ -285934,7 +286927,7 @@ window.ATLAS = {
      "evidence": {
       "page": 5,
       "location": "Sect. 3.1",
-      "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+      "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
      }
     }
    ],
@@ -285971,7 +286964,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-6#2",
@@ -286009,7 +287002,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-7#1",
@@ -286036,7 +287029,7 @@ window.ATLAS = {
      "evidence": {
       "page": 5,
       "location": "Sect. 3.1",
-      "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+      "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
      }
     }
    ],
@@ -286073,7 +287066,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-7#2",
@@ -286111,7 +287104,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-8#1",
@@ -286138,7 +287131,7 @@ window.ATLAS = {
      "evidence": {
       "page": 5,
       "location": "Sect. 3.1",
-      "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+      "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
      }
     }
    ],
@@ -286175,7 +287168,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-8#2",
@@ -286213,7 +287206,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-9#1",
@@ -286240,7 +287233,7 @@ window.ATLAS = {
      "evidence": {
       "page": 5,
       "location": "Sect. 3.1",
-      "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+      "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
      }
     }
    ],
@@ -286277,7 +287270,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-9#2",
@@ -286315,7 +287308,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-10#1",
@@ -286342,7 +287335,7 @@ window.ATLAS = {
      "evidence": {
       "page": 5,
       "location": "Sect. 3.1",
-      "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+      "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
      }
     }
    ],
@@ -286379,7 +287372,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-10#2",
@@ -286417,7 +287410,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-11#1",
@@ -286444,7 +287437,7 @@ window.ATLAS = {
      "evidence": {
       "page": 5,
       "location": "Sect. 3.1",
-      "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+      "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
      }
     }
    ],
@@ -286481,7 +287474,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-11#2",
@@ -286519,7 +287512,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-12#1",
@@ -286546,7 +287539,7 @@ window.ATLAS = {
      "evidence": {
       "page": 5,
       "location": "Sect. 3.1",
-      "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+      "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
      }
     }
    ],
@@ -286583,7 +287576,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-12#2",
@@ -286621,7 +287614,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-14#1",
@@ -286648,7 +287641,7 @@ window.ATLAS = {
      "evidence": {
       "page": 5,
       "location": "Sect. 3.1",
-      "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+      "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
      }
     }
    ],
@@ -286685,7 +287678,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-14#2",
@@ -286723,7 +287716,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-15#1",
@@ -286761,7 +287754,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#fmr2006-15#2",
@@ -286799,7 +287792,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#alf-ori#1",
@@ -286815,33 +287808,20 @@ window.ATLAS = {
     "J=3-2",
     "J=4-3"
    ],
-   "region": "dominant smooth outflow (clumps not modelled)",
+   "region": "main smooth outflow (spherical model)",
    "facility": "JCMT",
    "quantities": [
     {
      "kind": "other",
      "value": "0.4e-6",
-     "error": "",
+     "error": "factor ~2-3",
      "limit": "none",
      "unit": "M_sun/yr (gas mass-loss rate)",
-     "method": "GASTRONOOM non-LTE radiative transfer, Rout 800 R*",
+     "method": "GASTRONOOM non-LTE radiative transfer, Rout = 800 R*",
      "evidence": {
       "page": 28,
       "location": "Table G.1 note (j)",
-      "quote": "changes the retrieved ˙MCO from 0.4×10-6 M⊙/yr to 0.5×10-6 M⊙/yr"
-     }
-    },
-    {
-     "kind": "other",
-     "value": "297",
-     "error": "",
-     "limit": "none",
-     "unit": "gas-to-dust ratio",
-     "method": "Ṁ_CO compared with Ṁ_SED (Verhoelst et al. 2009), scaled for distance and wind speed",
-     "evidence": {
-      "page": 27,
-      "location": "App. G",
-      "quote": "we derive a gas-to-dust ratio of 297, 544, 226, and 18 for α Ori, µ Cep, VX Sgr, and VY CMa, respectively"
+      "quote": "Changing the radius of the CO envelope from 800R⋆ to 400R⋆ changes the retrieved ˙MCO from 0.4×10-6 M⊙/yr to 0.5×10-6 M⊙/yr."
      }
     }
    ],
@@ -286874,22 +287854,11 @@ window.ATLAS = {
        "page": 28
       },
       "in_quote": true
-     },
-     {
-      "value": "297",
-      "tokens": [
-       "297"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 27
-      },
-      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#mu-cep#1",
@@ -286905,33 +287874,20 @@ window.ATLAS = {
     "J=3-2",
     "J=4-3"
    ],
-   "region": "dominant smooth outflow (clumps not modelled)",
+   "region": "main smooth outflow (spherical model)",
    "facility": "JCMT",
    "quantities": [
     {
      "kind": "other",
      "value": "3e-6",
-     "error": "",
+     "error": "factor ~2-3",
      "limit": "none",
      "unit": "M_sun/yr (gas mass-loss rate)",
-     "method": "GASTRONOOM non-LTE radiative transfer, D=790 pc",
+     "method": "GASTRONOOM non-LTE radiative transfer, D = 790 pc",
      "evidence": {
       "page": 28,
       "location": "Table G.1 note (i)",
-      "quote": "the retrieved ˙MCO changes from 3×10-6 to"
-     }
-    },
-    {
-     "kind": "other",
-     "value": "544",
-     "error": "",
-     "limit": "none",
-     "unit": "gas-to-dust ratio",
-     "method": "Ṁ_CO compared with Ṁ_SED (Verhoelst et al. 2009), scaled for distance and wind speed",
-     "evidence": {
-      "page": 27,
-      "location": "App. G",
-      "quote": "we derive a gas-to-dust ratio of 297, 544, 226, and 18 for α Ori, µ Cep, VX Sgr, and VY CMa, respectively"
+      "quote": "For a change of distance from 790pc to 390pc, the retrieved ˙MCO changes from 3×10-6 to"
      }
     }
    ],
@@ -286964,22 +287920,11 @@ window.ATLAS = {
        "page": 28
       },
       "in_quote": true
-     },
-     {
-      "value": "544",
-      "tokens": [
-       "544"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 27
-      },
-      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..17D#vx-sgr#1",
@@ -286995,33 +287940,20 @@ window.ATLAS = {
     "J=3-2",
     "J=4-3"
    ],
-   "region": "dominant smooth outflow (clumps not modelled)",
+   "region": "main smooth outflow (spherical model)",
    "facility": "JCMT",
    "quantities": [
     {
      "kind": "other",
      "value": "25e-6",
-     "error": "",
+     "error": "factor ~2-3",
      "limit": "none",
      "unit": "M_sun/yr (gas mass-loss rate)",
      "method": "GASTRONOOM non-LTE radiative transfer",
      "evidence": {
       "page": 28,
       "location": "Table G.1",
-      "quote": "| VX Sgr | 5.01(b)"
-     }
-    },
-    {
-     "kind": "other",
-     "value": "226",
-     "error": "",
-     "limit": "none",
-     "unit": "gas-to-dust ratio",
-     "method": "Ṁ_CO compared with Ṁ_SED (Liu et al. 2017), scaled for distance and wind speed",
-     "evidence": {
-      "page": 27,
-      "location": "App. G",
-      "quote": "we derive a gas-to-dust ratio of 297, 544, 226, and 18 for α Ori, µ Cep, VX Sgr, and VY CMa, respectively"
+      "quote": "3400(l)                              | 25"
      }
     }
    ],
@@ -287053,23 +287985,12 @@ window.ATLAS = {
        "verdict": "exact",
        "page": 28
       },
-      "in_quote": false
-     },
-     {
-      "value": "226",
-      "tokens": [
-       "226"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 27
-      },
       "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#kw-sgr#1",
@@ -287080,15 +288001,17 @@ window.ATLAS = {
    "species_raw": "CO",
    "variant": "",
    "status": "detected",
-   "transitions": [],
+   "transitions": [
+    "J=2-1"
+   ],
    "region": "",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
+    "quote": "From Figure 1 we can see that CO, HCN, and SiO are ubiquitous, as expected from previous studies, with similar numbers of lines detected in almost all sources",
+    "location": "Sect. 3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287105,7 +288028,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#kw-sgr#2",
@@ -287116,15 +288039,17 @@ window.ATLAS = {
    "species_raw": "13CO",
    "variant": "",
    "status": "detected",
-   "transitions": [],
+   "transitions": [
+    "J=2-1"
+   ],
    "region": "",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 9,
-    "location": "Sect. 3.3.1",
-    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.",
+    "location": "Sect. 3.3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287141,7 +288066,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#kw-sgr#3",
@@ -287152,15 +288077,17 @@ window.ATLAS = {
    "species_raw": "HCN",
    "variant": "",
    "status": "detected",
-   "transitions": [],
+   "transitions": [
+    "J=3-2"
+   ],
    "region": "",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
+    "quote": "From Figure 1 we can see that CO, HCN, and SiO are ubiquitous, as expected from previous studies, with similar numbers of lines detected in almost all sources",
+    "location": "Sect. 3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287177,7 +288104,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#kw-sgr#4",
@@ -287195,8 +288122,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 9,
-    "location": "Sect. 3.3.1",
-    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.",
+    "location": "Sect. 3.3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287213,7 +288140,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#kw-sgr#5",
@@ -287235,10 +288162,10 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "All sources show vibrationally excited (up to � = 4) lines of SiO except the line-poor KW Sgr (up to � = 2)"
+    "quote": "All sources show vibrationally excited (up to � = 4) lines of SiO except the line-poor KW Sgr (up to � = 2) and U Del (up to � = 1), and also SV Aqr (up to � = 1).",
+    "location": "Sect. 3.1"
    },
-   "emission": "thermal",
+   "emission": "thermal_and_maser",
    "telescopes": [
     "ALMA"
    ],
@@ -287253,7 +288180,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#kw-sgr#6",
@@ -287273,8 +288200,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287291,7 +288218,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#kw-sgr#7",
@@ -287311,8 +288238,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287329,46 +288256,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#kw-sgr#8",
-   "star": "kw-sgr",
-   "bibcode": "2024A&A...681A..50W",
-   "year": 2024,
-   "species": "H2O",
-   "species_raw": "H2O",
-   "variant": "",
-   "status": "detected",
-   "transitions": [],
-   "region": "",
-   "facility": "ALMA Band 6",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "Beyond the molecules seen in all sources (CO, SiO, HCN) these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 6
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...681A..50W#kw-sgr#9",
    "star": "kw-sgr",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -287385,9 +288276,9 @@ window.ATLAS = {
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 13,
-    "location": "Sect. 3.4",
-    "quote": "The line-poor RSG KW Sgr was detected in SO but not in SO2."
+    "page": 6,
+    "quote": "these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines",
+    "location": "Sect. 3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287399,12 +288290,48 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 13
+     "page": 6
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#9",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "H2O",
+   "species_raw": "H2O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "quote": "these two sources only contain a single H2O line each and KW Sgr exhibits two SO lines",
+    "location": "Sect. 3.1"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#kw-sgr#10",
@@ -287422,8 +288349,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 13,
-    "location": "Sect. 3.4",
-    "quote": "The line-poor RSG KW Sgr was detected in SO but not in SO2."
+    "quote": "The line-poor RSG KW Sgr was detected in SO but not in SO2.",
+    "location": "Sect. 3.4"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287440,10 +288367,406 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#kw-sgr#11",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "MgO",
+   "species_raw": "MgO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#12",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "CaO",
+   "species_raw": "CaO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#13",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "NaO",
+   "species_raw": "NaO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#14",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "FeO",
+   "species_raw": "FeO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#15",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "ZrO",
+   "species_raw": "ZrO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#16",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "MgOH",
+   "species_raw": "MgOH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#17",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "CaOH",
+   "species_raw": "CaOH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#18",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "NaOH",
+   "species_raw": "NaOH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#19",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "ZrS",
+   "species_raw": "ZrS",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#20",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "MgS",
+   "species_raw": "MgS",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#21",
+   "star": "kw-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "CaS",
+   "species_raw": "CaS",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#kw-sgr#22",
    "star": "kw-sgr",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -287451,10 +288774,7 @@ window.ATLAS = {
    "species_raw": "PO",
    "variant": "",
    "status": "not_detected",
-   "transitions": [
-    "C17O",
-    "AlCl"
-   ],
+   "transitions": [],
    "region": "",
    "facility": "ALMA Band 6",
    "quantities": [],
@@ -287479,10 +288799,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..50W#kw-sgr#12",
+   "id": "2024A&A...681A..50W#kw-sgr#23",
    "star": "kw-sgr",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -287515,10 +288835,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..50W#kw-sgr#13",
+   "id": "2024A&A...681A..50W#kw-sgr#24",
    "star": "kw-sgr",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -287551,7 +288871,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#1",
@@ -287563,7 +288883,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v=0",
+    "v=0 J=2-1",
     "v=1"
    ],
    "region": "",
@@ -287571,9 +288891,9 @@ window.ATLAS = {
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 7,
-    "location": "Sect. 3.2",
-    "quote": "For example, in CO the smallest rmax of 29 R⋆ in the line-poor RSG KW Sgr is much smaller than the next smallest value of 530 R⋆ in AH Sco."
+    "page": 6,
+    "quote": "From Figure 1 we can see that CO, HCN, and SiO are ubiquitous, as expected from previous studies, with similar numbers of lines detected in almost all sources",
+    "location": "Sect. 3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287585,12 +288905,12 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 7
+     "page": 6
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#2",
@@ -287601,45 +288921,8 @@ window.ATLAS = {
    "species_raw": "13CO",
    "variant": "",
    "status": "detected",
-   "transitions": [],
-   "region": "",
-   "facility": "ALMA Band 6",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 10,
-    "location": "Sect. 3.3.2",
-    "quote": "all four sources show their 13 C isotopologues and the CO � = 1 transition"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 10
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...681A..50W#ah-sco#3",
-   "star": "ah-sco",
-   "bibcode": "2024A&A...681A..50W",
-   "year": 2024,
-   "species": "HCN",
-   "species_raw": "HCN",
-   "variant": "",
-   "status": "detected",
    "transitions": [
-    "v2=0",
-    "v2=1"
+    "J=2-1"
    ],
    "region": "",
    "facility": "ALMA Band 6",
@@ -287647,8 +288930,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 9,
-    "location": "Sect. 3.3.1",
-    "quote": "Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN."
+    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.",
+    "location": "Sect. 3.3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287665,7 +288948,46 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#3",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "HCN",
+   "species_raw": "HCN",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0",
+    "v2=1"
+   ],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 9,
+    "quote": "Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN.",
+    "location": "Sect. 3.3.1"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#4",
@@ -287683,8 +289005,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 9,
-    "location": "Sect. 3.3.1",
-    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.",
+    "location": "Sect. 3.3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287701,7 +289023,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#5",
@@ -287725,10 +289047,10 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 4,
-    "location": "Table 2",
-    "quote": "| AH Sco   | SiO � = 2 J = 5 - 4 |    214.089 | high       | 0.04             |        1.103 |"
+    "quote": "| AH Sco   | SiO � = 2 J = 5 - 4 |    214.089 | high       | 0.04             |        1.103 |",
+    "location": "Table 2"
    },
-   "emission": "thermal",
+   "emission": "thermal_and_maser",
    "telescopes": [
     "ALMA"
    ],
@@ -287743,7 +289065,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#6",
@@ -287763,8 +289085,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287781,7 +289103,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#7",
@@ -287801,8 +289123,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287819,7 +289141,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#8",
@@ -287837,8 +289159,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 7,
-    "location": "Fig. 1",
-    "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
+    "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |",
+    "location": "Fig. 1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287855,7 +289177,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#9",
@@ -287873,8 +289195,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 7,
-    "location": "Fig. 1",
-    "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
+    "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |",
+    "location": "Fig. 1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287891,7 +289213,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#10",
@@ -287909,8 +289231,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 10,
-    "location": "Sect. 3.3.2",
-    "quote": "AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr"
+    "quote": "AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr",
+    "location": "Sect. 3.3.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287927,7 +289249,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#11",
@@ -287945,8 +289267,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 10,
-    "location": "Sect. 3.3.2",
-    "quote": "H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr."
+    "quote": "H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr.",
+    "location": "Sect. 3.3.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -287963,7 +289285,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#12",
@@ -287983,8 +289305,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 10,
-    "location": "Sect. 3.3.2",
-    "quote": "AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr."
+    "quote": "AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr.",
+    "location": "Sect. 3.3.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288001,7 +289323,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#13",
@@ -288014,17 +289336,16 @@ window.ATLAS = {
    "status": "detected",
    "transitions": [
     "v=0",
-    "v=1",
-    "v=2"
+    "v=1"
    ],
-   "region": "",
+   "region": "extended, ≥100 R⋆",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.5",
-    "quote": "AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr."
+    "quote": "AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr.",
+    "location": "Sect. 3.3.5"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288041,7 +289362,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#14",
@@ -288053,18 +289374,18 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v=0 NJ = 55 - 44",
-    "v=0 NJ = 65 - 54",
+    "NJ = 55 - 44",
+    "NJ = 65 - 54",
     "v=1 NJ = 67 - 56"
    ],
-   "region": "centralized distribution",
+   "region": "centralized",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 15,
-    "location": "Sect. 3.4.2",
-    "quote": "The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM."
+    "quote": "The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM.",
+    "location": "Sect. 3.4.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288081,7 +289402,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#15",
@@ -288099,8 +289420,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.5",
-    "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition.",
+    "location": "Sect. 3.3.5"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288117,7 +289438,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#16",
@@ -288134,9 +289455,9 @@ window.ATLAS = {
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 11,
-    "location": "Sect. 3.3.5",
-    "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    "page": 12,
+    "quote": "The four sources with the most transitions of SO2 - AH Sco, R Hya, U Her, and VX Sgr - are also the four with the most SO transitions: this includes transitions of its 33 S and 34 S isotopologues",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288148,12 +289469,12 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 11
+     "page": 12
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#17",
@@ -288172,11 +289493,11 @@ window.ATLAS = {
    "region": "centralized distribution",
    "facility": "ALMA Band 6",
    "quantities": [],
-   "first_detection_claim": false,
+   "first_detection_claim": true,
    "evidence": {
-    "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively."
+    "page": 15,
+    "quote": "They are also extensively detected in SO2, with more than 45 lines seen for each star, and approximately a third of this count lying in the �2 = 1 excited state.",
+    "location": "Sect. 3.4.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288188,12 +289509,12 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 6
+     "page": 15
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#18",
@@ -288204,17 +289525,15 @@ window.ATLAS = {
    "species_raw": "34SO2",
    "variant": "",
    "status": "detected",
-   "transitions": [
-    "v=0"
-   ],
+   "transitions": [],
    "region": "",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr."
+    "quote": "Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288231,7 +289550,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#19",
@@ -288242,15 +289561,17 @@ window.ATLAS = {
    "species_raw": "H2O",
    "variant": "",
    "status": "detected",
-   "transitions": [],
+   "transitions": [
+    "high-energy vibrationally excited rotational transitions"
+   ],
    "region": "",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K, including high vibrational energy states."
+    "quote": "H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K",
+    "location": "Sect. 3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288267,10 +289588,48 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#20",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=0 Λ-doublet"
+   ],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |",
+    "location": "Fig. 1"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#21",
    "star": "ah-sco",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -288279,17 +289638,17 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v=0",
-    "v=1"
+    "v=0 doublet",
+    "v=1 doublet"
    ],
    "region": "",
    "facility": "ALMA Band 6",
    "quantities": [],
-   "first_detection_claim": false,
+   "first_detection_claim": true,
    "evidence": {
-    "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "PO in the vibrationally excited � = 1 transition, detected in the RSG AH Sco and the AGB stars IRC+10011, IRC10529, R Hya, and S Pav."
+    "page": 11,
+    "quote": "A PO doublet is detected in 11/17 sources, of which five sources - IRC+10011, IRC-10529, R Hya, S Pav, and the RSG AH Sco - also show the corresponding � = 1 doublet.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288301,15 +289660,15 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 6
+     "page": 11
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..50W#ah-sco#21",
+   "id": "2024A&A...681A..50W#ah-sco#22",
    "star": "ah-sco",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -288328,8 +289687,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr."
+    "quote": "TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288346,118 +289705,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...681A..50W#ah-sco#22",
-   "star": "ah-sco",
-   "bibcode": "2024A&A...681A..50W",
-   "year": 2024,
-   "species": "OH",
-   "species_raw": "OH",
-   "variant": "",
-   "status": "detected",
-   "transitions": [],
-   "region": "",
-   "facility": "ALMA Band 6",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 7,
-    "location": "Fig. 1",
-    "quote": "| AH Sco    | 1.0e-05 |    3 |     6 |     5 |    1 |     1 |     0 |      0 |     1 |      1 |     3 |   11 |    63 |     6 |    4 |     6 |    2 |    12 |"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 7
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#23",
-   "star": "ah-sco",
-   "bibcode": "2024A&A...681A..50W",
-   "year": 2024,
-   "species": "NaCl",
-   "species_raw": "NaCl",
-   "variant": "",
-   "status": "not_detected",
-   "transitions": [],
-   "region": "",
-   "facility": "ALMA Band 6",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 6
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...681A..50W#ah-sco#24",
-   "star": "ah-sco",
-   "bibcode": "2024A&A...681A..50W",
-   "year": 2024,
-   "species": "KCl",
-   "species_raw": "KCl",
-   "variant": "",
-   "status": "not_detected",
-   "transitions": [],
-   "region": "",
-   "facility": "ALMA Band 6",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 6
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...681A..50W#ah-sco#25",
    "star": "ah-sco",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -288466,7 +289717,7 @@ window.ATLAS = {
    "variant": "",
    "status": "tentative",
    "transitions": [
-    "v=0 J = 11/2 - 9/2, Ω = 1/2, F = 13/2 - 11/2 f",
+    "J = 11/2 - 9/2, Ω = 1/2, F = 13/2 - 11/2 f",
     "J = 11/2 - 9/2, Ω = 1/2, F = 11/2 - 9/2 f"
    ],
    "region": "",
@@ -288475,8 +289726,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 16,
-    "location": "Sect. 3.6",
-    "quote": "U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS"
+    "quote": "U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS",
+    "location": "Sect. 3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288493,15 +289744,15 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..50W#ah-sco#26",
+   "id": "2024A&A...681A..50W#ah-sco#24",
    "star": "ah-sco",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
-   "species": "C17O",
-   "species_raw": "C17O",
+   "species": "NaCl",
+   "species_raw": "NaCl",
    "variant": "",
    "status": "not_detected",
    "transitions": [],
@@ -288510,9 +289761,9 @@ window.ATLAS = {
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 9,
-    "location": "Sect. 3.3.1",
-    "quote": "C 17 O is only detected in two sources: IRC-10529 and W Aql."
+    "page": 6,
+    "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr",
+    "location": "Sect. 3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288524,15 +289775,447 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 9
+     "page": 6
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#25",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "KCl",
+   "species_raw": "KCl",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr",
+    "location": "Sect. 3.1"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#26",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "MgO",
+   "species_raw": "MgO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#ah-sco#27",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "CaO",
+   "species_raw": "CaO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#28",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "NaO",
+   "species_raw": "NaO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#29",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "FeO",
+   "species_raw": "FeO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#30",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "ZrO",
+   "species_raw": "ZrO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#31",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "MgOH",
+   "species_raw": "MgOH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#32",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "CaOH",
+   "species_raw": "CaOH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#33",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "NaOH",
+   "species_raw": "NaOH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#34",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "ZrS",
+   "species_raw": "ZrS",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#35",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "MgS",
+   "species_raw": "MgS",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#36",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "CaS",
+   "species_raw": "CaS",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#37",
    "star": "ah-sco",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -288565,7 +290248,43 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#ah-sco#38",
+   "star": "ah-sco",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "C17O",
+   "species_raw": "C17O",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 3.3.1",
+    "quote": "C 17 O is only detected in two sources: IRC-10529 and W Aql."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#1",
@@ -288577,7 +290296,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v=0",
+    "v=0 J=2-1",
     "v=1"
    ],
    "region": "",
@@ -288585,9 +290304,9 @@ window.ATLAS = {
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 10,
-    "location": "Sect. 3.3.2",
-    "quote": "all four sources show their 13 C isotopologues and the CO � = 1 transition"
+    "page": 6,
+    "quote": "From Figure 1 we can see that CO, HCN, and SiO are ubiquitous, as expected from previous studies, with similar numbers of lines detected in almost all sources",
+    "location": "Sect. 3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288599,12 +290318,12 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 10
+     "page": 6
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#2",
@@ -288615,15 +290334,17 @@ window.ATLAS = {
    "species_raw": "13CO",
    "variant": "",
    "status": "detected",
-   "transitions": [],
+   "transitions": [
+    "J=2-1"
+   ],
    "region": "",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 9,
-    "location": "Sect. 3.3.1",
-    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.",
+    "location": "Sect. 3.3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288640,7 +290361,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#3",
@@ -288652,7 +290373,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v2=0",
+    "v=0",
     "v2=1"
    ],
    "region": "",
@@ -288661,8 +290382,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 9,
-    "location": "Sect. 3.3.1",
-    "quote": "Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN."
+    "quote": "Vibrationally excited HCN is detected in six sources: IRC+10011, π 1 Gru, R Hya, W Aql, and the RSGs AH Sco and VX Sgr, four of which also show vibrationally excited H 13 CN.",
+    "location": "Sect. 3.3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288679,7 +290400,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#4",
@@ -288697,8 +290418,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 9,
-    "location": "Sect. 3.3.1",
-    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA."
+    "quote": "13 CO is detected in all sources except SV Aqr, and H 13 CN is detected in all sources except SV Aqr, U Del, and V PsA.",
+    "location": "Sect. 3.3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288715,7 +290436,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#5",
@@ -288728,7 +290449,10 @@ window.ATLAS = {
    "status": "detected",
    "transitions": [
     "v=0",
-    "v=1"
+    "v=1",
+    "v=2",
+    "v=3",
+    "v=4"
    ],
    "region": "",
    "facility": "ALMA Band 6",
@@ -288736,10 +290460,10 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.",
+    "location": "Sect. 3.3.6"
    },
-   "emission": "thermal",
+   "emission": "thermal_and_maser",
    "telescopes": [
     "ALMA"
    ],
@@ -288754,7 +290478,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#6",
@@ -288774,8 +290498,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288792,7 +290516,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#7",
@@ -288812,8 +290536,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition."
+    "quote": "SiO is detected in all sources: the main isotopologue in � = 0 and � = 1 and both 29 SiO and 30 SiO in a � = 0 transition.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288830,7 +290554,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#8",
@@ -288848,8 +290572,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 7,
-    "location": "Fig. 1",
-    "quote": "| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |"
+    "quote": "| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |",
+    "location": "Fig. 1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288866,7 +290590,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#9",
@@ -288888,20 +290612,20 @@ window.ATLAS = {
      "value": "4",
      "error": "± 1",
      "limit": "none",
-     "unit": "29Si/30Si (29SiS/30SiS)",
-     "method": "integrated intensity ratio of optically thin v=0 lines, frequency corrected",
+     "unit": "29Si/30Si (29SiS relative to 30SiS)",
+     "method": "integrated intensity ratio of optically thin v=0 lines, frequency-corrected",
      "evidence": {
       "page": 15,
-      "location": "Table 6",
-      "quote": "| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |"
+      "quote": "The high 29 Si/ 30 Si ratio of 4 ± 1 measured in VX Sgr is outside the range of almost all measured Si ratios in evolved stars",
+      "location": "Sect. 3.5"
      }
     }
    ],
    "first_detection_claim": false,
    "evidence": {
     "page": 15,
-    "location": "Sect. 3.5",
-    "quote": "The high 29 Si/ 30 Si ratio of 4 ± 1 measured in VX Sgr is outside the range of almost all measured Si ratios in evolved stars and in the local galaxy in general."
+    "quote": "| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |",
+    "location": "Table 6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288930,7 +290654,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#10",
@@ -288950,8 +290674,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 15,
-    "location": "Table 6",
-    "quote": "| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |"
+    "quote": "| VX Sgr    | 29 Si/ 30 Si    | 4 ± 1       |",
+    "location": "Table 6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -288968,7 +290692,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#11",
@@ -288986,8 +290710,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 10,
-    "location": "Sect. 3.3.2",
-    "quote": "CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql."
+    "quote": "CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql.",
+    "location": "Sect. 3.3.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289004,7 +290728,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#12",
@@ -289022,8 +290746,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 10,
-    "location": "Sect. 3.3.2",
-    "quote": "CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql."
+    "quote": "CS is detected in one transition in 10/17 sources, of which five sources also show a 13 CS line: GY Aql, IRC+10011, IRC10529, VX Sgr, and W Aql.",
+    "location": "Sect. 3.3.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289040,7 +290764,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#13",
@@ -289058,8 +290782,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 10,
-    "location": "Sect. 3.3.2",
-    "quote": "AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr"
+    "quote": "AlF is detected in 7/17 sources - GY Aql, IRC+10011, IRC-10529, U Her, W Aql, and the RSGs AH Sco and VX Sgr",
+    "location": "Sect. 3.3.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289076,7 +290800,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#14",
@@ -289094,8 +290818,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 10,
-    "location": "Sect. 3.3.2",
-    "quote": "H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr."
+    "quote": "H2S has one detected transition, in 5/17 sources: AH Sco, GY Aql, IRC+10011, IRC-10529, and VX Sgr.",
+    "location": "Sect. 3.3.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289112,7 +290836,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#15",
@@ -289132,8 +290856,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 10,
-    "location": "Sect. 3.3.2",
-    "quote": "AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr."
+    "quote": "AlOH has two � = 0 transitions, and is detected in 5/17 sources: AH Sco, GY Aql, IRC+10011, U Her, and VX Sgr.",
+    "location": "Sect. 3.3.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289150,7 +290874,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#16",
@@ -289163,17 +290887,16 @@ window.ATLAS = {
    "status": "detected",
    "transitions": [
     "v=0",
-    "v=1",
-    "v=2"
+    "v=1"
    ],
-   "region": "",
+   "region": "extended, ≥100 R⋆",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.5",
-    "quote": "AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr."
+    "quote": "AlO is detected in 9/17 sources of which four also show vibrationally excited transitions: R Aql, U Her, and the RSGs AH Sco and VX Sgr.",
+    "location": "Sect. 3.3.5"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289190,7 +290913,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#17",
@@ -289202,18 +290925,18 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v=0 NJ = 55 - 44",
-    "v=0 NJ = 65 - 54",
+    "NJ = 55 - 44",
+    "NJ = 65 - 54",
     "v=1 NJ = 67 - 56"
    ],
-   "region": "shell-like distribution",
+   "region": "shell-like",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 15,
-    "location": "Sect. 3.4.2",
-    "quote": "The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM."
+    "quote": "The two red supergiants, VX Sgr and AH Sco, are detected in seven and six SO transitions, respectively, out of the seven total detected in ATOMIUM.",
+    "location": "Sect. 3.4.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289230,7 +290953,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#18",
@@ -289248,8 +290971,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.5",
-    "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition.",
+    "location": "Sect. 3.3.5"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289266,7 +290989,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#19",
@@ -289283,9 +291006,9 @@ window.ATLAS = {
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 11,
-    "location": "Sect. 3.3.5",
-    "quote": "Three of these sources - AH Sco, U Her, and VX Sgr - are seen in both SO isotopologues and its � = 1 transition."
+    "page": 12,
+    "quote": "The four sources with the most transitions of SO2 - AH Sco, R Hya, U Her, and VX Sgr - are also the four with the most SO transitions: this includes transitions of its 33 S and 34 S isotopologues",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289297,12 +291020,12 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 11
+     "page": 12
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#20",
@@ -289321,11 +291044,11 @@ window.ATLAS = {
    "region": "shell-like distribution",
    "facility": "ALMA Band 6",
    "quantities": [],
-   "first_detection_claim": false,
+   "first_detection_claim": true,
    "evidence": {
-    "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "SO2 in the high-energy vibrationally excited �2 = 2 and �1 = 1 transitions, detected in the RSGs AH Sco and VX Sgr, respectively."
+    "page": 15,
+    "quote": "There are additionally three tentative detections of SO2 towards AH Sco in the �2 = 2 state and four tentative detections towards VX Sgr in the �1 = 1 state.",
+    "location": "Sect. 3.4.2"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289337,12 +291060,12 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 6
+     "page": 15
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#21",
@@ -289353,17 +291076,15 @@ window.ATLAS = {
    "species_raw": "34SO2",
    "variant": "",
    "status": "detected",
-   "transitions": [
-    "v=0"
-   ],
+   "transitions": [],
    "region": "",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr."
+    "quote": "Six of these sources have detections of both 34 SO2 and vibrationally excited SO2: AH Sco, R Aql, R Hya, RW Sco, U Her, and VX Sgr.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289380,7 +291101,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#22",
@@ -289391,15 +291112,17 @@ window.ATLAS = {
    "species_raw": "H2O",
    "variant": "",
    "status": "detected",
-   "transitions": [],
+   "transitions": [
+    "high-energy vibrationally excited rotational transitions"
+   ],
    "region": "",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K, including high vibrational energy states."
+    "quote": "H2O is detected in all the sources in our sample except the two S-type stars, in several high-lying rotational transitions with lower state energy levels above ∼3900 K",
+    "location": "Sect. 3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289416,10 +291139,48 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#23",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "two v=0 Λ-doublets"
+   ],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 11,
+    "quote": "OH is detected in 6/17 sources, of which five show both detected � = 0 doublets: R Aql, R Hya, S Pav, T Mic, and VX Sgr.",
+    "location": "Sect. 3.3.6"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 11
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#24",
    "star": "vx-sgr",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -289428,7 +291189,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v=0"
+    "v=0 doublet"
    ],
    "region": "",
    "facility": "ALMA Band 6",
@@ -289436,8 +291197,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 7,
-    "location": "Fig. 1",
-    "quote": "| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |"
+    "quote": "| VX Sgr    | 6.0e-05 |    3 |     6 |     9 |    2 |     1 |     0 |      0 |     1 |      2 |     4 |   12 |    66 |     7 |    2 |     7 |    4 |    11 |",
+    "location": "Fig. 1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289454,10 +291215,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..50W#vx-sgr#24",
+   "id": "2024A&A...681A..50W#vx-sgr#25",
    "star": "vx-sgr",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -289470,14 +291231,14 @@ window.ATLAS = {
     "v=1",
     "v=2"
    ],
-   "region": "out to 65 R*",
+   "region": "up to 65 R⋆",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr."
+    "quote": "TiO is detected in 7/17 sources, with vibrationally excited transitions detected in three sources: R Hya, and the RSGs AH Sco and VX Sgr.",
+    "location": "Sect. 3.3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289494,10 +291255,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..50W#vx-sgr#25",
+   "id": "2024A&A...681A..50W#vx-sgr#26",
    "star": "vx-sgr",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -289506,14 +291267,14 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [],
-   "region": "inner wind, 14 R* extent",
+   "region": "inner wind, up to 14 R⋆",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 7,
-    "location": "Sect. 3.2",
-    "quote": "Another surprising observation is that TiO extends further out than TiO2 in the only star where TiO2 is detected: the RSG VX Sgr."
+    "page": 6,
+    "quote": "The other molecule only seen in a single source is TiO2 in VX Sgr",
+    "location": "Sect. 3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289525,125 +291286,15 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 7
+     "page": 6
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...681A..50W#vx-sgr#26",
-   "star": "vx-sgr",
-   "bibcode": "2024A&A...681A..50W",
-   "year": 2024,
-   "species": "OH",
-   "species_raw": "OH",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "v=0 doublets"
-   ],
-   "region": "",
-   "facility": "ALMA Band 6",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 11,
-    "location": "Sect. 3.3.6",
-    "quote": "OH is detected in 6/17 sources, of which five show both detected � = 0 doublets: R Aql, R Hya, S Pav, T Mic, and VX Sgr."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 11
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#27",
-   "star": "vx-sgr",
-   "bibcode": "2024A&A...681A..50W",
-   "year": 2024,
-   "species": "NaCl",
-   "species_raw": "NaCl",
-   "variant": "",
-   "status": "not_detected",
-   "transitions": [],
-   "region": "",
-   "facility": "ALMA Band 6",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 6
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...681A..50W#vx-sgr#28",
-   "star": "vx-sgr",
-   "bibcode": "2024A&A...681A..50W",
-   "year": 2024,
-   "species": "KCl",
-   "species_raw": "KCl",
-   "variant": "",
-   "status": "not_detected",
-   "transitions": [],
-   "region": "",
-   "facility": "ALMA Band 6",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 6,
-    "location": "Sect. 3.1",
-    "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 6
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...681A..50W#vx-sgr#29",
    "star": "vx-sgr",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -289652,7 +291303,7 @@ window.ATLAS = {
    "variant": "",
    "status": "tentative",
    "transitions": [
-    "v=0 J = 11/2 - 9/2, Ω = 1/2, F = 13/2 - 11/2 f",
+    "J = 11/2 - 9/2, Ω = 1/2, F = 13/2 - 11/2 f",
     "J = 11/2 - 9/2, Ω = 1/2, F = 11/2 - 9/2 f"
    ],
    "region": "",
@@ -289661,8 +291312,8 @@ window.ATLAS = {
    "first_detection_claim": false,
    "evidence": {
     "page": 16,
-    "location": "Sect. 3.6",
-    "quote": "U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS"
+    "quote": "U253.973, seen in AH Sco, IRC-10529, and VX Sgr, is possibly due to NS",
+    "location": "Sect. 3.6"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289679,15 +291330,15 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024A&A...681A..50W#vx-sgr#30",
+   "id": "2024A&A...681A..50W#vx-sgr#28",
    "star": "vx-sgr",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
-   "species": "C17O",
-   "species_raw": "C17O",
+   "species": "NaCl",
+   "species_raw": "NaCl",
    "variant": "",
    "status": "not_detected",
    "transitions": [],
@@ -289696,9 +291347,9 @@ window.ATLAS = {
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 9,
-    "location": "Sect. 3.3.1",
-    "quote": "C 17 O is only detected in two sources: IRC-10529 and W Aql."
+    "page": 6,
+    "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr",
+    "location": "Sect. 3.1"
    },
    "emission": "thermal",
    "telescopes": [
@@ -289710,15 +291361,447 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 9
+     "page": 6
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#29",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "KCl",
+   "species_raw": "KCl",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "quote": "It is perhaps unexpected that the chlorides are missing in the RSGs AH Sco and VX Sgr",
+    "location": "Sect. 3.1"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#30",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "MgO",
+   "species_raw": "MgO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...681A..50W#vx-sgr#31",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "CaO",
+   "species_raw": "CaO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#32",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "NaO",
+   "species_raw": "NaO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#33",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "FeO",
+   "species_raw": "FeO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#34",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "ZrO",
+   "species_raw": "ZrO",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#35",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "MgOH",
+   "species_raw": "MgOH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#36",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "CaOH",
+   "species_raw": "CaOH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#37",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "NaOH",
+   "species_raw": "NaOH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#38",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "ZrS",
+   "species_raw": "ZrS",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#39",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "MgS",
+   "species_raw": "MgS",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#40",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "CaS",
+   "species_raw": "CaS",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 16,
+    "location": "Sect. 3.6",
+    "quote": "Comparing all the U-line frequencies with the rotational lines of the following species - MgO, CaO, NaO, FeO, ZrO, MgOH, CaOH, NaOH, ZrS, MgS, and CaS - we tentatively conclude that there is no evidence for new metal oxides"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 16
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#41",
    "star": "vx-sgr",
    "bibcode": "2024A&A...681A..50W",
    "year": 2024,
@@ -289751,7 +291834,43 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...681A..50W#vx-sgr#42",
+   "star": "vx-sgr",
+   "bibcode": "2024A&A...681A..50W",
+   "year": 2024,
+   "species": "C17O",
+   "species_raw": "C17O",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 3.3.1",
+    "quote": "C 17 O is only detected in two sources: IRC-10529 and W Aql."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...683A..19G#ah-sco#1",
@@ -289763,17 +291882,17 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "CO band heads λ > 2.3 µm",
-    "M-band CO lines"
+    "band heads λ > 2.3 µm",
+    "M-band lines"
    ],
-   "region": "extended atmospheric layers (MOLsphere)",
+   "region": "extended atmosphere (MOLsphere)",
    "facility": "VLTI/GRAVITY, VLTI/MATISSE",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 6,
-    "location": "Sect. 4.1",
-    "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
+    "page": 3,
+    "location": "Sect. 2.3",
+    "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
    },
    "emission": "thermal",
    "telescopes": [
@@ -289786,12 +291905,12 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 6
+     "page": 3
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...683A..19G#ah-sco#2",
@@ -289803,9 +291922,10 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "K-band water features"
+    "λ = 1.8 - 2.2 µm",
+    "λ > 2.35µm"
    ],
-   "region": "extended atmospheric layers (MOLsphere)",
+   "region": "extended atmosphere (MOLsphere)",
    "facility": "VLTI/GRAVITY",
    "quantities": [],
    "first_detection_claim": false,
@@ -289829,7 +291949,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...683A..19G#ah-sco#3",
@@ -289844,7 +291964,7 @@ window.ATLAS = {
     "4.0 µm band",
     "8.2 µm feature"
    ],
-   "region": "extended atmospheric layers, between 2 and 3 stellar radii",
+   "region": "extended atmosphere, 2-3 stellar radii",
    "facility": "VLTI/MATISSE",
    "quantities": [],
    "first_detection_claim": false,
@@ -289869,7 +291989,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...683A..19G#kw-sgr#1",
@@ -289881,10 +292001,10 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "CO band heads λ > 2.3 µm",
-    "M-band CO lines"
+    "band heads λ > 2.3µm",
+    "M-band lines"
    ],
-   "region": "extended atmospheric layers (MOLsphere)",
+   "region": "extended atmosphere (MOLsphere)",
    "facility": "VLTI/AMBER, VLTI/MATISSE",
    "quantities": [],
    "first_detection_claim": false,
@@ -289909,7 +292029,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...683A..19G#kw-sgr#2",
@@ -289920,17 +292040,15 @@ window.ATLAS = {
    "species_raw": "H2O",
    "variant": "",
    "status": "detected",
-   "transitions": [
-    "K-band water features"
-   ],
-   "region": "extended atmospheric layers (MOLsphere)",
+   "transitions": [],
+   "region": "extended atmosphere (MOLsphere)",
    "facility": "VLTI/AMBER",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 6,
-    "location": "Sect. 4.3",
-    "quote": "a possible explanation for this mismatch could be that for increasing ˙M, the models still fail to reproduce the extension of the water or CO layers."
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Our models reproduce the spectro-interferometric data over this wide wavelength range, including extended atmospheric layers of CO, H2O, and SiO."
    },
    "emission": "thermal",
    "telescopes": [
@@ -289942,12 +292060,12 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 6
+     "page": 1
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...683A..19G#kw-sgr#3",
@@ -289962,7 +292080,7 @@ window.ATLAS = {
     "4.0 µm band",
     "8.2 µm feature"
    ],
-   "region": "extended atmospheric layers, between 2 and 3 stellar radii",
+   "region": "extended atmosphere, 2-3 stellar radii",
    "facility": "VLTI/MATISSE",
    "quantities": [],
    "first_detection_claim": false,
@@ -289987,7 +292105,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...683A..19G#v602-car#1",
@@ -289999,10 +292117,10 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "CO band heads λ > 2.3 µm",
-    "M-band CO lines"
+    "band heads λ > 2.3 µm",
+    "M-band lines"
    ],
-   "region": "extended atmospheric layers (MOLsphere)",
+   "region": "extended atmosphere (MOLsphere)",
    "facility": "VLTI/GRAVITY, VLTI/MATISSE",
    "quantities": [],
    "first_detection_claim": false,
@@ -290027,7 +292145,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...683A..19G#v602-car#2",
@@ -290039,9 +292157,10 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "K-band water features"
+    "λ = 1.8 - 2.2 µm",
+    "λ > 2.35µm"
    ],
-   "region": "extended atmospheric layers (MOLsphere)",
+   "region": "extended atmosphere (MOLsphere)",
    "facility": "VLTI/GRAVITY",
    "quantities": [],
    "first_detection_claim": false,
@@ -290065,7 +292184,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...683A..19G#v602-car#3",
@@ -290080,243 +292199,7 @@ window.ATLAS = {
     "4.0 µm band",
     "8.2 µm feature"
    ],
-   "region": "extended atmospheric layers, between 2 and 3 stellar radii",
-   "facility": "VLTI/MATISSE",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 3,
-    "location": "Sect. 2.3",
-    "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "VLTI"
-   ],
-   "observations": [
-    1,
-    2
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 3
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...683A..19G#ck-car#1",
-   "star": "ck-car",
-   "bibcode": "2024A&A...683A..19G",
-   "year": 2024,
-   "species": "CO",
-   "species_raw": "CO",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "CO band heads λ > 2.3 µm",
-    "M-band CO lines"
-   ],
-   "region": "extended atmospheric layers (MOLsphere)",
-   "facility": "VLTI/GRAVITY, VLTI/MATISSE",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 3,
-    "location": "Sect. 2.3",
-    "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "VLTI"
-   ],
-   "observations": [
-    0,
-    1
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 3
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...683A..19G#ck-car#2",
-   "star": "ck-car",
-   "bibcode": "2024A&A...683A..19G",
-   "year": 2024,
-   "species": "H2O",
-   "species_raw": "H2O",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "K-band water features"
-   ],
-   "region": "extended atmospheric layers (MOLsphere)",
-   "facility": "VLTI/GRAVITY",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 6,
-    "location": "Sect. 4.1",
-    "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "VLTI"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 6
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...683A..19G#ck-car#3",
-   "star": "ck-car",
-   "bibcode": "2024A&A...683A..19G",
-   "year": 2024,
-   "species": "SiO",
-   "species_raw": "SiO",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "4.0 µm band",
-    "8.2 µm feature"
-   ],
-   "region": "extended atmospheric layers, between 2 and 3 stellar radii",
-   "facility": "VLTI/MATISSE",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 3,
-    "location": "Sect. 2.3",
-    "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "VLTI"
-   ],
-   "observations": [
-    1,
-    2
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 3
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...683A..19G#v460-car#1",
-   "star": "v460-car",
-   "bibcode": "2024A&A...683A..19G",
-   "year": 2024,
-   "species": "CO",
-   "species_raw": "CO",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "CO band heads λ > 2.3 µm",
-    "M-band CO lines"
-   ],
-   "region": "extended atmospheric layers; less extended than in the other targets",
-   "facility": "VLTI/GRAVITY, VLTI/MATISSE",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 3,
-    "location": "Sect. 2.3",
-    "quote": "V460 Car shows clearly less extended layers compared to the other targets, which could be caused by a lower luminosity and lower mass-loss rate."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "VLTI"
-   ],
-   "observations": [
-    0,
-    1
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 3
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...683A..19G#v460-car#2",
-   "star": "v460-car",
-   "bibcode": "2024A&A...683A..19G",
-   "year": 2024,
-   "species": "H2O",
-   "species_raw": "H2O",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "K-band water features"
-   ],
-   "region": "extended atmospheric layers (MOLsphere)",
-   "facility": "VLTI/GRAVITY",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 6,
-    "location": "Sect. 4.1",
-    "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "VLTI"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 6
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024A&A...683A..19G#v460-car#3",
-   "star": "v460-car",
-   "bibcode": "2024A&A...683A..19G",
-   "year": 2024,
-   "species": "SiO",
-   "species_raw": "SiO",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "4.0 µm band",
-    "8.2 µm feature"
-   ],
-   "region": "extended atmospheric layers",
+   "region": "extended atmosphere, 2-3 stellar radii",
    "facility": "VLTI/MATISSE",
    "quantities": [],
    "first_detection_claim": false,
@@ -290341,7 +292224,245 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...683A..19G#ck-car#1",
+   "star": "ck-car",
+   "bibcode": "2024A&A...683A..19G",
+   "year": 2024,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "band heads λ > 2.3 µm",
+    "M-band lines"
+   ],
+   "region": "extended atmosphere (MOLsphere)",
+   "facility": "VLTI/GRAVITY, VLTI/MATISSE",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2.3",
+    "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...683A..19G#ck-car#2",
+   "star": "ck-car",
+   "bibcode": "2024A&A...683A..19G",
+   "year": 2024,
+   "species": "H2O",
+   "species_raw": "H2O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "λ = 1.8 - 2.2 µm",
+    "λ > 2.35µm"
+   ],
+   "region": "extended atmosphere (MOLsphere)",
+   "facility": "VLTI/GRAVITY",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4.1",
+    "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...683A..19G#ck-car#3",
+   "star": "ck-car",
+   "bibcode": "2024A&A...683A..19G",
+   "year": 2024,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "4.0 µm band",
+    "8.2 µm feature"
+   ],
+   "region": "extended atmosphere, 2-3 stellar radii",
+   "facility": "VLTI/MATISSE",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4.2",
+    "quote": "The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
+   "observations": [
+    1,
+    2
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...683A..19G#v460-car#1",
+   "star": "v460-car",
+   "bibcode": "2024A&A...683A..19G",
+   "year": 2024,
+   "species": "CO",
+   "species_raw": "CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "band heads λ > 2.3 µm",
+    "M-band lines"
+   ],
+   "region": "extended atmosphere (less extended than the other targets)",
+   "facility": "VLTI/GRAVITY, VLTI/MATISSE",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 2.3",
+    "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...683A..19G#v460-car#2",
+   "star": "v460-car",
+   "bibcode": "2024A&A...683A..19G",
+   "year": 2024,
+   "species": "H2O",
+   "species_raw": "H2O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "λ = 1.8 - 2.2 µm",
+    "λ > 2.35µm"
+   ],
+   "region": "extended atmosphere (MOLsphere)",
+   "facility": "VLTI/GRAVITY",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4.1",
+    "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2024A&A...683A..19G#v460-car#3",
+   "star": "v460-car",
+   "bibcode": "2024A&A...683A..19G",
+   "year": 2024,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "4.0 µm band",
+    "8.2 µm feature"
+   ],
+   "region": "extended atmosphere",
+   "facility": "VLTI/MATISSE",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 4.2",
+    "quote": "The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "VLTI"
+   ],
+   "observations": [
+    1,
+    2
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024A&A...688A.143M#mu-cep#1",
@@ -290393,14 +292514,14 @@ window.ATLAS = {
    "transitions": [
     "J=2-1"
    ],
-   "region": "inner ejecta and ALMA clumps A–D (including a C–D arc-like outflow and new outflow B′), plus an older opaque outer ejecta shell at r ~ 3000–8000 AU",
+   "region": "Inner ejecta and clumps A–D (SE C–D arc-like outflow, NE outflow), new outflow B′, and an outer cirrus-like ejecta at r ~ 3000–8000 AU that is opaque near Vrel* ≈ -28 km s-1",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 2",
-    "quote": "Figure 2 shows the 12CO emission at the clumps in two representative channels."
+    "quote": "Figure 2 shows the 12CO emission at the clumps in two representative channels. The feature labeled B′ is an outflow not mentioned in previous papers, and is not present in the continuum images"
    },
    "emission": "thermal",
    "telescopes": [
@@ -290417,7 +292538,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024AJ....167...94H#vy-cma#2",
@@ -290431,14 +292552,14 @@ window.ATLAS = {
    "transitions": [
     "J=2-1"
    ],
-   "region": "ALMA clumps A–D",
+   "region": "toward clumps A–D",
    "facility": "ALMA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
-    "page": 6,
-    "location": "Sect. 3",
-    "quote": "In Table 3 we summarize the range of Doppler velocities measured toward each clump in the 12CO and 13CO image cubes."
+    "page": 7,
+    "location": "Table 3",
+    "quote": "| Clump A | +15 to -4        | +15 to -11       |"
    },
    "emission": "thermal",
    "telescopes": [
@@ -290450,12 +292571,12 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 6
+     "page": 7
     },
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024AJ....168...53Y#vx-sgr#1",
@@ -290552,7 +292673,7 @@ window.ATLAS = {
     "J = 5.5 → 4.5 e",
     "J = 5.5 → 4.5 f"
    ],
-   "region": "spherical, star-centred region with radius ~60 R* (0.5\"); absent from the SW Fan and the cloudlets",
+   "region": "spherical, star-centred region of radius ~60 R* (0.5\"); absent from the SW Fan and the cloudlets",
    "facility": "ALMA Band 6 + ARO SMT",
    "quantities": [
     {
@@ -290561,7 +292682,7 @@ window.ATLAS = {
      "error": "0.5e-7",
      "limit": "none",
      "unit": "relative to H2",
-     "method": "ESCAPADE non-LTE radiative transfer (escape probability)",
+     "method": "ESCAPADE non-LTE escape-probability model (peak abundance)",
      "evidence": {
       "page": 3,
       "location": "Sect. 4.1",
@@ -290573,7 +292694,7 @@ window.ATLAS = {
    "evidence": {
     "page": 2,
     "location": "Sect. 3",
-    "quote": "the emission of PO is confined to within 0.5″ of the star, or 60 R*, in a roughly circular shape"
+    "quote": "As illustrated in the figure, the emission of PO is confined to within 0.5″ of the star, or 60 R*, in a roughly circular shape"
    },
    "emission": "thermal",
    "telescopes": [
@@ -290603,7 +292724,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024ApJ...971L..43R#vy-cma#2",
@@ -290617,7 +292738,7 @@ window.ATLAS = {
    "transitions": [
     "J = 5 → 4"
    ],
-   "region": "spherical, star-centred region (~60 R*)",
+   "region": "spherical star-centred region (~60 R*) plus the SW Fan and Cloudlets I-IV at 1.5-2\" from the star",
    "facility": "ALMA Band 6 + ARO SMT",
    "quantities": [
     {
@@ -290626,7 +292747,7 @@ window.ATLAS = {
      "error": "1.5e-8",
      "limit": "none",
      "unit": "relative to H2",
-     "method": "ESCAPADE non-LTE radiative transfer (escape probability)",
+     "method": "ESCAPADE non-LTE escape-probability model (peak abundance); spherical source. SW Fan 2.6e-8, cloudlets 0.2-0.5e-8",
      "evidence": {
       "page": 3,
       "location": "Sect. 4.1",
@@ -290638,7 +292759,7 @@ window.ATLAS = {
    "evidence": {
     "page": 2,
     "location": "Sect. 3",
-    "quote": "PN emission has almost an identical distribution with a similar elongation."
+    "quote": "However, PN also has weaker emission reaching 1 5 to the southwest, present in an outflow resembling a \"fan\" structure about 2″ across."
    },
    "emission": "thermal",
    "telescopes": [
@@ -290668,86 +292789,10 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024ApJ...971L..43R#vy-cma#3",
-   "star": "vy-cma",
-   "bibcode": "2024ApJ...971L..43R",
-   "year": 2024,
-   "species": "PN",
-   "species_raw": "PN",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "J = 5 → 4"
-   ],
-   "region": "extended shocked material: SW Fan (~1.5–2\" southwest) and Cloudlets I–IV (1.25–2\" to the north, east and west)",
-   "facility": "ALMA Band 6 + ARO SMT",
-   "quantities": [
-    {
-     "kind": "abundance",
-     "value": "0.2e-8 - 2.6e-8",
-     "error": "",
-     "limit": "range",
-     "unit": "relative to H2",
-     "method": "ESCAPADE non-LTE, asymmetric wind (cone) approximation for the SW Fan",
-     "components": "SW Fan and Cloudlets I–IV, Table 2",
-     "evidence": {
-      "page": 5,
-      "location": "Table 2",
-      "quote": "| ...        | Cloudlet II  | ∼0.2 ×10 -8         |"
-     },
-     "evidence_max": {
-      "page": 5,
-      "location": "Table 2",
-      "quote": "| ...        | SW Fan       | (2.6 ± 0.9) × 10 -8 |"
-     }
-    }
-   ],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 2,
-    "location": "Sect. 3",
-    "quote": "However, PN also has weaker emission reaching 1 5 to the southwest, present in an outflow resembling a \"fan\" structure about 2″ across."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "ALMA",
-    "ARO SMT"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 2
-    },
-    "values": [
-     {
-      "value": "0.2e-8 - 2.6e-8",
-      "tokens": [
-       "0.2",
-       "2.6"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 5
-      },
-      "in_quote": true,
-      "quote_max": {
-       "verdict": "exact",
-       "page": 5
-      }
-     }
-    ]
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2024ApJ...971L..43R#vy-cma#4",
    "star": "vy-cma",
    "bibcode": "2024ApJ...971L..43R",
    "year": 2024,
@@ -290758,7 +292803,7 @@ window.ATLAS = {
    "transitions": [
     "J = 5.5 → 4.5 e"
    ],
-   "region": "SW Fan and Cloudlets I–IV",
+   "region": "SW Fan and Cloudlets I-IV",
    "facility": "ALMA Band 6 + ARO SMT",
    "quantities": [],
    "first_detection_claim": false,
@@ -290783,10 +292828,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024ApJ...971L..43R#vy-cma#5",
+   "id": "2024ApJ...971L..43R#vy-cma#4",
    "star": "vy-cma",
    "bibcode": "2024ApJ...971L..43R",
    "year": 2024,
@@ -290797,7 +292842,7 @@ window.ATLAS = {
    "transitions": [
     "J = 5 → 4 (v = 0)"
    ],
-   "region": "SW Fan and other structures; not present in the cloudlets",
+   "region": "SW Fan and other structures; not in the cloudlets",
    "facility": "ALMA Band 6 + ARO SMT",
    "quantities": [],
    "first_detection_claim": false,
@@ -290822,10 +292867,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2024ApJ...971L..43R#vy-cma#6",
+   "id": "2024ApJ...971L..43R#vy-cma#5",
    "star": "vy-cma",
    "bibcode": "2024ApJ...971L..43R",
    "year": 2024,
@@ -290836,7 +292881,7 @@ window.ATLAS = {
    "transitions": [
     "J = 19 → 18, v = 1"
    ],
-   "region": "",
+   "region": "blended with the PO f line in the spherical region",
    "facility": "ALMA Band 6 + ARO SMT",
    "quantities": [],
    "first_detection_claim": false,
@@ -290861,7 +292906,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024ApJ...974..113A#rho-cas#1",
@@ -290873,30 +292918,30 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "first-overtone bandhead emission (λ = 2.3 - 2.38 µm)"
+    "first-overtone bands (bandhead emission, 2.3-2.38 µm)"
    ],
-   "region": "extended circumstellar envelope/CO shell around the photosphere, asymmetric, radius 1.45 mas",
+   "region": "extended circumstellar envelope (CO shell) above the photosphere, asymmetric",
    "facility": "CHARA MYSTIC K-band",
    "quantities": [
     {
      "kind": "other",
      "value": "2.91",
-     "error": "±0.19",
+     "error": "0.19",
      "limit": "none",
-     "unit": "mas (angular diameter of the CO-emitting circumstellar envelope)",
-     "method": "OITOOLS image reconstruction / model fit of the CO-band visibilities",
+     "unit": "mas (outer diameter of CO circumstellar envelope)",
+     "method": "OITOOLS image reconstruction / diameter fit in CO lines",
      "evidence": {
-      "page": 13,
-      "location": "Sect. 5",
-      "quote": "The OITOOLS and SURFING software measure the outer diameter of the circumstellar envelope as 2.91± 0.19 mas and 2.96 mas, respectively."
+      "page": 7,
+      "location": "Sect. 3",
+      "quote": "We measured the diameter of the molecular features of the CO first-overtone bands, and it is 2.91±0.19 mas."
      }
     }
    ],
    "first_detection_claim": false,
    "evidence": {
-    "page": 16,
-    "location": "Sect. 7",
-    "quote": "Our analysis also shows that the V 2 and ϕ data appear different in the CO bandhead emission lines (λ = 2.31 - 2.38 µm), leading to the detection of an extended circumstellar envelope of size with a diameter of 2.91 ± 0.19 mas."
+    "page": 1,
+    "location": "Abstract",
+    "quote": "Furthermore, we detected spectral CO emission lines in the K-band (λ = 2.31 - 2.38 µm), and the image reconstructions in these spectral lines revealed an extended circumstellar envelope with a radius of 1.45±0.10 mas."
    },
    "emission": "thermal",
    "telescopes": [
@@ -290908,7 +292953,7 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 16
+     "page": 1
     },
     "values": [
      {
@@ -290918,14 +292963,14 @@ window.ATLAS = {
       ],
       "quote": {
        "verdict": "exact",
-       "page": 13
+       "page": 7
       },
       "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2024MNRAS.527L..88D#alf-ori#1",
@@ -290942,14 +292987,14 @@ window.ATLAS = {
     "4-2",
     "5-3"
    ],
-   "region": "SiO layer in the extended atmosphere, about 2 mas above the stellar photosphere; inhomogeneous distribution across the stellar disk at three epochs (Dec. 2018, Feb. 2020, Dec. 2020)",
+   "region": "molecular layer in the stellar atmosphere, about 2 mas above the photosphere; spatially inhomogeneous and variable between epochs",
    "facility": "VLTI/MATISSE L-band",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 3",
-    "quote": "The SiO lines are weak, ≈ 20% of the pseudocontinuum , and are in absorption."
+    "quote": "In the second panel of the figure we remark that the normalized flux to the continuum show SiO absorption features located at 4.01𝜇m, 4.05𝜇m, 4.09𝜇m, and 4.13𝜇m (Aringer et al. 1997)"
    },
    "emission": "thermal",
    "telescopes": [
@@ -290966,7 +293011,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...698A.179D#nml-cyg#1",
@@ -290978,7 +293023,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "J = 2 - 1"
+    "J=2-1"
    ],
    "region": "extended asymmetric CSE out to 11.4\" (SE); arcs/shells, SW blob, bridge between continuum components A and B",
    "facility": "NOEMA + IRAM 30m",
@@ -290989,11 +293034,24 @@ window.ATLAS = {
      "error": "",
      "limit": "none",
      "unit": "relative to H2",
-     "method": "assumed (typical M-type AGB value)",
+     "method": "assumed typical M-type AGB value, used to estimate photodissociation radius",
      "evidence": {
       "page": 6,
       "location": "Sect. 4.1",
       "quote": "Assuming the CO abundance typically assumed for an M-type AGB star (CO/H2 = 2 × 10 -4 )"
+     }
+    },
+    {
+     "kind": "other",
+     "value": "1e18",
+     "error": "",
+     "limit": "none",
+     "unit": "cm (CO half-abundance radius r1/2)",
+     "method": "extrapolation of Saberi et al. (2019) Table B.1 to 5e-4 M_sun/yr",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 4.1",
+      "quote": "leads to a half-abundance radius r1/2 ≈ 10 18 cm"
      }
     }
    ],
@@ -291009,8 +293067,8 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    1,
-    2
+    0,
+    1
    ],
    "audit": {
     "quote": {
@@ -291028,11 +293086,22 @@ window.ATLAS = {
        "page": 6
       },
       "in_quote": true
+     },
+     {
+      "value": "1e18",
+      "tokens": [
+       "1018"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...698A.179D#nml-cyg#2",
@@ -291044,7 +293113,7 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "J = 2 - 1"
+    "J=2-1"
    ],
    "region": "extended CSE, SW blob, bridge between components A and B",
    "facility": "NOEMA + IRAM 30m",
@@ -291062,7 +293131,7 @@ window.ATLAS = {
    ],
    "observations": [
     0,
-    2
+    1
    ],
    "audit": {
     "quote": {
@@ -291072,7 +293141,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...698A.179D#nml-cyg#3",
@@ -291083,9 +293152,7 @@ window.ATLAS = {
    "species_raw": "C18O",
    "variant": "",
    "status": "detected",
-   "transitions": [
-    "J = 2 - 1"
-   ],
+   "transitions": [],
    "region": "",
    "facility": "NOEMA",
    "quantities": [],
@@ -291110,7 +293177,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...698A.179D#nml-cyg#4",
@@ -291122,10 +293189,10 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v = 0, J = 5 - 4",
-    "v = 1, J = 5 - 4"
+    "v=0, J=5-4",
+    "v=1, J=5-4"
    ],
-   "region": "out to 2.8\"–4.5\" (v=0); v=1 compact near star; high-velocity inner component",
+   "region": "centred on star; v=0 extends to 2.8\"-4.5\"; high-velocity inner component",
    "facility": "NOEMA",
    "quantities": [],
    "first_detection_claim": false,
@@ -291149,7 +293216,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...698A.179D#nml-cyg#5",
@@ -291168,7 +293235,7 @@ window.ATLAS = {
    "evidence": {
     "page": 2,
     "location": "Sect. 3.1.1",
-    "quote": "This matches the emission peaks of a selection of high-S/N and rather compact molecular emission lines from SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size"
+    "quote": "This matches the emission peaks of a selection of high-S/N and rather compact molecular emission lines from SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size of the observations"
    },
    "emission": "thermal",
    "telescopes": [
@@ -291185,7 +293252,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...698A.179D#nml-cyg#6",
@@ -291197,9 +293264,9 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v = 0, J = 12 - 11",
-    "v = 1, J = 12 - 11",
-    "v = 2"
+    "v=0, J=12-11",
+    "v=1, J=12-11",
+    "v=2"
    ],
    "region": "compact, centred on star",
    "facility": "NOEMA",
@@ -291215,8 +293282,7 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291226,7 +293292,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...698A.179D#nml-cyg#7",
@@ -291245,15 +293311,14 @@ window.ATLAS = {
    "evidence": {
     "page": 2,
     "location": "Sect. 3.1.1",
-    "quote": "This matches the emission peaks of a selection of high-S/N and rather compact molecular emission lines from SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size"
+    "quote": "This matches the emission peaks of a selection of high-S/N and rather compact molecular emission lines from SiO, 29 SiO, SiS, 29 SiS, and H2O well within the synthesised beam size of the observations"
    },
    "emission": "thermal",
    "telescopes": [
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291263,7 +293328,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...698A.179D#nml-cyg#8",
@@ -291275,8 +293340,8 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v = 0",
-    "v = 2"
+    "v=0",
+    "v=2"
    ],
    "region": "",
    "facility": "NOEMA",
@@ -291285,15 +293350,14 @@ window.ATLAS = {
    "evidence": {
     "page": 14,
     "location": "Fig. A.1, line labels",
-    "quote": "Si33S,v = 2\nNaCl\n34SO2\nSi33S"
+    "quote": "K37Cl\nSi33S,v = 2\nNaCl"
    },
    "emission": "thermal",
    "telescopes": [
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291303,10 +293367,49 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...698A.179D#nml-cyg#9",
+   "star": "nml-cyg",
+   "bibcode": "2025A&A...698A.179D",
+   "year": 2025,
+   "species": "H2O",
+   "species_raw": "H2O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 22,0 − 11,1",
+    "o-H2O, v2 = 1"
+   ],
+   "region": "compact, centred on star",
+   "facility": "NOEMA",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 5.1",
+    "quote": "they coincide with the northern portion of component A and the region where we detect thermal H2O and SiO emission."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "NOEMA / PdBI"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2025A&A...698A.179D#nml-cyg#10",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291317,14 +293420,14 @@ window.ATLAS = {
    "transitions": [
     "J = 56 - 45"
    ],
-   "region": "shell-like, extends to ~3\" with SE extension; absorption towards component A",
+   "region": "shell-like, extends to ~3\" with SE-NW substructure",
    "facility": "NOEMA + IRAM 30m",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 3,
     "location": "Sect. 3.1.2",
-    "quote": "Pencil-beam spectra of selected transitions of SO2, SO, H2S, and PN, extracted towards the peak of component A reveal strong emission lines with a lowered emission and even absorption at blue-shifted velocities"
+    "quote": "Pencil-beam spectra of selected transitions of SO2, SO, H2S, and PN, extracted towards the peak of component A reveal strong emission lines"
    },
    "emission": "thermal",
    "telescopes": [
@@ -291333,7 +293436,7 @@ window.ATLAS = {
    ],
    "observations": [
     0,
-    2
+    1
    ],
    "audit": {
     "quote": {
@@ -291343,10 +293446,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#10",
+   "id": "2025A&A...698A.179D#nml-cyg#11",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291369,8 +293472,7 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291380,10 +293482,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#11",
+   "id": "2025A&A...698A.179D#nml-cyg#12",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291392,17 +293494,17 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "JKa,Kc = 111,11 - 100,10",
+    "J = 111,11 - 100,10",
     "v2 = 1"
    ],
-   "region": "out to ~3\" with SE-NW substructure, ring-like structure; absorption towards component A in some lines",
+   "region": "extends to ~3\" with SE-NW substructure",
    "facility": "NOEMA + IRAM 30m",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 6,
     "location": "Sect. 4.2.1",
-    "quote": "We observe that the detected SO2 emission shows a diverse range of behaviour: some transitions show the absorption feature towards the peak of component A mentioned above, whereas others show distinct emission in this same line of sight and velocity range (Fig. 2)."
+    "quote": "We observe that the detected SO2 emission shows a diverse range of behaviour"
    },
    "emission": "thermal",
    "telescopes": [
@@ -291411,8 +293513,7 @@ window.ATLAS = {
    ],
    "observations": [
     0,
-    1,
-    2
+    1
    ],
    "audit": {
     "quote": {
@@ -291422,10 +293523,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#12",
+   "id": "2025A&A...698A.179D#nml-cyg#13",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291441,15 +293542,14 @@ window.ATLAS = {
    "evidence": {
     "page": 14,
     "location": "Fig. A.1, line labels",
-    "quote": "Na37Cl,v = 1 SO\n34SO2\n34SO2"
+    "quote": "34SO2\n34SO2\nSiS,v = 2"
    },
    "emission": "thermal",
    "telescopes": [
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291459,10 +293559,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#13",
+   "id": "2025A&A...698A.179D#nml-cyg#14",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291485,8 +293585,7 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291496,10 +293595,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#14",
+   "id": "2025A&A...698A.179D#nml-cyg#15",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291510,14 +293609,14 @@ window.ATLAS = {
    "transitions": [
     "J = 22,0 - 11,1"
    ],
-   "region": "correlated with dust continuum components A and B and the bridge, out to ~1.4\"",
+   "region": "correlated with continuum components A and B and the bridge, out to ~1.4\"",
    "facility": "NOEMA",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 6,
     "location": "Sect. 4.1",
-    "quote": "We find that the H2S emitting region is strongly correlated with the continuum emission presented in Sect. 3 and only extends somewhat beyond that, out to a distance of ≈ 1 ′′ .4 from the star"
+    "quote": "We find that the H2S emitting region is strongly correlated with the continuum emission presented in Sect. 3 and only extends somewhat beyond that"
    },
    "emission": "thermal",
    "telescopes": [
@@ -291534,19 +293633,19 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#15",
+   "id": "2025A&A...698A.179D#nml-cyg#16",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
    "species": "H233S",
-   "species_raw": "H233S",
+   "species_raw": "H2 33S",
    "variant": "",
    "status": "detected",
    "transitions": [],
-   "region": "components A, bridge and B",
+   "region": "traces component A, the bridge and component B",
    "facility": "NOEMA",
    "quantities": [],
    "first_detection_claim": false,
@@ -291560,8 +293659,7 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291571,10 +293669,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#16",
+   "id": "2025A&A...698A.179D#nml-cyg#17",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291585,7 +293683,7 @@ window.ATLAS = {
    "transitions": [
     "5 - 4"
    ],
-   "region": "towards star and components A and B",
+   "region": "",
    "facility": "NOEMA",
    "quantities": [],
    "first_detection_claim": false,
@@ -291599,7 +293697,7 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291609,10 +293707,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#17",
+   "id": "2025A&A...698A.179D#nml-cyg#18",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291621,11 +293719,11 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v = 0",
-    "v = 1",
-    "v = 2",
-    "v = 3",
-    "v = 4"
+    "v=0",
+    "v=1",
+    "v=2",
+    "v=3",
+    "v=4"
    ],
    "region": "",
    "facility": "NOEMA",
@@ -291641,8 +293739,7 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291652,10 +293749,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#18",
+   "id": "2025A&A...698A.179D#nml-cyg#19",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291664,9 +293761,9 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v = 0",
-    "v = 1",
-    "v = 2"
+    "v=0",
+    "v=1",
+    "v=2"
    ],
    "region": "",
    "facility": "NOEMA",
@@ -291682,8 +293779,7 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291693,10 +293789,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#19",
+   "id": "2025A&A...698A.179D#nml-cyg#20",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291705,11 +293801,11 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v = 0",
-    "v = 1",
-    "v = 2",
-    "v = 3",
-    "v = 4"
+    "v=0",
+    "v=1",
+    "v=2",
+    "v=3",
+    "v=4"
    ],
    "region": "",
    "facility": "NOEMA",
@@ -291718,15 +293814,14 @@ window.ATLAS = {
    "evidence": {
     "page": 14,
     "location": "Fig. A.1, line labels",
-    "quote": "NaCl,v = 4 Na37Cl,v = 1 SO"
+    "quote": "NaCl,v = 4 Na37Cl,v = 1 SO\n34SO2"
    },
    "emission": "thermal",
    "telescopes": [
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291736,10 +293831,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#20",
+   "id": "2025A&A...698A.179D#nml-cyg#21",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291748,8 +293843,8 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "v = 0",
-    "v = 1"
+    "v=0",
+    "v=1"
    ],
    "region": "",
    "facility": "NOEMA",
@@ -291758,15 +293853,14 @@ window.ATLAS = {
    "evidence": {
     "page": 14,
     "location": "Fig. A.1, line labels",
-    "quote": "SiS,v = 2\nNa37Cl\nNaCl,v = 3"
+    "quote": "NaCl,v = 4 Na37Cl,v = 1 SO\n34SO2"
    },
    "emission": "thermal",
    "telescopes": [
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291776,10 +293870,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#21",
+   "id": "2025A&A...698A.179D#nml-cyg#22",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291795,15 +293889,14 @@ window.ATLAS = {
    "evidence": {
     "page": 14,
     "location": "Fig. A.1, line labels",
-    "quote": "NaCl,v = 2\nTiO2\nKCl,v = 1"
+    "quote": "SiS NaCl,v = 2\nTiO2\nKCl,v = 1"
    },
    "emission": "thermal",
    "telescopes": [
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291813,10 +293906,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#22",
+   "id": "2025A&A...698A.179D#nml-cyg#23",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291839,8 +293932,7 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291850,10 +293942,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#23",
+   "id": "2025A&A...698A.179D#nml-cyg#24",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291876,8 +293968,7 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291887,10 +293978,10 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
-   "id": "2025A&A...698A.179D#nml-cyg#24",
+   "id": "2025A&A...698A.179D#nml-cyg#25",
    "star": "nml-cyg",
    "bibcode": "2025A&A...698A.179D",
    "year": 2025,
@@ -291913,8 +294004,7 @@ window.ATLAS = {
     "NOEMA / PdBI"
    ],
    "observations": [
-    0,
-    1
+    0
    ],
    "audit": {
     "quote": {
@@ -291924,46 +294014,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2025A&A...698A.179D#nml-cyg#25",
-   "star": "nml-cyg",
-   "bibcode": "2025A&A...698A.179D",
-   "year": 2025,
-   "species": "H2O",
-   "species_raw": "H2O",
-   "variant": "",
-   "status": "detected",
-   "transitions": [
-    "o-H2O v2 = 1",
-    "J = 22,0 − 11,1"
-   ],
-   "region": "compact, centred on star",
-   "facility": "NOEMA",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 9,
-    "location": "Sect. 5.1",
-    "quote": "coincide with the northern portion of component A and the region where we detect thermal H2O and SiO emission"
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "NOEMA / PdBI"
-   ],
-   "observations": [
-    1
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 9
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...700L..11S#stephenson-2-dfk-52#1",
@@ -291977,8 +294028,8 @@ window.ATLAS = {
    "transitions": [
     "J = 2 - 1"
    ],
-   "region": "extended asymmetric outflow up to ~45,000 au: arcs, loops, a bar-like detached equatorial component and a compact central component",
-   "facility": "ALMA Band 6 (12m + ACA)",
+   "region": "extended asymmetric outflow (arcs, loops, bar-like detached equatorial structure) up to ~45,000 au; compact component near star",
+   "facility": "ALMA 12m + ACA Band 6",
    "quantities": [
     {
      "kind": "abundance",
@@ -291986,7 +294037,7 @@ window.ATLAS = {
      "error": "",
      "limit": "none",
      "unit": "relative to H2",
-     "method": "adopted in LIME RT model",
+     "method": "adopted input of LIME two-component RT model",
      "evidence": {
       "page": 5,
       "location": "Table B.1",
@@ -291994,25 +294045,12 @@ window.ATLAS = {
      }
     },
     {
-     "kind": "isotopic_ratio",
-     "value": "5",
-     "error": "",
-     "limit": "none",
-     "unit": "12CO/13CO",
-     "method": "comparison of ISM-free channels (≈)",
-     "evidence": {
-      "page": 4,
-      "location": "Sect. 4",
-      "quote": "leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)"
-     }
-    },
-    {
      "kind": "mass",
      "value": "0.05",
      "error": "",
      "limit": "none",
-     "unit": "M_sun (equatorial component)",
-     "method": "LIME two-component RT model",
+     "unit": "M_sun",
+     "method": "LIME RT model, detached equatorial component (approximate)",
      "evidence": {
       "page": 1,
       "location": "Abstract",
@@ -292024,12 +294062,25 @@ window.ATLAS = {
      "value": "3e-6",
      "error": "",
      "limit": "none",
-     "unit": "mass-loss rate, M_sun yr-1 (slow spherical component)",
-     "method": "LIME two-component RT model",
+     "unit": "mass-loss rate (M_sun yr-1) of slow central component",
+     "method": "LIME RT model (approximate)",
      "evidence": {
       "page": 1,
       "location": "Abstract",
       "quote": "a slow (10kms -1 ) spherical envelope with ˙M ∼ 3 × 10 -6 M⊙ yr -1"
+     }
+    },
+    {
+     "kind": "isotopic_ratio",
+     "value": "5",
+     "error": "",
+     "limit": "none",
+     "unit": "12CO/13CO",
+     "method": "line comparison in ISM-free channels (approximate)",
+     "evidence": {
+      "page": 4,
+      "location": "Sect. 4",
+      "quote": "leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)"
      }
     },
     {
@@ -292038,7 +294089,7 @@ window.ATLAS = {
      "error": "",
      "limit": "lower",
      "unit": "K",
-     "method": "minimum Tkin floor adopted in the LIME RT model (power-law profile with log-slope alpha = 1 from the stellar temperature and radius)",
+     "method": "adopted minimum (floor) of power-law Tkin profile in LIME two-component RT model",
      "evidence": {
       "page": 5,
       "location": "Appendix B",
@@ -292078,17 +294129,6 @@ window.ATLAS = {
       "in_quote": true
      },
      {
-      "value": "5",
-      "tokens": [
-       "5"
-      ],
-      "quote": {
-       "verdict": "exact",
-       "page": 4
-      },
-      "in_quote": true
-     },
-     {
       "value": "0.05",
       "tokens": [
        "0.05"
@@ -292111,6 +294151,17 @@ window.ATLAS = {
       "in_quote": true
      },
      {
+      "value": "5",
+      "tokens": [
+       "5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 4
+      },
+      "in_quote": true
+     },
+     {
       "value": "15",
       "tokens": [
        "15"
@@ -292124,7 +294175,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...700L..11S#stephenson-2-dfk-52#2",
@@ -292138,7 +294189,7 @@ window.ATLAS = {
    "transitions": [
     "J = 2 - 1"
    ],
-   "region": "extended envelope",
+   "region": "extended outflow",
    "facility": "ALMA ACA Band 6",
    "quantities": [],
    "first_detection_claim": false,
@@ -292162,7 +294213,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025A&A...700L..11S#stephenson-2-dfk-52#3",
@@ -292176,14 +294227,14 @@ window.ATLAS = {
    "transitions": [
     "J = 5 - 4"
    ],
-   "region": "spatially unresolved, at the stellar position",
-   "facility": "ALMA Band 6 (12m + ACA)",
+   "region": "unresolved, at the stellar position (slow central wind)",
+   "facility": "ALMA 12m + ACA Band 6",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 2,
     "location": "Sect. 3.2",
-    "quote": "SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape."
+    "quote": "SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape. This is consistent with optically thick thermal emission at the stellar position"
    },
    "emission": "thermal",
    "telescopes": [
@@ -292201,7 +294252,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025AJ....169..230H#vy-cma#1",
@@ -292441,9 +294492,9 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "first-overtone band heads (Δv=2)"
+    "first-overtone band heads (four band heads)"
    ],
-   "region": "rotating circumstellar/circumbinary disk or ring of ejected gas",
+   "region": "circumstellar/circumbinary disk or ring of ejected gas",
    "facility": "Gemini South IGRINS",
    "quantities": [
     {
@@ -292452,7 +294503,7 @@ window.ATLAS = {
      "error": "± 200",
      "limit": "none",
      "unit": "K",
-     "method": "LTE disk/ring model (Kraus et al. 2000)",
+     "method": "LTE disk/ring model (Kraus et al. 2000), T_CO",
      "evidence": {
       "page": 3,
       "location": "Table 1",
@@ -292482,7 +294533,20 @@ window.ATLAS = {
      "evidence": {
       "page": 3,
       "location": "Sect. 3.3",
-      "quote": "12 C/ 13 C = 2.5±0.5"
+      "quote": "Highlighted is the enrichment of the ejected gas in 13 CO, as this is inferred from the low carbon isotope ratio 12 C/ 13 C = 2.5±0.5."
+     }
+    },
+    {
+     "kind": "other",
+     "value": "120",
+     "error": "± 10",
+     "limit": "none",
+     "unit": "km s-1 (projected rotation velocity of the CO disk/ring)",
+     "method": "LTE disk/ring model (Kraus et al. 2000), best-fit v_rot,proj",
+     "evidence": {
+      "page": 3,
+      "location": "Table 1",
+      "quote": "| 𝑣rot,proj 𝑣gauss   | 120 ± 10 km s -1 20 ± 5 km s -1            |"
      }
     }
    ],
@@ -292537,11 +294601,22 @@ window.ATLAS = {
        "page": 3
       },
       "in_quote": true
+     },
+     {
+      "value": "120",
+      "tokens": [
+       "120"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 3
+      },
+      "in_quote": true
      }
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025MNRAS.540L..28K#hd-144812#2",
@@ -292553,9 +294628,9 @@ window.ATLAS = {
    "variant": "",
    "status": "detected",
    "transitions": [
-    "first-overtone band heads (Δv=2)"
+    "first-overtone band heads (three band heads)"
    ],
-   "region": "rotating circumstellar/circumbinary disk or ring of ejected gas",
+   "region": "circumstellar/circumbinary disk or ring of ejected gas",
    "facility": "Gemini South IGRINS",
    "quantities": [
     {
@@ -292564,7 +294639,7 @@ window.ATLAS = {
      "error": "± 200",
      "limit": "none",
      "unit": "K",
-     "method": "LTE disk/ring model (Kraus et al. 2000), shared with 12CO",
+     "method": "LTE disk/ring model (Kraus et al. 2000), T_CO shared with 12CO",
      "evidence": {
       "page": 3,
       "location": "Table 1",
@@ -292576,7 +294651,7 @@ window.ATLAS = {
    "evidence": {
     "page": 3,
     "location": "Sect. 3.3",
-    "quote": "Highlighted is the enrichment of the ejected gas in 13 CO, as this is inferred from the low carbon isotope ratio 12 C/ 13 C = 2.5±0.5."
+    "quote": "The most pronounced feature in the 𝐾-band spectrum of HD 144812 is the emission from the first-overtone bands of the CO molecule, with four band heads of the 12 CO isotope and three of 13 CO (Fig. 1)."
    },
    "emission": "thermal",
    "telescopes": [
@@ -292605,7 +294680,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025MNRAS.541.4049K#ba-1-558#1",
@@ -292619,46 +294694,46 @@ window.ATLAS = {
    "transitions": [
     "first overtone band heads"
    ],
-   "region": "rotating circumstellar ring/disk",
+   "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
    "facility": "Gemini North GNIRS",
    "quantities": [
     {
      "kind": "excitation_temperature",
      "value": "2200",
-     "error": "100",
+     "error": "±100",
      "limit": "none",
      "unit": "K",
-     "method": "LTE Keplerian disk CO band model",
+     "method": "LTE Keplerian rotating disk CO band model (T_CO)",
      "evidence": {
       "page": 4,
       "location": "Table 2",
-      "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+      "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
      }
     },
     {
      "kind": "column_density",
      "value": "3e21",
-     "error": "1e21",
+     "error": "±1e21",
      "limit": "none",
      "unit": "cm-2",
-     "method": "LTE Keplerian disk CO band model",
+     "method": "LTE Keplerian rotating disk CO band model (N_CO)",
      "evidence": {
       "page": 4,
       "location": "Table 2",
-      "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+      "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
      }
     },
     {
      "kind": "isotopic_ratio",
      "value": "3",
-     "error": "1",
+     "error": "±1",
      "limit": "none",
      "unit": "12CO/13CO",
-     "method": "LTE Keplerian disk CO band model",
+     "method": "LTE CO band model fit",
      "evidence": {
       "page": 4,
       "location": "Table 2",
-      "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+      "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
      }
     }
    ],
@@ -292717,7 +294792,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025MNRAS.541.4049K#ba-1-558#2",
@@ -292731,27 +294806,27 @@ window.ATLAS = {
    "transitions": [
     "first overtone band heads"
    ],
-   "region": "rotating circumstellar ring/disk",
+   "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
    "facility": "Gemini North GNIRS",
    "quantities": [
     {
      "kind": "excitation_temperature",
      "value": "2200",
-     "error": "100",
+     "error": "±100",
      "limit": "none",
      "unit": "K",
-     "method": "LTE Keplerian disk CO band model (shared with 12CO)",
+     "method": "LTE CO band model, shared T_CO",
      "evidence": {
       "page": 4,
       "location": "Table 2",
-      "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+      "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
      }
     }
    ],
    "first_detection_claim": false,
    "evidence": {
     "page": 4,
-    "location": "Sect. 3",
+    "location": "Sect. 3.1",
     "quote": "Nevertheless, the high enrichment in 13 CO in the spectrum of this object appears to be real"
    },
    "emission": "thermal",
@@ -292781,7 +294856,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025MNRAS.541.4049K#wb92a-895#1",
@@ -292795,54 +294870,54 @@ window.ATLAS = {
    "transitions": [
     "first overtone band heads"
    ],
-   "region": "rotating circumstellar ring/disk",
+   "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
    "facility": "Gemini North GNIRS",
    "quantities": [
     {
      "kind": "excitation_temperature",
      "value": "1500",
-     "error": "100",
+     "error": "±100",
      "limit": "none",
      "unit": "K",
-     "method": "LTE Keplerian disk CO band model",
+     "method": "LTE Keplerian rotating disk CO band model (T_CO)",
      "evidence": {
       "page": 4,
       "location": "Table 2",
-      "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+      "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
      }
     },
     {
      "kind": "column_density",
      "value": "5e22",
-     "error": "1e22",
+     "error": "±1e22",
      "limit": "none",
      "unit": "cm-2",
-     "method": "LTE Keplerian disk CO band model",
+     "method": "LTE Keplerian rotating disk CO band model (N_CO)",
      "evidence": {
       "page": 4,
       "location": "Table 2",
-      "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+      "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
      }
     },
     {
      "kind": "isotopic_ratio",
      "value": "50",
-     "error": "10",
+     "error": "±10",
      "limit": "none",
      "unit": "12CO/13CO",
-     "method": "LTE Keplerian disk CO band model",
+     "method": "LTE CO band model fit",
      "evidence": {
       "page": 4,
       "location": "Table 2",
-      "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+      "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
      }
     }
    ],
    "first_detection_claim": false,
    "evidence": {
-    "page": 3,
-    "location": "Sect. 3",
-    "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2"
+    "page": 6,
+    "location": "Sect. 4.1.2",
+    "quote": "Nevertheless, the molecular emission seems to be persistent, as we also detected it in our spectrum taken about eight years later."
    },
    "emission": "thermal",
    "telescopes": [
@@ -292854,7 +294929,7 @@ window.ATLAS = {
    "audit": {
     "quote": {
      "verdict": "exact",
-     "page": 3
+     "page": 6
     },
     "values": [
      {
@@ -292893,7 +294968,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025MNRAS.541.4049K#wb92a-895#2",
@@ -292907,27 +294982,27 @@ window.ATLAS = {
    "transitions": [
     "first overtone band heads"
    ],
-   "region": "rotating circumstellar ring/disk",
+   "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
    "facility": "Gemini North GNIRS",
    "quantities": [
     {
      "kind": "excitation_temperature",
      "value": "1500",
-     "error": "100",
+     "error": "±100",
      "limit": "none",
      "unit": "K",
-     "method": "LTE Keplerian disk CO band model (shared with 12CO)",
+     "method": "LTE CO band model, shared T_CO",
      "evidence": {
       "page": 4,
       "location": "Table 2",
-      "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+      "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
      }
     }
    ],
    "first_detection_claim": false,
    "evidence": {
     "page": 4,
-    "location": "Sect. 3",
+    "location": "Sect. 3.1",
     "quote": "Therefore, the 13 CO band heads become prominent in the observed spectrum despite the 50 times lower column density of the 13 CO gas."
    },
    "emission": "thermal",
@@ -292957,7 +295032,7 @@ window.ATLAS = {
     ]
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025MNRAS.541.4049K#lggs-j004229-87+410551-8#1",
@@ -292995,45 +295070,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
-  },
-  {
-   "id": "2025MNRAS.541.4049K#ba-1-621#1",
-   "star": "ba-1-621",
-   "bibcode": "2025MNRAS.541.4049K",
-   "year": 2025,
-   "species": "CO",
-   "species_raw": "CO",
-   "variant": "",
-   "status": "not_detected",
-   "transitions": [
-    "first overtone band heads"
-   ],
-   "region": "",
-   "facility": "Gemini North GNIRS",
-   "quantities": [],
-   "first_detection_claim": false,
-   "evidence": {
-    "page": 6,
-    "location": "Sect. 4.1.2",
-    "quote": "Our 𝐾-band spectrum of J004415.00+420156.2 displays only emission from the Pfund series."
-   },
-   "emission": "thermal",
-   "telescopes": [
-    "Gemini"
-   ],
-   "observations": [
-    0
-   ],
-   "audit": {
-    "quote": {
-     "verdict": "exact",
-     "page": 6
-    },
-    "values": []
-   },
-   "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025MNRAS.543.3214A#wray-16-232#1",
@@ -293048,7 +295085,7 @@ window.ATLAS = {
     "17.4 𝜇m",
     "18.9 𝜇m"
    ],
-   "region": "northern and southern envelope pointings of the circumstellar shell; not seen toward the central source",
+   "region": "northern and southern envelope pointings of the shell (~0.7 pc); not detected toward central source",
    "facility": "Spitzer IRS",
    "quantities": [],
    "first_detection_claim": true,
@@ -293072,7 +295109,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025MNRAS.543.3214A#wray-16-232#2",
@@ -293089,7 +295126,7 @@ window.ATLAS = {
     "S(2)",
     "S(3)"
    ],
-   "region": "S(0) and S(3) in both envelope pointings; S(2) toward the central object",
+   "region": "northern and southern envelope pointings (S(0), S(3)); central pointing (S(2))",
    "facility": "Spitzer IRS",
    "quantities": [],
    "first_detection_claim": false,
@@ -293113,7 +295150,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025MNRAS.543.3214A#wray-16-232#3",
@@ -293130,14 +295167,14 @@ window.ATLAS = {
     "12.7 𝜇m",
     "16.4 𝜇m"
    ],
-   "region": "northern and southern envelope; absent toward the central star",
+   "region": "envelope (north and south pointings); absent toward central source",
    "facility": "Spitzer IRS",
    "quantities": [],
    "first_detection_claim": false,
    "evidence": {
     "page": 5,
     "location": "Sect. 3.2 (iv)",
-    "quote": "Alongside the H2 lines, we also report the detection of prominent PAH bands at 8.6, 11.2, 12.7, and possibly 16.4 𝜇m, consistent with previous detections in other LBVs and cLBVs"
+    "quote": "we also report the detection of prominent PAH bands at 8.6, 11.2, 12.7, and possibly 16.4 𝜇m"
    },
    "emission": "thermal",
    "telescopes": [
@@ -293154,7 +295191,7 @@ window.ATLAS = {
     "values": []
    },
    "model": "claude-opus-5-5",
-   "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default"
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2025PASJ...77..459S#vy-cma#1",

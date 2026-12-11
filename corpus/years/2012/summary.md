@@ -88,4 +88,4 @@ Screening quotes: A {'exact': 63, 'not_found': 2}; B {'exact': 65}. Eligibility 
 
 ## Cost
 
-Screening: A (claude-sonnet-5-5) 217,083 tokens, $0.78; B (gpt-6.1-sol) 718,604 tokens, no list price. Extraction: 2,770,921 tokens, $21.73. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed; the Codex CLI reports tokens only), failed attempts included.
+Screening: A (claude-sonnet-5-5) 217,083 tokens, $0.78; B (gpt-6.1-sol) 718,604 tokens, no list price. Extraction: 2,815,456 tokens, $22.13. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed; the Codex CLI reports tokens only), failed attempts included.

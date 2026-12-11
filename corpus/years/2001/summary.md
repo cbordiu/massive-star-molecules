@@ -60,12 +60,12 @@ Screening quotes: A {'exact': 40}; B {'exact': 40}. Eligibility quotes: {'exact'
 | Bibcode | Title | Targets | Records | Stellar parameters |
 |---|---|---|---:|---:|
 | 2001A&A...366..146R | On the history of the interplay between HD 56925 and NGC 2359 | HD56925 | 2 | 9 |
-| 2001A&A...367..826J | Probing the post-AGB nature of HD 179821. A new radio study of its cir | HD 179821 | 3 | 8 |
+| 2001A&A...367..826J | Probing the post-AGB nature of HD 179821. A new radio study of its cir | HD 179821 | 3 | 16 |
 | 2001A&A...368..950V | Circumstellar masers in the Magellanic Clouds | IRAS04553-6825, IRAS05280-6910, IRAS05216-6753, IRAS04530-6916, IRAS04553-6933, IRAS04581-7013, IRAS05346-6949 | 11 | 13 |
-| 2001A&A...368L..34C | SiO emission from a huge, detached shell in IRC +10420 | IRC+10420 | 2 | 11 |
+| 2001A&A...368L..34C | SiO emission from a huge, detached shell in IRC +10420 | IRC+10420 | 2 | 15 |
 | 2001A&A...371.1012S | Magnetic field structure in the outer OH maser envelope of VX Sagittar | VXSgr | 1 | 4 |
 | 2001A&A...375L...1V | Circular polarization of circumstellar water masers around S Per | S Per | 1 | 2 |
-| 2001A&A...377..868B | Mass, linear momentum and kinetic energy of bipolar flows in protoplan | AFGL 2343, IRC +10420 | 4 | 16 |
+| 2001A&A...377..868B | Mass, linear momentum and kinetic energy of bipolar flows in protoplan | AFGL 2343, IRC +10420 | 4 | 24 |
 | 2001AJ....121.2664C | CO Observations of NGC 2359: The Molecular Clouds Revisited | HD 56925 | 2 | 12 |
 | 2001ApJ...551L.101S | The Shocking Near-Infrared Spectrum of the Homunculus Nebula Surroundi | h Carinae | 2 | 4 |
 | 2001ApJ...553L.181R | Shocked Ammonia in the Wolf-Rayet Nebula NGC 2359 | HD56925 | 1 | 1 |
@@ -93,4 +93,4 @@ No prototype-corpus papers from 2001 to test against.
 
 ## Cost
 
-Screening: A (claude-sonnet-5-5) 136,574 tokens, $0.48; B (gpt-6.1-sol) 465,365 tokens, no list price. Extraction: 1,535,662 tokens, $11.15. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed; the Codex CLI reports tokens only), failed attempts included.
+Screening: A (claude-sonnet-5-5) 136,574 tokens, $0.48; B (gpt-6.1-sol) 465,365 tokens, no list price. Extraction: 1,745,214 tokens, $12.83. List-price equivalent (Claude Code reports it; on a subscription it is plan usage, not billed; the Codex CLI reports tokens only), failed attempts included.
