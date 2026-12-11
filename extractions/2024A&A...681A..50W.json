@@ -4383,6 +4383,216 @@
      },
      "values": []
     }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "PO",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 11,
+     "location": "Sect. 3.3.6",
+     "quote": "Conversely, the six sources with no detected PO transitions - KW Sgr, π 1 Gru, SV Aqr, U Del, V PsA, and W Aql - also show the fewest detected H2O lines."
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "PO not detected in KW Sgr: the paper states it, and the completeness pass of the 2026-09-30 extraction recorded it; the 2026-12-11 re-extraction under the current contract left it out (approved by cbordiu, 2026-12-11)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 11
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "NaCl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Specifically the chlorine-bearing molecules KCl and NaCl are found only in IRC+10011, IRC-10529, and GY Aql."
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "NaCl not detected in KW Sgr: the paper states it, and the completeness pass of the 2026-09-30 extraction recorded it; the 2026-12-11 re-extraction under the current contract left it out (approved by cbordiu, 2026-12-11)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KW Sgr",
+    "species": "KCl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Specifically the chlorine-bearing molecules KCl and NaCl are found only in IRC+10011, IRC-10529, and GY Aql."
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "KCl not detected in KW Sgr: the paper states it, and the completeness pass of the 2026-09-30 extraction recorded it; the 2026-12-11 re-extraction under the current contract left it out (approved by cbordiu, 2026-12-11)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "AlCl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Furthermore, another chlorinebearing molecule, AlCl, is only found in the S-type star W Aql"
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "AlCl not detected in AH Sco: the paper states it, and the completeness pass of the 2026-09-30 extraction recorded it; the 2026-12-11 re-extraction under the current contract left it out (approved by cbordiu, 2026-12-11)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "AlCl",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3.1",
+     "quote": "Furthermore, another chlorinebearing molecule, AlCl, is only found in the S-type star W Aql"
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "AlCl not detected in VX Sgr: the paper states it, and the completeness pass of the 2026-09-30 extraction recorded it; the 2026-12-11 re-extraction under the current contract left it out (approved by cbordiu, 2026-12-11)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "C17O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "C 17 O is only detected in two sources: IRC-10529 and W Aql."
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "C17O not detected in AH Sco: the paper states it, and the completeness pass of the 2026-09-30 extraction recorded it; the 2026-12-11 re-extraction under the current contract left it out (approved by cbordiu, 2026-12-11)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "C17O",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "",
+    "facility": "ALMA Band 6",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 3.3.1",
+     "quote": "C 17 O is only detected in two sources: IRC-10529 and W Aql."
+    },
+    "added": {
+     "by": "claude-opus-5-5 (integration)",
+     "reason": "C17O not detected in VX Sgr: the paper states it, and the completeness pass of the 2026-09-30 extraction recorded it; the 2026-12-11 re-extraction under the current contract left it out (approved by cbordiu, 2026-12-11)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
    }
   ],
   "stellar_parameters": [
@@ -4792,6 +5002,6 @@
  },
  "year": 2024,
  "audit_summary": {
-  "exact": 97
+  "exact": 104
  }
 }
