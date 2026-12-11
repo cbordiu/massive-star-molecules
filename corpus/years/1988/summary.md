@@ -54,7 +54,7 @@ Excluded by both: 0 of 21 sampled overturned; at that rate about 0.0 of the 0 un
 | `EX-THEORY` | 8 | 7 | 0 |
 | `EX-TYPE` | 0 | 0 | 1 |
 
-Screening quotes: A {'exact': 29}; B {'exact': 29}. Eligibility quotes: {'exact': 5, None: 1}.
+Screening quotes: A {'exact': 29}; B {'exact': 29}. Eligibility quotes: {'exact': 6}.
 
 ## Included papers
 

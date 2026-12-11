@@ -62,7 +62,7 @@ Screening quotes: A {'exact': 19}; B {'exact': 19}. Eligibility quotes: {'exact'
 | 1981AJ.....86..410W | Positions of OH maser sources determined with the 100-m telescope. | VX Sgr | 1 | 1 |
 | 1981AJ.....86..897R | Observations of stellar OH masers with the VLA. | VY CMa | 1 | 2 |
 | 1981ApJ...243..184S | The stellar wind bubble NGC 2359. I. CO, VLA, and optical observations | HD 56925 | 3 | 15 |
-| 1981ApJ...248..638L | Circumstellar shells of luminous supergiants. I. Carbon monoxide in rh | p Cas, HR 8752 | 4 | 24 |
+| 1981ApJ...248..638L | Circumstellar shells of luminous supergiants. I. Carbon monoxide in rh | p Cas, HR 8752 | 4 | 23 |
 | 1981ApJ...251..181J | Model for the circumstellar gas around alpha Orionis. | a Ori | 1 | 12 |
 | 1981ChA&A...5..139Z | A study of the maser source NML CYG | NML Cyg | 1 | 13 |
 
