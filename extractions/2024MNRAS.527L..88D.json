@@ -2,12 +2,12 @@
  "bibcode": "2024MNRAS.527L..88D",
  "ok": true,
  "provenance": {
-  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
   "model": "claude-opus-5-5",
   "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
-  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-  "prompt_sha256": "70df17ec94d1ba5697b2913f9ed64278c7758d248a11f7cb734febbb41a64484",
-  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "03c972f4451ee66d8fb5692b966c9e9ccd414ea086602fcb7e01d9c6ed5fd15c",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
   "sources": {
    "markdown": {
     "chars": 34661,
@@ -15,34 +15,34 @@
    }
   },
   "source_sha256": "d70e4aa8c556e79fc574ec9f518dabb834d19ec8817c4847a89e6f1d53450596",
-  "started": "2026-09-30T22:19:40+00:00",
-  "finished": "2026-09-30T22:20:10+00:00",
-  "conversation_id": "617eccee-64b0-4bfc-a3c5-72b1164fbc3e",
+  "started": "2026-12-11T20:26:00+00:00",
+  "finished": "2026-12-11T20:26:29+00:00",
+  "conversation_id": "5b5e845e-80db-40a8-ad46-7a1910a076c8",
   "usage": {
-   "input_tokens": 23409,
-   "output_tokens": 2009,
-   "thinking_tokens": 396,
-   "cache_read_tokens": 4693,
-   "cache_write_tokens": 18714,
-   "total_tokens": 25418,
-   "cost_usd": 0.19083860000000002
+   "input_tokens": 23861,
+   "output_tokens": 2188,
+   "thinking_tokens": 558,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 19072,
+   "total_tokens": 26049,
+   "cost_usd": 0.1973014
   },
   "status": "SUCCESS",
   "attempts": [
    {
-    "at": "2026-09-30T22:20:00+00:00",
-    "seconds": 20.3,
+    "at": "2026-12-11T20:26:17+00:00",
+    "seconds": 16.4,
     "ok": true,
     "reason": null,
-    "conversation_id": "617eccee-64b0-4bfc-a3c5-72b1164fbc3e",
+    "conversation_id": "5b5e845e-80db-40a8-ad46-7a1910a076c8",
     "usage": {
-     "input_tokens": 23409,
-     "output_tokens": 2009,
-     "thinking_tokens": 396,
-     "cache_read_tokens": 4693,
-     "cache_write_tokens": 18714,
-     "total_tokens": 25418,
-     "cost_usd": 0.19083860000000002
+     "input_tokens": 23861,
+     "output_tokens": 2188,
+     "thinking_tokens": 558,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 19072,
+     "total_tokens": 26049,
+     "cost_usd": 0.1973014
     },
     "events": {},
     "models": [
@@ -52,25 +52,28 @@
   ],
   "completeness": {
    "status": "SUCCESS",
-   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
-   "prompt_sha256": "fb305f3df6cc81841f4ced9cde0b994f711b30efbdc13cf1f94d221e4ee1fca1",
-   "notes": "nothing missing",
-   "added": [],
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "9199fbe4da7c639c334111008ee1097d7b92cb8805a592608a18818fa3eec46c",
+   "notes": "Added the uniform-disk angular diameters measured in the paper (42.5 mas Dec. 2018, 43.8 mas Feb. 2020, pseudo-continuum) as stellar parameters; no molecular species or quantities were missing.",
+   "added": [
+    "parameter Betelgeuse radius=42.5",
+    "parameter Betelgeuse radius=43.8"
+   ],
    "attempts": [
     {
-     "at": "2026-09-30T22:20:10+00:00",
-     "seconds": 9.9,
+     "at": "2026-12-11T20:26:29+00:00",
+     "seconds": 12.2,
      "ok": true,
      "reason": null,
-     "conversation_id": "4b6bb9dd-262f-48c7-b434-259a955255f3",
+     "conversation_id": "ee5dabd2-a370-4f15-a31d-12e5625def35",
      "usage": {
-      "input_tokens": 38831,
-      "output_tokens": 648,
-      "thinking_tokens": 229,
-      "cache_read_tokens": 3205,
-      "cache_write_tokens": 35624,
-      "total_tokens": 39479,
-      "cost_usd": 0.298601
+      "input_tokens": 39331,
+      "output_tokens": 1191,
+      "thinking_tokens": 348,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 36022,
+      "total_tokens": 40522,
+      "cost_usd": 0.3126654
      },
      "events": {},
      "models": [
@@ -80,15 +83,152 @@
    ]
   }
  },
- "first_answer": null,
- "raw_response": "{\"bibcode\":\"2024MNRAS.527L..88D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VLTI/MATISSE L-band spectro-interferometry and images of SiO absorption in the extended atmosphere of the red supergiant Betelgeuse.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"In the second panel of the figure we remark that the normalized flux to the continuum show SiO absorption features located at 4.01𝜇m, 4.05𝜇m, 4.09𝜇m, and 4.13𝜇m (Aringer et al. 1997) which are slightly deeper during the Great Dimming (Feb. 2020) than before and after the event (Dec. 2018 and 2020).\"}},\"targets\":[\"Betelgeuse\"],\"paper_notes\":\"The paper presents VLTI/MATISSE L-band (3.98–4.15 µm) spectro-interferometry and reconstructed images of Betelgeuse before, during and after the Great Dimming. It extracts one record: first-overtone SiO absorption in a layer above the photosphere. No column densities or temperatures are derived; the only SiO result is an optical-depth map, which is not a supported quantity kind.\",\"observations\":[{\"targets\":[\"Betelgeuse\"],\"facility\":\"VLTI/MATISSE L-band (R≈500)\",\"spectral_coverage\":\"3.98-4.15 𝜇m\",\"sensitivity\":\"\",\"beam\":\"≈ 4 mas\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"Figure 1 top panel shows a comparison between the three epochs of the Betelgeuse spectrum in the 3.98-4.15 𝜇m range.\"}}],\"records\":[{\"target\":\"Betelgeuse\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"2-0\",\"3-1\",\"4-2\",\"5-3\"],\"region\":\"SiO layer in the extended atmosphere, about 2 mas above the stellar photosphere; inhomogeneous distribution across the stellar disk at three epochs (Dec. 2018, Feb. 2020, Dec. 2020)\",\"facility\":\"VLTI/MATISSE L-band\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"The SiO lines are weak, ≈ 20% of the pseudocontinuum , and are in absorption.\"}}],\"stellar_parameters\":[{\"target\":\"Betelgeuse\",\"param\":\"spectral_type\",\"value\":\"M2I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Levesque et al. (2005)\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"mass_loss_rate\",\"value\":\"1.2e-6\",\"unit\":\"M⊙yr-1\",\"limit\":\"none\",\"numeric\":0.0000012,\"origin\":\"adopted\",\"cited\":\"Le Bertre et al. 2012\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"current_mass\",\"value\":\"16.5-19\",\"unit\":\"M⊙\",\"limit\":\"range\",\"numeric\":17.75,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"the paper says 'mass estimated between'; it does not say whether this is the initial or current mass\"},{\"target\":\"Betelgeuse\",\"param\":\"distance\",\"value\":\"168\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.168,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"+28 -15 pc, seismic analysis\"},{\"target\":\"Betelgeuse\",\"param\":\"distance\",\"value\":\"222\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.222,\"origin\":\"adopted\",\"cited\":\"Harper et al. (2017)\",\"note\":\"+48 -34 pc, radio astrometry combined with Hipparcos\"},{\"target\":\"Betelgeuse\",\"param\":\"teff\",\"value\":\"3650\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3650,\"origin\":\"adopted\",\"cited\":\"Levesque et al. 2005\",\"note\":\"±25 K\"},{\"target\":\"Betelgeuse\",\"param\":\"teff\",\"value\":\"3690\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3690,\"origin\":\"adopted\",\"cited\":\"Ohnaka 2014\",\"note\":\"±54 K\"}]}",
+ "first_answer": {
+  "bibcode": "2024MNRAS.527L..88D",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new VLTI/MATISSE L-band spectro-interferometry and images of SiO first-overtone absorption from the molecular layer above the photosphere of the red supergiant Betelgeuse.",
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "In the second panel of the figure we remark that the normalized flux to the continuum show SiO absorption features located at 4.01𝜇m, 4.05𝜇m, 4.09𝜇m, and 4.13𝜇m (Aringer et al. 1997) which are slightly deeper during the Great Dimming (Feb. 2020) than before and after the event (Dec. 2018 and 2020)."
+   }
+  },
+  "targets": [
+   "Betelgeuse"
+  ],
+  "paper_notes": "The paper uses VLTI/MATISSE L-band spectro-interferometry and image reconstruction of Betelgeuse before, during and after the Great Dimming. It detects SiO first-overtone absorption from a layer about 2 mas above the photosphere. Only one SiO record was extracted, with no quantities: the paper gives only relative opacity variations and no column densities or temperatures.",
+  "observations": [
+   {
+    "targets": [
+     "Betelgeuse"
+    ],
+    "facility": "VLTI/MATISSE L-band (medium resolution, R≈500)",
+    "spectral_coverage": "3.98 to 4.15 𝜇m",
+    "sensitivity": "",
+    "beam": "≈ 4 mas (equivalent circular interferometric beam)",
+    "evidence": {
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We present data in the 3.98 to 4.15 𝜇m range to cover SiO spectral features molecules as well as adjacent continuum."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Betelgeuse",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "2-0",
+     "3-1",
+     "4-2",
+     "5-3"
+    ],
+    "region": "molecular layer in the stellar atmosphere, about 2 mas above the photosphere; spatially inhomogeneous and variable between epochs",
+    "facility": "VLTI/MATISSE L-band",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 3",
+     "quote": "In the second panel of the figure we remark that the normalized flux to the continuum show SiO absorption features located at 4.01𝜇m, 4.05𝜇m, 4.09𝜇m, and 4.13𝜇m (Aringer et al. 1997)"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "mass_loss_rate",
+    "value": "1.2e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.2e-06,
+    "origin": "adopted",
+    "cited": "Le Bertre et al. 2012",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "spectral_type",
+    "value": "M2I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Levesque et al. (2005)",
+    "note": ""
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "current_mass",
+    "value": "16.5-19",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 17.75,
+    "origin": "adopted",
+    "cited": "Joyce et al. (2020)",
+    "note": "mass estimated between 16.5 and 19 M_sun"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "distance",
+    "value": "168",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.168,
+    "origin": "adopted",
+    "cited": "Joyce et al. (2020)",
+    "note": "+28 -15 pc, seismic analysis"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "distance",
+    "value": "222",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.222,
+    "origin": "adopted",
+    "cited": "Harper et al. (2017)",
+    "note": "+48 -34 pc"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "teff",
+    "value": "3650",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3650,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2005",
+    "note": "±25 K"
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "teff",
+    "value": "3690",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3690,
+    "origin": "adopted",
+    "cited": "Ohnaka 2014",
+    "note": "±54 K"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2024MNRAS.527L..88D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new VLTI/MATISSE L-band spectro-interferometry and images of SiO first-overtone absorption from the molecular layer above the photosphere of the red supergiant Betelgeuse.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"In the second panel of the figure we remark that the normalized flux to the continuum show SiO absorption features located at 4.01𝜇m, 4.05𝜇m, 4.09𝜇m, and 4.13𝜇m (Aringer et al. 1997) which are slightly deeper during the Great Dimming (Feb. 2020) than before and after the event (Dec. 2018 and 2020).\"}},\"targets\":[\"Betelgeuse\"],\"paper_notes\":\"The paper uses VLTI/MATISSE L-band spectro-interferometry and image reconstruction of Betelgeuse before, during and after the Great Dimming. It detects SiO first-overtone absorption from a layer about 2 mas above the photosphere. Only one SiO record was extracted, with no quantities: the paper gives only relative opacity variations and no column densities or temperatures.\",\"observations\":[{\"targets\":[\"Betelgeuse\"],\"facility\":\"VLTI/MATISSE L-band (medium resolution, R≈500)\",\"spectral_coverage\":\"3.98 to 4.15 𝜇m\",\"sensitivity\":\"\",\"beam\":\"≈ 4 mas (equivalent circular interferometric beam)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We present data in the 3.98 to 4.15 𝜇m range to cover SiO spectral features molecules as well as adjacent continuum.\"}}],\"records\":[{\"target\":\"Betelgeuse\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"2-0\",\"3-1\",\"4-2\",\"5-3\"],\"region\":\"molecular layer in the stellar atmosphere, about 2 mas above the photosphere; spatially inhomogeneous and variable between epochs\",\"facility\":\"VLTI/MATISSE L-band\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"In the second panel of the figure we remark that the normalized flux to the continuum show SiO absorption features located at 4.01𝜇m, 4.05𝜇m, 4.09𝜇m, and 4.13𝜇m (Aringer et al. 1997)\"}}],\"stellar_parameters\":[{\"target\":\"Betelgeuse\",\"param\":\"mass_loss_rate\",\"value\":\"1.2e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000012,\"origin\":\"adopted\",\"cited\":\"Le Bertre et al. 2012\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"spectral_type\",\"value\":\"M2I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Levesque et al. (2005)\",\"note\":\"\"},{\"target\":\"Betelgeuse\",\"param\":\"current_mass\",\"value\":\"16.5-19\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":17.75,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"mass estimated between 16.5 and 19 M_sun\"},{\"target\":\"Betelgeuse\",\"param\":\"distance\",\"value\":\"168\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.168,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"+28 -15 pc, seismic analysis\"},{\"target\":\"Betelgeuse\",\"param\":\"distance\",\"value\":\"222\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.222,\"origin\":\"adopted\",\"cited\":\"Harper et al. (2017)\",\"note\":\"+48 -34 pc\"},{\"target\":\"Betelgeuse\",\"param\":\"teff\",\"value\":\"3650\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3650,\"origin\":\"adopted\",\"cited\":\"Levesque et al. 2005\",\"note\":\"±25 K\"},{\"target\":\"Betelgeuse\",\"param\":\"teff\",\"value\":\"3690\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3690,\"origin\":\"adopted\",\"cited\":\"Ohnaka 2014\",\"note\":\"±54 K\"}]}",
  "structured_output_used": true,
  "extraction": {
   "bibcode": "2024MNRAS.527L..88D",
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "The paper presents new VLTI/MATISSE L-band spectro-interferometry and images of SiO absorption in the extended atmosphere of the red supergiant Betelgeuse.",
+   "reason": "The paper presents new VLTI/MATISSE L-band spectro-interferometry and images of SiO first-overtone absorption from the molecular layer above the photosphere of the red supergiant Betelgeuse.",
    "evidence": {
     "page": 3,
     "location": "Sect. 3",
@@ -102,24 +242,24 @@
   "targets": [
    "Betelgeuse"
   ],
-  "paper_notes": "The paper presents VLTI/MATISSE L-band (3.98–4.15 µm) spectro-interferometry and reconstructed images of Betelgeuse before, during and after the Great Dimming. It extracts one record: first-overtone SiO absorption in a layer above the photosphere. No column densities or temperatures are derived; the only SiO result is an optical-depth map, which is not a supported quantity kind.",
+  "paper_notes": "The paper uses VLTI/MATISSE L-band spectro-interferometry and image reconstruction of Betelgeuse before, during and after the Great Dimming. It detects SiO first-overtone absorption from a layer about 2 mas above the photosphere. Only one SiO record was extracted, with no quantities: the paper gives only relative opacity variations and no column densities or temperatures.",
   "observations": [
    {
     "targets": [
      "Betelgeuse"
     ],
-    "facility": "VLTI/MATISSE L-band (R≈500)",
-    "spectral_coverage": "3.98-4.15 𝜇m",
+    "facility": "VLTI/MATISSE L-band (medium resolution, R≈500)",
+    "spectral_coverage": "3.98 to 4.15 𝜇m",
     "sensitivity": "",
-    "beam": "≈ 4 mas",
+    "beam": "≈ 4 mas (equivalent circular interferometric beam)",
     "evidence": {
-     "page": 3,
-     "location": "Sect. 3",
-     "quote": "Figure 1 top panel shows a comparison between the three epochs of the Betelgeuse spectrum in the 3.98-4.15 𝜇m range."
+     "page": 1,
+     "location": "Abstract",
+     "quote": "We present data in the 3.98 to 4.15 𝜇m range to cover SiO spectral features molecules as well as adjacent continuum."
     },
     "audit": {
      "verdict": "exact",
-     "page": 3
+     "page": 1
     }
    }
   ],
@@ -128,13 +268,14 @@
     "target": "Betelgeuse",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "2-0",
      "3-1",
      "4-2",
      "5-3"
     ],
-    "region": "SiO layer in the extended atmosphere, about 2 mas above the stellar photosphere; inhomogeneous distribution across the stellar disk at three epochs (Dec. 2018, Feb. 2020, Dec. 2020)",
+    "region": "molecular layer in the stellar atmosphere, about 2 mas above the photosphere; spatially inhomogeneous and variable between epochs",
     "facility": "VLTI/MATISSE L-band",
     "observations": [
      0
@@ -144,7 +285,7 @@
     "evidence": {
      "page": 3,
      "location": "Sect. 3",
-     "quote": "The SiO lines are weak, ≈ 20% of the pseudocontinuum , and are in absorption."
+     "quote": "In the second panel of the figure we remark that the normalized flux to the continuum show SiO absorption features located at 4.01𝜇m, 4.05𝜇m, 4.09𝜇m, and 4.13𝜇m (Aringer et al. 1997)"
     },
     "audit": {
      "quote": {
@@ -156,6 +297,23 @@
    }
   ],
   "stellar_parameters": [
+   {
+    "target": "Betelgeuse",
+    "param": "mass_loss_rate",
+    "value": "1.2e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.2e-06,
+    "origin": "adopted",
+    "cited": "Le Bertre et al. 2012",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.2"
+     ],
+     "in_paper": true
+    }
+   },
    {
     "target": "Betelgeuse",
     "param": "spectral_type",
@@ -173,31 +331,14 @@
    },
    {
     "target": "Betelgeuse",
-    "param": "mass_loss_rate",
-    "value": "1.2e-6",
-    "unit": "M⊙yr-1",
-    "limit": "none",
-    "numeric": 1.2e-06,
-    "origin": "adopted",
-    "cited": "Le Bertre et al. 2012",
-    "note": "",
-    "audit": {
-     "tokens": [
-      "1.2"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "Betelgeuse",
     "param": "current_mass",
     "value": "16.5-19",
-    "unit": "M⊙",
+    "unit": "M_sun",
     "limit": "range",
     "numeric": 17.75,
     "origin": "adopted",
     "cited": "Joyce et al. (2020)",
-    "note": "the paper says 'mass estimated between'; it does not say whether this is the initial or current mass",
+    "note": "mass estimated between 16.5 and 19 M_sun",
     "audit": {
      "tokens": [
       "16.5",
@@ -232,7 +373,7 @@
     "numeric": 0.222,
     "origin": "adopted",
     "cited": "Harper et al. (2017)",
-    "note": "+48 -34 pc, radio astrometry combined with Hipparcos",
+    "note": "+48 -34 pc",
     "audit": {
      "tokens": [
       "222"
@@ -270,6 +411,40 @@
     "audit": {
      "tokens": [
       "3690"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "42.5",
+    "unit": "mas",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "uniform disk angular DIAMETER in the L-band pseudo-continuum, Dec. 2018 (VLTI/MATISSE); ≈46.0 mas in the SiO 2-0 band",
+    "audit": {
+     "tokens": [
+      "42.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Betelgeuse",
+    "param": "radius",
+    "value": "43.8",
+    "unit": "mas",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "uniform disk angular DIAMETER in the L-band pseudo-continuum, Feb. 2020 (during the Great Dimming); 47.4 mas in the SiO (2-0) band",
+    "audit": {
+     "tokens": [
+      "43.8"
      ],
      "in_paper": true
     }

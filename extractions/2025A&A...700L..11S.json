@@ -2,12 +2,12 @@
  "bibcode": "2025A&A...700L..11S",
  "ok": true,
  "provenance": {
-  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
   "model": "claude-opus-5-5",
   "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
-  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-  "prompt_sha256": "5afe1829bfbf0d3742bd0433be03f91dfcf6abe1e7a53910a8060e7d2ff2254a",
-  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "4949badafc10d415ae2eed3c5a3b99c6f0afb3478fc291ebefc4c29e08e89a02",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
   "sources": {
    "markdown": {
     "chars": 37697,
@@ -15,34 +15,34 @@
    }
   },
   "source_sha256": "1fc4c8e057a1e6779047d55580bae13d8107d8c1a739a4b9284bcd784ac7a3d2",
-  "started": "2026-09-30T21:58:15+00:00",
-  "finished": "2026-09-30T21:59:27+00:00",
-  "conversation_id": "6774342e-5b48-4c2f-b1cc-c4d9cac53e71",
+  "started": "2026-12-11T20:27:47+00:00",
+  "finished": "2026-12-11T20:28:55+00:00",
+  "conversation_id": "cd7c60a7-6220-4240-ac6c-837b276f2645",
   "usage": {
-   "input_tokens": 52420,
-   "output_tokens": 7323,
-   "thinking_tokens": 835,
-   "cache_read_tokens": 24061,
-   "cache_write_tokens": 28355,
-   "total_tokens": 59743,
-   "cost_usd": 0.37812819999999997
+   "input_tokens": 53619,
+   "output_tokens": 7492,
+   "thinking_tokens": 627,
+   "cache_read_tokens": 29300,
+   "cache_write_tokens": 24315,
+   "total_tokens": 61111,
+   "cost_usd": 0.350236
   },
   "status": "SUCCESS",
   "attempts": [
    {
-    "at": "2026-09-30T21:59:10+00:00",
-    "seconds": 54.6,
+    "at": "2026-12-11T20:28:40+00:00",
+    "seconds": 53.1,
     "ok": true,
     "reason": null,
-    "conversation_id": "6774342e-5b48-4c2f-b1cc-c4d9cac53e71",
+    "conversation_id": "cd7c60a7-6220-4240-ac6c-837b276f2645",
     "usage": {
-     "input_tokens": 52420,
-     "output_tokens": 7323,
-     "thinking_tokens": 835,
-     "cache_read_tokens": 24061,
-     "cache_write_tokens": 28355,
-     "total_tokens": 59743,
-     "cost_usd": 0.37812819999999997
+     "input_tokens": 53619,
+     "output_tokens": 7492,
+     "thinking_tokens": 627,
+     "cache_read_tokens": 29300,
+     "cache_write_tokens": 24315,
+     "total_tokens": 61111,
+     "cost_usd": 0.350236
     },
     "events": {},
     "models": [
@@ -52,32 +52,30 @@
   ],
   "completeness": {
    "status": "SUCCESS",
-   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
-   "prompt_sha256": "aac55d856e69bc9b9477ad384905bb9f9c36ac6a8baad9884bc379ca26ed19ca",
-   "notes": "I added the 15 K minimum kinetic temperature the paper's model uses for 12CO, plus stellar parameters the extraction missed: the >1e-4 M_sun/yr past mass-loss rate, the 0.35 and 1.3 M_sun envelope masses, and the 23000 au and 45,000 au sizes.",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "2c513cfc441a8b8f34c09b3c679cc0f8d9a5fdecfd4eaa3e2baec4c989969422",
+   "notes": "Added the 15 K minimum kinetic temperature adopted in the LIME model to 12CO, plus shell masses of 0.35 and 1.3 M_sun and the 45,000 au 12CO extent as stellar parameters.",
    "added": [
     "quantity DFK 52 12CO kinetic_temperature=15",
-    "parameter DFK 52 mass_loss_rate=> 1e-4",
     "parameter DFK 52 shell_mass=0.35",
     "parameter DFK 52 shell_mass=1.3",
-    "parameter DFK 52 shell_size=23000",
     "parameter DFK 52 shell_size=45,000"
    ],
    "attempts": [
     {
-     "at": "2026-09-30T21:59:27+00:00",
-     "seconds": 17.4,
+     "at": "2026-12-11T20:28:55+00:00",
+     "seconds": 14.7,
      "ok": true,
      "reason": null,
-     "conversation_id": "70d7a42d-6f1f-4e9c-933d-5e89cda7a8ac",
+     "conversation_id": "81735bf3-df66-427e-a6f4-0f7ce5320c1f",
      "usage": {
-      "input_tokens": 42179,
-      "output_tokens": 1721,
-      "thinking_tokens": 622,
-      "cache_read_tokens": 3205,
-      "cache_write_tokens": 38972,
-      "total_tokens": 43900,
-      "cost_usd": 0.346845
+      "input_tokens": 42513,
+      "output_tokens": 1673,
+      "thinking_tokens": 529,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 39204,
+      "total_tokens": 44186,
+      "cost_usd": 0.3477614
      },
      "events": {},
      "models": [
@@ -92,7 +90,7 @@
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "The paper reports new ALMA observations of 12CO, 13CO and SiO emission in the circumstellar environment of the red supergiant DFK 52.",
+   "reason": "New ALMA observations of 12CO, 13CO and SiO rotational lines in the circumstellar outflow of the red supergiant DFK 52.",
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -102,16 +100,16 @@
   "targets": [
    "DFK 52"
   ],
-  "paper_notes": "ALMA 12m and ACA Band 6 observations of the red supergiant DFK 52 in RSGC2 detect circumstellar 12CO J=2-1, 13CO J=2-1 and SiO J=5-4. The 12CO emission is modelled with LIME as a detached equatorial component plus a slow spherical wind. Records were extracted for all three species; ISM-contaminated CO channels were excluded by the authors.",
+  "paper_notes": "ALMA 12m and ACA Band 6 observations of the RSG DFK 52 in RSGC2 reveal a very extended, complex CO outflow and compact SiO emission; a LIME two-component model gives an equatorial mass and present-day mass-loss rate. Records extracted for 12CO, 13CO and SiO; ISM CO contamination excluded.",
   "observations": [
    {
     "targets": [
      "DFK 52"
     ],
     "facility": "ALMA 12m array Band 6",
-    "spectral_coverage": "214 - 233GHz",
-    "sensitivity": "1mJy/beam for spectral line data",
-    "beam": "0.35\"",
+    "spectral_coverage": "214 - 233GHz (12 CO J = 2 - 1, SiO J = 5 - 4)",
+    "sensitivity": "1mJy/beam for spectral line data; spectral resolution 1.27 kms -1",
+    "beam": "0.35\" at 230GHz",
     "evidence": {
      "page": 1,
      "location": "Sect. 2",
@@ -123,7 +121,7 @@
      "DFK 52"
     ],
     "facility": "ALMA ACA Band 6",
-    "spectral_coverage": "214 - 233GHz (same as 12m data) plus 13CO J = 2 - 1 at 220.399GHz",
+    "spectral_coverage": "same as 12m data plus 13 CO J = 2 - 1 at 220.399GHz",
     "sensitivity": "1mJy/beam for spectral line data",
     "beam": "",
     "evidence": {
@@ -138,11 +136,12 @@
     "target": "DFK 52",
     "species": "12CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J = 2 - 1"
     ],
-    "region": "extended asymmetric outflow up to ~45,000 au: arcs, loops, a bar-like detached equatorial component and a compact central component",
-    "facility": "ALMA Band 6 (12m + ACA)",
+    "region": "extended asymmetric outflow (arcs, loops, bar-like detached equatorial structure) up to ~45,000 au; compact component near star",
+    "facility": "ALMA 12m + ACA Band 6",
     "observations": [
      0,
      1
@@ -154,7 +153,7 @@
       "error": "",
       "limit": "none",
       "unit": "relative to H2",
-      "method": "adopted in LIME RT model",
+      "method": "adopted input of LIME two-component RT model",
       "evidence": {
        "page": 5,
        "location": "Table B.1",
@@ -162,25 +161,12 @@
       }
      },
      {
-      "kind": "isotopic_ratio",
-      "value": "5",
-      "error": "",
-      "limit": "none",
-      "unit": "12CO/13CO",
-      "method": "comparison of ISM-free channels (≈)",
-      "evidence": {
-       "page": 4,
-       "location": "Sect. 4",
-       "quote": "leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)"
-      }
-     },
-     {
       "kind": "mass",
       "value": "0.05",
       "error": "",
       "limit": "none",
-      "unit": "M_sun (equatorial component)",
-      "method": "LIME two-component RT model",
+      "unit": "M_sun",
+      "method": "LIME RT model, detached equatorial component (approximate)",
       "evidence": {
        "page": 1,
        "location": "Abstract",
@@ -192,12 +178,25 @@
       "value": "3e-6",
       "error": "",
       "limit": "none",
-      "unit": "mass-loss rate, M_sun yr-1 (slow spherical component)",
-      "method": "LIME two-component RT model",
+      "unit": "mass-loss rate (M_sun yr-1) of slow central component",
+      "method": "LIME RT model (approximate)",
       "evidence": {
        "page": 1,
        "location": "Abstract",
        "quote": "a slow (10kms -1 ) spherical envelope with ˙M ∼ 3 × 10 -6 M⊙ yr -1"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "line comparison in ISM-free channels (approximate)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)"
       }
      }
     ],
@@ -212,10 +211,11 @@
     "target": "DFK 52",
     "species": "13CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J = 2 - 1"
     ],
-    "region": "extended envelope",
+    "region": "extended outflow",
     "facility": "ALMA ACA Band 6",
     "observations": [
      1
@@ -232,11 +232,12 @@
     "target": "DFK 52",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J = 5 - 4"
     ],
-    "region": "spatially unresolved, at the stellar position",
-    "facility": "ALMA Band 6 (12m + ACA)",
+    "region": "unresolved, at the stellar position (slow central wind)",
+    "facility": "ALMA 12m + ACA Band 6",
     "observations": [
      0,
      1
@@ -246,22 +247,11 @@
     "evidence": {
      "page": 2,
      "location": "Sect. 3.2",
-     "quote": "SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape."
+     "quote": "SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape. This is consistent with optically thick thermal emission at the stellar position"
     }
    }
   ],
   "stellar_parameters": [
-   {
-    "target": "DFK 52",
-    "param": "spectral_type",
-    "value": "M0",
-    "unit": "",
-    "limit": "none",
-    "numeric": null,
-    "origin": "adopted",
-    "cited": "Davies et al. 2007",
-    "note": "from CO band strength"
-   },
    {
     "target": "DFK 52",
     "param": "distance",
@@ -275,10 +265,21 @@
    },
    {
     "target": "DFK 52",
+    "param": "spectral_type",
+    "value": "M0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Davies et al. 2007",
+    "note": "from CO band strength"
+   },
+   {
+    "target": "DFK 52",
     "param": "luminosity",
     "value": "2e4",
     "unit": "L_sun",
-    "limit": "none",
+    "limit": "approx",
     "numeric": 4.3,
     "origin": "adopted",
     "cited": "Humphreys et al. 2020",
@@ -293,7 +294,7 @@
     "numeric": 4.38,
     "origin": "adopted",
     "cited": "Humphreys et al. 2020",
-    "note": "value used in the RT model, Table B.1"
+    "note": "RT model input"
    },
    {
     "target": "DFK 52",
@@ -326,7 +327,7 @@
     "numeric": 3e-06,
     "origin": "this_paper",
     "cited": "",
-    "note": "present-day slow spherical component"
+    "note": "present-day slow central component"
    },
    {
     "target": "DFK 52",
@@ -337,7 +338,7 @@
     "numeric": 5e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": "average for the EDE ejection ~4000 yr ago"
+    "note": "average for equatorial ejection ~4000 yr ago"
    },
    {
     "target": "DFK 52",
@@ -348,7 +349,7 @@
     "numeric": 10,
     "origin": "this_paper",
     "cited": "",
-    "note": "slow central component"
+    "note": "central spherical component"
    },
    {
     "target": "DFK 52",
@@ -364,24 +365,13 @@
    {
     "target": "DFK 52",
     "param": "shell_mass",
-    "value": "0.1-1",
+    "value": "0.1 - 1",
     "unit": "M_sun",
     "limit": "range",
     "numeric": 0.55,
     "origin": "this_paper",
     "cited": "",
-    "note": "total mass in the extended outflow"
-   },
-   {
-    "target": "DFK 52",
-    "param": "shell_mass",
-    "value": "0.05",
-    "unit": "M_sun",
-    "limit": "approx",
-    "numeric": 0.05,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "equatorial component"
+    "note": "total mass in extended outflow"
    },
    {
     "target": "DFK 52",
@@ -389,21 +379,10 @@
     "value": "50000",
     "unit": "au",
     "limit": "approx",
-    "numeric": 50000,
+    "numeric": null,
     "origin": "this_paper",
     "cited": "",
-    "note": "radius of the outflow"
-   },
-   {
-    "target": "DFK 52",
-    "param": "age",
-    "value": "4000",
-    "unit": "yr",
-    "limit": "approx",
-    "numeric": 4000,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "age of the equatorial ejection"
+    "note": "maximum radius of outflow"
    },
    {
     "target": "DFK 52",
@@ -414,18 +393,18 @@
     "numeric": null,
     "origin": "this_paper",
     "cited": "",
-    "note": "suggested, not confirmed"
+    "note": ""
    }
   ]
  },
- "raw_response": "{\"bibcode\":\"2025A&A...700L..11S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ALMA observations of 12CO, 13CO and SiO emission in the circumstellar environment of the red supergiant DFK 52.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We provide an initial characterisation of the star's mass-loss properties by studying its circumstellar emission in continuum, 12 CO, 13 CO, and SiO rotational lines.\"}},\"targets\":[\"DFK 52\"],\"paper_notes\":\"ALMA 12m and ACA Band 6 observations of the red supergiant DFK 52 in RSGC2 detect circumstellar 12CO J=2-1, 13CO J=2-1 and SiO J=5-4. The 12CO emission is modelled with LIME as a detached equatorial component plus a slow spherical wind. Records were extracted for all three species; ISM-contaminated CO channels were excluded by the authors.\",\"observations\":[{\"targets\":[\"DFK 52\"],\"facility\":\"ALMA 12m array Band 6\",\"spectral_coverage\":\"214 - 233GHz\",\"sensitivity\":\"1mJy/beam for spectral line data\",\"beam\":\"0.35\\\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"Four spectral windows were positioned in the 214 - 233GHz range targeting 12 CO J = 2 - 1 at 230.538GHz and SiO J = 5 - 4 at 215.596GHz.\"}},{\"targets\":[\"DFK 52\"],\"facility\":\"ALMA ACA Band 6\",\"spectral_coverage\":\"214 - 233GHz (same as 12m data) plus 13CO J = 2 - 1 at 220.399GHz\",\"sensitivity\":\"1mJy/beam for spectral line data\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"The spectral set-up for the ACA matches the resolution and line coverage of the 12m data, with the addition of the 13 CO J = 2 - 1 transition at 220.399GHz.\"}}],\"records\":[{\"target\":\"DFK 52\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"J = 2 - 1\"],\"region\":\"extended asymmetric outflow up to ~45,000 au: arcs, loops, a bar-like detached equatorial component and a compact central component\",\"facility\":\"ALMA Band 6 (12m + ACA)\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"adopted in LIME RT model\",\"evidence\":{\"page\":5,\"location\":\"Table B.1\",\"quote\":\"| 12 CO abundance w.r.t. H2 | 2 × 10 -4          |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"comparison of ISM-free channels (≈)\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)\"}},{\"kind\":\"mass\",\"value\":\"0.05\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun (equatorial component)\",\"method\":\"LIME two-component RT model\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"a fast (27 kms -1 ) detached equatorial component with M∼0.05M⊙\"}},{\"kind\":\"other\",\"value\":\"3e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"mass-loss rate, M_sun yr-1 (slow spherical component)\",\"method\":\"LIME two-component RT model\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"a slow (10kms -1 ) spherical envelope with ˙M ∼ 3 × 10 -6 M⊙ yr -1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"With a maximum radius of ∼7.5 ′′ , the integrated 12 CO emission is significantly more extended than SiO.\"}},{\"target\":\"DFK 52\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"J = 2 - 1\"],\"region\":\"extended envelope\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"However, comparison of the 13 CO and 12 CO emission across the high signal-to-noise ratio channels free of ISM contamination leads to 12 CO/ 13 CO≈ 5 (Fig. 2b).\"}},{\"target\":\"DFK 52\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"J = 5 - 4\"],\"region\":\"spatially unresolved, at the stellar position\",\"facility\":\"ALMA Band 6 (12m + ACA)\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape.\"}}],\"stellar_parameters\":[{\"target\":\"DFK 52\",\"param\":\"spectral_type\",\"value\":\"M0\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2007\",\"note\":\"from CO band strength\"},{\"target\":\"DFK 52\",\"param\":\"distance\",\"value\":\"5.8\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5.8,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2007\",\"note\":\"cluster distance, +1.91 -0.76\"},{\"target\":\"DFK 52\",\"param\":\"luminosity\",\"value\":\"2e4\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":4.3,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2020\",\"note\":\"\"},{\"target\":\"DFK 52\",\"param\":\"luminosity\",\"value\":\"2.4e4\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":4.38,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2020\",\"note\":\"value used in the RT model, Table B.1\"},{\"target\":\"DFK 52\",\"param\":\"teff\",\"value\":\"3800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3800,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2020\",\"note\":\"RT model input\"},{\"target\":\"DFK 52\",\"param\":\"systemic_velocity\",\"value\":\"109\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":109,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SiO, ±1.2\"},{\"target\":\"DFK 52\",\"param\":\"mass_loss_rate\",\"value\":\"3e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.000003,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"present-day slow spherical component\"},{\"target\":\"DFK 52\",\"param\":\"mass_loss_rate\",\"value\":\"5e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00005,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"average for the EDE ejection ~4000 yr ago\"},{\"target\":\"DFK 52\",\"param\":\"expansion_velocity\",\"value\":\"10\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":10,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"slow central component\"},{\"target\":\"DFK 52\",\"param\":\"expansion_velocity\",\"value\":\"27\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":27,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"detached equatorial component\"},{\"target\":\"DFK 52\",\"param\":\"shell_mass\",\"value\":\"0.1-1\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":0.55,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"total mass in the extended outflow\"},{\"target\":\"DFK 52\",\"param\":\"shell_mass\",\"value\":\"0.05\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":0.05,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"equatorial component\"},{\"target\":\"DFK 52\",\"param\":\"shell_size\",\"value\":\"50000\",\"unit\":\"au\",\"limit\":\"approx\",\"numeric\":50000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"radius of the outflow\"},{\"target\":\"DFK 52\",\"param\":\"age\",\"value\":\"4000\",\"unit\":\"yr\",\"limit\":\"approx\",\"numeric\":4000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"age of the equatorial ejection\"},{\"target\":\"DFK 52\",\"param\":\"binarity\",\"value\":\"multiple-star interaction hypothesised\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"suggested, not confirmed\"}]}",
+ "raw_response": "{\"bibcode\":\"2025A&A...700L..11S\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New ALMA observations of 12CO, 13CO and SiO rotational lines in the circumstellar outflow of the red supergiant DFK 52.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"We provide an initial characterisation of the star's mass-loss properties by studying its circumstellar emission in continuum, 12 CO, 13 CO, and SiO rotational lines.\"}},\"targets\":[\"DFK 52\"],\"paper_notes\":\"ALMA 12m and ACA Band 6 observations of the RSG DFK 52 in RSGC2 reveal a very extended, complex CO outflow and compact SiO emission; a LIME two-component model gives an equatorial mass and present-day mass-loss rate. Records extracted for 12CO, 13CO and SiO; ISM CO contamination excluded.\",\"observations\":[{\"targets\":[\"DFK 52\"],\"facility\":\"ALMA 12m array Band 6\",\"spectral_coverage\":\"214 - 233GHz (12 CO J = 2 - 1, SiO J = 5 - 4)\",\"sensitivity\":\"1mJy/beam for spectral line data; spectral resolution 1.27 kms -1\",\"beam\":\"0.35\\\" at 230GHz\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"Four spectral windows were positioned in the 214 - 233GHz range targeting 12 CO J = 2 - 1 at 230.538GHz and SiO J = 5 - 4 at 215.596GHz.\"}},{\"targets\":[\"DFK 52\"],\"facility\":\"ALMA ACA Band 6\",\"spectral_coverage\":\"same as 12m data plus 13 CO J = 2 - 1 at 220.399GHz\",\"sensitivity\":\"1mJy/beam for spectral line data\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. 2\",\"quote\":\"The spectral set-up for the ACA matches the resolution and line coverage of the 12m data, with the addition of the 13 CO J = 2 - 1 transition at 220.399GHz.\"}}],\"records\":[{\"target\":\"DFK 52\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2 - 1\"],\"region\":\"extended asymmetric outflow (arcs, loops, bar-like detached equatorial structure) up to ~45,000 au; compact component near star\",\"facility\":\"ALMA 12m + ACA Band 6\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"abundance\",\"value\":\"2e-4\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H2\",\"method\":\"adopted input of LIME two-component RT model\",\"evidence\":{\"page\":5,\"location\":\"Table B.1\",\"quote\":\"| 12 CO abundance w.r.t. H2 | 2 × 10 -4          |\"}},{\"kind\":\"mass\",\"value\":\"0.05\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun\",\"method\":\"LIME RT model, detached equatorial component (approximate)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"a fast (27 kms -1 ) detached equatorial component with M∼0.05M⊙\"}},{\"kind\":\"other\",\"value\":\"3e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"mass-loss rate (M_sun yr-1) of slow central component\",\"method\":\"LIME RT model (approximate)\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"a slow (10kms -1 ) spherical envelope with ˙M ∼ 3 × 10 -6 M⊙ yr -1\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"line comparison in ISM-free channels (approximate)\",\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"With a maximum radius of ∼7.5 ′′ , the integrated 12 CO emission is significantly more extended than SiO.\"}},{\"target\":\"DFK 52\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 2 - 1\"],\"region\":\"extended outflow\",\"facility\":\"ALMA ACA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 4\",\"quote\":\"However, comparison of the 13 CO and 12 CO emission across the high signal-to-noise ratio channels free of ISM contamination leads to 12 CO/ 13 CO≈ 5 (Fig. 2b).\"}},{\"target\":\"DFK 52\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J = 5 - 4\"],\"region\":\"unresolved, at the stellar position (slow central wind)\",\"facility\":\"ALMA 12m + ACA Band 6\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":2,\"location\":\"Sect. 3.2\",\"quote\":\"SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape. This is consistent with optically thick thermal emission at the stellar position\"}}],\"stellar_parameters\":[{\"target\":\"DFK 52\",\"param\":\"distance\",\"value\":\"5.8\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":5.8,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2007\",\"note\":\"cluster distance, +1.91 -0.76\"},{\"target\":\"DFK 52\",\"param\":\"spectral_type\",\"value\":\"M0\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2007\",\"note\":\"from CO band strength\"},{\"target\":\"DFK 52\",\"param\":\"luminosity\",\"value\":\"2e4\",\"unit\":\"L_sun\",\"limit\":\"approx\",\"numeric\":4.3,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2020\",\"note\":\"\"},{\"target\":\"DFK 52\",\"param\":\"luminosity\",\"value\":\"2.4e4\",\"unit\":\"L_sun\",\"limit\":\"none\",\"numeric\":4.38,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2020\",\"note\":\"RT model input\"},{\"target\":\"DFK 52\",\"param\":\"teff\",\"value\":\"3800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3800,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2020\",\"note\":\"RT model input\"},{\"target\":\"DFK 52\",\"param\":\"systemic_velocity\",\"value\":\"109\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":109,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from SiO, ±1.2\"},{\"target\":\"DFK 52\",\"param\":\"mass_loss_rate\",\"value\":\"3e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.000003,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"present-day slow central component\"},{\"target\":\"DFK 52\",\"param\":\"mass_loss_rate\",\"value\":\"5e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"approx\",\"numeric\":0.00005,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"average for equatorial ejection ~4000 yr ago\"},{\"target\":\"DFK 52\",\"param\":\"expansion_velocity\",\"value\":\"10\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":10,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"central spherical component\"},{\"target\":\"DFK 52\",\"param\":\"expansion_velocity\",\"value\":\"27\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":27,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"detached equatorial component\"},{\"target\":\"DFK 52\",\"param\":\"shell_mass\",\"value\":\"0.1 - 1\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":0.55,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"total mass in extended outflow\"},{\"target\":\"DFK 52\",\"param\":\"shell_size\",\"value\":\"50000\",\"unit\":\"au\",\"limit\":\"approx\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"maximum radius of outflow\"},{\"target\":\"DFK 52\",\"param\":\"binarity\",\"value\":\"multiple-star interaction hypothesised\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"}]}",
  "structured_output_used": true,
  "extraction": {
   "bibcode": "2025A&A...700L..11S",
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "The paper reports new ALMA observations of 12CO, 13CO and SiO emission in the circumstellar environment of the red supergiant DFK 52.",
+   "reason": "New ALMA observations of 12CO, 13CO and SiO rotational lines in the circumstellar outflow of the red supergiant DFK 52.",
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -439,16 +418,16 @@
   "targets": [
    "DFK 52"
   ],
-  "paper_notes": "ALMA 12m and ACA Band 6 observations of the red supergiant DFK 52 in RSGC2 detect circumstellar 12CO J=2-1, 13CO J=2-1 and SiO J=5-4. The 12CO emission is modelled with LIME as a detached equatorial component plus a slow spherical wind. Records were extracted for all three species; ISM-contaminated CO channels were excluded by the authors.",
+  "paper_notes": "ALMA 12m and ACA Band 6 observations of the RSG DFK 52 in RSGC2 reveal a very extended, complex CO outflow and compact SiO emission; a LIME two-component model gives an equatorial mass and present-day mass-loss rate. Records extracted for 12CO, 13CO and SiO; ISM CO contamination excluded.",
   "observations": [
    {
     "targets": [
      "DFK 52"
     ],
     "facility": "ALMA 12m array Band 6",
-    "spectral_coverage": "214 - 233GHz",
-    "sensitivity": "1mJy/beam for spectral line data",
-    "beam": "0.35\"",
+    "spectral_coverage": "214 - 233GHz (12 CO J = 2 - 1, SiO J = 5 - 4)",
+    "sensitivity": "1mJy/beam for spectral line data; spectral resolution 1.27 kms -1",
+    "beam": "0.35\" at 230GHz",
     "evidence": {
      "page": 1,
      "location": "Sect. 2",
@@ -464,7 +443,7 @@
      "DFK 52"
     ],
     "facility": "ALMA ACA Band 6",
-    "spectral_coverage": "214 - 233GHz (same as 12m data) plus 13CO J = 2 - 1 at 220.399GHz",
+    "spectral_coverage": "same as 12m data plus 13 CO J = 2 - 1 at 220.399GHz",
     "sensitivity": "1mJy/beam for spectral line data",
     "beam": "",
     "evidence": {
@@ -483,11 +462,12 @@
     "target": "DFK 52",
     "species": "12CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J = 2 - 1"
     ],
-    "region": "extended asymmetric outflow up to ~45,000 au: arcs, loops, a bar-like detached equatorial component and a compact central component",
-    "facility": "ALMA Band 6 (12m + ACA)",
+    "region": "extended asymmetric outflow (arcs, loops, bar-like detached equatorial structure) up to ~45,000 au; compact component near star",
+    "facility": "ALMA 12m + ACA Band 6",
     "observations": [
      0,
      1
@@ -499,7 +479,7 @@
       "error": "",
       "limit": "none",
       "unit": "relative to H2",
-      "method": "adopted in LIME RT model",
+      "method": "adopted input of LIME two-component RT model",
       "evidence": {
        "page": 5,
        "location": "Table B.1",
@@ -507,25 +487,12 @@
       }
      },
      {
-      "kind": "isotopic_ratio",
-      "value": "5",
-      "error": "",
-      "limit": "none",
-      "unit": "12CO/13CO",
-      "method": "comparison of ISM-free channels (≈)",
-      "evidence": {
-       "page": 4,
-       "location": "Sect. 4",
-       "quote": "leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)"
-      }
-     },
-     {
       "kind": "mass",
       "value": "0.05",
       "error": "",
       "limit": "none",
-      "unit": "M_sun (equatorial component)",
-      "method": "LIME two-component RT model",
+      "unit": "M_sun",
+      "method": "LIME RT model, detached equatorial component (approximate)",
       "evidence": {
        "page": 1,
        "location": "Abstract",
@@ -537,12 +504,25 @@
       "value": "3e-6",
       "error": "",
       "limit": "none",
-      "unit": "mass-loss rate, M_sun yr-1 (slow spherical component)",
-      "method": "LIME two-component RT model",
+      "unit": "mass-loss rate (M_sun yr-1) of slow central component",
+      "method": "LIME RT model (approximate)",
       "evidence": {
        "page": 1,
        "location": "Abstract",
        "quote": "a slow (10kms -1 ) spherical envelope with ˙M ∼ 3 × 10 -6 M⊙ yr -1"
+      }
+     },
+     {
+      "kind": "isotopic_ratio",
+      "value": "5",
+      "error": "",
+      "limit": "none",
+      "unit": "12CO/13CO",
+      "method": "line comparison in ISM-free channels (approximate)",
+      "evidence": {
+       "page": 4,
+       "location": "Sect. 4",
+       "quote": "leads to 12 CO/ 13 CO≈ 5 (Fig. 2b)"
       }
      },
      {
@@ -551,7 +531,7 @@
       "error": "",
       "limit": "lower",
       "unit": "K",
-      "method": "minimum Tkin floor adopted in the LIME RT model (power-law profile with log-slope alpha = 1 from the stellar temperature and radius)",
+      "method": "adopted minimum (floor) of power-law Tkin profile in LIME two-component RT model",
       "evidence": {
        "page": 5,
        "location": "Appendix B",
@@ -583,17 +563,6 @@
        "in_quote": true
       },
       {
-       "value": "5",
-       "tokens": [
-        "5"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 4
-       },
-       "in_quote": true
-      },
-      {
        "value": "0.05",
        "tokens": [
         "0.05"
@@ -616,6 +585,17 @@
        "in_quote": true
       },
       {
+       "value": "5",
+       "tokens": [
+        "5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "in_quote": true
+      },
+      {
        "value": "15",
        "tokens": [
         "15"
@@ -633,10 +613,11 @@
     "target": "DFK 52",
     "species": "13CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J = 2 - 1"
     ],
-    "region": "extended envelope",
+    "region": "extended outflow",
     "facility": "ALMA ACA Band 6",
     "observations": [
      1
@@ -660,11 +641,12 @@
     "target": "DFK 52",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J = 5 - 4"
     ],
-    "region": "spatially unresolved, at the stellar position",
-    "facility": "ALMA Band 6 (12m + ACA)",
+    "region": "unresolved, at the stellar position (slow central wind)",
+    "facility": "ALMA 12m + ACA Band 6",
     "observations": [
      0,
      1
@@ -674,7 +656,7 @@
     "evidence": {
      "page": 2,
      "location": "Sect. 3.2",
-     "quote": "SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape."
+     "quote": "SiO J = 5 - 4 is spatially unresolved, and parabolic in line shape. This is consistent with optically thick thermal emission at the stellar position"
     },
     "audit": {
      "quote": {
@@ -686,21 +668,6 @@
    }
   ],
   "stellar_parameters": [
-   {
-    "target": "DFK 52",
-    "param": "spectral_type",
-    "value": "M0",
-    "unit": "",
-    "limit": "none",
-    "numeric": null,
-    "origin": "adopted",
-    "cited": "Davies et al. 2007",
-    "note": "from CO band strength",
-    "audit": {
-     "tokens": [],
-     "in_paper": true
-    }
-   },
    {
     "target": "DFK 52",
     "param": "distance",
@@ -720,10 +687,25 @@
    },
    {
     "target": "DFK 52",
+    "param": "spectral_type",
+    "value": "M0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Davies et al. 2007",
+    "note": "from CO band strength",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "DFK 52",
     "param": "luminosity",
     "value": "2e4",
     "unit": "L_sun",
-    "limit": "none",
+    "limit": "approx",
     "numeric": 4.3,
     "origin": "adopted",
     "cited": "Humphreys et al. 2020",
@@ -744,7 +726,7 @@
     "numeric": 4.38,
     "origin": "adopted",
     "cited": "Humphreys et al. 2020",
-    "note": "value used in the RT model, Table B.1",
+    "note": "RT model input",
     "audit": {
      "tokens": [
       "2.4"
@@ -795,7 +777,7 @@
     "numeric": 3e-06,
     "origin": "this_paper",
     "cited": "",
-    "note": "present-day slow spherical component",
+    "note": "present-day slow central component",
     "audit": {
      "tokens": [
       "3"
@@ -812,7 +794,7 @@
     "numeric": 5e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": "average for the EDE ejection ~4000 yr ago",
+    "note": "average for equatorial ejection ~4000 yr ago",
     "audit": {
      "tokens": [
       "5"
@@ -829,7 +811,7 @@
     "numeric": 10,
     "origin": "this_paper",
     "cited": "",
-    "note": "slow central component",
+    "note": "central spherical component",
     "audit": {
      "tokens": [
       "10"
@@ -857,13 +839,13 @@
    {
     "target": "DFK 52",
     "param": "shell_mass",
-    "value": "0.1-1",
+    "value": "0.1 - 1",
     "unit": "M_sun",
     "limit": "range",
     "numeric": 0.55,
     "origin": "this_paper",
     "cited": "",
-    "note": "total mass in the extended outflow",
+    "note": "total mass in extended outflow",
     "audit": {
      "tokens": [
       "0.1",
@@ -874,51 +856,17 @@
    },
    {
     "target": "DFK 52",
-    "param": "shell_mass",
-    "value": "0.05",
-    "unit": "M_sun",
-    "limit": "approx",
-    "numeric": 0.05,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "equatorial component",
-    "audit": {
-     "tokens": [
-      "0.05"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "DFK 52",
     "param": "shell_size",
     "value": "50000",
     "unit": "au",
     "limit": "approx",
-    "numeric": 50000,
+    "numeric": null,
     "origin": "this_paper",
     "cited": "",
-    "note": "radius of the outflow",
+    "note": "maximum radius of outflow",
     "audit": {
      "tokens": [
       "50000"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "DFK 52",
-    "param": "age",
-    "value": "4000",
-    "unit": "yr",
-    "limit": "approx",
-    "numeric": 4000,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "age of the equatorial ejection",
-    "audit": {
-     "tokens": [
-      "4000"
      ],
      "in_paper": true
     }
@@ -932,26 +880,9 @@
     "numeric": null,
     "origin": "this_paper",
     "cited": "",
-    "note": "suggested, not confirmed",
+    "note": "",
     "audit": {
      "tokens": [],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "DFK 52",
-    "param": "mass_loss_rate",
-    "value": "> 1e-4",
-    "unit": "M_sun yr-1",
-    "limit": "lower",
-    "numeric": 0.0001,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "dramatic mass-loss event ~4000 yr ago, inferred from CO",
-    "audit": {
-     "tokens": [
-      "10-4"
-     ],
      "in_paper": true
     }
    },
@@ -964,7 +895,7 @@
     "numeric": 0.35,
     "origin": "this_paper",
     "cited": "",
-    "note": "cumulative mass in detached high-velocity components from scaled CO RT model",
+    "note": "cumulative mass of detached high-velocity components, CO RT model scaled to total flux",
     "audit": {
      "tokens": [
       "0.35"
@@ -981,7 +912,7 @@
     "numeric": 1.3,
     "origin": "this_paper",
     "cited": "",
-    "note": "total envelope mass from continuum dust mass 6.6e-3 M_sun and gas-to-dust ratio 200",
+    "note": "total envelope mass from continuum dust mass (6.6e-3 M_sun) with gas-to-dust ratio 200",
     "audit": {
      "tokens": [
       "1.3"
@@ -992,30 +923,13 @@
    {
     "target": "DFK 52",
     "param": "shell_size",
-    "value": "23000",
-    "unit": "au",
-    "limit": "none",
-    "numeric": 23000,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "centre radius of the equatorial density enhancement in the RT model",
-    "audit": {
-     "tokens": [
-      "23000"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "DFK 52",
-    "param": "shell_size",
     "value": "45,000",
     "unit": "au",
     "limit": "none",
-    "numeric": 45000,
+    "numeric": null,
     "origin": "this_paper",
     "cited": "",
-    "note": "radial extent of 12CO J=2-1 structures",
+    "note": "physical radial extent of 12CO J=2-1 structures",
     "audit": {
      "tokens": [
       "45000"

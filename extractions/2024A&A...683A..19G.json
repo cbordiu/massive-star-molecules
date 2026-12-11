@@ -2,12 +2,12 @@
  "bibcode": "2024A&A...683A..19G",
  "ok": true,
  "provenance": {
-  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
   "model": "claude-opus-5-5",
   "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
-  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-  "prompt_sha256": "0afb9707574cea5e6c2c27b15018af4686d2a82e5cebf6440ab7df7c78f41908",
-  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "6768e8e71a7b0fac7d9f781961b74a841fa780f41942d72f8f32b5b75b68f773",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
   "sources": {
    "markdown": {
     "chars": 54377,
@@ -15,34 +15,34 @@
    }
   },
   "source_sha256": "d74abacd0f71518a7fba07ba498c36a8e8dd5ab3344e0e0feaec5eba81f1e183",
-  "started": "2026-09-30T22:14:39+00:00",
-  "finished": "2026-09-30T22:15:57+00:00",
-  "conversation_id": "3c96425e-6008-4c63-9457-6587d88672d0",
+  "started": "2026-12-11T20:23:04+00:00",
+  "finished": "2026-12-11T20:24:11+00:00",
+  "conversation_id": "d1802d70-f0e3-4c88-992c-7697c6ee4f9a",
   "usage": {
-   "input_tokens": 31438,
-   "output_tokens": 8478,
-   "thinking_tokens": 1652,
-   "cache_read_tokens": 4693,
-   "cache_write_tokens": 26743,
-   "total_tokens": 39916,
-   "cost_usd": 0.3844506
+   "input_tokens": 31891,
+   "output_tokens": 8253,
+   "thinking_tokens": 1442,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 31889,
+   "total_tokens": 40144,
+   "cost_usd": 0.42018
   },
   "status": "SUCCESS",
   "attempts": [
    {
-    "at": "2026-09-30T22:15:40+00:00",
-    "seconds": 61.8,
+    "at": "2026-12-11T20:23:59+00:00",
+    "seconds": 55.1,
     "ok": true,
     "reason": null,
-    "conversation_id": "3c96425e-6008-4c63-9457-6587d88672d0",
+    "conversation_id": "d1802d70-f0e3-4c88-992c-7697c6ee4f9a",
     "usage": {
-     "input_tokens": 31438,
-     "output_tokens": 8478,
-     "thinking_tokens": 1652,
-     "cache_read_tokens": 4693,
-     "cache_write_tokens": 26743,
-     "total_tokens": 39916,
-     "cost_usd": 0.3844506
+     "input_tokens": 31891,
+     "output_tokens": 8253,
+     "thinking_tokens": 1442,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 31889,
+     "total_tokens": 40144,
+     "cost_usd": 0.42018
     },
     "events": {},
     "models": [
@@ -52,9 +52,9 @@
   ],
   "completeness": {
    "status": "SUCCESS",
-   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
-   "prompt_sha256": "5756503b6106ed198863e22ee1049eee5cd7bb2ce6743b998ffe30e5b368e189",
-   "notes": "Added the adopted wind terminal velocity (v∞ = 25 ± 5 km/s) as an expansion velocity for each of the five targets; no molecular records or quantities were missing.",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "f217140995b08d96d2de6afb1cb99ebcee833f62cb6e99f64192bfae2932bb46",
+   "notes": "Added the adopted fiducial wind terminal velocity (25 ± 5 km/s) as expansion_velocity for all five targets; no molecular records or quantities were missing.",
    "added": [
     "parameter AH Sco expansion_velocity=25 ± 5",
     "parameter KW Sgr expansion_velocity=25 ± 5",
@@ -64,19 +64,19 @@
    ],
    "attempts": [
     {
-     "at": "2026-09-30T22:15:57+00:00",
-     "seconds": 16.2,
+     "at": "2026-12-11T20:24:11+00:00",
+     "seconds": 12.0,
      "ok": true,
      "reason": null,
-     "conversation_id": "01515140-44de-44ec-bfba-c8396fb7428e",
+     "conversation_id": "456923a6-a66d-469e-8464-de193c1980de",
      "usage": {
-      "input_tokens": 61542,
-      "output_tokens": 1377,
-      "thinking_tokens": 226,
-      "cache_read_tokens": 3205,
-      "cache_write_tokens": 58335,
-      "total_tokens": 62919,
-      "cost_usd": 0.494869
+      "input_tokens": 62057,
+      "output_tokens": 1446,
+      "thinking_tokens": 269,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 58748,
+      "total_tokens": 63503,
+      "cost_usd": 0.4995734
      },
      "events": {},
      "models": [
@@ -91,7 +91,7 @@
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "The paper reports new VLTI GRAVITY and MATISSE spectro-interferometry, plus reanalysed archival AMBER data, of five red supergiants, and models the extended molecular atmospheric layers of CO, H2O and SiO.",
+   "reason": "New VLTI GRAVITY/MATISSE spectro-interferometry, plus a reanalysis of archival AMBER data, of five red supergiants shows extended atmospheric (MOLsphere) layers of CO, H2O and SiO.",
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -105,7 +105,7 @@
    "CK Car",
    "V460 Car"
   ],
-  "paper_notes": "The paper uses VLTI GRAVITY (K band), MATISSE (L, M and N bands) and archival AMBER (KW Sgr) spectro-interferometry of five RSGs, fitted with a MARCS+wind model. From the extended atmospheric (MOLsphere) layers, CO, H2O and SiO were extracted per target. No column densities or temperatures are derived for individual species, so the records carry no quantities; only the mass-loss rates and adopted model parameters are recorded as stellar parameters.",
+  "paper_notes": "The paper uses VLTI/GRAVITY (K band), VLTI/MATISSE (L, M and N bands) and archival AMBER K-band data to study five RSGs. It models them with MARCS plus a wind. Extended CO, H2O and SiO layers are recorded for each target; the paper gives no column densities or abundances, so the records carry no quantities.",
   "observations": [
    {
     "targets": [
@@ -114,7 +114,7 @@
      "CK Car",
      "V460 Car"
     ],
-    "facility": "VLTI/GRAVITY K band (HIGH resolution R~4000)",
+    "facility": "VLTI/GRAVITY K band",
     "spectral_coverage": "1.8 < λ < 2.4µm",
     "sensitivity": "",
     "beam": "",
@@ -132,7 +132,7 @@
      "CK Car",
      "V460 Car"
     ],
-    "facility": "VLTI/MATISSE L and M bands (GRA4MAT, MED R~500)",
+    "facility": "VLTI/MATISSE L and M bands (GRA4MAT)",
     "spectral_coverage": "2.8 < λ < 5µm",
     "sensitivity": "",
     "beam": "",
@@ -164,7 +164,7 @@
     "targets": [
      "KW Sgr"
     ],
-    "facility": "VLTI/AMBER K band (medium resolution R~1500, archival)",
+    "facility": "VLTI/AMBER K band (archival)",
     "spectral_coverage": "K - 2.1 µm and K - 2.3 µm bands",
     "sensitivity": "",
     "beam": "",
@@ -180,11 +180,12 @@
     "target": "AH Sco",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "CO band heads λ > 2.3 µm",
-     "M-band CO lines"
+     "band heads λ > 2.3 µm",
+     "M-band lines"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY, VLTI/MATISSE",
     "observations": [
      0,
@@ -193,19 +194,21 @@
     "quantities": [],
     "first_detection_claim": false,
     "evidence": {
-     "page": 6,
-     "location": "Sect. 4.1",
-     "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
+     "page": 3,
+     "location": "Sect. 2.3",
+     "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
     }
    },
    {
     "target": "AH Sco",
     "species": "H2O",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "K-band water features"
+     "λ = 1.8 - 2.2 µm",
+     "λ > 2.35µm"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY",
     "observations": [
      0
@@ -222,11 +225,12 @@
     "target": "AH Sco",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "4.0 µm band",
      "8.2 µm feature"
     ],
-    "region": "extended atmospheric layers, between 2 and 3 stellar radii",
+    "region": "extended atmosphere, 2-3 stellar radii",
     "facility": "VLTI/MATISSE",
     "observations": [
      1,
@@ -244,11 +248,12 @@
     "target": "KW Sgr",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "CO band heads λ > 2.3 µm",
-     "M-band CO lines"
+     "band heads λ > 2.3µm",
+     "M-band lines"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/AMBER, VLTI/MATISSE",
     "observations": [
      1,
@@ -266,10 +271,9 @@
     "target": "KW Sgr",
     "species": "H2O",
     "status": "detected",
-    "transitions": [
-     "K-band water features"
-    ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/AMBER",
     "observations": [
      3
@@ -277,20 +281,21 @@
     "quantities": [],
     "first_detection_claim": false,
     "evidence": {
-     "page": 6,
-     "location": "Sect. 4.3",
-     "quote": "a possible explanation for this mismatch could be that for increasing ˙M, the models still fail to reproduce the extension of the water or CO layers."
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Our models reproduce the spectro-interferometric data over this wide wavelength range, including extended atmospheric layers of CO, H2O, and SiO."
     }
    },
    {
     "target": "KW Sgr",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "4.0 µm band",
      "8.2 µm feature"
     ],
-    "region": "extended atmospheric layers, between 2 and 3 stellar radii",
+    "region": "extended atmosphere, 2-3 stellar radii",
     "facility": "VLTI/MATISSE",
     "observations": [
      1,
@@ -308,11 +313,12 @@
     "target": "V602 Car",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "CO band heads λ > 2.3 µm",
-     "M-band CO lines"
+     "band heads λ > 2.3 µm",
+     "M-band lines"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY, VLTI/MATISSE",
     "observations": [
      0,
@@ -330,10 +336,12 @@
     "target": "V602 Car",
     "species": "H2O",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "K-band water features"
+     "λ = 1.8 - 2.2 µm",
+     "λ > 2.35µm"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY",
     "observations": [
      0
@@ -350,11 +358,12 @@
     "target": "V602 Car",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "4.0 µm band",
      "8.2 µm feature"
     ],
-    "region": "extended atmospheric layers, between 2 and 3 stellar radii",
+    "region": "extended atmosphere, 2-3 stellar radii",
     "facility": "VLTI/MATISSE",
     "observations": [
      1,
@@ -363,20 +372,21 @@
     "quantities": [],
     "first_detection_claim": false,
     "evidence": {
-     "page": 3,
-     "location": "Sect. 2.3",
-     "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm."
     }
    },
    {
     "target": "CK Car",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "CO band heads λ > 2.3 µm",
-     "M-band CO lines"
+     "band heads λ > 2.3 µm",
+     "M-band lines"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY, VLTI/MATISSE",
     "observations": [
      0,
@@ -394,10 +404,12 @@
     "target": "CK Car",
     "species": "H2O",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "K-band water features"
+     "λ = 1.8 - 2.2 µm",
+     "λ > 2.35µm"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY",
     "observations": [
      0
@@ -414,15 +426,39 @@
     "target": "CK Car",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "4.0 µm band",
      "8.2 µm feature"
     ],
-    "region": "extended atmospheric layers, between 2 and 3 stellar radii",
+    "region": "extended atmosphere, 2-3 stellar radii",
     "facility": "VLTI/MATISSE",
     "observations": [
      1,
      2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm."
+    }
+   },
+   {
+    "target": "V460 Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "band heads λ > 2.3 µm",
+     "M-band lines"
+    ],
+    "region": "extended atmosphere (less extended than the other targets)",
+    "facility": "VLTI/GRAVITY, VLTI/MATISSE",
+    "observations": [
+     0,
+     1
     ],
     "quantities": [],
     "first_detection_claim": false,
@@ -434,34 +470,14 @@
    },
    {
     "target": "V460 Car",
-    "species": "CO",
-    "status": "detected",
-    "transitions": [
-     "CO band heads λ > 2.3 µm",
-     "M-band CO lines"
-    ],
-    "region": "extended atmospheric layers; less extended than in the other targets",
-    "facility": "VLTI/GRAVITY, VLTI/MATISSE",
-    "observations": [
-     0,
-     1
-    ],
-    "quantities": [],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 3,
-     "location": "Sect. 2.3",
-     "quote": "V460 Car shows clearly less extended layers compared to the other targets, which could be caused by a lower luminosity and lower mass-loss rate."
-    }
-   },
-   {
-    "target": "V460 Car",
     "species": "H2O",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "K-band water features"
+     "λ = 1.8 - 2.2 µm",
+     "λ > 2.35µm"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY",
     "observations": [
      0
@@ -478,11 +494,12 @@
     "target": "V460 Car",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "4.0 µm band",
      "8.2 µm feature"
     ],
-    "region": "extended atmospheric layers",
+    "region": "extended atmosphere",
     "facility": "VLTI/MATISSE",
     "observations": [
      1,
@@ -540,7 +557,7 @@
     "numeric": 1411,
     "origin": "adopted",
     "cited": "",
-    "note": "photospheric radius of the model at τRoss = 2/3"
+    "note": "photospheric radius of the MARCS model (Table 5)"
    },
    {
     "target": "AH Sco",
@@ -551,7 +568,7 @@
     "numeric": 0.0001,
     "origin": "this_paper",
     "cited": "",
-    "note": "best fit from the MARCS+wind model"
+    "note": "best fit of MARCS+wind model"
    },
    {
     "target": "KW Sgr",
@@ -595,7 +612,7 @@
     "numeric": 1009,
     "origin": "adopted",
     "cited": "",
-    "note": "photospheric radius of the model at τRoss = 2/3"
+    "note": "photospheric radius of the MARCS model (Table 5)"
    },
    {
     "target": "KW Sgr",
@@ -606,7 +623,7 @@
     "numeric": 3.16e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": "best fit from the MARCS+wind model"
+    "note": "best fit of MARCS+wind model"
    },
    {
     "target": "V602 Car",
@@ -650,7 +667,7 @@
     "numeric": 1015,
     "origin": "adopted",
     "cited": "",
-    "note": "photospheric radius of the model at τRoss = 2/3"
+    "note": "photospheric radius of the MARCS model (Table 5)"
    },
    {
     "target": "V602 Car",
@@ -661,7 +678,7 @@
     "numeric": 1e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": "best fit from the MARCS+wind model"
+    "note": "best fit of MARCS+wind model"
    },
    {
     "target": "CK Car",
@@ -705,7 +722,7 @@
     "numeric": 690,
     "origin": "adopted",
     "cited": "",
-    "note": "photospheric radius of the model at τRoss = 2/3"
+    "note": "photospheric radius of the MARCS model (Table 5)"
    },
    {
     "target": "CK Car",
@@ -716,7 +733,7 @@
     "numeric": 1e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": "best fit from the MARCS+wind model"
+    "note": "best fit of MARCS+wind model"
    },
    {
     "target": "V460 Car",
@@ -760,7 +777,7 @@
     "numeric": 539,
     "origin": "adopted",
     "cited": "",
-    "note": "photospheric radius of the model at τRoss = 2/3"
+    "note": "photospheric radius of the MARCS model (Table 5)"
    },
    {
     "target": "V460 Car",
@@ -771,18 +788,18 @@
     "numeric": 3.16e-07,
     "origin": "this_paper",
     "cited": "",
-    "note": "best fit from the MARCS+wind model"
+    "note": "best fit of MARCS+wind model"
    }
   ]
  },
- "raw_response": "{\"bibcode\":\"2024A&A...683A..19G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new VLTI GRAVITY and MATISSE spectro-interferometry, plus reanalysed archival AMBER data, of five red supergiants, and models the extended molecular atmospheric layers of CO, H2O and SiO.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Our models reproduce the spectro-interferometric data over this wide wavelength range, including extended atmospheric layers of CO, H2O, and SiO.\"}},\"targets\":[\"AH Sco\",\"KW Sgr\",\"V602 Car\",\"CK Car\",\"V460 Car\"],\"paper_notes\":\"The paper uses VLTI GRAVITY (K band), MATISSE (L, M and N bands) and archival AMBER (KW Sgr) spectro-interferometry of five RSGs, fitted with a MARCS+wind model. From the extended atmospheric (MOLsphere) layers, CO, H2O and SiO were extracted per target. No column densities or temperatures are derived for individual species, so the records carry no quantities; only the mass-loss rates and adopted model parameters are recorded as stellar parameters.\",\"observations\":[{\"targets\":[\"AH Sco\",\"V602 Car\",\"CK Car\",\"V460 Car\"],\"facility\":\"VLTI/GRAVITY K band (HIGH resolution R~4000)\",\"spectral_coverage\":\"1.8 < λ < 2.4µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"For the GRAVITY observations (1.8 < λ < 2.4µm), the targets were observed as snapshots with single split-polarisation mode and the medium interferometric baseline configuration.\"}},{\"targets\":[\"AH Sco\",\"KW Sgr\",\"V602 Car\",\"CK Car\",\"V460 Car\"],\"facility\":\"VLTI/MATISSE L and M bands (GRA4MAT, MED R~500)\",\"spectral_coverage\":\"2.8 < λ < 5µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"Our observations were all taken with the new GRA4MAT mode, to obtain the full wavelength coverage of 2.8 < λ < 5µm at medium spectral resolution in the L and M bands.\"}},{\"targets\":[\"AH Sco\",\"KW Sgr\",\"V602 Car\",\"CK Car\",\"V460 Car\"],\"facility\":\"VLTI/MATISSE N band\",\"spectral_coverage\":\"8 < λ < 13µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"The instrument is optimised for the L (2.8 < λ < 4.1µm), M (4.5 < λ < 5µm) and N (8 < λ < 13µm) bands.\"}},{\"targets\":[\"KW Sgr\"],\"facility\":\"VLTI/AMBER K band (medium resolution R~1500, archival)\",\"spectral_coverage\":\"K - 2.1 µm and K - 2.3 µm bands\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"The data were taken using the AMBER medium-resolution mode R∼1500 in the K - 2.1 µm and K - 2.3 µm bands.\"}}],\"records\":[{\"target\":\"AH Sco\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"CO band heads λ > 2.3 µm\",\"M-band CO lines\"],\"region\":\"extended atmospheric layers (MOLsphere)\",\"facility\":\"VLTI/GRAVITY, VLTI/MATISSE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm.\"}},{\"target\":\"AH Sco\",\"species\":\"H2O\",\"status\":\"detected\",\"transitions\":[\"K-band water features\"],\"region\":\"extended atmospheric layers (MOLsphere)\",\"facility\":\"VLTI/GRAVITY\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm.\"}},{\"target\":\"AH Sco\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"4.0 µm band\",\"8.2 µm feature\"],\"region\":\"extended atmospheric layers, between 2 and 3 stellar radii\",\"facility\":\"VLTI/MATISSE\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"Our model matches better the spectra than MARCS at λ > 4.0µm, specifically for AH Sco (Fig. 3), where the SiO features appear in emission and MARCS does not reproduce.\"}},{\"target\":\"KW Sgr\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"CO band heads λ > 2.3 µm\",\"M-band CO lines\"],\"region\":\"extended atmospheric layers (MOLsphere)\",\"facility\":\"VLTI/AMBER, VLTI/MATISSE\",\"observations\":[1,3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.3\",\"quote\":\"In Fig. A.8, the depth of the CO bands (λ > 2.3µm) it is not matched by our model, while the same model fits better the MATISSE data (Fig. A.4).\"}},{\"target\":\"KW Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"transitions\":[\"K-band water features\"],\"region\":\"extended atmospheric layers (MOLsphere)\",\"facility\":\"VLTI/AMBER\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.3\",\"quote\":\"a possible explanation for this mismatch could be that for increasing ˙M, the models still fail to reproduce the extension of the water or CO layers.\"}},{\"target\":\"KW Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"4.0 µm band\",\"8.2 µm feature\"],\"region\":\"extended atmospheric layers, between 2 and 3 stellar radii\",\"facility\":\"VLTI/MATISSE\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm.\"}},{\"target\":\"V602 Car\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"CO band heads λ > 2.3 µm\",\"M-band CO lines\"],\"region\":\"extended atmospheric layers (MOLsphere)\",\"facility\":\"VLTI/GRAVITY, VLTI/MATISSE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.3\",\"quote\":\"Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5.\"}},{\"target\":\"V602 Car\",\"species\":\"H2O\",\"status\":\"detected\",\"transitions\":[\"K-band water features\"],\"region\":\"extended atmospheric layers (MOLsphere)\",\"facility\":\"VLTI/GRAVITY\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm.\"}},{\"target\":\"V602 Car\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"4.0 µm band\",\"8.2 µm feature\"],\"region\":\"extended atmospheric layers, between 2 and 3 stellar radii\",\"facility\":\"VLTI/MATISSE\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.3\",\"quote\":\"Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5.\"}},{\"target\":\"CK Car\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"CO band heads λ > 2.3 µm\",\"M-band CO lines\"],\"region\":\"extended atmospheric layers (MOLsphere)\",\"facility\":\"VLTI/GRAVITY, VLTI/MATISSE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.3\",\"quote\":\"Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5.\"}},{\"target\":\"CK Car\",\"species\":\"H2O\",\"status\":\"detected\",\"transitions\":[\"K-band water features\"],\"region\":\"extended atmospheric layers (MOLsphere)\",\"facility\":\"VLTI/GRAVITY\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm.\"}},{\"target\":\"CK Car\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"4.0 µm band\",\"8.2 µm feature\"],\"region\":\"extended atmospheric layers, between 2 and 3 stellar radii\",\"facility\":\"VLTI/MATISSE\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.3\",\"quote\":\"Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5.\"}},{\"target\":\"V460 Car\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"CO band heads λ > 2.3 µm\",\"M-band CO lines\"],\"region\":\"extended atmospheric layers; less extended than in the other targets\",\"facility\":\"VLTI/GRAVITY, VLTI/MATISSE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.3\",\"quote\":\"V460 Car shows clearly less extended layers compared to the other targets, which could be caused by a lower luminosity and lower mass-loss rate.\"}},{\"target\":\"V460 Car\",\"species\":\"H2O\",\"status\":\"detected\",\"transitions\":[\"K-band water features\"],\"region\":\"extended atmospheric layers (MOLsphere)\",\"facility\":\"VLTI/GRAVITY\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm.\"}},{\"target\":\"V460 Car\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"4.0 µm band\",\"8.2 µm feature\"],\"region\":\"extended atmospheric layers\",\"facility\":\"VLTI/MATISSE\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm.\"}}],\"stellar_parameters\":[{\"target\":\"AH Sco\",\"param\":\"luminosity\",\"value\":\"5.52\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.52,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"AH Sco\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"AH Sco\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"AH Sco\",\"param\":\"radius\",\"value\":\"1411\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1411,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric radius of the model at τRoss = 2/3\"},{\"target\":\"AH Sco\",\"param\":\"mass_loss_rate\",\"value\":\"-4.0 ± 0.50\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit from the MARCS+wind model\"},{\"target\":\"KW Sgr\",\"param\":\"luminosity\",\"value\":\"5.24\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.24,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"KW Sgr\",\"param\":\"teff\",\"value\":\"3700\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3700,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"KW Sgr\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"KW Sgr\",\"param\":\"radius\",\"value\":\"1009\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1009,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric radius of the model at τRoss = 2/3\"},{\"target\":\"KW Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"-4.5 ± 0.50\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000316,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit from the MARCS+wind model\"},{\"target\":\"V602 Car\",\"param\":\"luminosity\",\"value\":\"5.1\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.1,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V602 Car\",\"param\":\"teff\",\"value\":\"3400\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3400,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V602 Car\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V602 Car\",\"param\":\"radius\",\"value\":\"1015\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1015,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric radius of the model at τRoss = 2/3\"},{\"target\":\"V602 Car\",\"param\":\"mass_loss_rate\",\"value\":\"-5.0 ± 0.50\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit from the MARCS+wind model\"},{\"target\":\"CK Car\",\"param\":\"luminosity\",\"value\":\"4.86\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.86,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"CK Car\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"CK Car\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"CK Car\",\"param\":\"radius\",\"value\":\"690\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":690,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric radius of the model at τRoss = 2/3\"},{\"target\":\"CK Car\",\"param\":\"mass_loss_rate\",\"value\":\"-5.0 ± 0.50\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit from the MARCS+wind model\"},{\"target\":\"V460 Car\",\"param\":\"luminosity\",\"value\":\"4.46\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.46,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V460 Car\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V460 Car\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V460 Car\",\"param\":\"radius\",\"value\":\"539\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":539,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric radius of the model at τRoss = 2/3\"},{\"target\":\"V460 Car\",\"param\":\"mass_loss_rate\",\"value\":\"-6.5 ± 0.50\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":3.16e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit from the MARCS+wind model\"}]}",
+ "raw_response": "{\"bibcode\":\"2024A&A...683A..19G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New VLTI GRAVITY/MATISSE spectro-interferometry, plus a reanalysis of archival AMBER data, of five red supergiants shows extended atmospheric (MOLsphere) layers of CO, H2O and SiO.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Our models reproduce the spectro-interferometric data over this wide wavelength range, including extended atmospheric layers of CO, H2O, and SiO.\"}},\"targets\":[\"AH Sco\",\"KW Sgr\",\"V602 Car\",\"CK Car\",\"V460 Car\"],\"paper_notes\":\"The paper uses VLTI/GRAVITY (K band), VLTI/MATISSE (L, M and N bands) and archival AMBER K-band data to study five RSGs. It models them with MARCS plus a wind. Extended CO, H2O and SiO layers are recorded for each target; the paper gives no column densities or abundances, so the records carry no quantities.\",\"observations\":[{\"targets\":[\"AH Sco\",\"V602 Car\",\"CK Car\",\"V460 Car\"],\"facility\":\"VLTI/GRAVITY K band\",\"spectral_coverage\":\"1.8 < λ < 2.4µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"For the GRAVITY observations (1.8 < λ < 2.4µm), the targets were observed as snapshots with single split-polarisation mode and the medium interferometric baseline configuration.\"}},{\"targets\":[\"AH Sco\",\"KW Sgr\",\"V602 Car\",\"CK Car\",\"V460 Car\"],\"facility\":\"VLTI/MATISSE L and M bands (GRA4MAT)\",\"spectral_coverage\":\"2.8 < λ < 5µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"Our observations were all taken with the new GRA4MAT mode, to obtain the full wavelength coverage of 2.8 < λ < 5µm at medium spectral resolution in the L and M bands.\"}},{\"targets\":[\"AH Sco\",\"KW Sgr\",\"V602 Car\",\"CK Car\",\"V460 Car\"],\"facility\":\"VLTI/MATISSE N band\",\"spectral_coverage\":\"8 < λ < 13µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2.1\",\"quote\":\"The instrument is optimised for the L (2.8 < λ < 4.1µm), M (4.5 < λ < 5µm) and N (8 < λ < 13µm) bands.\"}},{\"targets\":[\"KW Sgr\"],\"facility\":\"VLTI/AMBER K band (archival)\",\"spectral_coverage\":\"K - 2.1 µm and K - 2.3 µm bands\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.2\",\"quote\":\"The data were taken using the AMBER medium-resolution mode R∼1500 in the K - 2.1 µm and K - 2.3 µm bands.\"}}],\"records\":[{\"target\":\"AH Sco\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"band heads λ > 2.3 µm\",\"M-band lines\"],\"region\":\"extended atmosphere (MOLsphere)\",\"facility\":\"VLTI/GRAVITY, VLTI/MATISSE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.3\",\"quote\":\"Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5.\"}},{\"target\":\"AH Sco\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"λ = 1.8 - 2.2 µm\",\"λ > 2.35µm\"],\"region\":\"extended atmosphere (MOLsphere)\",\"facility\":\"VLTI/GRAVITY\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm.\"}},{\"target\":\"AH Sco\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4.0 µm band\",\"8.2 µm feature\"],\"region\":\"extended atmosphere, 2-3 stellar radii\",\"facility\":\"VLTI/MATISSE\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"Our model matches better the spectra than MARCS at λ > 4.0µm, specifically for AH Sco (Fig. 3), where the SiO features appear in emission and MARCS does not reproduce.\"}},{\"target\":\"KW Sgr\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"band heads λ > 2.3µm\",\"M-band lines\"],\"region\":\"extended atmosphere (MOLsphere)\",\"facility\":\"VLTI/AMBER, VLTI/MATISSE\",\"observations\":[1,3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.3\",\"quote\":\"In Fig. A.8, the depth of the CO bands (λ > 2.3µm) it is not matched by our model, while the same model fits better the MATISSE data (Fig. A.4).\"}},{\"target\":\"KW Sgr\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"extended atmosphere (MOLsphere)\",\"facility\":\"VLTI/AMBER\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"Our models reproduce the spectro-interferometric data over this wide wavelength range, including extended atmospheric layers of CO, H2O, and SiO.\"}},{\"target\":\"KW Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4.0 µm band\",\"8.2 µm feature\"],\"region\":\"extended atmosphere, 2-3 stellar radii\",\"facility\":\"VLTI/MATISSE\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm.\"}},{\"target\":\"V602 Car\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"band heads λ > 2.3 µm\",\"M-band lines\"],\"region\":\"extended atmosphere (MOLsphere)\",\"facility\":\"VLTI/GRAVITY, VLTI/MATISSE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.3\",\"quote\":\"Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5.\"}},{\"target\":\"V602 Car\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"λ = 1.8 - 2.2 µm\",\"λ > 2.35µm\"],\"region\":\"extended atmosphere (MOLsphere)\",\"facility\":\"VLTI/GRAVITY\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm.\"}},{\"target\":\"V602 Car\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4.0 µm band\",\"8.2 µm feature\"],\"region\":\"extended atmosphere, 2-3 stellar radii\",\"facility\":\"VLTI/MATISSE\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm.\"}},{\"target\":\"CK Car\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"band heads λ > 2.3 µm\",\"M-band lines\"],\"region\":\"extended atmosphere (MOLsphere)\",\"facility\":\"VLTI/GRAVITY, VLTI/MATISSE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.3\",\"quote\":\"Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5.\"}},{\"target\":\"CK Car\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"λ = 1.8 - 2.2 µm\",\"λ > 2.35µm\"],\"region\":\"extended atmosphere (MOLsphere)\",\"facility\":\"VLTI/GRAVITY\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm.\"}},{\"target\":\"CK Car\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4.0 µm band\",\"8.2 µm feature\"],\"region\":\"extended atmosphere, 2-3 stellar radii\",\"facility\":\"VLTI/MATISSE\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm.\"}},{\"target\":\"V460 Car\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"band heads λ > 2.3 µm\",\"M-band lines\"],\"region\":\"extended atmosphere (less extended than the other targets)\",\"facility\":\"VLTI/GRAVITY, VLTI/MATISSE\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2.3\",\"quote\":\"Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5.\"}},{\"target\":\"V460 Car\",\"species\":\"H2O\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"λ = 1.8 - 2.2 µm\",\"λ > 2.35µm\"],\"region\":\"extended atmosphere (MOLsphere)\",\"facility\":\"VLTI/GRAVITY\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1\",\"quote\":\"The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm.\"}},{\"target\":\"V460 Car\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"4.0 µm band\",\"8.2 µm feature\"],\"region\":\"extended atmosphere\",\"facility\":\"VLTI/MATISSE\",\"observations\":[1,2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.2\",\"quote\":\"The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm.\"}}],\"stellar_parameters\":[{\"target\":\"AH Sco\",\"param\":\"luminosity\",\"value\":\"5.52\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.52,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"AH Sco\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"AH Sco\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"AH Sco\",\"param\":\"radius\",\"value\":\"1411\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1411,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric radius of the MARCS model (Table 5)\"},{\"target\":\"AH Sco\",\"param\":\"mass_loss_rate\",\"value\":\"-4.0 ± 0.50\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit of MARCS+wind model\"},{\"target\":\"KW Sgr\",\"param\":\"luminosity\",\"value\":\"5.24\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.24,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"KW Sgr\",\"param\":\"teff\",\"value\":\"3700\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3700,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"KW Sgr\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"KW Sgr\",\"param\":\"radius\",\"value\":\"1009\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1009,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric radius of the MARCS model (Table 5)\"},{\"target\":\"KW Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"-4.5 ± 0.50\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000316,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit of MARCS+wind model\"},{\"target\":\"V602 Car\",\"param\":\"luminosity\",\"value\":\"5.1\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.1,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V602 Car\",\"param\":\"teff\",\"value\":\"3400\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3400,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V602 Car\",\"param\":\"current_mass\",\"value\":\"20\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":20,\"origin\":\"adopted\",\"cited\":\"Arroyo-Torres et al. (2013, 2015)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V602 Car\",\"param\":\"radius\",\"value\":\"1015\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1015,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric radius of the MARCS model (Table 5)\"},{\"target\":\"V602 Car\",\"param\":\"mass_loss_rate\",\"value\":\"-5.0 ± 0.50\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit of MARCS+wind model\"},{\"target\":\"CK Car\",\"param\":\"luminosity\",\"value\":\"4.86\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.86,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"CK Car\",\"param\":\"teff\",\"value\":\"3500\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3500,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"CK Car\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"CK Car\",\"param\":\"radius\",\"value\":\"690\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":690,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric radius of the MARCS model (Table 5)\"},{\"target\":\"CK Car\",\"param\":\"mass_loss_rate\",\"value\":\"-5.0 ± 0.50\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit of MARCS+wind model\"},{\"target\":\"V460 Car\",\"param\":\"luminosity\",\"value\":\"4.46\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.46,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V460 Car\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V460 Car\",\"param\":\"current_mass\",\"value\":\"15\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"adopted\",\"cited\":\"Cruzalèbes et al. (2019)\",\"note\":\"MARCS model parameter\"},{\"target\":\"V460 Car\",\"param\":\"radius\",\"value\":\"539\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":539,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"photospheric radius of the MARCS model (Table 5)\"},{\"target\":\"V460 Car\",\"param\":\"mass_loss_rate\",\"value\":\"-6.5 ± 0.50\",\"unit\":\"log M_sun yr-1\",\"limit\":\"none\",\"numeric\":3.16e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"best fit of MARCS+wind model\"}]}",
  "structured_output_used": true,
  "extraction": {
   "bibcode": "2024A&A...683A..19G",
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "The paper reports new VLTI GRAVITY and MATISSE spectro-interferometry, plus reanalysed archival AMBER data, of five red supergiants, and models the extended molecular atmospheric layers of CO, H2O and SiO.",
+   "reason": "New VLTI GRAVITY/MATISSE spectro-interferometry, plus a reanalysis of archival AMBER data, of five red supergiants shows extended atmospheric (MOLsphere) layers of CO, H2O and SiO.",
    "evidence": {
     "page": 1,
     "location": "Abstract",
@@ -800,7 +817,7 @@
    "CK Car",
    "V460 Car"
   ],
-  "paper_notes": "The paper uses VLTI GRAVITY (K band), MATISSE (L, M and N bands) and archival AMBER (KW Sgr) spectro-interferometry of five RSGs, fitted with a MARCS+wind model. From the extended atmospheric (MOLsphere) layers, CO, H2O and SiO were extracted per target. No column densities or temperatures are derived for individual species, so the records carry no quantities; only the mass-loss rates and adopted model parameters are recorded as stellar parameters.",
+  "paper_notes": "The paper uses VLTI/GRAVITY (K band), VLTI/MATISSE (L, M and N bands) and archival AMBER K-band data to study five RSGs. It models them with MARCS plus a wind. Extended CO, H2O and SiO layers are recorded for each target; the paper gives no column densities or abundances, so the records carry no quantities.",
   "observations": [
    {
     "targets": [
@@ -809,7 +826,7 @@
      "CK Car",
      "V460 Car"
     ],
-    "facility": "VLTI/GRAVITY K band (HIGH resolution R~4000)",
+    "facility": "VLTI/GRAVITY K band",
     "spectral_coverage": "1.8 < λ < 2.4µm",
     "sensitivity": "",
     "beam": "",
@@ -831,7 +848,7 @@
      "CK Car",
      "V460 Car"
     ],
-    "facility": "VLTI/MATISSE L and M bands (GRA4MAT, MED R~500)",
+    "facility": "VLTI/MATISSE L and M bands (GRA4MAT)",
     "spectral_coverage": "2.8 < λ < 5µm",
     "sensitivity": "",
     "beam": "",
@@ -871,7 +888,7 @@
     "targets": [
      "KW Sgr"
     ],
-    "facility": "VLTI/AMBER K band (medium resolution R~1500, archival)",
+    "facility": "VLTI/AMBER K band (archival)",
     "spectral_coverage": "K - 2.1 µm and K - 2.3 µm bands",
     "sensitivity": "",
     "beam": "",
@@ -891,11 +908,12 @@
     "target": "AH Sco",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "CO band heads λ > 2.3 µm",
-     "M-band CO lines"
+     "band heads λ > 2.3 µm",
+     "M-band lines"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY, VLTI/MATISSE",
     "observations": [
      0,
@@ -904,14 +922,14 @@
     "quantities": [],
     "first_detection_claim": false,
     "evidence": {
-     "page": 6,
-     "location": "Sect. 4.1",
-     "quote": "The most important features that our model can reproduce in this wavelength range are the CO absorption lines at λ = 2.29 - 2.5µm as well as the water signatures at λ = 1.8 - 2.2 µm and towards the upper edge of the K band at λ > 2.35µm."
+     "page": 3,
+     "location": "Sect. 2.3",
+     "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
     },
     "audit": {
      "quote": {
       "verdict": "exact",
-      "page": 6
+      "page": 3
      },
      "values": []
     }
@@ -920,10 +938,12 @@
     "target": "AH Sco",
     "species": "H2O",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "K-band water features"
+     "λ = 1.8 - 2.2 µm",
+     "λ > 2.35µm"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY",
     "observations": [
      0
@@ -947,11 +967,12 @@
     "target": "AH Sco",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "4.0 µm band",
      "8.2 µm feature"
     ],
-    "region": "extended atmospheric layers, between 2 and 3 stellar radii",
+    "region": "extended atmosphere, 2-3 stellar radii",
     "facility": "VLTI/MATISSE",
     "observations": [
      1,
@@ -976,11 +997,12 @@
     "target": "KW Sgr",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "CO band heads λ > 2.3 µm",
-     "M-band CO lines"
+     "band heads λ > 2.3µm",
+     "M-band lines"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/AMBER, VLTI/MATISSE",
     "observations": [
      1,
@@ -1005,10 +1027,9 @@
     "target": "KW Sgr",
     "species": "H2O",
     "status": "detected",
-    "transitions": [
-     "K-band water features"
-    ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/AMBER",
     "observations": [
      3
@@ -1016,14 +1037,14 @@
     "quantities": [],
     "first_detection_claim": false,
     "evidence": {
-     "page": 6,
-     "location": "Sect. 4.3",
-     "quote": "a possible explanation for this mismatch could be that for increasing ˙M, the models still fail to reproduce the extension of the water or CO layers."
+     "page": 1,
+     "location": "Abstract",
+     "quote": "Our models reproduce the spectro-interferometric data over this wide wavelength range, including extended atmospheric layers of CO, H2O, and SiO."
     },
     "audit": {
      "quote": {
       "verdict": "exact",
-      "page": 6
+      "page": 1
      },
      "values": []
     }
@@ -1032,11 +1053,12 @@
     "target": "KW Sgr",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "4.0 µm band",
      "8.2 µm feature"
     ],
-    "region": "extended atmospheric layers, between 2 and 3 stellar radii",
+    "region": "extended atmosphere, 2-3 stellar radii",
     "facility": "VLTI/MATISSE",
     "observations": [
      1,
@@ -1061,11 +1083,12 @@
     "target": "V602 Car",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "CO band heads λ > 2.3 µm",
-     "M-band CO lines"
+     "band heads λ > 2.3 µm",
+     "M-band lines"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY, VLTI/MATISSE",
     "observations": [
      0,
@@ -1090,10 +1113,12 @@
     "target": "V602 Car",
     "species": "H2O",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "K-band water features"
+     "λ = 1.8 - 2.2 µm",
+     "λ > 2.35µm"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY",
     "observations": [
      0
@@ -1117,11 +1142,12 @@
     "target": "V602 Car",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "4.0 µm band",
      "8.2 µm feature"
     ],
-    "region": "extended atmospheric layers, between 2 and 3 stellar radii",
+    "region": "extended atmosphere, 2-3 stellar radii",
     "facility": "VLTI/MATISSE",
     "observations": [
      1,
@@ -1130,14 +1156,14 @@
     "quantities": [],
     "first_detection_claim": false,
     "evidence": {
-     "page": 3,
-     "location": "Sect. 2.3",
-     "quote": "Most notably, θUD increases at the CO band heads at λ > 2.3 µm and at the SiO line at λ = 4.0 µm by about a factor of 2, and in the M band, dominated by CO lines, up to a factor of 3-5."
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm."
     },
     "audit": {
      "quote": {
       "verdict": "exact",
-      "page": 3
+      "page": 6
      },
      "values": []
     }
@@ -1146,11 +1172,12 @@
     "target": "CK Car",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "CO band heads λ > 2.3 µm",
-     "M-band CO lines"
+     "band heads λ > 2.3 µm",
+     "M-band lines"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY, VLTI/MATISSE",
     "observations": [
      0,
@@ -1175,10 +1202,12 @@
     "target": "CK Car",
     "species": "H2O",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "K-band water features"
+     "λ = 1.8 - 2.2 µm",
+     "λ > 2.35µm"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY",
     "observations": [
      0
@@ -1202,15 +1231,46 @@
     "target": "CK Car",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "4.0 µm band",
      "8.2 µm feature"
     ],
-    "region": "extended atmospheric layers, between 2 and 3 stellar radii",
+    "region": "extended atmosphere, 2-3 stellar radii",
     "facility": "VLTI/MATISSE",
     "observations": [
      1,
      2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 4.2",
+     "quote": "The most important feature that our model can reproduce in the L band is the SiO absorption band at λ = 4.0µm."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V460 Car",
+    "species": "CO",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "band heads λ > 2.3 µm",
+     "M-band lines"
+    ],
+    "region": "extended atmosphere (less extended than the other targets)",
+    "facility": "VLTI/GRAVITY, VLTI/MATISSE",
+    "observations": [
+     0,
+     1
     ],
     "quantities": [],
     "first_detection_claim": false,
@@ -1229,41 +1289,14 @@
    },
    {
     "target": "V460 Car",
-    "species": "CO",
-    "status": "detected",
-    "transitions": [
-     "CO band heads λ > 2.3 µm",
-     "M-band CO lines"
-    ],
-    "region": "extended atmospheric layers; less extended than in the other targets",
-    "facility": "VLTI/GRAVITY, VLTI/MATISSE",
-    "observations": [
-     0,
-     1
-    ],
-    "quantities": [],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 3,
-     "location": "Sect. 2.3",
-     "quote": "V460 Car shows clearly less extended layers compared to the other targets, which could be caused by a lower luminosity and lower mass-loss rate."
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 3
-     },
-     "values": []
-    }
-   },
-   {
-    "target": "V460 Car",
     "species": "H2O",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
-     "K-band water features"
+     "λ = 1.8 - 2.2 µm",
+     "λ > 2.35µm"
     ],
-    "region": "extended atmospheric layers (MOLsphere)",
+    "region": "extended atmosphere (MOLsphere)",
     "facility": "VLTI/GRAVITY",
     "observations": [
      0
@@ -1287,11 +1320,12 @@
     "target": "V460 Car",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "4.0 µm band",
      "8.2 µm feature"
     ],
-    "region": "extended atmospheric layers",
+    "region": "extended atmosphere",
     "facility": "VLTI/MATISSE",
     "observations": [
      1,
@@ -1374,7 +1408,7 @@
     "numeric": 1411,
     "origin": "adopted",
     "cited": "",
-    "note": "photospheric radius of the model at τRoss = 2/3",
+    "note": "photospheric radius of the MARCS model (Table 5)",
     "audit": {
      "tokens": [
       "1411"
@@ -1391,7 +1425,7 @@
     "numeric": 0.0001,
     "origin": "this_paper",
     "cited": "",
-    "note": "best fit from the MARCS+wind model",
+    "note": "best fit of MARCS+wind model",
     "audit": {
      "tokens": [
       "4.0",
@@ -1460,7 +1494,7 @@
     "numeric": 1009,
     "origin": "adopted",
     "cited": "",
-    "note": "photospheric radius of the model at τRoss = 2/3",
+    "note": "photospheric radius of the MARCS model (Table 5)",
     "audit": {
      "tokens": [
       "1009"
@@ -1477,7 +1511,7 @@
     "numeric": 3.16e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": "best fit from the MARCS+wind model",
+    "note": "best fit of MARCS+wind model",
     "audit": {
      "tokens": [
       "4.5",
@@ -1546,7 +1580,7 @@
     "numeric": 1015,
     "origin": "adopted",
     "cited": "",
-    "note": "photospheric radius of the model at τRoss = 2/3",
+    "note": "photospheric radius of the MARCS model (Table 5)",
     "audit": {
      "tokens": [
       "1015"
@@ -1563,7 +1597,7 @@
     "numeric": 1e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": "best fit from the MARCS+wind model",
+    "note": "best fit of MARCS+wind model",
     "audit": {
      "tokens": [
       "5.0",
@@ -1632,7 +1666,7 @@
     "numeric": 690,
     "origin": "adopted",
     "cited": "",
-    "note": "photospheric radius of the model at τRoss = 2/3",
+    "note": "photospheric radius of the MARCS model (Table 5)",
     "audit": {
      "tokens": [
       "690"
@@ -1649,7 +1683,7 @@
     "numeric": 1e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": "best fit from the MARCS+wind model",
+    "note": "best fit of MARCS+wind model",
     "audit": {
      "tokens": [
       "5.0",
@@ -1718,7 +1752,7 @@
     "numeric": 539,
     "origin": "adopted",
     "cited": "",
-    "note": "photospheric radius of the model at τRoss = 2/3",
+    "note": "photospheric radius of the MARCS model (Table 5)",
     "audit": {
      "tokens": [
       "539"
@@ -1735,7 +1769,7 @@
     "numeric": 3.16e-07,
     "origin": "this_paper",
     "cited": "",
-    "note": "best fit from the MARCS+wind model",
+    "note": "best fit of MARCS+wind model",
     "audit": {
      "tokens": [
       "6.5",
@@ -1748,12 +1782,12 @@
     "target": "AH Sco",
     "param": "expansion_velocity",
     "value": "25 ± 5",
-    "unit": "km s-1",
+    "unit": "km/s",
     "limit": "none",
     "numeric": 25,
     "origin": "adopted",
-    "cited": "Richards & Yates (1998), van Loon et al. (2005), and Beasor & Davies (2017)",
-    "note": "fiducial wind terminal velocity v∞ assumed in the MARCS+wind model for all sources",
+    "cited": "Richards & Yates (1998), van Loon et al. (2005), Beasor & Davies (2017)",
+    "note": "fiducial wind terminal velocity v∞ assumed for the MARCS+wind model, all targets",
     "audit": {
      "tokens": [
       "25",
@@ -1766,12 +1800,12 @@
     "target": "KW Sgr",
     "param": "expansion_velocity",
     "value": "25 ± 5",
-    "unit": "km s-1",
+    "unit": "km/s",
     "limit": "none",
     "numeric": 25,
     "origin": "adopted",
-    "cited": "Richards & Yates (1998), van Loon et al. (2005), and Beasor & Davies (2017)",
-    "note": "fiducial wind terminal velocity v∞ assumed in the MARCS+wind model for all sources",
+    "cited": "Richards & Yates (1998), van Loon et al. (2005), Beasor & Davies (2017)",
+    "note": "fiducial wind terminal velocity v∞ assumed for the MARCS+wind model, all targets",
     "audit": {
      "tokens": [
       "25",
@@ -1784,12 +1818,12 @@
     "target": "V602 Car",
     "param": "expansion_velocity",
     "value": "25 ± 5",
-    "unit": "km s-1",
+    "unit": "km/s",
     "limit": "none",
     "numeric": 25,
     "origin": "adopted",
-    "cited": "Richards & Yates (1998), van Loon et al. (2005), and Beasor & Davies (2017)",
-    "note": "fiducial wind terminal velocity v∞ assumed in the MARCS+wind model for all sources",
+    "cited": "Richards & Yates (1998), van Loon et al. (2005), Beasor & Davies (2017)",
+    "note": "fiducial wind terminal velocity v∞ assumed for the MARCS+wind model, all targets",
     "audit": {
      "tokens": [
       "25",
@@ -1802,12 +1836,12 @@
     "target": "CK Car",
     "param": "expansion_velocity",
     "value": "25 ± 5",
-    "unit": "km s-1",
+    "unit": "km/s",
     "limit": "none",
     "numeric": 25,
     "origin": "adopted",
-    "cited": "Richards & Yates (1998), van Loon et al. (2005), and Beasor & Davies (2017)",
-    "note": "fiducial wind terminal velocity v∞ assumed in the MARCS+wind model for all sources",
+    "cited": "Richards & Yates (1998), van Loon et al. (2005), Beasor & Davies (2017)",
+    "note": "fiducial wind terminal velocity v∞ assumed for the MARCS+wind model, all targets",
     "audit": {
      "tokens": [
       "25",
@@ -1820,12 +1854,12 @@
     "target": "V460 Car",
     "param": "expansion_velocity",
     "value": "25 ± 5",
-    "unit": "km s-1",
+    "unit": "km/s",
     "limit": "none",
     "numeric": 25,
     "origin": "adopted",
-    "cited": "Richards & Yates (1998), van Loon et al. (2005), and Beasor & Davies (2017)",
-    "note": "fiducial wind terminal velocity v∞ assumed in the MARCS+wind model for all sources",
+    "cited": "Richards & Yates (1998), van Loon et al. (2005), Beasor & Davies (2017)",
+    "note": "fiducial wind terminal velocity v∞ assumed for the MARCS+wind model, all targets",
     "audit": {
      "tokens": [
       "25",

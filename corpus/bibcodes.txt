@@ -395,7 +395,7 @@
 2025A&A...700L..11S  stephenson-2-dfk-52                      # Stephenson 2 DFK 52: Discovery of an exotic red supergiant in the mass
 2025AJ....169..230H  vy-cma                                   # The Infrared-bright SW Knots in the Complex Ejecta of VY CMa
 2025MNRAS.540L..28K  hd-144812                                # HD 144812: a transition-phase massive star in a binary system
-2025MNRAS.541.4049K  ba-1-558,wb92a-895,lggs-j004229-87+410551-8,ba-1-621 # Near-infrared characterization of evolved massive stars in M31 and M33
+2025MNRAS.541.4049K  ba-1-558,wb92a-895,lggs-j004229-87+410551-8 # Near-infrared characterization of evolved massive stars in M31 and M33
 2025MNRAS.543.3214A  wray-16-232                              # Discovery of fullerenes in the shell of candidate luminous blue variab
 2025PASJ...77..459S  vy-cma                                   # First VLBI imaging of SiO v = 0, J = 1→0 masers in VY Canis Majoris
 2026A&A...706A.309C  hd-327083                                # New constraints on the binary system HD 327083 and its gaseous and dus

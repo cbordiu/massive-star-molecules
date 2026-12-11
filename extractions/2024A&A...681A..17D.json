@@ -2,12 +2,12 @@
  "bibcode": "2024A&A...681A..17D",
  "ok": true,
  "provenance": {
-  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
   "model": "claude-opus-5-5",
   "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
-  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-  "prompt_sha256": "c876eac415ff518769c062c239d2b8570f7b8569581f8dc0dc28c0fef91ad377",
-  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "23374e7dd7892fefabc34c262d2cf2f3b7106c01652feb88f7e45a8a4d4dc215",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
   "sources": {
    "markdown": {
     "chars": 127892,
@@ -15,34 +15,34 @@
    }
   },
   "source_sha256": "3abbf53b01f17da0621df192b91550451dcc1d45a82bc60f46f63aa5303a5b38",
-  "started": "2026-09-30T22:15:44+00:00",
-  "finished": "2026-09-30T22:18:39+00:00",
-  "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe",
+  "started": "2026-12-11T20:23:04+00:00",
+  "finished": "2026-12-11T20:26:02+00:00",
+  "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6",
   "usage": {
-   "input_tokens": 59469,
-   "output_tokens": 18101,
-   "thinking_tokens": 4150,
-   "cache_read_tokens": 4693,
-   "cache_write_tokens": 54774,
-   "total_tokens": 77570,
-   "cost_usd": 0.8011586
+   "input_tokens": 59920,
+   "output_tokens": 21185,
+   "thinking_tokens": 4720,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 55131,
+   "total_tokens": 81105,
+   "cost_usd": 0.8657134
   },
   "status": "SUCCESS",
   "attempts": [
    {
-    "at": "2026-09-30T22:17:56+00:00",
-    "seconds": 131.6,
+    "at": "2026-12-11T20:25:30+00:00",
+    "seconds": 146.0,
     "ok": true,
     "reason": null,
-    "conversation_id": "b64f0d27-b9bb-4799-947c-6979ff0f51fe",
+    "conversation_id": "eaeab7f5-bef3-4292-bbe9-916a4d465aa6",
     "usage": {
-     "input_tokens": 59469,
-     "output_tokens": 18101,
-     "thinking_tokens": 4150,
-     "cache_read_tokens": 4693,
-     "cache_write_tokens": 54774,
-     "total_tokens": 77570,
-     "cost_usd": 0.8011586
+     "input_tokens": 59920,
+     "output_tokens": 21185,
+     "thinking_tokens": 4720,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 55131,
+     "total_tokens": 81105,
+     "cost_usd": 0.8657134
     },
     "events": {},
     "models": [
@@ -52,62 +52,54 @@
   ],
   "completeness": {
    "status": "SUCCESS",
-   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
-   "prompt_sha256": "974f7d652438c822238c7837385934f312e1b301e9b09fddbd6f2248e24c2006",
-   "notes": "Added stellar parameters: RSGC1 distance, initial mass, cluster age and CO envelope radii for F02–F13; Beasor et al. (2020) luminosities and SED mass-loss rates; radii, vLSR, Rout and µ Cep initial mass for the Galactic RSGs; plus gas-to-dust ratios on the Galactic CO records.",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "6a2b0f4e12dc9e49f47fe65a617049aa03452d2919ef668c68dc936aabe47e8e",
+   "notes": "Added CO envelope radii (shell_size) for F01–F04, F13, α Ori, µ Cep and VX Sgr; the Beasor et al. (2020) updated luminosities and SED mass-loss rates for F01–F03 and the undetected F06, F07, F09, F10 and F12; and the RSGC1 cluster age for the detected stars. No molecular records were missing.",
    "added": [
-    "quantity α Ori CO other=297",
-    "quantity µ Cep CO other=544",
-    "quantity VX Sgr CO other=226",
-    "parameter F01 luminosity=5.58",
-    "parameter F03 luminosity=5.33",
-    "parameter F01 mass_loss_rate=5.57e-6",
-    "parameter F02 mass_loss_rate=5.18e-6",
-    "parameter F03 mass_loss_rate=4.18e-6",
-    "parameter F02 distance=6600",
-    "parameter F03 distance=6600",
-    "parameter F04 distance=6600",
-    "parameter F13 distance=6600",
-    "parameter F02 initial_mass=25",
-    "parameter F03 initial_mass=25",
-    "parameter F04 initial_mass=25",
-    "parameter F13 initial_mass=25",
-    "parameter F01 age=12",
-    "parameter F02 age=12",
-    "parameter F03 age=12",
-    "parameter F04 age=12",
-    "parameter F13 age=12",
     "parameter F01 shell_size=350",
     "parameter F13 shell_size=350",
     "parameter F02 shell_size=400",
     "parameter F03 shell_size=600",
     "parameter F04 shell_size=600",
-    "parameter α Ori radius=764",
-    "parameter µ Cep radius=974",
-    "parameter VX Sgr radius=855",
-    "parameter µ Cep initial_mass=17.5",
-    "parameter α Ori systemic_velocity=3.4",
-    "parameter µ Cep systemic_velocity=31",
-    "parameter VX Sgr systemic_velocity=6.5",
     "parameter α Ori shell_size=800",
     "parameter µ Cep shell_size=600",
-    "parameter VX Sgr shell_size=3400"
+    "parameter VX Sgr shell_size=3400",
+    "parameter F01 luminosity=5.58",
+    "parameter F03 luminosity=5.33",
+    "parameter F01 mass_loss_rate=5.57e-6",
+    "parameter F02 mass_loss_rate=5.18e-6",
+    "parameter F03 mass_loss_rate=4.18e-6",
+    "parameter F06 luminosity=5.32",
+    "parameter F06 mass_loss_rate=0.68e-6",
+    "parameter F07 luminosity=5.31",
+    "parameter F07 mass_loss_rate=0.28e-6",
+    "parameter F09 luminosity=5.30",
+    "parameter F09 mass_loss_rate=0.52e-6",
+    "parameter F10 luminosity=5.28",
+    "parameter F10 mass_loss_rate=0.87e-6",
+    "parameter F12 luminosity=5.22",
+    "parameter F12 mass_loss_rate=0.18e-6",
+    "parameter F01 age=12",
+    "parameter F02 age=12",
+    "parameter F03 age=12",
+    "parameter F04 age=12",
+    "parameter F13 age=12"
    ],
    "attempts": [
     {
-     "at": "2026-09-30T22:18:39+00:00",
-     "seconds": 42.7,
+     "at": "2026-12-11T20:26:02+00:00",
+     "seconds": 31.9,
      "ok": true,
      "reason": null,
-     "conversation_id": "ddf39cdb-e225-4032-8673-efc4050226b3",
+     "conversation_id": "e966b80d-6fcf-457b-8b00-77f6671ef8b1",
      "usage": {
-      "input_tokens": 127418,
-      "output_tokens": 5148,
-      "thinking_tokens": 964,
-      "cache_read_tokens": 3205,
-      "cache_write_tokens": 124211,
-      "total_tokens": 132566,
-      "cost_usd": 1.097297
+      "input_tokens": 131191,
+      "output_tokens": 4242,
+      "thinking_tokens": 811,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 127882,
+      "total_tokens": 135433,
+      "cost_usd": 1.1085654
      },
      "events": {},
      "models": [
@@ -122,7 +114,7 @@
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "The paper reports new ALMA CO(2-1) and SiO observations of the winds of red supergiants in RSGC1, and reanalyses JCMT CO data of Galactic RSGs.",
+   "reason": "The paper reports new ALMA CO(2-1) and SiO v=3 J=5-4 observations of the winds of red supergiants in RSGC1, and reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr.",
    "evidence": {
     "page": 3,
     "location": "Sect. 2",
@@ -149,7 +141,7 @@
    "µ Cep",
    "VX Sgr"
   ],
-  "paper_notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+  "paper_notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
   "observations": [
    {
     "targets": [
@@ -157,6 +149,7 @@
      "F02",
      "F03",
      "F04",
+     "F13",
      "F05",
      "F06",
      "F07",
@@ -165,18 +158,17 @@
      "F10",
      "F11",
      "F12",
-     "F13",
      "F14",
      "F15"
     ],
     "facility": "ALMA Band 6 (line spw, CO(2-1))",
-    "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-    "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+    "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+    "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
     "beam": "0.49\" x 0.37\"",
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
-     "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+     "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
     }
    },
    {
@@ -185,6 +177,7 @@
      "F02",
      "F03",
      "F04",
+     "F13",
      "F05",
      "F06",
      "F07",
@@ -193,7 +186,6 @@
      "F10",
      "F11",
      "F12",
-     "F13",
      "F14",
      "F15"
     ],
@@ -202,9 +194,9 @@
     "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
     "beam": "0.49\" x 0.37\"",
     "evidence": {
-     "page": 2,
+     "page": 3,
      "location": "Sect. 2",
-     "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+     "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
     }
    },
    {
@@ -213,7 +205,7 @@
      "µ Cep",
      "VX Sgr"
     ],
-    "facility": "JCMT",
+    "facility": "JCMT (archival data from De Beck et al. 2010)",
     "spectral_coverage": "CO(2-1), CO(3-2), CO(4-3)",
     "sensitivity": "",
     "beam": "19.7\", 13.2\", 10.8\"",
@@ -229,6 +221,7 @@
     "target": "F01",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -241,14 +234,14 @@
      {
       "kind": "other",
       "value": "2.0e-6",
-      "error": "",
+      "error": "factor ~1.4",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
        "page": 5,
        "location": "Table 1",
-       "quote": "2.0(e)"
+       "quote": "8 | 2.0(e)"
       }
      },
      {
@@ -261,11 +254,11 @@
       "evidence": {
        "page": 4,
        "location": "Sect. 3.1",
-       "quote": "this yields a CO fractional abundance of 8.9×10-5"
+       "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
@@ -276,6 +269,7 @@
     "target": "F02",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -288,14 +282,14 @@
      {
       "kind": "other",
       "value": "1.8e-6",
-      "error": "",
+      "error": "factor ~1.4",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
-       "page": 4,
-       "location": "Sect. 3.1",
-       "quote": "range between 1.8-42×10-6 M⊙/yr"
+       "page": 5,
+       "location": "Table 1",
+       "quote": "10 | 1.8"
       }
      },
      {
@@ -308,11 +302,11 @@
       "evidence": {
        "page": 4,
        "location": "Sect. 3.1",
-       "quote": "this yields a CO fractional abundance of 8.9×10-5"
+       "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
@@ -323,10 +317,11 @@
     "target": "F03",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
-    "region": "stellar wind, spatially resolved",
+    "region": "stellar wind, spatially resolved, extent <~1\"",
     "facility": "ALMA Band 6",
     "observations": [
      0
@@ -335,14 +330,14 @@
      {
       "kind": "other",
       "value": "3.2e-6",
-      "error": "",
+      "error": "factor ~1.4",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
-       "page": 23,
-       "location": "App. C",
-       "quote": "˙MCO of 3.2×10-6 M⊙/yr"
+       "page": 5,
+       "location": "Table 1",
+       "quote": "13 | 3.2(e)"
       }
      },
      {
@@ -355,11 +350,11 @@
       "evidence": {
        "page": 4,
        "location": "Sect. 3.1",
-       "quote": "this yields a CO fractional abundance of 8.9×10-5"
+       "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
@@ -370,10 +365,11 @@
     "target": "F04",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
-    "region": "stellar wind, spatially resolved",
+    "region": "stellar wind, spatially resolved, extent <~1\"",
     "facility": "ALMA Band 6",
     "observations": [
      0
@@ -382,14 +378,14 @@
      {
       "kind": "other",
       "value": "4.0e-6",
-      "error": "",
+      "error": "factor ~1.4",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
        "page": 5,
        "location": "Table 1",
-       "quote": "| 4.0                                     | -"
+       "quote": "15 | 4.0"
       }
      },
      {
@@ -402,11 +398,11 @@
       "evidence": {
        "page": 4,
        "location": "Sect. 3.1",
-       "quote": "this yields a CO fractional abundance of 8.9×10-5"
+       "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
@@ -417,6 +413,7 @@
     "target": "F13",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -429,14 +426,14 @@
      {
       "kind": "other",
       "value": "42e-6",
-      "error": "",
+      "error": "factor ~1.4",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
-       "page": 4,
-       "location": "Sect. 3.1",
-       "quote": "range between 1.8-42×10-6 M⊙/yr"
+       "page": 5,
+       "location": "Table 1",
+       "quote": "22 | 42"
       }
      },
      {
@@ -449,11 +446,11 @@
       "evidence": {
        "page": 4,
        "location": "Sect. 3.1",
-       "quote": "this yields a CO fractional abundance of 8.9×10-5"
+       "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
@@ -464,10 +461,11 @@
     "target": "F01",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
-    "region": "compact, at stellar position",
+    "region": "compact, at the star",
     "facility": "ALMA Band 6",
     "observations": [
      1
@@ -484,10 +482,11 @@
     "target": "F02",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
-    "region": "compact, at stellar position",
+    "region": "compact, at the star",
     "facility": "ALMA Band 6",
     "observations": [
      1
@@ -504,10 +503,11 @@
     "target": "F03",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
-    "region": "compact, at stellar position",
+    "region": "compact, at the star",
     "facility": "ALMA Band 6",
     "observations": [
      1
@@ -524,10 +524,11 @@
     "target": "F04",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
-    "region": "compact, at stellar position",
+    "region": "compact, at the star",
     "facility": "ALMA Band 6",
     "observations": [
      1
@@ -544,10 +545,11 @@
     "target": "F13",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
-    "region": "compact, at stellar position",
+    "region": "compact, at the star",
     "facility": "ALMA Band 6",
     "observations": [
      1
@@ -564,6 +566,7 @@
     "target": "F05",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -583,7 +586,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -598,6 +601,7 @@
     "target": "F06",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -617,7 +621,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -632,6 +636,7 @@
     "target": "F07",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -651,7 +656,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -666,6 +671,7 @@
     "target": "F08",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -685,7 +691,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -700,6 +706,7 @@
     "target": "F09",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -719,7 +726,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -734,6 +741,7 @@
     "target": "F10",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -753,7 +761,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -768,6 +776,7 @@
     "target": "F11",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -787,7 +796,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -802,6 +811,7 @@
     "target": "F12",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -821,7 +831,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -836,6 +846,7 @@
     "target": "F14",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -855,7 +866,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -870,6 +881,7 @@
     "target": "F15",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -890,6 +902,7 @@
     "target": "F05",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -910,6 +923,7 @@
     "target": "F06",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -930,6 +944,7 @@
     "target": "F07",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -950,6 +965,7 @@
     "target": "F08",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -970,6 +986,7 @@
     "target": "F09",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -990,6 +1007,7 @@
     "target": "F10",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -1010,6 +1028,7 @@
     "target": "F11",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -1030,6 +1049,7 @@
     "target": "F12",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -1050,6 +1070,7 @@
     "target": "F14",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -1070,6 +1091,7 @@
     "target": "F15",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -1090,12 +1112,13 @@
     "target": "α Ori",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J=2-1",
      "J=3-2",
      "J=4-3"
     ],
-    "region": "dominant smooth outflow (clumps not modelled)",
+    "region": "main smooth outflow (spherical model)",
     "facility": "JCMT",
     "observations": [
      2
@@ -1104,14 +1127,14 @@
      {
       "kind": "other",
       "value": "0.4e-6",
-      "error": "",
+      "error": "factor ~2-3",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
-      "method": "GASTRONOOM non-LTE radiative transfer, Rout 800 R*",
+      "method": "GASTRONOOM non-LTE radiative transfer, Rout = 800 R*",
       "evidence": {
        "page": 28,
        "location": "Table G.1 note (j)",
-       "quote": "changes the retrieved ˙MCO from 0.4×10-6 M⊙/yr to 0.5×10-6 M⊙/yr"
+       "quote": "Changing the radius of the CO envelope from 800R⋆ to 400R⋆ changes the retrieved ˙MCO from 0.4×10-6 M⊙/yr to 0.5×10-6 M⊙/yr."
       }
      }
     ],
@@ -1126,12 +1149,13 @@
     "target": "µ Cep",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J=2-1",
      "J=3-2",
      "J=4-3"
     ],
-    "region": "dominant smooth outflow (clumps not modelled)",
+    "region": "main smooth outflow (spherical model)",
     "facility": "JCMT",
     "observations": [
      2
@@ -1140,14 +1164,14 @@
      {
       "kind": "other",
       "value": "3e-6",
-      "error": "",
+      "error": "factor ~2-3",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
-      "method": "GASTRONOOM non-LTE radiative transfer, D=790 pc",
+      "method": "GASTRONOOM non-LTE radiative transfer, D = 790 pc",
       "evidence": {
        "page": 28,
        "location": "Table G.1 note (i)",
-       "quote": "the retrieved ˙MCO changes from 3×10-6 to"
+       "quote": "For a change of distance from 790pc to 390pc, the retrieved ˙MCO changes from 3×10-6 to"
       }
      }
     ],
@@ -1162,12 +1186,13 @@
     "target": "VX Sgr",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J=2-1",
      "J=3-2",
      "J=4-3"
     ],
-    "region": "dominant smooth outflow (clumps not modelled)",
+    "region": "main smooth outflow (spherical model)",
     "facility": "JCMT",
     "observations": [
      2
@@ -1176,14 +1201,14 @@
      {
       "kind": "other",
       "value": "25e-6",
-      "error": "",
+      "error": "factor ~2-3",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
        "page": 28,
        "location": "Table G.1",
-       "quote": "| VX Sgr | 5.01(b)"
+       "quote": "3400(l)                              | 25"
       }
      }
     ],
@@ -1205,7 +1230,7 @@
     "numeric": 5.42,
     "origin": "adopted",
     "cited": "Davies et al. (2008)",
-    "note": ""
+    "note": "Beasor et al. (2020) give 5.58"
    },
    {
     "target": "F01",
@@ -1282,7 +1307,7 @@
     "numeric": 6.6,
     "origin": "adopted",
     "cited": "Davies et al. 2008",
-    "note": "RSGC1 distance"
+    "note": "RSGC1"
    },
    {
     "target": "F01",
@@ -1348,7 +1373,7 @@
     "numeric": 120.5,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "vLSR from ALMA CO(2-1)"
    },
    {
     "target": "F02",
@@ -1359,7 +1384,7 @@
     "numeric": 10,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "terminal velocity"
    },
    {
     "target": "F02",
@@ -1370,7 +1395,29 @@
     "numeric": 1.8e-06,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "from CO(2-1)"
+   },
+   {
+    "target": "F02",
+    "param": "distance",
+    "value": "6600",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008",
+    "note": "RSGC1"
+   },
+   {
+    "target": "F02",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008; Beasor et al. 2020",
+    "note": "cluster RSGs"
    },
    {
     "target": "F03",
@@ -1381,7 +1428,7 @@
     "numeric": 5.24,
     "origin": "adopted",
     "cited": "Davies et al. (2008)",
-    "note": ""
+    "note": "Beasor et al. (2020) give 5.33"
    },
    {
     "target": "F03",
@@ -1425,7 +1472,7 @@
     "numeric": 123.5,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "vLSR from ALMA CO(2-1)"
    },
    {
     "target": "F03",
@@ -1436,7 +1483,7 @@
     "numeric": 13,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "terminal velocity"
    },
    {
     "target": "F03",
@@ -1447,7 +1494,29 @@
     "numeric": 3.2e-06,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "from CO(2-1)"
+   },
+   {
+    "target": "F03",
+    "param": "distance",
+    "value": "6600",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008",
+    "note": "RSGC1"
+   },
+   {
+    "target": "F03",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008; Beasor et al. 2020",
+    "note": "cluster RSGs"
    },
    {
     "target": "F04",
@@ -1502,7 +1571,7 @@
     "numeric": 123.5,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "vLSR from ALMA CO(2-1)"
    },
    {
     "target": "F04",
@@ -1513,7 +1582,7 @@
     "numeric": 15,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "terminal velocity"
    },
    {
     "target": "F04",
@@ -1524,7 +1593,29 @@
     "numeric": 4e-06,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "from CO(2-1)"
+   },
+   {
+    "target": "F04",
+    "param": "distance",
+    "value": "6600",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008",
+    "note": "RSGC1"
+   },
+   {
+    "target": "F04",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008; Beasor et al. 2020",
+    "note": "cluster RSGs"
    },
    {
     "target": "F13",
@@ -1535,7 +1626,7 @@
     "numeric": 5.45,
     "origin": "adopted",
     "cited": "Davies et al. (2008)",
-    "note": ""
+    "note": "true luminosity uncertain"
    },
    {
     "target": "F13",
@@ -1557,7 +1648,7 @@
     "numeric": null,
     "origin": "adopted",
     "cited": "Messineo et al. (2021)",
-    "note": "classified K2 by Davies et al. 2008"
+    "note": "classified K2 by Davies et al. (2008)"
    },
    {
     "target": "F13",
@@ -1579,7 +1670,7 @@
     "numeric": 123.5,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "vLSR from ALMA CO(2-1)"
    },
    {
     "target": "F13",
@@ -1590,7 +1681,7 @@
     "numeric": 22,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "terminal velocity"
    },
    {
     "target": "F13",
@@ -1601,7 +1692,128 @@
     "numeric": 4.2e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "from CO(2-1)"
+   },
+   {
+    "target": "F13",
+    "param": "distance",
+    "value": "6600",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008",
+    "note": "RSGC1"
+   },
+   {
+    "target": "F13",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008; Beasor et al. 2020",
+    "note": "cluster RSGs"
+   },
+   {
+    "target": "F05",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection"
+   },
+   {
+    "target": "F06",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection"
+   },
+   {
+    "target": "F07",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection"
+   },
+   {
+    "target": "F08",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection"
+   },
+   {
+    "target": "F09",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection"
+   },
+   {
+    "target": "F10",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection"
+   },
+   {
+    "target": "F11",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection"
+   },
+   {
+    "target": "F12",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection"
+   },
+   {
+    "target": "F14",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection"
    },
    {
     "target": "F15",
@@ -1623,7 +1835,7 @@
     "numeric": 6850,
     "origin": "adopted",
     "cited": "Davies et al. (2008)",
-    "note": ""
+    "note": "post-RSG"
    },
    {
     "target": "α Ori",
@@ -1660,11 +1872,11 @@
    },
    {
     "target": "α Ori",
-    "param": "distance",
-    "value": "168",
-    "unit": "pc",
+    "param": "radius",
+    "value": "764",
+    "unit": "R_sun",
     "limit": "none",
-    "numeric": 0.168,
+    "numeric": 764,
     "origin": "adopted",
     "cited": "Joyce et al. (2020)",
     "note": ""
@@ -1678,6 +1890,28 @@
     "numeric": 19.5,
     "origin": "adopted",
     "cited": "Joyce et al. (2020)",
+    "note": "range 18-21"
+   },
+   {
+    "target": "α Ori",
+    "param": "distance",
+    "value": "168",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 0.168,
+    "origin": "adopted",
+    "cited": "Joyce et al. (2020)",
+    "note": ""
+   },
+   {
+    "target": "α Ori",
+    "param": "systemic_velocity",
+    "value": "3.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.4,
+    "origin": "this_paper",
+    "cited": "",
     "note": ""
    },
    {
@@ -1700,7 +1934,7 @@
     "numeric": 4e-07,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "CO"
    },
    {
     "target": "µ Cep",
@@ -1737,14 +1971,47 @@
    },
    {
     "target": "µ Cep",
+    "param": "radius",
+    "value": "974",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 974,
+    "origin": "adopted",
+    "cited": "Montargès et al. (2019)",
+    "note": ""
+   },
+   {
+    "target": "µ Cep",
+    "param": "initial_mass",
+    "value": "17.5",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 17.5,
+    "origin": "adopted",
+    "cited": "Montargès et al. (2019)",
+    "note": "range 15-20"
+   },
+   {
+    "target": "µ Cep",
     "param": "distance",
     "value": "790",
     "unit": "pc",
     "limit": "none",
     "numeric": 0.79,
-    "origin": "adopted",
-    "cited": "Montargès et al. 2021; Davies & Beasor 2020",
-    "note": "average"
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average of Montargès et al. 2021 and Davies & Beasor 2020"
+   },
+   {
+    "target": "µ Cep",
+    "param": "systemic_velocity",
+    "value": "31",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 31,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
    },
    {
     "target": "µ Cep",
@@ -1766,7 +2033,7 @@
     "numeric": 3e-06,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "CO"
    },
    {
     "target": "VX Sgr",
@@ -1803,11 +2070,11 @@
    },
    {
     "target": "VX Sgr",
-    "param": "distance",
-    "value": "1570",
-    "unit": "pc",
+    "param": "radius",
+    "value": "855",
+    "unit": "R_sun",
     "limit": "none",
-    "numeric": 1.57,
+    "numeric": 855,
     "origin": "adopted",
     "cited": "De Beck et al. (2010)",
     "note": ""
@@ -1821,6 +2088,28 @@
     "numeric": 11,
     "origin": "adopted",
     "cited": "Tabernero et al. (2021)",
+    "note": "range 10-12"
+   },
+   {
+    "target": "VX Sgr",
+    "param": "distance",
+    "value": "1570",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 1.57,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": ""
+   },
+   {
+    "target": "VX Sgr",
+    "param": "systemic_velocity",
+    "value": "6.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 6.5,
+    "origin": "this_paper",
+    "cited": "",
     "note": ""
    },
    {
@@ -1843,18 +2132,18 @@
     "numeric": 2.5e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
+    "note": "CO"
    }
   ]
  },
- "raw_response": "{\"bibcode\":\"2024A&A...681A..17D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ALMA CO(2-1) and SiO observations of the winds of red supergiants in RSGC1, and reanalyses JCMT CO data of Galactic RSGs.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},\"targets\":[\"F01\",\"F02\",\"F03\",\"F04\",\"F13\",\"F05\",\"F06\",\"F07\",\"F08\",\"F09\",\"F10\",\"F11\",\"F12\",\"F14\",\"F15\",\"α Ori\",\"µ Cep\",\"VX Sgr\"],\"paper_notes\":\"The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).\",\"observations\":[{\"targets\":[\"F01\",\"F02\",\"F03\",\"F04\",\"F05\",\"F06\",\"F07\",\"F08\",\"F09\",\"F10\",\"F11\",\"F12\",\"F13\",\"F14\",\"F15\"],\"facility\":\"ALMA Band 6 (line spw, CO(2-1))\",\"spectral_coverage\":\"1.875 GHz line spw covering CO(2-1) at 230.538 GHz\",\"sensitivity\":\"σrms∼1.9 mJy at 3 km s-1 resolution\",\"beam\":\"0.49\\\" x 0.37\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy.\"}},{\"targets\":[\"F01\",\"F02\",\"F03\",\"F04\",\"F05\",\"F06\",\"F07\",\"F08\",\"F09\",\"F10\",\"F11\",\"F12\",\"F13\",\"F14\",\"F15\"],\"facility\":\"ALMA Band 6 (continuum spws)\",\"spectral_coverage\":\"two 2 GHz spw centred at 228.5 GHz and 213 GHz\",\"sensitivity\":\"per-channel σrms ∼0.6 mJy (15.625 MHz channels)\",\"beam\":\"0.49\\\" x 0.37\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz\"}},{\"targets\":[\"α Ori\",\"µ Cep\",\"VX Sgr\"],\"facility\":\"JCMT\",\"spectral_coverage\":\"CO(2-1), CO(3-2), CO(4-3)\",\"sensitivity\":\"\",\"beam\":\"19.7\\\", 13.2\\\", 10.8\\\"\",\"evidence\":{\"page\":27,\"location\":\"App. G\",\"quote\":\"The beam size of the JCMT CO(2-1), CO(3-2), and CO(4-3) data are 19. ′′7, 13. ′′2, and 10. ′′8, respectively.\"}}],\"records\":[{\"target\":\"F01\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"stellar wind, extent <~1\\\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"2.0e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":5,\"location\":\"Table 1\",\"quote\":\"2.0(e)\"}},{\"kind\":\"abundance\",\"value\":\"8.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H\",\"method\":\"assumed: all photospheric carbon locked in CO\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"this yields a CO fractional abundance of 8.9×10-5\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},{\"target\":\"F02\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"stellar wind, extent <~1\\\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"1.8e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"range between 1.8-42×10-6 M⊙/yr\"}},{\"kind\":\"abundance\",\"value\":\"8.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H\",\"method\":\"assumed: all photospheric carbon locked in CO\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"this yields a CO fractional abundance of 8.9×10-5\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},{\"target\":\"F03\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"stellar wind, spatially resolved\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"3.2e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":23,\"location\":\"App. C\",\"quote\":\"˙MCO of 3.2×10-6 M⊙/yr\"}},{\"kind\":\"abundance\",\"value\":\"8.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H\",\"method\":\"assumed: all photospheric carbon locked in CO\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"this yields a CO fractional abundance of 8.9×10-5\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},{\"target\":\"F04\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"stellar wind, spatially resolved\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"4.0e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":5,\"location\":\"Table 1\",\"quote\":\"| 4.0                                     | -\"}},{\"kind\":\"abundance\",\"value\":\"8.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H\",\"method\":\"assumed: all photospheric carbon locked in CO\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"this yields a CO fractional abundance of 8.9×10-5\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},{\"target\":\"F13\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"stellar wind, extent <~1\\\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"42e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"range between 1.8-42×10-6 M⊙/yr\"}},{\"kind\":\"abundance\",\"value\":\"8.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H\",\"method\":\"assumed: all photospheric carbon locked in CO\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"this yields a CO fractional abundance of 8.9×10-5\"}}],\"first_detection_claim\":true,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},{\"target\":\"F01\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"compact, at stellar position\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well.\"}},{\"target\":\"F02\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"compact, at stellar position\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well.\"}},{\"target\":\"F03\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"compact, at stellar position\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well.\"}},{\"target\":\"F04\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"compact, at stellar position\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well.\"}},{\"target\":\"F13\",\"species\":\"SiO\",\"status\":\"detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"compact, at stellar position\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well.\"}},{\"target\":\"F05\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F06\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F07\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F08\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F09\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F10\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F11\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F12\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F14\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F15\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F05\",\"species\":\"SiO\",\"status\":\"not_detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F06\",\"species\":\"SiO\",\"status\":\"not_detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F07\",\"species\":\"SiO\",\"status\":\"not_detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F08\",\"species\":\"SiO\",\"status\":\"not_detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F09\",\"species\":\"SiO\",\"status\":\"not_detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F10\",\"species\":\"SiO\",\"status\":\"not_detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F11\",\"species\":\"SiO\",\"status\":\"not_detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F12\",\"species\":\"SiO\",\"status\":\"not_detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F14\",\"species\":\"SiO\",\"status\":\"not_detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F15\",\"species\":\"SiO\",\"status\":\"not_detected\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"α Ori\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"dominant smooth outflow (clumps not modelled)\",\"facility\":\"JCMT\",\"observations\":[2],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.4e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer, Rout 800 R*\",\"evidence\":{\"page\":28,\"location\":\"Table G.1 note (j)\",\"quote\":\"changes the retrieved ˙MCO from 0.4×10-6 M⊙/yr to 0.5×10-6 M⊙/yr\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":27,\"location\":\"App. G\",\"quote\":\"In particular, we analyse the James Clerk Maxwell Telescope (JCMT) data of α Ori, µ Cep, and VX Sgr.\"}},{\"target\":\"µ Cep\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"dominant smooth outflow (clumps not modelled)\",\"facility\":\"JCMT\",\"observations\":[2],\"quantities\":[{\"kind\":\"other\",\"value\":\"3e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer, D=790 pc\",\"evidence\":{\"page\":28,\"location\":\"Table G.1 note (i)\",\"quote\":\"the retrieved ˙MCO changes from 3×10-6 to\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":27,\"location\":\"App. G\",\"quote\":\"In particular, we analyse the James Clerk Maxwell Telescope (JCMT) data of α Ori, µ Cep, and VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"CO\",\"status\":\"detected\",\"transitions\":[\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"dominant smooth outflow (clumps not modelled)\",\"facility\":\"JCMT\",\"observations\":[2],\"quantities\":[{\"kind\":\"other\",\"value\":\"25e-6\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":28,\"location\":\"Table G.1\",\"quote\":\"| VX Sgr | 5.01(b)\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":27,\"location\":\"App. G\",\"quote\":\"In particular, we analyse the James Clerk Maxwell Telescope (JCMT) data of α Ori, µ Cep, and VX Sgr.\"}}],\"stellar_parameters\":[{\"target\":\"F01\",\"param\":\"luminosity\",\"value\":\"5.42\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.42,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F01\",\"param\":\"teff\",\"value\":\"3450\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3450,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F01\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F01\",\"param\":\"radius\",\"value\":\"1450\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1450,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F01\",\"param\":\"systemic_velocity\",\"value\":\"117.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":117.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR from ALMA CO(2-1)\"},{\"target\":\"F01\",\"param\":\"expansion_velocity\",\"value\":\"8\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity\"},{\"target\":\"F01\",\"param\":\"mass_loss_rate\",\"value\":\"2.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000002,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO(2-1)\"},{\"target\":\"F01\",\"param\":\"distance\",\"value\":\"6600\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":6.6,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008\",\"note\":\"RSGC1 distance\"},{\"target\":\"F01\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008; Beasor et al. 2020\",\"note\":\"cluster RSGs\"},{\"target\":\"F02\",\"param\":\"luminosity\",\"value\":\"5.56\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.56,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F02\",\"param\":\"teff\",\"value\":\"3660\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3660,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F02\",\"param\":\"spectral_type\",\"value\":\"M2\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F02\",\"param\":\"radius\",\"value\":\"1500\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1500,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F02\",\"param\":\"systemic_velocity\",\"value\":\"120.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":120.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F02\",\"param\":\"expansion_velocity\",\"value\":\"10\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":10,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F02\",\"param\":\"mass_loss_rate\",\"value\":\"1.8e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000018,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F03\",\"param\":\"luminosity\",\"value\":\"5.24\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.24,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F03\",\"param\":\"teff\",\"value\":\"3450\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3450,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F03\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F03\",\"param\":\"radius\",\"value\":\"1200\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1200,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F03\",\"param\":\"systemic_velocity\",\"value\":\"123.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":123.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F03\",\"param\":\"expansion_velocity\",\"value\":\"13\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":13,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F03\",\"param\":\"mass_loss_rate\",\"value\":\"3.2e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000032,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"luminosity\",\"value\":\"5.32\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.32,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"teff\",\"value\":\"3752\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3752,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"spectral_type\",\"value\":\"M1\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"radius\",\"value\":\"1100\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1100,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"systemic_velocity\",\"value\":\"123.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":123.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"expansion_velocity\",\"value\":\"15\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"mass_loss_rate\",\"value\":\"4.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000004,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F13\",\"param\":\"luminosity\",\"value\":\"5.45\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.45,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F13\",\"param\":\"teff\",\"value\":\"3590\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3590,\"origin\":\"adopted\",\"cited\":\"Messineo et al. (2021)\",\"note\":\"\"},{\"target\":\"F13\",\"param\":\"spectral_type\",\"value\":\"M3\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Messineo et al. (2021)\",\"note\":\"classified K2 by Davies et al. 2008\"},{\"target\":\"F13\",\"param\":\"radius\",\"value\":\"1430\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1430,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F13\",\"param\":\"systemic_velocity\",\"value\":\"123.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":123.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F13\",\"param\":\"expansion_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F13\",\"param\":\"mass_loss_rate\",\"value\":\"42e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000042,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"F15\",\"param\":\"luminosity\",\"value\":\"5.36\",\"unit\":\"log L/L_sun\",\"limit\":\"approx\",\"numeric\":5.36,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"post-RSG\"},{\"target\":\"F15\",\"param\":\"teff\",\"value\":\"6850\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":6850,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"luminosity\",\"value\":\"4.94\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.94,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"spectral_type\",\"value\":\"M2Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"distance\",\"value\":\"168\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.168,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"initial_mass\",\"value\":\"19.5\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":19.5,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"expansion_velocity\",\"value\":\"13\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":13,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"mass_loss_rate\",\"value\":\"0.4e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":4e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"luminosity\",\"value\":\"5.13\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.13,\"origin\":\"adopted\",\"cited\":\"Montargès et al. (2019)\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"teff\",\"value\":\"3551\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3551,\"origin\":\"adopted\",\"cited\":\"Montargès et al. (2019)\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"spectral_type\",\"value\":\"M2Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"distance\",\"value\":\"790\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.79,\"origin\":\"adopted\",\"cited\":\"Montargès et al. 2021; Davies & Beasor 2020\",\"note\":\"average\"},{\"target\":\"µ Cep\",\"param\":\"expansion_velocity\",\"value\":\"21\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":21,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"mass_loss_rate\",\"value\":\"3.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000003,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"luminosity\",\"value\":\"5.01\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.01,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"teff\",\"value\":\"3535\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3535,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M4eIa\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1570\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.57,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"initial_mass\",\"value\":\"11\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":11,\"origin\":\"adopted\",\"cited\":\"Tabernero et al. (2021)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"25e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000025,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"}]}",
+ "raw_response": "{\"bibcode\":\"2024A&A...681A..17D\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new ALMA CO(2-1) and SiO v=3 J=5-4 observations of the winds of red supergiants in RSGC1, and reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},\"targets\":[\"F01\",\"F02\",\"F03\",\"F04\",\"F13\",\"F05\",\"F06\",\"F07\",\"F08\",\"F09\",\"F10\",\"F11\",\"F12\",\"F14\",\"F15\",\"α Ori\",\"µ Cep\",\"VX Sgr\"],\"paper_notes\":\"ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.\",\"observations\":[{\"targets\":[\"F01\",\"F02\",\"F03\",\"F04\",\"F13\",\"F05\",\"F06\",\"F07\",\"F08\",\"F09\",\"F10\",\"F11\",\"F12\",\"F14\",\"F15\"],\"facility\":\"ALMA Band 6 (line spw, CO(2-1))\",\"spectral_coverage\":\"CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw\",\"sensitivity\":\"σrms∼1.9 mJy at 3 km/s resolution\",\"beam\":\"0.49\\\" x 0.37\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy.\"}},{\"targets\":[\"F01\",\"F02\",\"F03\",\"F04\",\"F13\",\"F05\",\"F06\",\"F07\",\"F08\",\"F09\",\"F10\",\"F11\",\"F12\",\"F14\",\"F15\"],\"facility\":\"ALMA Band 6 (continuum spws)\",\"spectral_coverage\":\"two 2 GHz spw centred at 228.5 GHz and 213 GHz\",\"sensitivity\":\"per-channel σrms ∼0.6 mJy (15.625 MHz channels)\",\"beam\":\"0.49\\\" x 0.37\\\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected.\"}},{\"targets\":[\"α Ori\",\"µ Cep\",\"VX Sgr\"],\"facility\":\"JCMT (archival data from De Beck et al. 2010)\",\"spectral_coverage\":\"CO(2-1), CO(3-2), CO(4-3)\",\"sensitivity\":\"\",\"beam\":\"19.7\\\", 13.2\\\", 10.8\\\"\",\"evidence\":{\"page\":27,\"location\":\"App. G\",\"quote\":\"The beam size of the JCMT CO(2-1), CO(3-2), and CO(4-3) data are 19. ′′7, 13. ′′2, and 10. ′′8, respectively.\"}}],\"records\":[{\"target\":\"F01\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"stellar wind, extent <~1\\\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"2.0e-6\",\"error\":\"factor ~1.4\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":5,\"location\":\"Table 1\",\"quote\":\"8 | 2.0(e)\"}},{\"kind\":\"abundance\",\"value\":\"8.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H\",\"method\":\"assumed: all photospheric carbon locked in CO\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"this yields a CO fractional abundance of 8.9×10-5 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},{\"target\":\"F02\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"stellar wind, extent <~1\\\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"1.8e-6\",\"error\":\"factor ~1.4\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":5,\"location\":\"Table 1\",\"quote\":\"10 | 1.8\"}},{\"kind\":\"abundance\",\"value\":\"8.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H\",\"method\":\"assumed: all photospheric carbon locked in CO\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"this yields a CO fractional abundance of 8.9×10-5 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},{\"target\":\"F03\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"stellar wind, spatially resolved, extent <~1\\\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"3.2e-6\",\"error\":\"factor ~1.4\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":5,\"location\":\"Table 1\",\"quote\":\"13 | 3.2(e)\"}},{\"kind\":\"abundance\",\"value\":\"8.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H\",\"method\":\"assumed: all photospheric carbon locked in CO\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"this yields a CO fractional abundance of 8.9×10-5 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},{\"target\":\"F04\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"stellar wind, spatially resolved, extent <~1\\\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"4.0e-6\",\"error\":\"factor ~1.4\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":5,\"location\":\"Table 1\",\"quote\":\"15 | 4.0\"}},{\"kind\":\"abundance\",\"value\":\"8.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H\",\"method\":\"assumed: all photospheric carbon locked in CO\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"this yields a CO fractional abundance of 8.9×10-5 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},{\"target\":\"F13\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"stellar wind, extent <~1\\\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"42e-6\",\"error\":\"factor ~1.4\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":5,\"location\":\"Table 1\",\"quote\":\"22 | 42\"}},{\"kind\":\"abundance\",\"value\":\"8.9e-5\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"relative to H\",\"method\":\"assumed: all photospheric carbon locked in CO\",\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"this yields a CO fractional abundance of 8.9×10-5 .\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"For five RSGs (F01, F02, F03, F04, and F13), the CO(21) line emission was detected, with a spatial extent <∼1′′ (see App. C).\"}},{\"target\":\"F01\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"compact, at the star\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well.\"}},{\"target\":\"F02\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"compact, at the star\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well.\"}},{\"target\":\"F03\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"compact, at the star\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well.\"}},{\"target\":\"F04\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"compact, at the star\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well.\"}},{\"target\":\"F13\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"compact, at the star\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"For the five sources in RSGC1 detected in the continuum and in CO v=0 J=2-1 emission, bright SiO v=3 J=5-4 line emission (at 212.582GHz) is present as well.\"}},{\"target\":\"F05\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F06\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F07\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F08\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F09\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F10\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F11\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F12\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F14\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"7e-7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"from CO(2-1) non-detection, rms ~1.7 mJy/beam\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F15\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=0 J=2-1\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Ten sources (F05, F06, F07, F08, F09, F10, F11, F12, F14, F15) remain undetected at a CO(2-1) rms noise value of ∼1.7mJy/beam.\"}},{\"target\":\"F05\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F06\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F07\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F08\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F09\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F10\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F11\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F12\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F14\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"F15\",\"species\":\"SiO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"v=3 J=5-4\"],\"region\":\"\",\"facility\":\"ALMA Band 6\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":14,\"location\":\"App. B\",\"quote\":\"No other sources showed either line or had significant continuum detections.\"}},{\"target\":\"α Ori\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"main smooth outflow (spherical model)\",\"facility\":\"JCMT\",\"observations\":[2],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.4e-6\",\"error\":\"factor ~2-3\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer, Rout = 800 R*\",\"evidence\":{\"page\":28,\"location\":\"Table G.1 note (j)\",\"quote\":\"Changing the radius of the CO envelope from 800R⋆ to 400R⋆ changes the retrieved ˙MCO from 0.4×10-6 M⊙/yr to 0.5×10-6 M⊙/yr.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":27,\"location\":\"App. G\",\"quote\":\"In particular, we analyse the James Clerk Maxwell Telescope (JCMT) data of α Ori, µ Cep, and VX Sgr.\"}},{\"target\":\"µ Cep\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"main smooth outflow (spherical model)\",\"facility\":\"JCMT\",\"observations\":[2],\"quantities\":[{\"kind\":\"other\",\"value\":\"3e-6\",\"error\":\"factor ~2-3\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer, D = 790 pc\",\"evidence\":{\"page\":28,\"location\":\"Table G.1 note (i)\",\"quote\":\"For a change of distance from 790pc to 390pc, the retrieved ˙MCO changes from 3×10-6 to\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":27,\"location\":\"App. G\",\"quote\":\"In particular, we analyse the James Clerk Maxwell Telescope (JCMT) data of α Ori, µ Cep, and VX Sgr.\"}},{\"target\":\"VX Sgr\",\"species\":\"CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"J=2-1\",\"J=3-2\",\"J=4-3\"],\"region\":\"main smooth outflow (spherical model)\",\"facility\":\"JCMT\",\"observations\":[2],\"quantities\":[{\"kind\":\"other\",\"value\":\"25e-6\",\"error\":\"factor ~2-3\",\"limit\":\"none\",\"unit\":\"M_sun/yr (gas mass-loss rate)\",\"method\":\"GASTRONOOM non-LTE radiative transfer\",\"evidence\":{\"page\":28,\"location\":\"Table G.1\",\"quote\":\"3400(l)                              | 25\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":27,\"location\":\"App. G\",\"quote\":\"In particular, we analyse the James Clerk Maxwell Telescope (JCMT) data of α Ori, µ Cep, and VX Sgr.\"}}],\"stellar_parameters\":[{\"target\":\"F01\",\"param\":\"luminosity\",\"value\":\"5.42\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.42,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"Beasor et al. (2020) give 5.58\"},{\"target\":\"F01\",\"param\":\"teff\",\"value\":\"3450\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3450,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F01\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F01\",\"param\":\"radius\",\"value\":\"1450\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1450,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F01\",\"param\":\"systemic_velocity\",\"value\":\"117.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":117.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR from ALMA CO(2-1)\"},{\"target\":\"F01\",\"param\":\"expansion_velocity\",\"value\":\"8\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity\"},{\"target\":\"F01\",\"param\":\"mass_loss_rate\",\"value\":\"2.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000002,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO(2-1)\"},{\"target\":\"F01\",\"param\":\"distance\",\"value\":\"6600\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":6.6,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008\",\"note\":\"RSGC1\"},{\"target\":\"F01\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008; Beasor et al. 2020\",\"note\":\"cluster RSGs\"},{\"target\":\"F02\",\"param\":\"luminosity\",\"value\":\"5.56\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.56,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F02\",\"param\":\"teff\",\"value\":\"3660\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3660,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F02\",\"param\":\"spectral_type\",\"value\":\"M2\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F02\",\"param\":\"radius\",\"value\":\"1500\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1500,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F02\",\"param\":\"systemic_velocity\",\"value\":\"120.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":120.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR from ALMA CO(2-1)\"},{\"target\":\"F02\",\"param\":\"expansion_velocity\",\"value\":\"10\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":10,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity\"},{\"target\":\"F02\",\"param\":\"mass_loss_rate\",\"value\":\"1.8e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000018,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO(2-1)\"},{\"target\":\"F02\",\"param\":\"distance\",\"value\":\"6600\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":6.6,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008\",\"note\":\"RSGC1\"},{\"target\":\"F02\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008; Beasor et al. 2020\",\"note\":\"cluster RSGs\"},{\"target\":\"F03\",\"param\":\"luminosity\",\"value\":\"5.24\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.24,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"Beasor et al. (2020) give 5.33\"},{\"target\":\"F03\",\"param\":\"teff\",\"value\":\"3450\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3450,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F03\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F03\",\"param\":\"radius\",\"value\":\"1200\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1200,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F03\",\"param\":\"systemic_velocity\",\"value\":\"123.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":123.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR from ALMA CO(2-1)\"},{\"target\":\"F03\",\"param\":\"expansion_velocity\",\"value\":\"13\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":13,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity\"},{\"target\":\"F03\",\"param\":\"mass_loss_rate\",\"value\":\"3.2e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.0000032,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO(2-1)\"},{\"target\":\"F03\",\"param\":\"distance\",\"value\":\"6600\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":6.6,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008\",\"note\":\"RSGC1\"},{\"target\":\"F03\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008; Beasor et al. 2020\",\"note\":\"cluster RSGs\"},{\"target\":\"F04\",\"param\":\"luminosity\",\"value\":\"5.32\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.32,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"teff\",\"value\":\"3752\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3752,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"spectral_type\",\"value\":\"M1\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"radius\",\"value\":\"1100\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1100,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F04\",\"param\":\"systemic_velocity\",\"value\":\"123.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":123.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR from ALMA CO(2-1)\"},{\"target\":\"F04\",\"param\":\"expansion_velocity\",\"value\":\"15\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":15,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity\"},{\"target\":\"F04\",\"param\":\"mass_loss_rate\",\"value\":\"4.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000004,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO(2-1)\"},{\"target\":\"F04\",\"param\":\"distance\",\"value\":\"6600\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":6.6,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008\",\"note\":\"RSGC1\"},{\"target\":\"F04\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008; Beasor et al. 2020\",\"note\":\"cluster RSGs\"},{\"target\":\"F13\",\"param\":\"luminosity\",\"value\":\"5.45\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.45,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"true luminosity uncertain\"},{\"target\":\"F13\",\"param\":\"teff\",\"value\":\"3590\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3590,\"origin\":\"adopted\",\"cited\":\"Messineo et al. (2021)\",\"note\":\"\"},{\"target\":\"F13\",\"param\":\"spectral_type\",\"value\":\"M3\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Messineo et al. (2021)\",\"note\":\"classified K2 by Davies et al. (2008)\"},{\"target\":\"F13\",\"param\":\"radius\",\"value\":\"1430\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":1430,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"\"},{\"target\":\"F13\",\"param\":\"systemic_velocity\",\"value\":\"123.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":123.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"vLSR from ALMA CO(2-1)\"},{\"target\":\"F13\",\"param\":\"expansion_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"terminal velocity\"},{\"target\":\"F13\",\"param\":\"mass_loss_rate\",\"value\":\"42e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000042,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"from CO(2-1)\"},{\"target\":\"F13\",\"param\":\"distance\",\"value\":\"6600\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":6.6,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008\",\"note\":\"RSGC1\"},{\"target\":\"F13\",\"param\":\"initial_mass\",\"value\":\"25\",\"unit\":\"M_sun\",\"limit\":\"approx\",\"numeric\":25,\"origin\":\"adopted\",\"cited\":\"Davies et al. 2008; Beasor et al. 2020\",\"note\":\"cluster RSGs\"},{\"target\":\"F05\",\"param\":\"mass_loss_rate\",\"value\":\"7e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":7e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO(2-1) non-detection\"},{\"target\":\"F06\",\"param\":\"mass_loss_rate\",\"value\":\"7e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":7e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO(2-1) non-detection\"},{\"target\":\"F07\",\"param\":\"mass_loss_rate\",\"value\":\"7e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":7e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO(2-1) non-detection\"},{\"target\":\"F08\",\"param\":\"mass_loss_rate\",\"value\":\"7e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":7e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO(2-1) non-detection\"},{\"target\":\"F09\",\"param\":\"mass_loss_rate\",\"value\":\"7e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":7e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO(2-1) non-detection\"},{\"target\":\"F10\",\"param\":\"mass_loss_rate\",\"value\":\"7e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":7e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO(2-1) non-detection\"},{\"target\":\"F11\",\"param\":\"mass_loss_rate\",\"value\":\"7e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":7e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO(2-1) non-detection\"},{\"target\":\"F12\",\"param\":\"mass_loss_rate\",\"value\":\"7e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":7e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO(2-1) non-detection\"},{\"target\":\"F14\",\"param\":\"mass_loss_rate\",\"value\":\"7e-7\",\"unit\":\"M_sun yr-1\",\"limit\":\"upper\",\"numeric\":7e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO(2-1) non-detection\"},{\"target\":\"F15\",\"param\":\"luminosity\",\"value\":\"5.36\",\"unit\":\"log L/L_sun\",\"limit\":\"approx\",\"numeric\":5.36,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"post-RSG\"},{\"target\":\"F15\",\"param\":\"teff\",\"value\":\"6850\",\"unit\":\"K\",\"limit\":\"approx\",\"numeric\":6850,\"origin\":\"adopted\",\"cited\":\"Davies et al. (2008)\",\"note\":\"post-RSG\"},{\"target\":\"α Ori\",\"param\":\"luminosity\",\"value\":\"4.94\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":4.94,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"teff\",\"value\":\"3600\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3600,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"spectral_type\",\"value\":\"M2Iab\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"radius\",\"value\":\"764\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":764,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"initial_mass\",\"value\":\"19.5\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":19.5,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"range 18-21\"},{\"target\":\"α Ori\",\"param\":\"distance\",\"value\":\"168\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.168,\"origin\":\"adopted\",\"cited\":\"Joyce et al. (2020)\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"systemic_velocity\",\"value\":\"3.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":3.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"expansion_velocity\",\"value\":\"13\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":13,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"α Ori\",\"param\":\"mass_loss_rate\",\"value\":\"0.4e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":4e-7,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO\"},{\"target\":\"µ Cep\",\"param\":\"luminosity\",\"value\":\"5.13\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.13,\"origin\":\"adopted\",\"cited\":\"Montargès et al. (2019)\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"teff\",\"value\":\"3551\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3551,\"origin\":\"adopted\",\"cited\":\"Montargès et al. (2019)\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"spectral_type\",\"value\":\"M2Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"radius\",\"value\":\"974\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":974,\"origin\":\"adopted\",\"cited\":\"Montargès et al. (2019)\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"initial_mass\",\"value\":\"17.5\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":17.5,\"origin\":\"adopted\",\"cited\":\"Montargès et al. (2019)\",\"note\":\"range 15-20\"},{\"target\":\"µ Cep\",\"param\":\"distance\",\"value\":\"790\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":0.79,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"average of Montargès et al. 2021 and Davies & Beasor 2020\"},{\"target\":\"µ Cep\",\"param\":\"systemic_velocity\",\"value\":\"31\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":31,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"expansion_velocity\",\"value\":\"21\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":21,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"µ Cep\",\"param\":\"mass_loss_rate\",\"value\":\"3.0e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000003,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO\"},{\"target\":\"VX Sgr\",\"param\":\"luminosity\",\"value\":\"5.01\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.01,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"teff\",\"value\":\"3535\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3535,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M4eIa\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"radius\",\"value\":\"855\",\"unit\":\"R_sun\",\"limit\":\"none\",\"numeric\":855,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"initial_mass\",\"value\":\"11\",\"unit\":\"M_sun\",\"limit\":\"none\",\"numeric\":11,\"origin\":\"adopted\",\"cited\":\"Tabernero et al. (2021)\",\"note\":\"range 10-12\"},{\"target\":\"VX Sgr\",\"param\":\"distance\",\"value\":\"1570\",\"unit\":\"pc\",\"limit\":\"none\",\"numeric\":1.57,\"origin\":\"adopted\",\"cited\":\"De Beck et al. (2010)\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"systemic_velocity\",\"value\":\"6.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":6.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"expansion_velocity\",\"value\":\"22\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":22,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"VX Sgr\",\"param\":\"mass_loss_rate\",\"value\":\"25e-6\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000025,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"CO\"}]}",
  "structured_output_used": true,
  "extraction": {
   "bibcode": "2024A&A...681A..17D",
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "The paper reports new ALMA CO(2-1) and SiO observations of the winds of red supergiants in RSGC1, and reanalyses JCMT CO data of Galactic RSGs.",
+   "reason": "The paper reports new ALMA CO(2-1) and SiO v=3 J=5-4 observations of the winds of red supergiants in RSGC1, and reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr.",
    "evidence": {
     "page": 3,
     "location": "Sect. 2",
@@ -1885,7 +2174,7 @@
    "µ Cep",
    "VX Sgr"
   ],
-  "paper_notes": "The paper covers ALMA Band 6 observations of 15 evolved stars in RSGC1: CO(2-1) was detected in five RSGs, whose gas mass-loss rates were derived with GASTRONOOM non-LTE modelling. SiO v=3 J=5-4 was seen in the same five stars, and neither line was detected in the other ten. It also reanalyses JCMT CO(2-1), CO(3-2) and CO(4-3) data for α Ori, µ Cep and VX Sgr. VY CMa was left out because its values are only cited from Decin et al. (2006).",
+  "paper_notes": "ALMA Band 6 observations of 14 RSGs and 1 post-RSG in RSGC1: CO(2-1) and SiO v=3 J=5-4 were detected in F01, F02, F03, F04 and F13, and neither line was detected in the other ten stars. The paper derives CO mass-loss rates with GASTRONOOM, and it also reanalyses JCMT CO data of α Ori, µ Cep and VX Sgr. VY CMa is not included because the paper only uses the earlier results for it.",
   "observations": [
    {
     "targets": [
@@ -1893,6 +2182,7 @@
      "F02",
      "F03",
      "F04",
+     "F13",
      "F05",
      "F06",
      "F07",
@@ -1901,18 +2191,17 @@
      "F10",
      "F11",
      "F12",
-     "F13",
      "F14",
      "F15"
     ],
     "facility": "ALMA Band 6 (line spw, CO(2-1))",
-    "spectral_coverage": "1.875 GHz line spw covering CO(2-1) at 230.538 GHz",
-    "sensitivity": "σrms∼1.9 mJy at 3 km s-1 resolution",
+    "spectral_coverage": "CO v=0 J=2-1 (230.538 GHz), 1.875 GHz-wide spw",
+    "sensitivity": "σrms∼1.9 mJy at 3 km/s resolution",
     "beam": "0.49\" x 0.37\"",
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
-     "quote": "at 3km s-1 velocity resolution (approximately 4 input channels), adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
+     "quote": "adjusted to constant velocity in the Local Standard of Rest frame (vLSR) with respect to the CO(2-1) rest frequency of 230.538GHz. We obtained σrms∼1.9 mJy."
     },
     "audit": {
      "verdict": "exact",
@@ -1925,6 +2214,7 @@
      "F02",
      "F03",
      "F04",
+     "F13",
      "F05",
      "F06",
      "F07",
@@ -1933,7 +2223,6 @@
      "F10",
      "F11",
      "F12",
-     "F13",
      "F14",
      "F15"
     ],
@@ -1942,13 +2231,13 @@
     "sensitivity": "per-channel σrms ∼0.6 mJy (15.625 MHz channels)",
     "beam": "0.49\" x 0.37\"",
     "evidence": {
-     "page": 2,
+     "page": 3,
      "location": "Sect. 2",
-     "quote": "and two 'continuum' 2GHz spw with 128 channels each centred at 228.5GHz and 213GHz"
+     "quote": "In these low spectral resolution continuum spw the per-channel σrms is ∼0.6mJy and no other lines were detected."
     },
     "audit": {
      "verdict": "exact",
-     "page": 2
+     "page": 3
     }
    },
    {
@@ -1957,7 +2246,7 @@
      "µ Cep",
      "VX Sgr"
     ],
-    "facility": "JCMT",
+    "facility": "JCMT (archival data from De Beck et al. 2010)",
     "spectral_coverage": "CO(2-1), CO(3-2), CO(4-3)",
     "sensitivity": "",
     "beam": "19.7\", 13.2\", 10.8\"",
@@ -1977,6 +2266,7 @@
     "target": "F01",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -1989,14 +2279,14 @@
      {
       "kind": "other",
       "value": "2.0e-6",
-      "error": "",
+      "error": "factor ~1.4",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
        "page": 5,
        "location": "Table 1",
-       "quote": "2.0(e)"
+       "quote": "8 | 2.0(e)"
       }
      },
      {
@@ -2009,11 +2299,11 @@
       "evidence": {
        "page": 4,
        "location": "Sect. 3.1",
-       "quote": "this yields a CO fractional abundance of 8.9×10-5"
+       "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
@@ -2031,7 +2321,7 @@
         "2.0"
        ],
        "quote": {
-        "verdict": "cell",
+        "verdict": "exact",
         "page": 5
        },
        "in_quote": true
@@ -2054,6 +2344,7 @@
     "target": "F02",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2066,14 +2357,14 @@
      {
       "kind": "other",
       "value": "1.8e-6",
-      "error": "",
+      "error": "factor ~1.4",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
-       "page": 4,
-       "location": "Sect. 3.1",
-       "quote": "range between 1.8-42×10-6 M⊙/yr"
+       "page": 5,
+       "location": "Table 1",
+       "quote": "10 | 1.8"
       }
      },
      {
@@ -2086,11 +2377,11 @@
       "evidence": {
        "page": 4,
        "location": "Sect. 3.1",
-       "quote": "this yields a CO fractional abundance of 8.9×10-5"
+       "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
@@ -2109,7 +2400,7 @@
        ],
        "quote": {
         "verdict": "exact",
-        "page": 4
+        "page": 5
        },
        "in_quote": true
       },
@@ -2131,10 +2422,11 @@
     "target": "F03",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
-    "region": "stellar wind, spatially resolved",
+    "region": "stellar wind, spatially resolved, extent <~1\"",
     "facility": "ALMA Band 6",
     "observations": [
      0
@@ -2143,14 +2435,14 @@
      {
       "kind": "other",
       "value": "3.2e-6",
-      "error": "",
+      "error": "factor ~1.4",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
-       "page": 23,
-       "location": "App. C",
-       "quote": "˙MCO of 3.2×10-6 M⊙/yr"
+       "page": 5,
+       "location": "Table 1",
+       "quote": "13 | 3.2(e)"
       }
      },
      {
@@ -2163,11 +2455,11 @@
       "evidence": {
        "page": 4,
        "location": "Sect. 3.1",
-       "quote": "this yields a CO fractional abundance of 8.9×10-5"
+       "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
@@ -2186,7 +2478,7 @@
        ],
        "quote": {
         "verdict": "exact",
-        "page": 23
+        "page": 5
        },
        "in_quote": true
       },
@@ -2208,10 +2500,11 @@
     "target": "F04",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
-    "region": "stellar wind, spatially resolved",
+    "region": "stellar wind, spatially resolved, extent <~1\"",
     "facility": "ALMA Band 6",
     "observations": [
      0
@@ -2220,14 +2513,14 @@
      {
       "kind": "other",
       "value": "4.0e-6",
-      "error": "",
+      "error": "factor ~1.4",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
        "page": 5,
        "location": "Table 1",
-       "quote": "| 4.0                                     | -"
+       "quote": "15 | 4.0"
       }
      },
      {
@@ -2240,11 +2533,11 @@
       "evidence": {
        "page": 4,
        "location": "Sect. 3.1",
-       "quote": "this yields a CO fractional abundance of 8.9×10-5"
+       "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
@@ -2285,6 +2578,7 @@
     "target": "F13",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2297,14 +2591,14 @@
      {
       "kind": "other",
       "value": "42e-6",
-      "error": "",
+      "error": "factor ~1.4",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
-       "page": 4,
-       "location": "Sect. 3.1",
-       "quote": "range between 1.8-42×10-6 M⊙/yr"
+       "page": 5,
+       "location": "Table 1",
+       "quote": "22 | 42"
       }
      },
      {
@@ -2317,11 +2611,11 @@
       "evidence": {
        "page": 4,
        "location": "Sect. 3.1",
-       "quote": "this yields a CO fractional abundance of 8.9×10-5"
+       "quote": "this yields a CO fractional abundance of 8.9×10-5 ."
       }
      }
     ],
-    "first_detection_claim": true,
+    "first_detection_claim": false,
     "evidence": {
      "page": 3,
      "location": "Sect. 2",
@@ -2339,8 +2633,8 @@
         "42"
        ],
        "quote": {
-        "verdict": "exact",
-        "page": 4
+        "verdict": "cell",
+        "page": 5
        },
        "in_quote": true
       },
@@ -2362,10 +2656,11 @@
     "target": "F01",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
-    "region": "compact, at stellar position",
+    "region": "compact, at the star",
     "facility": "ALMA Band 6",
     "observations": [
      1
@@ -2389,10 +2684,11 @@
     "target": "F02",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
-    "region": "compact, at stellar position",
+    "region": "compact, at the star",
     "facility": "ALMA Band 6",
     "observations": [
      1
@@ -2416,10 +2712,11 @@
     "target": "F03",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
-    "region": "compact, at stellar position",
+    "region": "compact, at the star",
     "facility": "ALMA Band 6",
     "observations": [
      1
@@ -2443,10 +2740,11 @@
     "target": "F04",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
-    "region": "compact, at stellar position",
+    "region": "compact, at the star",
     "facility": "ALMA Band 6",
     "observations": [
      1
@@ -2470,10 +2768,11 @@
     "target": "F13",
     "species": "SiO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
-    "region": "compact, at stellar position",
+    "region": "compact, at the star",
     "facility": "ALMA Band 6",
     "observations": [
      1
@@ -2497,6 +2796,7 @@
     "target": "F05",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2516,7 +2816,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -2550,6 +2850,7 @@
     "target": "F06",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2569,7 +2870,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -2603,6 +2904,7 @@
     "target": "F07",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2622,7 +2924,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -2656,6 +2958,7 @@
     "target": "F08",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2675,7 +2978,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -2709,6 +3012,7 @@
     "target": "F09",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2728,7 +3032,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -2762,6 +3066,7 @@
     "target": "F10",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2781,7 +3086,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -2815,6 +3120,7 @@
     "target": "F11",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2834,7 +3140,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -2868,6 +3174,7 @@
     "target": "F12",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2887,7 +3194,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -2921,6 +3228,7 @@
     "target": "F14",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -2940,7 +3248,7 @@
       "evidence": {
        "page": 5,
        "location": "Sect. 3.1",
-       "quote": "an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived"
+       "quote": "line, an upper limit on the mass-loss rate of ∼7×10-7 M⊙/yr is derived."
       }
      }
     ],
@@ -2974,6 +3282,7 @@
     "target": "F15",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=0 J=2-1"
     ],
@@ -3001,6 +3310,7 @@
     "target": "F05",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -3028,6 +3338,7 @@
     "target": "F06",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -3055,6 +3366,7 @@
     "target": "F07",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -3082,6 +3394,7 @@
     "target": "F08",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -3109,6 +3422,7 @@
     "target": "F09",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -3136,6 +3450,7 @@
     "target": "F10",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -3163,6 +3478,7 @@
     "target": "F11",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -3190,6 +3506,7 @@
     "target": "F12",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -3217,6 +3534,7 @@
     "target": "F14",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -3244,6 +3562,7 @@
     "target": "F15",
     "species": "SiO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "v=3 J=5-4"
     ],
@@ -3271,12 +3590,13 @@
     "target": "α Ori",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J=2-1",
      "J=3-2",
      "J=4-3"
     ],
-    "region": "dominant smooth outflow (clumps not modelled)",
+    "region": "main smooth outflow (spherical model)",
     "facility": "JCMT",
     "observations": [
      2
@@ -3285,27 +3605,14 @@
      {
       "kind": "other",
       "value": "0.4e-6",
-      "error": "",
+      "error": "factor ~2-3",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
-      "method": "GASTRONOOM non-LTE radiative transfer, Rout 800 R*",
+      "method": "GASTRONOOM non-LTE radiative transfer, Rout = 800 R*",
       "evidence": {
        "page": 28,
        "location": "Table G.1 note (j)",
-       "quote": "changes the retrieved ˙MCO from 0.4×10-6 M⊙/yr to 0.5×10-6 M⊙/yr"
-      }
-     },
-     {
-      "kind": "other",
-      "value": "297",
-      "error": "",
-      "limit": "none",
-      "unit": "gas-to-dust ratio",
-      "method": "Ṁ_CO compared with Ṁ_SED (Verhoelst et al. 2009), scaled for distance and wind speed",
-      "evidence": {
-       "page": 27,
-       "location": "App. G",
-       "quote": "we derive a gas-to-dust ratio of 297, 544, 226, and 18 for α Ori, µ Cep, VX Sgr, and VY CMa, respectively"
+       "quote": "Changing the radius of the CO envelope from 800R⋆ to 400R⋆ changes the retrieved ˙MCO from 0.4×10-6 M⊙/yr to 0.5×10-6 M⊙/yr."
       }
      }
     ],
@@ -3331,17 +3638,6 @@
         "page": 28
        },
        "in_quote": true
-      },
-      {
-       "value": "297",
-       "tokens": [
-        "297"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 27
-       },
-       "in_quote": true
       }
      ]
     }
@@ -3350,12 +3646,13 @@
     "target": "µ Cep",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J=2-1",
      "J=3-2",
      "J=4-3"
     ],
-    "region": "dominant smooth outflow (clumps not modelled)",
+    "region": "main smooth outflow (spherical model)",
     "facility": "JCMT",
     "observations": [
      2
@@ -3364,27 +3661,14 @@
      {
       "kind": "other",
       "value": "3e-6",
-      "error": "",
+      "error": "factor ~2-3",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
-      "method": "GASTRONOOM non-LTE radiative transfer, D=790 pc",
+      "method": "GASTRONOOM non-LTE radiative transfer, D = 790 pc",
       "evidence": {
        "page": 28,
        "location": "Table G.1 note (i)",
-       "quote": "the retrieved ˙MCO changes from 3×10-6 to"
-      }
-     },
-     {
-      "kind": "other",
-      "value": "544",
-      "error": "",
-      "limit": "none",
-      "unit": "gas-to-dust ratio",
-      "method": "Ṁ_CO compared with Ṁ_SED (Verhoelst et al. 2009), scaled for distance and wind speed",
-      "evidence": {
-       "page": 27,
-       "location": "App. G",
-       "quote": "we derive a gas-to-dust ratio of 297, 544, 226, and 18 for α Ori, µ Cep, VX Sgr, and VY CMa, respectively"
+       "quote": "For a change of distance from 790pc to 390pc, the retrieved ˙MCO changes from 3×10-6 to"
       }
      }
     ],
@@ -3410,17 +3694,6 @@
         "page": 28
        },
        "in_quote": true
-      },
-      {
-       "value": "544",
-       "tokens": [
-        "544"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 27
-       },
-       "in_quote": true
       }
      ]
     }
@@ -3429,12 +3702,13 @@
     "target": "VX Sgr",
     "species": "CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "J=2-1",
      "J=3-2",
      "J=4-3"
     ],
-    "region": "dominant smooth outflow (clumps not modelled)",
+    "region": "main smooth outflow (spherical model)",
     "facility": "JCMT",
     "observations": [
      2
@@ -3443,27 +3717,14 @@
      {
       "kind": "other",
       "value": "25e-6",
-      "error": "",
+      "error": "factor ~2-3",
       "limit": "none",
       "unit": "M_sun/yr (gas mass-loss rate)",
       "method": "GASTRONOOM non-LTE radiative transfer",
       "evidence": {
        "page": 28,
        "location": "Table G.1",
-       "quote": "| VX Sgr | 5.01(b)"
-      }
-     },
-     {
-      "kind": "other",
-      "value": "226",
-      "error": "",
-      "limit": "none",
-      "unit": "gas-to-dust ratio",
-      "method": "Ṁ_CO compared with Ṁ_SED (Liu et al. 2017), scaled for distance and wind speed",
-      "evidence": {
-       "page": 27,
-       "location": "App. G",
-       "quote": "we derive a gas-to-dust ratio of 297, 544, 226, and 18 for α Ori, µ Cep, VX Sgr, and VY CMa, respectively"
+       "quote": "3400(l)                              | 25"
       }
      }
     ],
@@ -3488,17 +3749,6 @@
         "verdict": "exact",
         "page": 28
        },
-       "in_quote": false
-      },
-      {
-       "value": "226",
-       "tokens": [
-        "226"
-       ],
-       "quote": {
-        "verdict": "exact",
-        "page": 27
-       },
        "in_quote": true
       }
      ]
@@ -3515,7 +3765,7 @@
     "numeric": 5.42,
     "origin": "adopted",
     "cited": "Davies et al. (2008)",
-    "note": "",
+    "note": "Beasor et al. (2020) give 5.58",
     "audit": {
      "tokens": [
       "5.42"
@@ -3632,7 +3882,7 @@
     "numeric": 6.6,
     "origin": "adopted",
     "cited": "Davies et al. 2008",
-    "note": "RSGC1 distance",
+    "note": "RSGC1",
     "audit": {
      "tokens": [
       "6600"
@@ -3732,7 +3982,7 @@
     "numeric": 120.5,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "vLSR from ALMA CO(2-1)",
     "audit": {
      "tokens": [
       "120.5"
@@ -3749,7 +3999,7 @@
     "numeric": 10,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "terminal velocity",
     "audit": {
      "tokens": [
       "10"
@@ -3766,10 +4016,44 @@
     "numeric": 1.8e-06,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "from CO(2-1)",
     "audit": {
      "tokens": [
       "1.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F02",
+    "param": "distance",
+    "value": "6600",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008",
+    "note": "RSGC1",
+    "audit": {
+     "tokens": [
+      "6600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F02",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008; Beasor et al. 2020",
+    "note": "cluster RSGs",
+    "audit": {
+     "tokens": [
+      "25"
      ],
      "in_paper": true
     }
@@ -3783,7 +4067,7 @@
     "numeric": 5.24,
     "origin": "adopted",
     "cited": "Davies et al. (2008)",
-    "note": "",
+    "note": "Beasor et al. (2020) give 5.33",
     "audit": {
      "tokens": [
       "5.24"
@@ -3849,7 +4133,7 @@
     "numeric": 123.5,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "vLSR from ALMA CO(2-1)",
     "audit": {
      "tokens": [
       "123.5"
@@ -3866,7 +4150,7 @@
     "numeric": 13,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "terminal velocity",
     "audit": {
      "tokens": [
       "13"
@@ -3883,10 +4167,44 @@
     "numeric": 3.2e-06,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "from CO(2-1)",
     "audit": {
      "tokens": [
       "3.2"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F03",
+    "param": "distance",
+    "value": "6600",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008",
+    "note": "RSGC1",
+    "audit": {
+     "tokens": [
+      "6600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F03",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008; Beasor et al. 2020",
+    "note": "cluster RSGs",
+    "audit": {
+     "tokens": [
+      "25"
      ],
      "in_paper": true
     }
@@ -3966,7 +4284,7 @@
     "numeric": 123.5,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "vLSR from ALMA CO(2-1)",
     "audit": {
      "tokens": [
       "123.5"
@@ -3983,7 +4301,7 @@
     "numeric": 15,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "terminal velocity",
     "audit": {
      "tokens": [
       "15"
@@ -4000,10 +4318,44 @@
     "numeric": 4e-06,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "from CO(2-1)",
     "audit": {
      "tokens": [
       "4.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F04",
+    "param": "distance",
+    "value": "6600",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008",
+    "note": "RSGC1",
+    "audit": {
+     "tokens": [
+      "6600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F04",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008; Beasor et al. 2020",
+    "note": "cluster RSGs",
+    "audit": {
+     "tokens": [
+      "25"
      ],
      "in_paper": true
     }
@@ -4017,7 +4369,7 @@
     "numeric": 5.45,
     "origin": "adopted",
     "cited": "Davies et al. (2008)",
-    "note": "",
+    "note": "true luminosity uncertain",
     "audit": {
      "tokens": [
       "5.45"
@@ -4051,7 +4403,7 @@
     "numeric": null,
     "origin": "adopted",
     "cited": "Messineo et al. (2021)",
-    "note": "classified K2 by Davies et al. 2008",
+    "note": "classified K2 by Davies et al. (2008)",
     "audit": {
      "tokens": [],
      "in_paper": true
@@ -4083,7 +4435,7 @@
     "numeric": 123.5,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "vLSR from ALMA CO(2-1)",
     "audit": {
      "tokens": [
       "123.5"
@@ -4100,7 +4452,7 @@
     "numeric": 22,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "terminal velocity",
     "audit": {
      "tokens": [
       "22"
@@ -4117,10 +4469,197 @@
     "numeric": 4.2e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "from CO(2-1)",
     "audit": {
      "tokens": [
       "42"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "distance",
+    "value": "6600",
+    "unit": "pc",
+    "limit": "none",
+    "numeric": 6.6,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008",
+    "note": "RSGC1",
+    "audit": {
+     "tokens": [
+      "6600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "initial_mass",
+    "value": "25",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 25,
+    "origin": "adopted",
+    "cited": "Davies et al. 2008; Beasor et al. 2020",
+    "note": "cluster RSGs",
+    "audit": {
+     "tokens": [
+      "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F05",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F06",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F07",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F08",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F09",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F10",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F11",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F12",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection",
+    "audit": {
+     "tokens": [
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F14",
+    "param": "mass_loss_rate",
+    "value": "7e-7",
+    "unit": "M_sun yr-1",
+    "limit": "upper",
+    "numeric": 7e-07,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO(2-1) non-detection",
+    "audit": {
+     "tokens": [
+      "7"
      ],
      "in_paper": true
     }
@@ -4151,7 +4690,7 @@
     "numeric": 6850,
     "origin": "adopted",
     "cited": "Davies et al. (2008)",
-    "note": "",
+    "note": "post-RSG",
     "audit": {
      "tokens": [
       "6850"
@@ -4210,6 +4749,40 @@
    },
    {
     "target": "α Ori",
+    "param": "radius",
+    "value": "764",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 764,
+    "origin": "adopted",
+    "cited": "Joyce et al. (2020)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "764"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "initial_mass",
+    "value": "19.5",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 19.5,
+    "origin": "adopted",
+    "cited": "Joyce et al. (2020)",
+    "note": "range 18-21",
+    "audit": {
+     "tokens": [
+      "19.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
     "param": "distance",
     "value": "168",
     "unit": "pc",
@@ -4227,17 +4800,17 @@
    },
    {
     "target": "α Ori",
-    "param": "initial_mass",
-    "value": "19.5",
-    "unit": "M_sun",
+    "param": "systemic_velocity",
+    "value": "3.4",
+    "unit": "km s-1",
     "limit": "none",
-    "numeric": 19.5,
-    "origin": "adopted",
-    "cited": "Joyce et al. (2020)",
+    "numeric": 3.4,
+    "origin": "this_paper",
+    "cited": "",
     "note": "",
     "audit": {
      "tokens": [
-      "19.5"
+      "3.4"
      ],
      "in_paper": true
     }
@@ -4268,7 +4841,7 @@
     "numeric": 4e-07,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "CO",
     "audit": {
      "tokens": [
       "0.4"
@@ -4327,17 +4900,68 @@
    },
    {
     "target": "µ Cep",
+    "param": "radius",
+    "value": "974",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 974,
+    "origin": "adopted",
+    "cited": "Montargès et al. (2019)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "974"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cep",
+    "param": "initial_mass",
+    "value": "17.5",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 17.5,
+    "origin": "adopted",
+    "cited": "Montargès et al. (2019)",
+    "note": "range 15-20",
+    "audit": {
+     "tokens": [
+      "17.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cep",
     "param": "distance",
     "value": "790",
     "unit": "pc",
     "limit": "none",
     "numeric": 0.79,
-    "origin": "adopted",
-    "cited": "Montargès et al. 2021; Davies & Beasor 2020",
-    "note": "average",
+    "origin": "this_paper",
+    "cited": "",
+    "note": "average of Montargès et al. 2021 and Davies & Beasor 2020",
     "audit": {
      "tokens": [
       "790"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cep",
+    "param": "systemic_velocity",
+    "value": "31",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 31,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "31"
      ],
      "in_paper": true
     }
@@ -4368,7 +4992,7 @@
     "numeric": 3e-06,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "CO",
     "audit": {
      "tokens": [
       "3.0"
@@ -4427,6 +5051,40 @@
    },
    {
     "target": "VX Sgr",
+    "param": "radius",
+    "value": "855",
+    "unit": "R_sun",
+    "limit": "none",
+    "numeric": 855,
+    "origin": "adopted",
+    "cited": "De Beck et al. (2010)",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "855"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "initial_mass",
+    "value": "11",
+    "unit": "M_sun",
+    "limit": "none",
+    "numeric": 11,
+    "origin": "adopted",
+    "cited": "Tabernero et al. (2021)",
+    "note": "range 10-12",
+    "audit": {
+     "tokens": [
+      "11"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
     "param": "distance",
     "value": "1570",
     "unit": "pc",
@@ -4444,17 +5102,17 @@
    },
    {
     "target": "VX Sgr",
-    "param": "initial_mass",
-    "value": "11",
-    "unit": "M_sun",
+    "param": "systemic_velocity",
+    "value": "6.5",
+    "unit": "km s-1",
     "limit": "none",
-    "numeric": 11,
-    "origin": "adopted",
-    "cited": "Tabernero et al. (2021)",
+    "numeric": 6.5,
+    "origin": "this_paper",
+    "cited": "",
     "note": "",
     "audit": {
      "tokens": [
-      "11"
+      "6.5"
      ],
      "in_paper": true
     }
@@ -4485,10 +5143,146 @@
     "numeric": 2.5e-05,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
+    "note": "CO",
     "audit": {
      "tokens": [
       "25"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F01",
+    "param": "shell_size",
+    "value": "350",
+    "unit": "R_star",
+    "limit": "approx",
+    "numeric": 350,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO envelope outer radius from ALMA CO(2-1)",
+    "audit": {
+     "tokens": [
+      "350"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F13",
+    "param": "shell_size",
+    "value": "350",
+    "unit": "R_star",
+    "limit": "approx",
+    "numeric": 350,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO envelope outer radius from ALMA CO(2-1)",
+    "audit": {
+     "tokens": [
+      "350"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F02",
+    "param": "shell_size",
+    "value": "400",
+    "unit": "R_star",
+    "limit": "approx",
+    "numeric": 400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO envelope outer radius from ALMA CO(2-1)",
+    "audit": {
+     "tokens": [
+      "400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F03",
+    "param": "shell_size",
+    "value": "600",
+    "unit": "R_star",
+    "limit": "approx",
+    "numeric": 600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO envelope outer radius from ALMA CO(2-1)",
+    "audit": {
+     "tokens": [
+      "600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F04",
+    "param": "shell_size",
+    "value": "600",
+    "unit": "R_star",
+    "limit": "approx",
+    "numeric": 600,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "CO envelope outer radius from ALMA CO(2-1)",
+    "audit": {
+     "tokens": [
+      "600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "α Ori",
+    "param": "shell_size",
+    "value": "800",
+    "unit": "R_star",
+    "limit": "none",
+    "numeric": 800,
+    "origin": "adopted",
+    "cited": "O'Gorman et al. (2012)",
+    "note": "CO envelope radius Rout used in model",
+    "audit": {
+     "tokens": [
+      "800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "µ Cep",
+    "param": "shell_size",
+    "value": "600",
+    "unit": "R_star",
+    "limit": "none",
+    "numeric": 600,
+    "origin": "adopted",
+    "cited": "Montargès et al. (2019)",
+    "note": "CO envelope radius Rout used in model",
+    "audit": {
+     "tokens": [
+      "600"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "shell_size",
+    "value": "3400",
+    "unit": "R_star",
+    "limit": "none",
+    "numeric": 3400,
+    "origin": "adopted",
+    "cited": "Groenewegen & Saberi (2021)",
+    "note": "CO envelope radius Rout used in model (photodissociation radius)",
+    "audit": {
+     "tokens": [
+      "3400"
      ],
      "in_paper": true
     }
@@ -4502,7 +5296,7 @@
     "numeric": 5.58,
     "origin": "adopted",
     "cited": "Beasor et al. (2020)",
-    "note": "updated luminosity, alternative to Davies et al. 2008",
+    "note": "updated luminosity",
     "audit": {
      "tokens": [
       "5.58"
@@ -4519,7 +5313,7 @@
     "numeric": 5.33,
     "origin": "adopted",
     "cited": "Beasor et al. (2020)",
-    "note": "updated luminosity, alternative to Davies et al. 2008",
+    "note": "updated luminosity",
     "audit": {
      "tokens": [
       "5.33"
@@ -4536,7 +5330,7 @@
     "numeric": 5.57e-06,
     "origin": "adopted",
     "cited": "Beasor et al. (2020)",
-    "note": "SED-based Ṁ_SED",
+    "note": "SED-based (dust) mass-loss rate",
     "audit": {
      "tokens": [
       "5.57"
@@ -4553,7 +5347,7 @@
     "numeric": 5.18e-06,
     "origin": "adopted",
     "cited": "Beasor et al. (2020)",
-    "note": "SED-based Ṁ_SED",
+    "note": "SED-based (dust) mass-loss rate",
     "audit": {
      "tokens": [
       "5.18"
@@ -4570,7 +5364,7 @@
     "numeric": 4.18e-06,
     "origin": "adopted",
     "cited": "Beasor et al. (2020)",
-    "note": "SED-based Ṁ_SED",
+    "note": "SED-based (dust) mass-loss rate",
     "audit": {
      "tokens": [
       "4.18"
@@ -4579,137 +5373,171 @@
     }
    },
    {
-    "target": "F02",
-    "param": "distance",
-    "value": "6600",
-    "unit": "pc",
+    "target": "F06",
+    "param": "luminosity",
+    "value": "5.32",
+    "unit": "log L/L_sun",
     "limit": "none",
-    "numeric": 6.6,
+    "numeric": 5.32,
     "origin": "adopted",
-    "cited": "Davies et al. 2008",
-    "note": "RSGC1 distance",
+    "cited": "Beasor et al. (2020)",
+    "note": "Table E.1",
     "audit": {
      "tokens": [
-      "6600"
+      "5.32"
      ],
      "in_paper": true
     }
    },
    {
-    "target": "F03",
-    "param": "distance",
-    "value": "6600",
-    "unit": "pc",
+    "target": "F06",
+    "param": "mass_loss_rate",
+    "value": "0.68e-6",
+    "unit": "M_sun yr-1",
     "limit": "none",
-    "numeric": 6.6,
+    "numeric": 6.8e-07,
     "origin": "adopted",
-    "cited": "Davies et al. 2008",
-    "note": "RSGC1 distance",
+    "cited": "Beasor et al. (2020)",
+    "note": "SED-based, Table E.1",
     "audit": {
      "tokens": [
-      "6600"
+      "0.68"
      ],
      "in_paper": true
     }
    },
    {
-    "target": "F04",
-    "param": "distance",
-    "value": "6600",
-    "unit": "pc",
+    "target": "F07",
+    "param": "luminosity",
+    "value": "5.31",
+    "unit": "log L/L_sun",
     "limit": "none",
-    "numeric": 6.6,
+    "numeric": 5.31,
     "origin": "adopted",
-    "cited": "Davies et al. 2008",
-    "note": "RSGC1 distance",
+    "cited": "Beasor et al. (2020)",
+    "note": "Table E.1",
     "audit": {
      "tokens": [
-      "6600"
+      "5.31"
      ],
      "in_paper": true
     }
    },
    {
-    "target": "F13",
-    "param": "distance",
-    "value": "6600",
-    "unit": "pc",
+    "target": "F07",
+    "param": "mass_loss_rate",
+    "value": "0.28e-6",
+    "unit": "M_sun yr-1",
     "limit": "none",
-    "numeric": 6.6,
+    "numeric": 2.8e-07,
     "origin": "adopted",
-    "cited": "Davies et al. 2008",
-    "note": "RSGC1 distance",
+    "cited": "Beasor et al. (2020)",
+    "note": "SED-based, Table E.1",
     "audit": {
      "tokens": [
-      "6600"
+      "0.28"
      ],
      "in_paper": true
     }
    },
    {
-    "target": "F02",
-    "param": "initial_mass",
-    "value": "25",
-    "unit": "M_sun",
-    "limit": "approx",
-    "numeric": 25,
+    "target": "F09",
+    "param": "luminosity",
+    "value": "5.30",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.3,
     "origin": "adopted",
-    "cited": "Davies et al. 2008; Beasor et al. 2020",
-    "note": "cluster RSGs",
+    "cited": "Beasor et al. (2020)",
+    "note": "Table E.1",
     "audit": {
      "tokens": [
-      "25"
+      "5.30"
      ],
      "in_paper": true
     }
    },
    {
-    "target": "F03",
-    "param": "initial_mass",
-    "value": "25",
-    "unit": "M_sun",
-    "limit": "approx",
-    "numeric": 25,
+    "target": "F09",
+    "param": "mass_loss_rate",
+    "value": "0.52e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.2e-07,
     "origin": "adopted",
-    "cited": "Davies et al. 2008; Beasor et al. 2020",
-    "note": "cluster RSGs",
+    "cited": "Beasor et al. (2020)",
+    "note": "SED-based, Table E.1",
     "audit": {
      "tokens": [
-      "25"
+      "0.52"
      ],
      "in_paper": true
     }
    },
    {
-    "target": "F04",
-    "param": "initial_mass",
-    "value": "25",
-    "unit": "M_sun",
-    "limit": "approx",
-    "numeric": 25,
+    "target": "F10",
+    "param": "luminosity",
+    "value": "5.28",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.28,
     "origin": "adopted",
-    "cited": "Davies et al. 2008; Beasor et al. 2020",
-    "note": "cluster RSGs",
+    "cited": "Beasor et al. (2020)",
+    "note": "Table E.1",
     "audit": {
      "tokens": [
-      "25"
+      "5.28"
      ],
      "in_paper": true
     }
    },
    {
-    "target": "F13",
-    "param": "initial_mass",
-    "value": "25",
-    "unit": "M_sun",
-    "limit": "approx",
-    "numeric": 25,
+    "target": "F10",
+    "param": "mass_loss_rate",
+    "value": "0.87e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 8.7e-07,
     "origin": "adopted",
-    "cited": "Davies et al. 2008; Beasor et al. 2020",
-    "note": "cluster RSGs",
+    "cited": "Beasor et al. (2020)",
+    "note": "SED-based, Table E.1",
     "audit": {
      "tokens": [
-      "25"
+      "0.87"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F12",
+    "param": "luminosity",
+    "value": "5.22",
+    "unit": "log L/L_sun",
+    "limit": "none",
+    "numeric": 5.22,
+    "origin": "adopted",
+    "cited": "Beasor et al. (2020)",
+    "note": "Table E.1",
+    "audit": {
+     "tokens": [
+      "5.22"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "F12",
+    "param": "mass_loss_rate",
+    "value": "0.18e-6",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.8e-07,
+    "origin": "adopted",
+    "cited": "Beasor et al. (2020)",
+    "note": "SED-based, Table E.1",
+    "audit": {
+     "tokens": [
+      "0.18"
      ],
      "in_paper": true
     }
@@ -4723,7 +5551,7 @@
     "numeric": 12,
     "origin": "adopted",
     "cited": "Davies et al. 2008",
-    "note": "RSGC1 cluster age",
+    "note": "RSGC1 cluster age; 12±2 Myr per Beasor et al.",
     "audit": {
      "tokens": [
       "12"
@@ -4740,7 +5568,7 @@
     "numeric": 12,
     "origin": "adopted",
     "cited": "Davies et al. 2008",
-    "note": "RSGC1 cluster age",
+    "note": "RSGC1 cluster age; 12±2 Myr per Beasor et al.",
     "audit": {
      "tokens": [
       "12"
@@ -4757,7 +5585,7 @@
     "numeric": 12,
     "origin": "adopted",
     "cited": "Davies et al. 2008",
-    "note": "RSGC1 cluster age",
+    "note": "RSGC1 cluster age; 12±2 Myr per Beasor et al.",
     "audit": {
      "tokens": [
       "12"
@@ -4774,7 +5602,7 @@
     "numeric": 12,
     "origin": "adopted",
     "cited": "Davies et al. 2008",
-    "note": "RSGC1 cluster age",
+    "note": "RSGC1 cluster age; 12±2 Myr per Beasor et al.",
     "audit": {
      "tokens": [
       "12"
@@ -4791,265 +5619,10 @@
     "numeric": 12,
     "origin": "adopted",
     "cited": "Davies et al. 2008",
-    "note": "RSGC1 cluster age",
+    "note": "RSGC1 cluster age; 12±2 Myr per Beasor et al.",
     "audit": {
      "tokens": [
       "12"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "F01",
-    "param": "shell_size",
-    "value": "350",
-    "unit": "R_star",
-    "limit": "approx",
-    "numeric": null,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "CO envelope radius",
-    "audit": {
-     "tokens": [
-      "350"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "F13",
-    "param": "shell_size",
-    "value": "350",
-    "unit": "R_star",
-    "limit": "approx",
-    "numeric": null,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "CO envelope radius",
-    "audit": {
-     "tokens": [
-      "350"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "F02",
-    "param": "shell_size",
-    "value": "400",
-    "unit": "R_star",
-    "limit": "approx",
-    "numeric": null,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "CO envelope radius",
-    "audit": {
-     "tokens": [
-      "400"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "F03",
-    "param": "shell_size",
-    "value": "600",
-    "unit": "R_star",
-    "limit": "approx",
-    "numeric": null,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "CO envelope radius",
-    "audit": {
-     "tokens": [
-      "600"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "F04",
-    "param": "shell_size",
-    "value": "600",
-    "unit": "R_star",
-    "limit": "approx",
-    "numeric": null,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "CO envelope radius",
-    "audit": {
-     "tokens": [
-      "600"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "α Ori",
-    "param": "radius",
-    "value": "764",
-    "unit": "R_sun",
-    "limit": "none",
-    "numeric": 764,
-    "origin": "adopted",
-    "cited": "Joyce et al. (2020)",
-    "note": "",
-    "audit": {
-     "tokens": [
-      "764"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "µ Cep",
-    "param": "radius",
-    "value": "974",
-    "unit": "R_sun",
-    "limit": "none",
-    "numeric": 974,
-    "origin": "adopted",
-    "cited": "Montargès et al. (2019)",
-    "note": "",
-    "audit": {
-     "tokens": [
-      "974"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "VX Sgr",
-    "param": "radius",
-    "value": "855",
-    "unit": "R_sun",
-    "limit": "none",
-    "numeric": 855,
-    "origin": "adopted",
-    "cited": "De Beck et al. (2010)",
-    "note": "",
-    "audit": {
-     "tokens": [
-      "855"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "µ Cep",
-    "param": "initial_mass",
-    "value": "17.5",
-    "unit": "M_sun",
-    "limit": "none",
-    "numeric": 17.5,
-    "origin": "adopted",
-    "cited": "Montargès et al. (2019)",
-    "note": "range 15-20 M_sun",
-    "audit": {
-     "tokens": [
-      "17.5"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "α Ori",
-    "param": "systemic_velocity",
-    "value": "3.4",
-    "unit": "km s-1",
-    "limit": "none",
-    "numeric": 3.4,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "vLSR",
-    "audit": {
-     "tokens": [
-      "3.4"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "µ Cep",
-    "param": "systemic_velocity",
-    "value": "31",
-    "unit": "km s-1",
-    "limit": "none",
-    "numeric": 31,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "vLSR",
-    "audit": {
-     "tokens": [
-      "31"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "VX Sgr",
-    "param": "systemic_velocity",
-    "value": "6.5",
-    "unit": "km s-1",
-    "limit": "none",
-    "numeric": 6.5,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "vLSR",
-    "audit": {
-     "tokens": [
-      "6.5"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "α Ori",
-    "param": "shell_size",
-    "value": "800",
-    "unit": "R_star",
-    "limit": "none",
-    "numeric": null,
-    "origin": "adopted",
-    "cited": "O'Gorman et al. (2012)",
-    "note": "CO envelope radius Rout",
-    "audit": {
-     "tokens": [
-      "800"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "µ Cep",
-    "param": "shell_size",
-    "value": "600",
-    "unit": "R_star",
-    "limit": "none",
-    "numeric": null,
-    "origin": "adopted",
-    "cited": "Montargès et al. (2019)",
-    "note": "CO envelope radius Rout",
-    "audit": {
-     "tokens": [
-      "600"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "VX Sgr",
-    "param": "shell_size",
-    "value": "3400",
-    "unit": "R_star",
-    "limit": "none",
-    "numeric": null,
-    "origin": "adopted",
-    "cited": "Groenewegen & Saberi (2021)",
-    "note": "CO envelope radius Rout",
-    "audit": {
-     "tokens": [
-      "3400"
      ],
      "in_paper": true
     }

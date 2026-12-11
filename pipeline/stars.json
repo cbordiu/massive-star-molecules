@@ -1538,7 +1538,7 @@
   "overrides": {
    "J004320.97+414039.6": {
     "type": "B[e] supergiant",
-    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+    "reason": "2025MNRAS.541.4049K (abstract): 'two M31 objects, J004320.97+414039.6 and J004621.08+421308.2, which we classify as B[e] supergiants, with J004320.97+414039.6 being most likely in a post-red supergiant stage'; SIMBAD lists a blue supergiant."
    }
   },
   "ascii": "BA 1-558"
@@ -5103,7 +5103,7 @@
   "resolved_by": "IRC +10420",
   "name": "IRC +10420",
   "otype": "pA*",
-  "type": "Evolved massive star",
+  "type": "Yellow hypergiant",
   "ra": "19 26 48.09",
   "dec": "+11 21 16.7",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRC%20%2B10420",
@@ -5129,6 +5129,10 @@
    "IRC 10420": {
     "simbad_query": "IRC +10420",
     "reason": "The text layer of 1987MNRAS.225..491C drops the sign: 'the supergiant OH-IR sources VY CMa, VX Sgr, IRC 10420 and NML Cyg'; the IRC catalogue has no zone without a sign, and IRC +10420 is the known OH/IR supergiant."
+   },
+   "IRC +10420": {
+    "type": "Yellow hypergiant",
+    "reason": "2016A&A...592A..51Q: 'the prototypical yellow hypergiant star, IRC+10420'; 2009ApJ...697..409D (title): 'the yellow hypergiant IRC+10420'. The F8 Ia of 1976ApJ...207L.195G implied a yellow supergiant. Yellow hypergiant by cbordiu, 2026-11-30."
    }
   }
  },
@@ -5780,7 +5784,7 @@
   "resolved_by": "LHA 120-S 59",
   "name": "LHA 120-S 59",
   "otype": "LP*",
-  "type": "Evolved massive star",
+  "type": "B[e] supergiant candidate",
   "ra": "05 45 29.47",
   "dec": "-68 11 45.9",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=LHA%20120-S%20%2059",
@@ -5801,7 +5805,13 @@
    "[H2013] LMCe 1602",
    "[RP2006] 294"
   ],
-  "ascii": "LHA 120-S 59"
+  "ascii": "LHA 120-S 59",
+  "overrides": {
+   "LHA 120-S 59": {
+    "type": "B[e] supergiant candidate",
+    "reason": "2013A&A...558A..17O, Table 1: type 'B[e]SG', spectral type 'B5 II'; Sect. 2.5: 'Of the LMC B[e]SGs, we find 6 of the 10 do not show CO emission, three of which are below this \"luminosity limit\" (LHA 120-S 59, LHA 120-S 93, and LHA 120-137)'. A bright giant by its spectral type; B[e] supergiant candidate by cbordiu, 2026-11-30."
+   }
+  }
  },
  {
   "id": "lha-120-s-93",
@@ -8899,7 +8909,9 @@
   "overrides": {
    "V838 Mon": {
     "type": "Luminous red nova remnant",
-    "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant."
+    "caveat": "Nature uncertain: the remnant of the 2002 luminous red nova, probably a stellar merger (Kamiński et al. 2021; Liimets et al. 2023), not an evolved massive star of the classes compared here. Listed for its molecules, and left out of class groups and totals.",
+    "class_statistics": false,
+    "reason": "2023A&A...670A..13L: 'placing V838 Mon in a rare class of objects, luminous red novae'; the aftermath of the eruption is a cool L-type supergiant, not a red supergiant. Kept outside class statistics by cbordiu, 2026-11-30."
    }
   }
  },
@@ -9371,7 +9383,7 @@
   "overrides": {
    "J004621.08+421308.2": {
     "type": "B[e] supergiant",
-    "reason": "2025MNRAS.541.4049K classifies it as a B[e] supergiant candidate in M31; SIMBAD lists a blue supergiant."
+    "reason": "2025MNRAS.541.4049K (abstract): 'two M31 objects, J004320.97+414039.6 and J004621.08+421308.2, which we classify as B[e] supergiants'; SIMBAD lists a blue supergiant."
    }
   },
   "ascii": "[WB92a] 895"

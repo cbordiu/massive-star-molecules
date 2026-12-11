@@ -2,12 +2,12 @@
  "bibcode": "2025MNRAS.541.4049K",
  "ok": true,
  "provenance": {
-  "extractor": "2.1.286 (Claude Code) print mode, no tools, effort default",
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
   "model": "claude-opus-5-5",
   "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
-  "prompt_template_sha256": "61a1fb10114c46ed0444bda6ca71a790972427ee4a36a3edcc297f093689fbb6",
-  "prompt_sha256": "6802cc5384ee17c5c4aa1db6bd931ca9f8bc417e4f9987563980bd529b248d8e",
-  "schema_sha256": "49f76940d335069c28923676d273f1e9c76a79f7a4b042bd1750ba37cf90a0b1",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "36c776a9c914cf91f970a54cf61ef8ac72101276b465ef5b2db25a61a9546993",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
   "sources": {
    "markdown": {
     "chars": 72282,
@@ -15,34 +15,34 @@
    }
   },
   "source_sha256": "06291ec75c421bcb441dc036295ec2d12176e9f5200b4adc68e89ad55ac77848",
-  "started": "2026-09-30T21:58:49+00:00",
-  "finished": "2026-09-30T21:59:45+00:00",
-  "conversation_id": "ff195ded-23bb-4831-99bc-0b521da7f205",
+  "started": "2026-12-11T20:28:25+00:00",
+  "finished": "2026-12-11T20:29:51+00:00",
+  "conversation_id": "ed18913c-2ab7-42d3-ad20-6847127d8326",
   "usage": {
-   "input_tokens": 38660,
-   "output_tokens": 4599,
-   "thinking_tokens": 1156,
-   "cache_read_tokens": 4693,
-   "cache_write_tokens": 33965,
-   "total_tokens": 43259,
-   "cost_usd": 0.3646466
+   "input_tokens": 39114,
+   "output_tokens": 4315,
+   "thinking_tokens": 786,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 34325,
+   "total_tokens": 43429,
+   "cost_usd": 0.3618654
   },
   "status": "SUCCESS",
   "attempts": [
    {
-    "at": "2026-09-30T21:59:30+00:00",
-    "seconds": 40.4,
+    "at": "2026-12-11T20:28:57+00:00",
+    "seconds": 32.2,
     "ok": true,
     "reason": null,
-    "conversation_id": "ff195ded-23bb-4831-99bc-0b521da7f205",
+    "conversation_id": "ed18913c-2ab7-42d3-ad20-6847127d8326",
     "usage": {
-     "input_tokens": 38660,
-     "output_tokens": 4599,
-     "thinking_tokens": 1156,
-     "cache_read_tokens": 4693,
-     "cache_write_tokens": 33965,
-     "total_tokens": 43259,
-     "cost_usd": 0.3646466
+     "input_tokens": 39114,
+     "output_tokens": 4315,
+     "thinking_tokens": 786,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 34325,
+     "total_tokens": 43429,
+     "cost_usd": 0.3618654
     },
     "events": {},
     "models": [
@@ -52,31 +52,51 @@
   ],
   "completeness": {
    "status": "SUCCESS",
-   "prompt_template_sha256": "fcd1fef1663b0a35048f235bed344dc59f024c626fe4404cf058a61c5c1fc938",
-   "prompt_sha256": "71449a2988089c0c9fde065a821366d607a93fbe11726841eaefd90e7f17e732",
-   "notes": "No molecular records were missing. I added stellar parameters left out of the extraction. For J004621.08+421308.2: a luminosity of log L = 5.0–5.1, plus Teff ~9000 K and spectral type A0, both from Gordon et al. (2016). For both CO-emitting stars (J004621.08+421308.2 and J004320.97+414039.6): an approximate initial mass of 20 M_sun. The paper does not assign this mass to either star; it only says its 20 M_sun evolutionary tracks roughly represent them.",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "0331297c8c7b233adbfd2f3162652033edcc2ddea2843cfb146bcd59ae806265",
+   "notes": "I added five missing stellar parameters: for J004621.08+421308.2, the ~9000 K temperature and A0 spectral type it cites from Gordon et al. (2016); for J004320.97+414039.6, the shared luminosity range log L/L_sun = 5.0–5.1; and for both CO-emitting stars, the ~20 M_sun initial mass of the evolutionary tracks. I added no molecular records. The CO non-detection implied for J004415.00+420156.2 (its spectrum shows only Pfund lines) is not in the extraction, but I left it out because that star is not in the targets list.",
    "added": [
-    "parameter J004621.08+421308.2 luminosity=5.0 - 5.1",
     "parameter J004621.08+421308.2 teff=9000",
     "parameter J004621.08+421308.2 spectral_type=A0",
-    "parameter J004621.08+421308.2 initial_mass=20",
-    "parameter J004320.97+414039.6 initial_mass=20"
+    "parameter J004320.97+414039.6 luminosity=5.0 - 5.1",
+    "parameter J004320.97+414039.6 initial_mass=20",
+    "parameter J004621.08+421308.2 initial_mass=20"
    ],
    "attempts": [
     {
-     "at": "2026-09-30T21:59:45+00:00",
-     "seconds": 15.5,
+     "at": "2026-12-11T20:29:15+00:00",
+     "seconds": 18.0,
+     "ok": false,
+     "reason": "names not in targets: ['J004415.00+420156.2']",
+     "conversation_id": "b4c9f8ed-52c2-42c6-977f-0b48b1fa2132",
+     "usage": {
+      "input_tokens": 72236,
+      "output_tokens": 2071,
+      "thinking_tokens": 818,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 68927,
+      "total_tokens": 74307,
+      "cost_usd": 0.5935054
+     },
+     "events": {},
+     "models": [
+      "claude-opus-5-5"
+     ]
+    },
+    {
+     "at": "2026-12-11T20:29:51+00:00",
+     "seconds": 15.7,
      "ok": true,
      "reason": null,
-     "conversation_id": "00a83197-3a40-496c-a379-ab8459b086a9",
+     "conversation_id": "b65278a9-35c9-4a76-a004-8a97551743e2",
      "usage": {
-      "input_tokens": 71742,
-      "output_tokens": 1350,
-      "thinking_tokens": 509,
-      "cache_read_tokens": 3205,
-      "cache_write_tokens": 68535,
-      "total_tokens": 73092,
-      "cost_usd": 0.575929
+      "input_tokens": 72235,
+      "output_tokens": 1755,
+      "thinking_tokens": 866,
+      "cache_read_tokens": 71896,
+      "cache_write_tokens": 337,
+      "total_tokens": 73990,
+      "cost_usd": 0.0521832
      },
      "events": {},
      "models": [
@@ -91,31 +111,29 @@
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "New Gemini/GNIRS K-band spectra detect circumstellar CO first-overtone band emission (12CO and 13CO) from two B[e] supergiants in M31, modelled with an LTE disk code.",
+   "reason": "The paper presents new Gemini/GNIRS K-band spectra and models circumstellar CO first-overtone band emission (12CO and 13CO) from two B[e] supergiants in M31.",
    "evidence": {
     "page": 3,
     "location": "Sect. 3",
-    "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2, CO band absorption in J013242.26+302114.1"
+    "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2, CO band absorption in J013242.26+302114.1, emission from the hydrogen Pfund series from J004415.00+420156.2 and J013410.93+303437.6, while the spectrum of J004229.87+410551.8 appears to be featureless"
    }
   },
   "targets": [
    "J004320.97+414039.6",
    "J004621.08+421308.2",
-   "J004229.87+410551.8",
-   "J004415.00+420156.2"
+   "J004229.87+410551.8"
   ],
-  "paper_notes": "The paper presents GNIRS K-band spectra (2.2–2.4 µm) of six evolved massive stars in M31 and M33. It detects CO band emission from circumstellar rings around two B[e]SGs in M31 and models it in LTE (temperature, column density, 12CO/13CO), so records were extracted for these two stars. It also reports that CO emission is absent in J004229.87+410551.8 and J004415.00+420156.2, which gives two non-detection records. The CO absorption in J013242.26+302114.1 is photospheric (from a red supergiant) and was not extracted.",
+  "paper_notes": "GNIRS K-band (2.2–2.4 µm) spectra of six evolved massive stars in M31/M33. Two B[e]SGs show circumstellar 12CO/13CO band emission, which was modelled with an LTE rotating-ring model. The paper explicitly states that CO is absent in the featureless spectrum of J004229.87+410551.8. The CO absorption in J013242.26+302114.1 is photospheric (from the RSG) and Pfund lines are atomic, so neither was extracted.",
   "observations": [
    {
     "targets": [
      "J004320.97+414039.6",
      "J004621.08+421308.2",
-     "J004229.87+410551.8",
-     "J004415.00+420156.2"
+     "J004229.87+410551.8"
     ],
     "facility": "Gemini North GNIRS K-band (R~5900)",
-    "spectral_coverage": "2.2 𝜇m - 2.4 𝜇m",
-    "sensitivity": "S/N 16-90 depending on target",
+    "spectral_coverage": "2.2 µm - 2.4 µm",
+    "sensitivity": "S/N 16 (J004320.97+414039.6), 52 (J004621.08+421308.2), 33 (J004229.87+410551.8)",
     "beam": "slit width 0.3\"",
     "evidence": {
      "page": 2,
@@ -129,10 +147,11 @@
     "target": "J004320.97+414039.6",
     "species": "12CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "first overtone band heads"
     ],
-    "region": "rotating circumstellar ring/disk",
+    "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
     "facility": "Gemini North GNIRS",
     "observations": [
      0
@@ -141,40 +160,40 @@
      {
       "kind": "excitation_temperature",
       "value": "2200",
-      "error": "100",
+      "error": "±100",
       "limit": "none",
       "unit": "K",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE Keplerian rotating disk CO band model (T_CO)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
       }
      },
      {
       "kind": "column_density",
       "value": "3e21",
-      "error": "1e21",
+      "error": "±1e21",
       "limit": "none",
       "unit": "cm-2",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE Keplerian rotating disk CO band model (N_CO)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
       }
      },
      {
       "kind": "isotopic_ratio",
       "value": "3",
-      "error": "1",
+      "error": "±1",
       "limit": "none",
       "unit": "12CO/13CO",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE CO band model fit",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
       }
      }
     ],
@@ -189,10 +208,11 @@
     "target": "J004320.97+414039.6",
     "species": "13CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "first overtone band heads"
     ],
-    "region": "rotating circumstellar ring/disk",
+    "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
     "facility": "Gemini North GNIRS",
     "observations": [
      0
@@ -201,21 +221,21 @@
      {
       "kind": "excitation_temperature",
       "value": "2200",
-      "error": "100",
+      "error": "±100",
       "limit": "none",
       "unit": "K",
-      "method": "LTE Keplerian disk CO band model (shared with 12CO)",
+      "method": "LTE CO band model, shared T_CO",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
       }
      }
     ],
     "first_detection_claim": false,
     "evidence": {
      "page": 4,
-     "location": "Sect. 3",
+     "location": "Sect. 3.1",
      "quote": "Nevertheless, the high enrichment in 13 CO in the spectrum of this object appears to be real"
     }
    },
@@ -223,10 +243,11 @@
     "target": "J004621.08+421308.2",
     "species": "12CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "first overtone band heads"
     ],
-    "region": "rotating circumstellar ring/disk",
+    "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
     "facility": "Gemini North GNIRS",
     "observations": [
      0
@@ -235,58 +256,59 @@
      {
       "kind": "excitation_temperature",
       "value": "1500",
-      "error": "100",
+      "error": "±100",
       "limit": "none",
       "unit": "K",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE Keplerian rotating disk CO band model (T_CO)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
       }
      },
      {
       "kind": "column_density",
       "value": "5e22",
-      "error": "1e22",
+      "error": "±1e22",
       "limit": "none",
       "unit": "cm-2",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE Keplerian rotating disk CO band model (N_CO)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
       }
      },
      {
       "kind": "isotopic_ratio",
       "value": "50",
-      "error": "10",
+      "error": "±10",
       "limit": "none",
       "unit": "12CO/13CO",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE CO band model fit",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
       }
      }
     ],
     "first_detection_claim": false,
     "evidence": {
-     "page": 3,
-     "location": "Sect. 3",
-     "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2"
+     "page": 6,
+     "location": "Sect. 4.1.2",
+     "quote": "Nevertheless, the molecular emission seems to be persistent, as we also detected it in our spectrum taken about eight years later."
     }
    },
    {
     "target": "J004621.08+421308.2",
     "species": "13CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "first overtone band heads"
     ],
-    "region": "rotating circumstellar ring/disk",
+    "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
     "facility": "Gemini North GNIRS",
     "observations": [
      0
@@ -295,21 +317,21 @@
      {
       "kind": "excitation_temperature",
       "value": "1500",
-      "error": "100",
+      "error": "±100",
       "limit": "none",
       "unit": "K",
-      "method": "LTE Keplerian disk CO band model (shared with 12CO)",
+      "method": "LTE CO band model, shared T_CO",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
       }
      }
     ],
     "first_detection_claim": false,
     "evidence": {
      "page": 4,
-     "location": "Sect. 3",
+     "location": "Sect. 3.1",
      "quote": "Therefore, the 13 CO band heads become prominent in the observed spectrum despite the 50 times lower column density of the 13 CO gas."
     }
    },
@@ -317,6 +339,7 @@
     "target": "J004229.87+410551.8",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "first overtone band heads"
     ],
@@ -331,26 +354,6 @@
      "page": 5,
      "location": "Sect. 4.1.1",
      "quote": "The absence of both Pfund line and CO band emission suggests that neither the wind nor the equatorial environment of the star are dense enough to create detectable emission."
-    }
-   },
-   {
-    "target": "J004415.00+420156.2",
-    "species": "CO",
-    "status": "not_detected",
-    "transitions": [
-     "first overtone band heads"
-    ],
-    "region": "",
-    "facility": "Gemini North GNIRS",
-    "observations": [
-     0
-    ],
-    "quantities": [],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 6,
-     "location": "Sect. 4.1.2",
-     "quote": "Our 𝐾-band spectrum of J004415.00+420156.2 displays only emission from the Pfund series."
     }
    }
   ],
@@ -379,14 +382,14 @@
    },
    {
     "target": "J004621.08+421308.2",
-    "param": "spectral_type",
-    "value": "B[e]SG",
-    "unit": "",
-    "limit": "none",
-    "numeric": null,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "tentative new classification"
+    "param": "luminosity",
+    "value": "5.0 - 5.1",
+    "unit": "log L/L_sun",
+    "limit": "range",
+    "numeric": 5.05,
+    "origin": "adopted",
+    "cited": "Gordon et al. 2016",
+    "note": "range quoted for both CO-emitting objects"
    },
    {
     "target": "J004621.08+421308.2",
@@ -398,6 +401,17 @@
     "origin": "adopted",
     "cited": "Sarkisyan et al. (2020)",
     "note": ""
+   },
+   {
+    "target": "J004621.08+421308.2",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "tentative classification"
    },
    {
     "target": "J004229.87+410551.8",
@@ -419,44 +433,22 @@
     "numeric": null,
     "origin": "this_paper",
     "cited": "",
-    "note": ""
-   },
-   {
-    "target": "J004415.00+420156.2",
-    "param": "luminosity",
-    "value": "5.73",
-    "unit": "log L/L_sun",
-    "limit": "none",
-    "numeric": 5.73,
-    "origin": "adopted",
-    "cited": "Humphreys et al. 2014",
-    "note": ""
-   },
-   {
-    "target": "J004415.00+420156.2",
-    "param": "spectral_type",
-    "value": "B[e]SG",
-    "unit": "",
-    "limit": "none",
-    "numeric": null,
-    "origin": "this_paper",
-    "cited": "",
     "note": "new classification"
    }
   ]
  },
- "raw_response": "{\"bibcode\":\"2025MNRAS.541.4049K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"New Gemini/GNIRS K-band spectra detect circumstellar CO first-overtone band emission (12CO and 13CO) from two B[e] supergiants in M31, modelled with an LTE disk code.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2, CO band absorption in J013242.26+302114.1\"}},\"targets\":[\"J004320.97+414039.6\",\"J004621.08+421308.2\",\"J004229.87+410551.8\",\"J004415.00+420156.2\"],\"paper_notes\":\"The paper presents GNIRS K-band spectra (2.2–2.4 µm) of six evolved massive stars in M31 and M33. It detects CO band emission from circumstellar rings around two B[e]SGs in M31 and models it in LTE (temperature, column density, 12CO/13CO), so records were extracted for these two stars. It also reports that CO emission is absent in J004229.87+410551.8 and J004415.00+420156.2, which gives two non-detection records. The CO absorption in J013242.26+302114.1 is photospheric (from a red supergiant) and was not extracted.\",\"observations\":[{\"targets\":[\"J004320.97+414039.6\",\"J004621.08+421308.2\",\"J004229.87+410551.8\",\"J004415.00+420156.2\"],\"facility\":\"Gemini North GNIRS K-band (R~5900)\",\"spectral_coverage\":\"2.2 𝜇m - 2.4 𝜇m\",\"sensitivity\":\"S/N 16-90 depending on target\",\"beam\":\"slit width 0.3\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"the 111 l/mm grating centred at 2.3 𝜇m for a wavelength coverage of 2.2 𝜇m - 2.4 𝜇m\"}}],\"records\":[{\"target\":\"J004320.97+414039.6\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"first overtone band heads\"],\"region\":\"rotating circumstellar ring/disk\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2200\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE Keplerian disk CO band model\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1\"}},{\"kind\":\"column_density\",\"value\":\"3e21\",\"error\":\"1e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE Keplerian disk CO band model\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"3\",\"error\":\"1\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE Keplerian disk CO band model\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2\"}},{\"target\":\"J004320.97+414039.6\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"first overtone band heads\"],\"region\":\"rotating circumstellar ring/disk\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2200\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE Keplerian disk CO band model (shared with 12CO)\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Nevertheless, the high enrichment in 13 CO in the spectrum of this object appears to be real\"}},{\"target\":\"J004621.08+421308.2\",\"species\":\"12CO\",\"status\":\"detected\",\"transitions\":[\"first overtone band heads\"],\"region\":\"rotating circumstellar ring/disk\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE Keplerian disk CO band model\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10\"}},{\"kind\":\"column_density\",\"value\":\"5e22\",\"error\":\"1e22\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE Keplerian disk CO band model\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"50\",\"error\":\"10\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE Keplerian disk CO band model\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2\"}},{\"target\":\"J004621.08+421308.2\",\"species\":\"13CO\",\"status\":\"detected\",\"transitions\":[\"first overtone band heads\"],\"region\":\"rotating circumstellar ring/disk\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE Keplerian disk CO band model (shared with 12CO)\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3\",\"quote\":\"Therefore, the 13 CO band heads become prominent in the observed spectrum despite the 50 times lower column density of the 13 CO gas.\"}},{\"target\":\"J004229.87+410551.8\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"first overtone band heads\"],\"region\":\"\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 4.1.1\",\"quote\":\"The absence of both Pfund line and CO band emission suggests that neither the wind nor the equatorial environment of the star are dense enough to create detectable emission.\"}},{\"target\":\"J004415.00+420156.2\",\"species\":\"CO\",\"status\":\"not_detected\",\"transitions\":[\"first overtone band heads\"],\"region\":\"\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1.2\",\"quote\":\"Our 𝐾-band spectrum of J004415.00+420156.2 displays only emission from the Pfund series.\"}}],\"stellar_parameters\":[{\"target\":\"J004320.97+414039.6\",\"param\":\"luminosity\",\"value\":\"5.01\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.01,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2014\",\"note\":\"\"},{\"target\":\"J004320.97+414039.6\",\"param\":\"spectral_type\",\"value\":\"post-RSG B[e]SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"new classification\"},{\"target\":\"J004621.08+421308.2\",\"param\":\"spectral_type\",\"value\":\"B[e]SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"tentative new classification\"},{\"target\":\"J004621.08+421308.2\",\"param\":\"teff\",\"value\":\"10000-15000\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":12500,\"origin\":\"adopted\",\"cited\":\"Sarkisyan et al. (2020)\",\"note\":\"\"},{\"target\":\"J004229.87+410551.8\",\"param\":\"luminosity\",\"value\":\"5.2\",\"unit\":\"log L/L_sun\",\"limit\":\"approx\",\"numeric\":5.2,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2014\",\"note\":\"\"},{\"target\":\"J004229.87+410551.8\",\"param\":\"spectral_type\",\"value\":\"LBV in S Dor cycle?\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"J004415.00+420156.2\",\"param\":\"luminosity\",\"value\":\"5.73\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.73,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2014\",\"note\":\"\"},{\"target\":\"J004415.00+420156.2\",\"param\":\"spectral_type\",\"value\":\"B[e]SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"new classification\"}]}",
+ "raw_response": "{\"bibcode\":\"2025MNRAS.541.4049K\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new Gemini/GNIRS K-band spectra and models circumstellar CO first-overtone band emission (12CO and 13CO) from two B[e] supergiants in M31.\",\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2, CO band absorption in J013242.26+302114.1, emission from the hydrogen Pfund series from J004415.00+420156.2 and J013410.93+303437.6, while the spectrum of J004229.87+410551.8 appears to be featureless\"}},\"targets\":[\"J004320.97+414039.6\",\"J004621.08+421308.2\",\"J004229.87+410551.8\"],\"paper_notes\":\"GNIRS K-band (2.2–2.4 µm) spectra of six evolved massive stars in M31/M33. Two B[e]SGs show circumstellar 12CO/13CO band emission, which was modelled with an LTE rotating-ring model. The paper explicitly states that CO is absent in the featureless spectrum of J004229.87+410551.8. The CO absorption in J013242.26+302114.1 is photospheric (from the RSG) and Pfund lines are atomic, so neither was extracted.\",\"observations\":[{\"targets\":[\"J004320.97+414039.6\",\"J004621.08+421308.2\",\"J004229.87+410551.8\"],\"facility\":\"Gemini North GNIRS K-band (R~5900)\",\"spectral_coverage\":\"2.2 µm - 2.4 µm\",\"sensitivity\":\"S/N 16 (J004320.97+414039.6), 52 (J004621.08+421308.2), 33 (J004229.87+410551.8)\",\"beam\":\"slit width 0.3\\\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"the 111 l/mm grating centred at 2.3 𝜇m for a wavelength coverage of 2.2 𝜇m - 2.4 𝜇m\"}}],\"records\":[{\"target\":\"J004320.97+414039.6\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone band heads\"],\"region\":\"circumstellar ring/disk in (quasi-)Keplerian rotation\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2200\",\"error\":\"±100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE Keplerian rotating disk CO band model (T_CO)\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |\"}},{\"kind\":\"column_density\",\"value\":\"3e21\",\"error\":\"±1e21\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE Keplerian rotating disk CO band model (N_CO)\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"3\",\"error\":\"±1\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE CO band model fit\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":3,\"location\":\"Sect. 3\",\"quote\":\"We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2\"}},{\"target\":\"J004320.97+414039.6\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone band heads\"],\"region\":\"circumstellar ring/disk in (quasi-)Keplerian rotation\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"2200\",\"error\":\"±100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE CO band model, shared T_CO\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"Nevertheless, the high enrichment in 13 CO in the spectrum of this object appears to be real\"}},{\"target\":\"J004621.08+421308.2\",\"species\":\"12CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone band heads\"],\"region\":\"circumstellar ring/disk in (quasi-)Keplerian rotation\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"±100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE Keplerian rotating disk CO band model (T_CO)\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |\"}},{\"kind\":\"column_density\",\"value\":\"5e22\",\"error\":\"±1e22\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"LTE Keplerian rotating disk CO band model (N_CO)\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |\"}},{\"kind\":\"isotopic_ratio\",\"value\":\"50\",\"error\":\"±10\",\"limit\":\"none\",\"unit\":\"12CO/13CO\",\"method\":\"LTE CO band model fit\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 4.1.2\",\"quote\":\"Nevertheless, the molecular emission seems to be persistent, as we also detected it in our spectrum taken about eight years later.\"}},{\"target\":\"J004621.08+421308.2\",\"species\":\"13CO\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone band heads\"],\"region\":\"circumstellar ring/disk in (quasi-)Keplerian rotation\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[{\"kind\":\"excitation_temperature\",\"value\":\"1500\",\"error\":\"±100\",\"limit\":\"none\",\"unit\":\"K\",\"method\":\"LTE CO band model, shared T_CO\",\"evidence\":{\"page\":4,\"location\":\"Table 2\",\"quote\":\"| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":4,\"location\":\"Sect. 3.1\",\"quote\":\"Therefore, the 13 CO band heads become prominent in the observed spectrum despite the 50 times lower column density of the 13 CO gas.\"}},{\"target\":\"J004229.87+410551.8\",\"species\":\"CO\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"first overtone band heads\"],\"region\":\"\",\"facility\":\"Gemini North GNIRS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 4.1.1\",\"quote\":\"The absence of both Pfund line and CO band emission suggests that neither the wind nor the equatorial environment of the star are dense enough to create detectable emission.\"}}],\"stellar_parameters\":[{\"target\":\"J004320.97+414039.6\",\"param\":\"luminosity\",\"value\":\"5.01\",\"unit\":\"log L/L_sun\",\"limit\":\"none\",\"numeric\":5.01,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2014\",\"note\":\"\"},{\"target\":\"J004320.97+414039.6\",\"param\":\"spectral_type\",\"value\":\"post-RSG B[e]SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"new classification\"},{\"target\":\"J004621.08+421308.2\",\"param\":\"luminosity\",\"value\":\"5.0 - 5.1\",\"unit\":\"log L/L_sun\",\"limit\":\"range\",\"numeric\":5.05,\"origin\":\"adopted\",\"cited\":\"Gordon et al. 2016\",\"note\":\"range quoted for both CO-emitting objects\"},{\"target\":\"J004621.08+421308.2\",\"param\":\"teff\",\"value\":\"10000-15000\",\"unit\":\"K\",\"limit\":\"range\",\"numeric\":12500,\"origin\":\"adopted\",\"cited\":\"Sarkisyan et al. (2020)\",\"note\":\"\"},{\"target\":\"J004621.08+421308.2\",\"param\":\"spectral_type\",\"value\":\"B[e]SG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"tentative classification\"},{\"target\":\"J004229.87+410551.8\",\"param\":\"luminosity\",\"value\":\"5.2\",\"unit\":\"log L/L_sun\",\"limit\":\"approx\",\"numeric\":5.2,\"origin\":\"adopted\",\"cited\":\"Humphreys et al. 2014\",\"note\":\"\"},{\"target\":\"J004229.87+410551.8\",\"param\":\"spectral_type\",\"value\":\"LBV in S Dor cycle?\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"new classification\"}]}",
  "structured_output_used": true,
  "extraction": {
   "bibcode": "2025MNRAS.541.4049K",
   "eligibility": {
    "decision": "include",
    "code": "IN",
-   "reason": "New Gemini/GNIRS K-band spectra detect circumstellar CO first-overtone band emission (12CO and 13CO) from two B[e] supergiants in M31, modelled with an LTE disk code.",
+   "reason": "The paper presents new Gemini/GNIRS K-band spectra and models circumstellar CO first-overtone band emission (12CO and 13CO) from two B[e] supergiants in M31.",
    "evidence": {
     "page": 3,
     "location": "Sect. 3",
-    "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2, CO band absorption in J013242.26+302114.1"
+    "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2, CO band absorption in J013242.26+302114.1, emission from the hydrogen Pfund series from J004415.00+420156.2 and J013410.93+303437.6, while the spectrum of J004229.87+410551.8 appears to be featureless"
    },
    "audit": {
     "verdict": "exact",
@@ -466,21 +458,19 @@
   "targets": [
    "J004320.97+414039.6",
    "J004621.08+421308.2",
-   "J004229.87+410551.8",
-   "J004415.00+420156.2"
+   "J004229.87+410551.8"
   ],
-  "paper_notes": "The paper presents GNIRS K-band spectra (2.2–2.4 µm) of six evolved massive stars in M31 and M33. It detects CO band emission from circumstellar rings around two B[e]SGs in M31 and models it in LTE (temperature, column density, 12CO/13CO), so records were extracted for these two stars. It also reports that CO emission is absent in J004229.87+410551.8 and J004415.00+420156.2, which gives two non-detection records. The CO absorption in J013242.26+302114.1 is photospheric (from a red supergiant) and was not extracted.",
+  "paper_notes": "GNIRS K-band (2.2–2.4 µm) spectra of six evolved massive stars in M31/M33. Two B[e]SGs show circumstellar 12CO/13CO band emission, which was modelled with an LTE rotating-ring model. The paper explicitly states that CO is absent in the featureless spectrum of J004229.87+410551.8. The CO absorption in J013242.26+302114.1 is photospheric (from the RSG) and Pfund lines are atomic, so neither was extracted.",
   "observations": [
    {
     "targets": [
      "J004320.97+414039.6",
      "J004621.08+421308.2",
-     "J004229.87+410551.8",
-     "J004415.00+420156.2"
+     "J004229.87+410551.8"
     ],
     "facility": "Gemini North GNIRS K-band (R~5900)",
-    "spectral_coverage": "2.2 𝜇m - 2.4 𝜇m",
-    "sensitivity": "S/N 16-90 depending on target",
+    "spectral_coverage": "2.2 µm - 2.4 µm",
+    "sensitivity": "S/N 16 (J004320.97+414039.6), 52 (J004621.08+421308.2), 33 (J004229.87+410551.8)",
     "beam": "slit width 0.3\"",
     "evidence": {
      "page": 2,
@@ -498,10 +488,11 @@
     "target": "J004320.97+414039.6",
     "species": "12CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "first overtone band heads"
     ],
-    "region": "rotating circumstellar ring/disk",
+    "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
     "facility": "Gemini North GNIRS",
     "observations": [
      0
@@ -510,40 +501,40 @@
      {
       "kind": "excitation_temperature",
       "value": "2200",
-      "error": "100",
+      "error": "±100",
       "limit": "none",
       "unit": "K",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE Keplerian rotating disk CO band model (T_CO)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
       }
      },
      {
       "kind": "column_density",
       "value": "3e21",
-      "error": "1e21",
+      "error": "±1e21",
       "limit": "none",
       "unit": "cm-2",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE Keplerian rotating disk CO band model (N_CO)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
       }
      },
      {
       "kind": "isotopic_ratio",
       "value": "3",
-      "error": "1",
+      "error": "±1",
       "limit": "none",
       "unit": "12CO/13CO",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE CO band model fit",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
       }
      }
     ],
@@ -599,10 +590,11 @@
     "target": "J004320.97+414039.6",
     "species": "13CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "first overtone band heads"
     ],
-    "region": "rotating circumstellar ring/disk",
+    "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
     "facility": "Gemini North GNIRS",
     "observations": [
      0
@@ -611,21 +603,21 @@
      {
       "kind": "excitation_temperature",
       "value": "2200",
-      "error": "100",
+      "error": "±100",
       "limit": "none",
       "unit": "K",
-      "method": "LTE Keplerian disk CO band model (shared with 12CO)",
+      "method": "LTE CO band model, shared T_CO",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1"
+       "quote": "| J004320.97+414039.6 | 2200±100  | (3±1) × 10 21  | 3±1            | 60±10                 | 2±0.5               |"
       }
      }
     ],
     "first_detection_claim": false,
     "evidence": {
      "page": 4,
-     "location": "Sect. 3",
+     "location": "Sect. 3.1",
      "quote": "Nevertheless, the high enrichment in 13 CO in the spectrum of this object appears to be real"
     },
     "audit": {
@@ -652,10 +644,11 @@
     "target": "J004621.08+421308.2",
     "species": "12CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "first overtone band heads"
     ],
-    "region": "rotating circumstellar ring/disk",
+    "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
     "facility": "Gemini North GNIRS",
     "observations": [
      0
@@ -664,53 +657,53 @@
      {
       "kind": "excitation_temperature",
       "value": "1500",
-      "error": "100",
+      "error": "±100",
       "limit": "none",
       "unit": "K",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE Keplerian rotating disk CO band model (T_CO)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
       }
      },
      {
       "kind": "column_density",
       "value": "5e22",
-      "error": "1e22",
+      "error": "±1e22",
       "limit": "none",
       "unit": "cm-2",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE Keplerian rotating disk CO band model (N_CO)",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
       }
      },
      {
       "kind": "isotopic_ratio",
       "value": "50",
-      "error": "10",
+      "error": "±10",
       "limit": "none",
       "unit": "12CO/13CO",
-      "method": "LTE Keplerian disk CO band model",
+      "method": "LTE CO band model fit",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
       }
      }
     ],
     "first_detection_claim": false,
     "evidence": {
-     "page": 3,
-     "location": "Sect. 3",
-     "quote": "We detect CO band emission from J004320.97+414039.6 and J004621.08+421308.2"
+     "page": 6,
+     "location": "Sect. 4.1.2",
+     "quote": "Nevertheless, the molecular emission seems to be persistent, as we also detected it in our spectrum taken about eight years later."
     },
     "audit": {
      "quote": {
       "verdict": "exact",
-      "page": 3
+      "page": 6
      },
      "values": [
       {
@@ -753,10 +746,11 @@
     "target": "J004621.08+421308.2",
     "species": "13CO",
     "status": "detected",
+    "emission": "thermal",
     "transitions": [
      "first overtone band heads"
     ],
-    "region": "rotating circumstellar ring/disk",
+    "region": "circumstellar ring/disk in (quasi-)Keplerian rotation",
     "facility": "Gemini North GNIRS",
     "observations": [
      0
@@ -765,21 +759,21 @@
      {
       "kind": "excitation_temperature",
       "value": "1500",
-      "error": "100",
+      "error": "±100",
       "limit": "none",
       "unit": "K",
-      "method": "LTE Keplerian disk CO band model (shared with 12CO)",
+      "method": "LTE CO band model, shared T_CO",
       "evidence": {
        "page": 4,
        "location": "Table 2",
-       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10"
+       "quote": "| J004621.08+421308.2 | 1500±100  | (5±1) × 10 22  | 50±10          | 60±10                 | 2±0.5               |"
       }
      }
     ],
     "first_detection_claim": false,
     "evidence": {
      "page": 4,
-     "location": "Sect. 3",
+     "location": "Sect. 3.1",
      "quote": "Therefore, the 13 CO band heads become prominent in the observed spectrum despite the 50 times lower column density of the 13 CO gas."
     },
     "audit": {
@@ -806,6 +800,7 @@
     "target": "J004229.87+410551.8",
     "species": "CO",
     "status": "not_detected",
+    "emission": "thermal",
     "transitions": [
      "first overtone band heads"
     ],
@@ -825,33 +820,6 @@
      "quote": {
       "verdict": "exact",
       "page": 5
-     },
-     "values": []
-    }
-   },
-   {
-    "target": "J004415.00+420156.2",
-    "species": "CO",
-    "status": "not_detected",
-    "transitions": [
-     "first overtone band heads"
-    ],
-    "region": "",
-    "facility": "Gemini North GNIRS",
-    "observations": [
-     0
-    ],
-    "quantities": [],
-    "first_detection_claim": false,
-    "evidence": {
-     "page": 6,
-     "location": "Sect. 4.1.2",
-     "quote": "Our 𝐾-band spectrum of J004415.00+420156.2 displays only emission from the Pfund series."
-    },
-    "audit": {
-     "quote": {
-      "verdict": "exact",
-      "page": 6
      },
      "values": []
     }
@@ -892,16 +860,19 @@
    },
    {
     "target": "J004621.08+421308.2",
-    "param": "spectral_type",
-    "value": "B[e]SG",
-    "unit": "",
-    "limit": "none",
-    "numeric": null,
-    "origin": "this_paper",
-    "cited": "",
-    "note": "tentative new classification",
+    "param": "luminosity",
+    "value": "5.0 - 5.1",
+    "unit": "log L/L_sun",
+    "limit": "range",
+    "numeric": 5.05,
+    "origin": "adopted",
+    "cited": "Gordon et al. 2016",
+    "note": "range quoted for both CO-emitting objects",
     "audit": {
-     "tokens": [],
+     "tokens": [
+      "5.0",
+      "5.1"
+     ],
      "in_paper": true
     }
    },
@@ -920,6 +891,21 @@
       "10000",
       "15000"
      ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J004621.08+421308.2",
+    "param": "spectral_type",
+    "value": "B[e]SG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "tentative classification",
+    "audit": {
+     "tokens": [],
      "in_paper": true
     }
    },
@@ -949,59 +935,9 @@
     "numeric": null,
     "origin": "this_paper",
     "cited": "",
-    "note": "",
-    "audit": {
-     "tokens": [],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "J004415.00+420156.2",
-    "param": "luminosity",
-    "value": "5.73",
-    "unit": "log L/L_sun",
-    "limit": "none",
-    "numeric": 5.73,
-    "origin": "adopted",
-    "cited": "Humphreys et al. 2014",
-    "note": "",
-    "audit": {
-     "tokens": [
-      "5.73"
-     ],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "J004415.00+420156.2",
-    "param": "spectral_type",
-    "value": "B[e]SG",
-    "unit": "",
-    "limit": "none",
-    "numeric": null,
-    "origin": "this_paper",
-    "cited": "",
     "note": "new classification",
     "audit": {
      "tokens": [],
-     "in_paper": true
-    }
-   },
-   {
-    "target": "J004621.08+421308.2",
-    "param": "luminosity",
-    "value": "5.0 - 5.1",
-    "unit": "log L/L_sun",
-    "limit": "range",
-    "numeric": 5.05,
-    "origin": "adopted",
-    "cited": "Humphreys et al. 2014; Gordon et al. 2016",
-    "note": "range quoted jointly for the two CO-emitting objects",
-    "audit": {
-     "tokens": [
-      "5.0",
-      "5.1"
-     ],
      "in_paper": true
     }
    },
@@ -1014,7 +950,7 @@
     "numeric": 9000,
     "origin": "adopted",
     "cited": "Gordon et al. (2016)",
-    "note": "earlier estimate, superseded by Sarkisyan et al. (2020)",
+    "note": "earlier estimate, later revised by Sarkisyan et al. (2020)",
     "audit": {
      "tokens": [
       "9000"
@@ -1031,25 +967,26 @@
     "numeric": null,
     "origin": "adopted",
     "cited": "Gordon et al. (2016)",
-    "note": "literature spectral type",
+    "note": "literature spectral type; the paper reclassifies the star as a B[e]SG",
     "audit": {
      "tokens": [],
      "in_paper": true
     }
    },
    {
-    "target": "J004621.08+421308.2",
-    "param": "initial_mass",
-    "value": "20",
-    "unit": "M_sun",
-    "limit": "approx",
-    "numeric": 20,
+    "target": "J004320.97+414039.6",
+    "param": "luminosity",
+    "value": "5.0 - 5.1",
+    "unit": "log L/L_sun",
+    "limit": "range",
+    "numeric": 5.05,
     "origin": "adopted",
-    "cited": "Ekström et al. 2012",
-    "note": "tracks for a 20 M_sun star said to approximately represent the evolution of the object",
+    "cited": "Humphreys et al. 2014; Gordon et al. 2016",
+    "note": "range given for both CO-emitting objects",
     "audit": {
      "tokens": [
-      "20"
+      "5.0",
+      "5.1"
      ],
      "in_paper": true
     }
@@ -1063,7 +1000,24 @@
     "numeric": 20,
     "origin": "adopted",
     "cited": "Ekström et al. 2012",
-    "note": "tracks for a 20 M_sun star said to approximately represent the evolution of the object",
+    "note": "the paper says the 20 M_sun tracks approximately represent the evolution of both CO-emitting objects",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "J004621.08+421308.2",
+    "param": "initial_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "adopted",
+    "cited": "Ekström et al. 2012",
+    "note": "the paper says the 20 M_sun tracks approximately represent the evolution of both CO-emitting objects",
     "audit": {
      "tokens": [
       "20"
@@ -1075,6 +1029,6 @@
  },
  "year": 2025,
  "audit_summary": {
-  "exact": 6
+  "exact": 5
  }
 }
