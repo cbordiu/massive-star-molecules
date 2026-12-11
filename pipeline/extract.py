@@ -17,12 +17,18 @@ and every attempt is logged in the provenance. Results go to
 extractions/<bibcode>.json; failures and papers without a full text to
 extractions/failed/<bibcode>.json, never overwriting a good extraction.
 
+A completeness pass that did not run (usage limit, or failed calls) leaves the first
+answer in place, marked in provenance; `--complete` runs that pass alone on such
+extractions later, without repeating the first call.
+
 Usage:
     python pipeline/extract.py --year 2025 [--model claude-opus-5-5] [--workers 3] [--force]
+    python pipeline/extract.py --year 2025 --complete   # completeness pass only, where it did not succeed
     python pipeline/extract.py --year 2025 --check      # report coverage only
 """
 
 import argparse
+import re
 import threading
 import datetime as dt
 import hashlib
@@ -56,6 +62,14 @@ BACKOFF = [0, 20, 60, 120, 240]  # seconds to wait before each attempt
 # Set when the subscription quota is exhausted: retrying is pointless, so the
 # current paper stops and papers not yet started are skipped.
 QUOTA_HIT = threading.Event()
+# How a usage limit reads: our own "quota" reasons, and Claude Code's "You've hit your
+# 5-hour limit" / "session limit" / "weekly limit" (2026-10-14 to 2026-11-11, four
+# completeness passes failed on these after three futile retries).
+USAGE_LIMIT = re.compile(r"quota|hit your [\w -]*limit|usage limit", re.I)
+
+
+def usage_limited(reason: str | None) -> bool:
+    return bool(reason) and bool(USAGE_LIMIT.search(reason))
 
 
 def sha256(data: bytes) -> str:
@@ -214,11 +228,16 @@ def completeness_pass(bibcode: str, extraction: dict, model: str, effort: str | 
         attempts.append({"at": now(), "seconds": round(time.time() - t0, 1), "ok": add is not None, "reason": reason,
                          "conversation_id": result.get("conversation_id"), "usage": result.get("usage"),
                          "events": result.get("events"), "models": result.get("models")})
-        if add is not None or (reason and "quota" in reason.lower()):
+        if add is not None:
+            break
+        if usage_limited(reason):
+            QUOTA_HIT.set()
             break
     merged, log = merge_additions(extraction, add) if add else (extraction, [])
+    status = ("SUCCESS" if add else "NOT RUN (usage limit; first answer kept, run --complete)"
+              if usage_limited(attempts[-1]["reason"]) else "FAILED (first answer kept as is)")
     return {"merged": merged, "provenance": {
-        "status": "SUCCESS" if add else "FAILED (first answer kept as is)",
+        "status": status,
         "prompt_template_sha256": sha256(template.encode()), "prompt_sha256": sha256(prompt.encode()),
         "notes": (add or {}).get("notes", ""), "added": log, "attempts": attempts}}
 
@@ -245,7 +264,7 @@ def extract(bibcode: str, model: str, validator, effort: str | None = None, comp
         })
         if extraction is not None:
             break
-        if reason and "quota" in reason.lower():
+        if usage_limited(reason):
             QUOTA_HIT.set()
             break
     first, comp = extraction, None
@@ -295,6 +314,43 @@ def has_valid(bibcode: str) -> bool:
     return path.exists() and json.loads(path.read_text()).get("ok", False)
 
 
+def needs_completeness(d: dict) -> str | None:
+    """Why an extraction should get the completeness pass now (None: it should not).
+
+    Only included papers under the current contract: a pass under the current
+    instructions on a first answer made under older ones would mix contracts
+    (re-extract those with --force)."""
+    if not d.get("ok") or d["extraction"]["eligibility"]["decision"] != "include":
+        return None
+    if d["provenance"]["prompt_template_sha256"] != sha256(PROMPT.read_text().encode()):
+        return None
+    c = d["provenance"].get("completeness")
+    if c and c.get("status") == "SUCCESS":
+        return None
+    return c["status"] if c else "never run"
+
+
+def complete_only(bibcode: str, model: str, effort: str | None) -> str:
+    """Run the completeness pass alone on a saved extraction; keep the earlier pass's provenance."""
+    path = OUT_DIR / f"{bibcode}.json"
+    d = json.loads(path.read_text())
+    why = needs_completeness(d)
+    if why is None:
+        return "not needed"
+    comp = completeness_pass(bibcode, d["extraction"], model, effort)
+    prov = comp["provenance"]
+    prov["earlier"] = [c for c in [d["provenance"].get("completeness")] if c] + \
+        (d["provenance"].get("completeness") or {}).get("earlier", [])
+    for c in prov["earlier"]:
+        c.pop("earlier", None)
+    if prov["added"]:
+        d["first_answer"] = d.get("first_answer") or d["extraction"]
+        d["extraction"] = comp["merged"]
+    d["provenance"]["completeness"] = prov
+    path.write_text(json.dumps(d, indent=1, ensure_ascii=False))
+    return f"{prov['status']}, {len(prov['added'])} addition(s) (was: {why})"
+
+
 def main() -> None:
     import gate
     ap = argparse.ArgumentParser()
@@ -305,6 +361,8 @@ def main() -> None:
     ap.add_argument("--force", action="store_true", help="re-extract papers that already have a valid extraction")
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--check", action="store_true", help="only report coverage")
+    ap.add_argument("--complete", action="store_true",
+                    help="run only the completeness pass, on included papers where it did not succeed")
     args = ap.parse_args()
 
     ydir = gate.YEARS / str(args.year)
@@ -314,6 +372,17 @@ def main() -> None:
                  "Nothing is read in full text before it passes.")
     hits = {h["bibcode"]: h for h in json.loads((ydir / "ads_results.json").read_text())["hits"]}
     jobs = [b for b in st["to_fulltext"] if not args.only or b in args.only]
+    if args.complete:
+        todo = [b for b in jobs if has_valid(b) and needs_completeness(json.loads((OUT_DIR / f"{b}.json").read_text()))]
+        progress.log("complete", f"{args.year}: completeness pass for {len(todo)} paper(s) with {args.model}")
+        for b in todo:
+            if QUOTA_HIT.is_set():
+                progress.log("complete", f"{b}: SKIPPED, usage limit")
+                continue
+            progress.log("complete", f"{b}: {complete_only(b, args.model, args.effort)}")
+        if QUOTA_HIT.is_set():
+            progress.log("complete", "USAGE LIMIT: stopped early; re-run the same command after the reset.")
+        return
     if not args.check:
         OUT_DIR.mkdir(exist_ok=True)
         FAILED_DIR.mkdir(exist_ok=True)

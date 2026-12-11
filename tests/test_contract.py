@@ -119,6 +119,75 @@ class Completeness(unittest.TestCase):
         self.assertIsNone(extract.check_additions(F.result_envelope(self.additions()), F.BIB, v, ext)[1])
 
 
+class UsageLimit(unittest.TestCase):
+    """A usage limit stops the pass at once and leaves it to `--complete`, which runs it alone later."""
+    LIMIT = {"status": "ERROR (success, api_error)",
+             "error": "You've hit your 5-hour limit · resets 1am (Europe/Madrid)", "events": {}}
+
+    def setUp(self):
+        self.tmp = F.tempdir()
+        F.write_texts(self.tmp)
+        self.saved = (extract.TEXT_DIR, extract.OUT_DIR, extract.COMPLETENESS_BACKOFF, extract.llm.call)
+        extract.TEXT_DIR, extract.OUT_DIR, extract.COMPLETENESS_BACKOFF = self.tmp, self.tmp, [0, 0, 0]
+        extract.QUOTA_HIT.clear()
+        self.calls = 0
+
+    def tearDown(self):
+        extract.TEXT_DIR, extract.OUT_DIR, extract.COMPLETENESS_BACKOFF, extract.llm.call = self.saved
+        extract.QUOTA_HIT.clear()
+
+    def fake(self, answer):
+        def call(*_a, **_k):
+            self.calls += 1
+            return answer
+        extract.llm.call = call
+
+    def saved_extraction(self, status):
+        d = {"bibcode": F.BIB, "ok": True, "extraction": F.extraction(), "first_answer": None,
+             "provenance": {"prompt_template_sha256": extract.sha256(extract.PROMPT.read_text().encode()),
+                            "completeness": {"status": status, "added": [], "attempts": []}}}
+        (self.tmp / f"{F.BIB}.json").write_text(json.dumps(d))
+        return d
+
+    def test_reasons_that_are_usage_limits(self):
+        for r in ["status ERROR: You've hit your 5-hour limit · resets 1am", "You've hit your session limit",
+                  "You've hit your weekly limit", "quota exhausted"]:
+            self.assertTrue(extract.usage_limited(r), r)
+        for r in [None, "", "schema: 1 error(s)", "empty response", "rate limited, retry"]:
+            self.assertFalse(extract.usage_limited(r), r)
+
+    def test_completeness_stops_at_a_usage_limit(self):
+        self.fake(self.LIMIT)
+        comp = extract.completeness_pass(F.BIB, F.extraction(), "m", None)
+        self.assertEqual(self.calls, 1)
+        self.assertTrue(extract.QUOTA_HIT.is_set())
+        self.assertTrue(comp["provenance"]["status"].startswith("NOT RUN"))
+        self.assertEqual(comp["merged"], F.extraction())
+
+    def test_which_extractions_need_the_pass(self):
+        d = self.saved_extraction("FAILED (first answer kept as is)")
+        self.assertTrue(extract.needs_completeness(d))
+        self.assertIsNone(extract.needs_completeness({**d, "provenance": {
+            **d["provenance"], "completeness": {"status": "SUCCESS"}}}))
+        self.assertIsNone(extract.needs_completeness({**d, "provenance": {
+            **d["provenance"], "prompt_template_sha256": "older contract"}}))
+        excluded = json.loads(json.dumps(d))
+        excluded["extraction"]["eligibility"] |= {"decision": "exclude", "code": "EX-TARGET"}
+        self.assertIsNone(extract.needs_completeness(excluded))
+
+    def test_complete_only_merges_and_keeps_the_earlier_pass(self):
+        self.saved_extraction("FAILED (first answer kept as is)")
+        hcn = {**F.extraction()["records"][0], "target": "Star A", "species": "HCN", "status": "not_detected",
+               "quantities": []}
+        self.fake(F.result_envelope({"bibcode": F.BIB, "records": [hcn], "stellar_parameters": [], "notes": "n"}))
+        self.assertTrue(extract.complete_only(F.BIB, "m", None).startswith("SUCCESS, 1 addition"))
+        d = json.loads((self.tmp / f"{F.BIB}.json").read_text())
+        self.assertEqual(d["first_answer"], F.extraction())
+        self.assertIn("HCN", {r["species"] for r in d["extraction"]["records"]})
+        self.assertEqual(d["provenance"]["completeness"]["earlier"][0]["status"], "FAILED (first answer kept as is)")
+        self.assertEqual(extract.complete_only(F.BIB, "m", None), "not needed")
+
+
 class CodexSchema(unittest.TestCase):
     def test_strict_schema_requires_every_key_and_answers_round_trip(self):
         strict = llm.strict_schema(copy.deepcopy(SCHEMA))

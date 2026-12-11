@@ -30,7 +30,10 @@ extract-year:  ## after the human check passes: full-text extraction of one year
 audit:         ## deterministic quote/value checks
 	$(PY) pipeline/verify.py
 
-site: audit    ## rebuild site/data/atlas.js
+summaries:     ## regenerate every year's summary.md (later verdicts, amendments and promotions change them)
+	for y in $$(ls corpus/years); do $(PY) pipeline/year_summary.py --year $$y > /dev/null || exit 1; done
+
+site: audit summaries   ## rebuild site/data/atlas.js
 	$(PY) pipeline/build_site.py
 
 serve: site    ## serve the static site on http://localhost:8765
@@ -41,4 +44,4 @@ test:          ## offline tests of the pipeline (no network, no model calls) and
 	node --check site/app.js
 	node --check site/chemistry.js
 
-.PHONY: corpus year extract-year audit site serve test
+.PHONY: corpus year extract-year audit summaries site serve test
