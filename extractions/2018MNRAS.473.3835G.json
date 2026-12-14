@@ -1,0 +1,2390 @@
+{
+ "bibcode": "2018MNRAS.473.3835G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "c08595bd5a9c8a9dad1b2e8f732d5ea81044b8f6d40e46dc77b0e42702a0a5f7",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 96592,
+    "sha256": "528632bd815d1131e7be7d25b37ecda0285bb03664d836f75b0cf1d42dc00c2e"
+   }
+  },
+  "source_sha256": "528632bd815d1131e7be7d25b37ecda0285bb03664d836f75b0cf1d42dc00c2e",
+  "started": "2026-12-14T16:08:16+00:00",
+  "finished": "2026-12-14T16:09:47+00:00",
+  "conversation_id": "3e193c81-04ea-455c-a291-033dc44db00c",
+  "usage": {
+   "input_tokens": 48806,
+   "output_tokens": 10040,
+   "thinking_tokens": 2432,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 44017,
+   "total_tokens": 58846,
+   "cost_usd": 0.5582745
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T16:09:27+00:00",
+    "seconds": 71.1,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "3e193c81-04ea-455c-a291-033dc44db00c",
+    "usage": {
+     "input_tokens": 48806,
+     "output_tokens": 10040,
+     "thinking_tokens": 2432,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 44017,
+     "total_tokens": 58846,
+     "cost_usd": 0.5582745
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "3e7b8f58dee5959759ce531cf4d1bae399e33b65acf0efb893574195f471310a",
+   "notes": "Added the adopted H2:OH abundance ratio (5000:1) and the derived 2.8 km/s expansion-velocity limit for IRAS 00483-7347 OH, the adopted SMC distance for the other seven targets, and the M8.5 spectral type for HV 12149 from Table A1.",
+   "added": [
+    "quantity IRAS 00483-7347 OH abundance=5000:1",
+    "quantity IRAS 00483-7347 OH other=2.8",
+    "parameter IRAS F00486-7308 distance=60",
+    "parameter IRAS 00591-7307 distance=60",
+    "parameter IRAS 01074-7140 distance=60",
+    "parameter OGLE SMC-LPV-15504 distance=60",
+    "parameter HV 12149 distance=60",
+    "parameter BMB-B75 distance=60",
+    "parameter MSX SMC 018 distance=60",
+    "parameter HV 12149 spectral_type=M8.5"
+   ],
+   "attempts": [
+    {
+     "at": "2026-12-14T16:09:47+00:00",
+     "seconds": 20.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "726a9741-ead5-4a37-9888-3dc1e367a434",
+     "usage": {
+      "input_tokens": 96820,
+      "output_tokens": 2491,
+      "thinking_tokens": 734,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 93511,
+      "total_tokens": 99311,
+      "cost_usd": 0.807665
+     },
+     "events": {},
+     "models": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2018MNRAS.473.3835G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own Parkes and ATCA searches for circumstellar OH masers (1612, 1665, 1667 and 1720 MHz) toward luminous oxygen-rich AGB stars and red supergiants in the SMC, all with upper limits.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "No clear OH maser emission has been detected in any of our observations targeting luminous, long-period, large-amplitude variable stars, which have been confirmed spectroscopically and photometrically to be mid- to late-M spectral type."
+   }
+  },
+  "targets": [
+   "IRAS 00483-7347",
+   "IRAS F00486-7308",
+   "IRAS 00591-7307",
+   "IRAS 01074-7140",
+   "OGLE SMC-LPV-15504",
+   "HV 12149",
+   "BMB-B75",
+   "MSX SMC 018"
+  ],
+  "paper_notes": "The paper reports targeted Parkes 1612-MHz and ATCA 18-cm (1612, 1665, 1667 and 1720 MHz) OH maser searches toward luminous oxygen-rich AGB stars and RSGs in the SMC, none detected. One not-detected OH maser record was extracted per oxygen-rich luminous target, with the 1σ noise from Table 3 as the limit; the four low-luminosity sources that are likely carbon stars were left out as not evolved massive stars.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 00483-7347",
+     "IRAS F00486-7308",
+     "IRAS 00591-7307",
+     "IRAS 01074-7140"
+    ],
+    "facility": "Parkes multibeam receiver, OH 1612 MHz",
+    "spectral_coverage": "1612-MHz OH satellite line; 8-MHz bandwidth (1489 km s-1) centred at 117 km s-1",
+    "sensitivity": "rms 3.4-7.7 mJy at 0.5 km s-1 resolution (Table 2)",
+    "beam": "14 arcminute",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1.1",
+     "quote": "observing the 1612-MHz OH satellite line. With the multibeam receiver and multibeam correlator, we used a dual polarization setup with 8-MHz bandwidth (1489 km s-1 ) and 8192 channels centered at 117 km s-1 yielding a 0.18 km s-1 channel-1 velocity resolution"
+    }
+   },
+   {
+    "targets": [
+     "IRAS 00483-7347",
+     "OGLE SMC-LPV-15504",
+     "HV 12149",
+     "BMB-B75",
+     "MSX SMC 018"
+    ],
+    "facility": "ATCA CFB 1M-0.5k zoom bands, 18 cm OH",
+    "spectral_coverage": "1612, 1665, 1667, and 1720 MHz",
+    "sensitivity": "rms 8-10 mJy per field (Table 2), at 0.5 km s-1 resolution",
+    "beam": "synthesized beam ~7\"; primary beam FWHM 29 arcmin",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1.2",
+     "quote": "observed all four OH maser transitions at 18 cm (1612, 1665, 1667, and 1720 MHz). The bandwidth used was 2.5 MHz with 5121 channels"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS 00483-7347",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "Parkes; ATCA",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.7",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise, 1612 MHz)",
+      "method": "1σ rms of combined Parkes observations, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| IRAS 00483-7347          |         660.0 |                     307 |                     71 |       3.7 | 3.6%                 | 97.7%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission."
+    }
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "Parkes",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "4.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| IRAS F00486-7308         |          91.1 |                      39 |                      9 |       4.5 | 34.5%                | 40.7%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission."
+    }
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "Parkes",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "7.7",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| IRAS 00591-7307          |          95.4 |                      44 |                     10 |       7.7 | 52.1%                | 23.3%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission."
+    }
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "Parkes",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.4",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| IRAS 01074-7140          |         396.0 |                     235 |                     54 |       3.4 | 4.3%                 | 97.7%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission."
+    }
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "7.1",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise, 1612 MHz)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| OGLE SMC-LPV-15504       |          31.6 |                      13 |                      3 |       7.1 | 158.9%               | 5.8%                      |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations"
+    }
+   },
+   {
+    "target": "HV 12149",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "6.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise, 1612 MHz)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| HV 12149                 |          12.7 |                       7 |                      2 |       6.5 | 278.0%               | 1.2%                      |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations"
+    }
+   },
+   {
+    "target": "BMB-B75",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "9.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise, 1612 MHz)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| BMB-B75                  |          92.0 |                      43 |                     10 |       9.5 | 66.5%                | 19.7%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations"
+    }
+   },
+   {
+    "target": "MSX SMC 018",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "7.2",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise, 1612 MHz)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| MSX SMC 018              |         262.0 |                     116 |                     27 |       7.2 | 18.7%                | 67.5%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 00483-7347",
+    "param": "spectral_type",
+    "value": "M8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van Loon et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "luminosity",
+    "value": "138",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 5.14,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit"
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "teff",
+    "value": "3100",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY"
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "mass_loss_rate",
+    "value": "1.8e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00018,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "gas-to-dust 1000"
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "expansion_velocity",
+    "value": "5.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted from Goldman et al. 2017 relation"
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "initial_mass",
+    "value": "6 - 7",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 6.5,
+    "origin": "adopted",
+    "cited": "Dell'Agli et al. 2015",
+    "note": ""
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Szewczyk et al. 2009",
+    "note": "SMC distance"
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "spectral_type",
+    "value": "M4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van Loon et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "luminosity",
+    "value": "41",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.61,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit"
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY"
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "mass_loss_rate",
+    "value": "3.9e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.9e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "expansion_velocity",
+    "value": "3.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted"
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "spectral_type",
+    "value": "M5e",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van Loon et al. 2008",
+    "note": ""
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "luminosity",
+    "value": "78",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.89,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit"
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY"
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "mass_loss_rate",
+    "value": "3.4e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.4e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "expansion_velocity",
+    "value": "4.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 4.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted"
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "spectral_type",
+    "value": "M5d",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Whitelock et al. 1989",
+    "note": ""
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "luminosity",
+    "value": "34",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.53,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit"
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "teff",
+    "value": "3100",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY"
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "mass_loss_rate",
+    "value": "5.9e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.9e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "expansion_velocity",
+    "value": "3.1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted"
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "spectral_type",
+    "value": "M3-4c",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Massey et al. 2007",
+    "note": ""
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "luminosity",
+    "value": "45",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.65,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit"
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "teff",
+    "value": "2700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY"
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "mass_loss_rate",
+    "value": "1.5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "expansion_velocity",
+    "value": "3.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted"
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "systemic_velocity",
+    "value": "176.8±0.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 176.8,
+    "origin": "adopted",
+    "cited": "Massey & Olsen 2003",
+    "note": "Ca II triplet"
+   },
+   {
+    "target": "HV 12149",
+    "param": "spectral_type",
+    "value": "M8b",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "González-Fernández et al. 2015",
+    "note": ""
+   },
+   {
+    "target": "HV 12149",
+    "param": "luminosity",
+    "value": "48",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.68,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit"
+   },
+   {
+    "target": "HV 12149",
+    "param": "teff",
+    "value": "3000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY"
+   },
+   {
+    "target": "HV 12149",
+    "param": "mass_loss_rate",
+    "value": "1.0e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "HV 12149",
+    "param": "expansion_velocity",
+    "value": "3.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted"
+   },
+   {
+    "target": "HV 12149",
+    "param": "initial_mass",
+    "value": "4 - 5",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 4.5,
+    "origin": "adopted",
+    "cited": "González-Fernández et al. 2015; Dell'Agli et al. 2015; Slemer et al. 2017",
+    "note": ""
+   },
+   {
+    "target": "BMB-B75",
+    "param": "spectral_type",
+    "value": "M6a",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Blanco, Blanco & McCarthy (1980)",
+    "note": ""
+   },
+   {
+    "target": "BMB-B75",
+    "param": "luminosity",
+    "value": "58",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.76,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit"
+   },
+   {
+    "target": "BMB-B75",
+    "param": "teff",
+    "value": "3400",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY"
+   },
+   {
+    "target": "BMB-B75",
+    "param": "mass_loss_rate",
+    "value": "3.5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "BMB-B75",
+    "param": "expansion_velocity",
+    "value": "3.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted"
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "spectral_type",
+    "value": "M7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Groenewegen et al. 2009",
+    "note": ""
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "luminosity",
+    "value": "60",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.78,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit"
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "teff",
+    "value": "2700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY"
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "mass_loss_rate",
+    "value": "7.0e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 7e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": ""
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "expansion_velocity",
+    "value": "3.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2018MNRAS.473.3835G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own Parkes and ATCA searches for circumstellar OH masers (1612, 1665, 1667 and 1720 MHz) toward luminous oxygen-rich AGB stars and red supergiants in the SMC, all with upper limits.\",\"evidence\":{\"page\":1,\"location\":\"Abstract\",\"quote\":\"No clear OH maser emission has been detected in any of our observations targeting luminous, long-period, large-amplitude variable stars, which have been confirmed spectroscopically and photometrically to be mid- to late-M spectral type.\"}},\"targets\":[\"IRAS 00483-7347\",\"IRAS F00486-7308\",\"IRAS 00591-7307\",\"IRAS 01074-7140\",\"OGLE SMC-LPV-15504\",\"HV 12149\",\"BMB-B75\",\"MSX SMC 018\"],\"paper_notes\":\"The paper reports targeted Parkes 1612-MHz and ATCA 18-cm (1612, 1665, 1667 and 1720 MHz) OH maser searches toward luminous oxygen-rich AGB stars and RSGs in the SMC, none detected. One not-detected OH maser record was extracted per oxygen-rich luminous target, with the 1σ noise from Table 3 as the limit; the four low-luminosity sources that are likely carbon stars were left out as not evolved massive stars.\",\"observations\":[{\"targets\":[\"IRAS 00483-7347\",\"IRAS F00486-7308\",\"IRAS 00591-7307\",\"IRAS 01074-7140\"],\"facility\":\"Parkes multibeam receiver, OH 1612 MHz\",\"spectral_coverage\":\"1612-MHz OH satellite line; 8-MHz bandwidth (1489 km s-1) centred at 117 km s-1\",\"sensitivity\":\"rms 3.4-7.7 mJy at 0.5 km s-1 resolution (Table 2)\",\"beam\":\"14 arcminute\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.1.1\",\"quote\":\"observing the 1612-MHz OH satellite line. With the multibeam receiver and multibeam correlator, we used a dual polarization setup with 8-MHz bandwidth (1489 km s-1 ) and 8192 channels centered at 117 km s-1 yielding a 0.18 km s-1 channel-1 velocity resolution\"}},{\"targets\":[\"IRAS 00483-7347\",\"OGLE SMC-LPV-15504\",\"HV 12149\",\"BMB-B75\",\"MSX SMC 018\"],\"facility\":\"ATCA CFB 1M-0.5k zoom bands, 18 cm OH\",\"spectral_coverage\":\"1612, 1665, 1667, and 1720 MHz\",\"sensitivity\":\"rms 8-10 mJy per field (Table 2), at 0.5 km s-1 resolution\",\"beam\":\"synthesized beam ~7\\\"; primary beam FWHM 29 arcmin\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.1.2\",\"quote\":\"observed all four OH maser transitions at 18 cm (1612, 1665, 1667, and 1720 MHz). The bandwidth used was 2.5 MHz with 5121 channels\"}}],\"records\":[{\"target\":\"IRAS 00483-7347\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\",\"1720 MHz\"],\"region\":\"circumstellar envelope (OH maser shell)\",\"facility\":\"Parkes; ATCA\",\"observations\":[0,1],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"3.7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mJy (1σ flux density noise, 1612 MHz)\",\"method\":\"1σ rms of combined Parkes observations, 0.5 km/s resolution\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| IRAS 00483-7347          |         660.0 |                     307 |                     71 |       3.7 | 3.6%                 | 97.7%                     |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission.\"}},{\"target\":\"IRAS F00486-7308\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"circumstellar envelope (OH maser shell)\",\"facility\":\"Parkes\",\"observations\":[0],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"4.5\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mJy (1σ flux density noise)\",\"method\":\"1σ rms, 0.5 km/s resolution\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| IRAS F00486-7308         |          91.1 |                      39 |                      9 |       4.5 | 34.5%                | 40.7%                     |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission.\"}},{\"target\":\"IRAS 00591-7307\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"circumstellar envelope (OH maser shell)\",\"facility\":\"Parkes\",\"observations\":[0],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"7.7\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mJy (1σ flux density noise)\",\"method\":\"1σ rms, 0.5 km/s resolution\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| IRAS 00591-7307          |          95.4 |                      44 |                     10 |       7.7 | 52.1%                | 23.3%                     |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission.\"}},{\"target\":\"IRAS 01074-7140\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"circumstellar envelope (OH maser shell)\",\"facility\":\"Parkes\",\"observations\":[0],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"3.4\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mJy (1σ flux density noise)\",\"method\":\"1σ rms, 0.5 km/s resolution\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| IRAS 01074-7140          |         396.0 |                     235 |                     54 |       3.4 | 4.3%                 | 97.7%                     |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission.\"}},{\"target\":\"OGLE SMC-LPV-15504\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\",\"1720 MHz\"],\"region\":\"circumstellar envelope (OH maser shell)\",\"facility\":\"ATCA\",\"observations\":[1],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"7.1\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mJy (1σ flux density noise, 1612 MHz)\",\"method\":\"1σ rms, 0.5 km/s resolution\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| OGLE SMC-LPV-15504       |          31.6 |                      13 |                      3 |       7.1 | 158.9%               | 5.8%                      |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations\"}},{\"target\":\"HV 12149\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\",\"1720 MHz\"],\"region\":\"circumstellar envelope (OH maser shell)\",\"facility\":\"ATCA\",\"observations\":[1],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"6.5\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mJy (1σ flux density noise, 1612 MHz)\",\"method\":\"1σ rms, 0.5 km/s resolution\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| HV 12149                 |          12.7 |                       7 |                      2 |       6.5 | 278.0%               | 1.2%                      |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations\"}},{\"target\":\"BMB-B75\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\",\"1720 MHz\"],\"region\":\"circumstellar envelope (OH maser shell)\",\"facility\":\"ATCA\",\"observations\":[1],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"9.5\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mJy (1σ flux density noise, 1612 MHz)\",\"method\":\"1σ rms, 0.5 km/s resolution\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| BMB-B75                  |          92.0 |                      43 |                     10 |       9.5 | 66.5%                | 19.7%                     |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations\"}},{\"target\":\"MSX SMC 018\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz\",\"1720 MHz\"],\"region\":\"circumstellar envelope (OH maser shell)\",\"facility\":\"ATCA\",\"observations\":[1],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"7.2\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"mJy (1σ flux density noise, 1612 MHz)\",\"method\":\"1σ rms, 0.5 km/s resolution\",\"evidence\":{\"page\":7,\"location\":\"Table 3\",\"quote\":\"| MSX SMC 018              |         262.0 |                     116 |                     27 |       7.2 | 18.7%                | 67.5%                     |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Sect. 3\",\"quote\":\"This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations\"}}],\"stellar_parameters\":[{\"target\":\"IRAS 00483-7347\",\"param\":\"spectral_type\",\"value\":\"M8\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van Loon et al. 2008\",\"note\":\"\"},{\"target\":\"IRAS 00483-7347\",\"param\":\"luminosity\",\"value\":\"138\",\"unit\":\"10^3 L_sun\",\"limit\":\"none\",\"numeric\":5.14,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY SED fit\"},{\"target\":\"IRAS 00483-7347\",\"param\":\"teff\",\"value\":\"3100\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3100,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Teff,DUSTY\"},{\"target\":\"IRAS 00483-7347\",\"param\":\"mass_loss_rate\",\"value\":\"1.8e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00018,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"gas-to-dust 1000\"},{\"target\":\"IRAS 00483-7347\",\"param\":\"expansion_velocity\",\"value\":\"5.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":5.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"predicted from Goldman et al. 2017 relation\"},{\"target\":\"IRAS 00483-7347\",\"param\":\"initial_mass\",\"value\":\"6 - 7\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":6.5,\"origin\":\"adopted\",\"cited\":\"Dell'Agli et al. 2015\",\"note\":\"\"},{\"target\":\"IRAS 00483-7347\",\"param\":\"distance\",\"value\":\"60\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":60,\"origin\":\"adopted\",\"cited\":\"Szewczyk et al. 2009\",\"note\":\"SMC distance\"},{\"target\":\"IRAS F00486-7308\",\"param\":\"spectral_type\",\"value\":\"M4\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van Loon et al. 2008\",\"note\":\"\"},{\"target\":\"IRAS F00486-7308\",\"param\":\"luminosity\",\"value\":\"41\",\"unit\":\"10^3 L_sun\",\"limit\":\"none\",\"numeric\":4.61,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY SED fit\"},{\"target\":\"IRAS F00486-7308\",\"param\":\"teff\",\"value\":\"3700\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3700,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Teff,DUSTY\"},{\"target\":\"IRAS F00486-7308\",\"param\":\"mass_loss_rate\",\"value\":\"3.9e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000039,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRAS F00486-7308\",\"param\":\"expansion_velocity\",\"value\":\"3.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":3.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"predicted\"},{\"target\":\"IRAS 00591-7307\",\"param\":\"spectral_type\",\"value\":\"M5e\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van Loon et al. 2008\",\"note\":\"\"},{\"target\":\"IRAS 00591-7307\",\"param\":\"luminosity\",\"value\":\"78\",\"unit\":\"10^3 L_sun\",\"limit\":\"none\",\"numeric\":4.89,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY SED fit\"},{\"target\":\"IRAS 00591-7307\",\"param\":\"teff\",\"value\":\"2800\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2800,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Teff,DUSTY\"},{\"target\":\"IRAS 00591-7307\",\"param\":\"mass_loss_rate\",\"value\":\"3.4e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000034,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRAS 00591-7307\",\"param\":\"expansion_velocity\",\"value\":\"4.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":4.3,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"predicted\"},{\"target\":\"IRAS 01074-7140\",\"param\":\"spectral_type\",\"value\":\"M5d\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Whitelock et al. 1989\",\"note\":\"\"},{\"target\":\"IRAS 01074-7140\",\"param\":\"luminosity\",\"value\":\"34\",\"unit\":\"10^3 L_sun\",\"limit\":\"none\",\"numeric\":4.53,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY SED fit\"},{\"target\":\"IRAS 01074-7140\",\"param\":\"teff\",\"value\":\"3100\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3100,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Teff,DUSTY\"},{\"target\":\"IRAS 01074-7140\",\"param\":\"mass_loss_rate\",\"value\":\"5.9e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000059,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRAS 01074-7140\",\"param\":\"expansion_velocity\",\"value\":\"3.1\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":3.1,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"predicted\"},{\"target\":\"OGLE SMC-LPV-15504\",\"param\":\"spectral_type\",\"value\":\"M3-4c\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Massey et al. 2007\",\"note\":\"\"},{\"target\":\"OGLE SMC-LPV-15504\",\"param\":\"luminosity\",\"value\":\"45\",\"unit\":\"10^3 L_sun\",\"limit\":\"none\",\"numeric\":4.65,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY SED fit\"},{\"target\":\"OGLE SMC-LPV-15504\",\"param\":\"teff\",\"value\":\"2700\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2700,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Teff,DUSTY\"},{\"target\":\"OGLE SMC-LPV-15504\",\"param\":\"mass_loss_rate\",\"value\":\"1.5e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000015,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"OGLE SMC-LPV-15504\",\"param\":\"expansion_velocity\",\"value\":\"3.4\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":3.4,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"predicted\"},{\"target\":\"OGLE SMC-LPV-15504\",\"param\":\"systemic_velocity\",\"value\":\"176.8±0.3\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":176.8,\"origin\":\"adopted\",\"cited\":\"Massey & Olsen 2003\",\"note\":\"Ca II triplet\"},{\"target\":\"HV 12149\",\"param\":\"spectral_type\",\"value\":\"M8b\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"González-Fernández et al. 2015\",\"note\":\"\"},{\"target\":\"HV 12149\",\"param\":\"luminosity\",\"value\":\"48\",\"unit\":\"10^3 L_sun\",\"limit\":\"none\",\"numeric\":4.68,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY SED fit\"},{\"target\":\"HV 12149\",\"param\":\"teff\",\"value\":\"3000\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3000,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Teff,DUSTY\"},{\"target\":\"HV 12149\",\"param\":\"mass_loss_rate\",\"value\":\"1.0e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00001,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"HV 12149\",\"param\":\"expansion_velocity\",\"value\":\"3.5\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":3.5,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"predicted\"},{\"target\":\"HV 12149\",\"param\":\"initial_mass\",\"value\":\"4 - 5\",\"unit\":\"M_sun\",\"limit\":\"range\",\"numeric\":4.5,\"origin\":\"adopted\",\"cited\":\"González-Fernández et al. 2015; Dell'Agli et al. 2015; Slemer et al. 2017\",\"note\":\"\"},{\"target\":\"BMB-B75\",\"param\":\"spectral_type\",\"value\":\"M6a\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Blanco, Blanco & McCarthy (1980)\",\"note\":\"\"},{\"target\":\"BMB-B75\",\"param\":\"luminosity\",\"value\":\"58\",\"unit\":\"10^3 L_sun\",\"limit\":\"none\",\"numeric\":4.76,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY SED fit\"},{\"target\":\"BMB-B75\",\"param\":\"teff\",\"value\":\"3400\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3400,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Teff,DUSTY\"},{\"target\":\"BMB-B75\",\"param\":\"mass_loss_rate\",\"value\":\"3.5e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.000035,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"BMB-B75\",\"param\":\"expansion_velocity\",\"value\":\"3.8\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":3.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"predicted\"},{\"target\":\"MSX SMC 018\",\"param\":\"spectral_type\",\"value\":\"M7\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Groenewegen et al. 2009\",\"note\":\"\"},{\"target\":\"MSX SMC 018\",\"param\":\"luminosity\",\"value\":\"60\",\"unit\":\"10^3 L_sun\",\"limit\":\"none\",\"numeric\":4.78,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY SED fit\"},{\"target\":\"MSX SMC 018\",\"param\":\"teff\",\"value\":\"2700\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":2700,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Teff,DUSTY\"},{\"target\":\"MSX SMC 018\",\"param\":\"mass_loss_rate\",\"value\":\"7.0e-5\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00007,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"MSX SMC 018\",\"param\":\"expansion_velocity\",\"value\":\"3.8\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":3.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"predicted\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2018MNRAS.473.3835G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own Parkes and ATCA searches for circumstellar OH masers (1612, 1665, 1667 and 1720 MHz) toward luminous oxygen-rich AGB stars and red supergiants in the SMC, all with upper limits.",
+   "evidence": {
+    "page": 1,
+    "location": "Abstract",
+    "quote": "No clear OH maser emission has been detected in any of our observations targeting luminous, long-period, large-amplitude variable stars, which have been confirmed spectroscopically and photometrically to be mid- to late-M spectral type."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "IRAS 00483-7347",
+   "IRAS F00486-7308",
+   "IRAS 00591-7307",
+   "IRAS 01074-7140",
+   "OGLE SMC-LPV-15504",
+   "HV 12149",
+   "BMB-B75",
+   "MSX SMC 018"
+  ],
+  "paper_notes": "The paper reports targeted Parkes 1612-MHz and ATCA 18-cm (1612, 1665, 1667 and 1720 MHz) OH maser searches toward luminous oxygen-rich AGB stars and RSGs in the SMC, none detected. One not-detected OH maser record was extracted per oxygen-rich luminous target, with the 1σ noise from Table 3 as the limit; the four low-luminosity sources that are likely carbon stars were left out as not evolved massive stars.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 00483-7347",
+     "IRAS F00486-7308",
+     "IRAS 00591-7307",
+     "IRAS 01074-7140"
+    ],
+    "facility": "Parkes multibeam receiver, OH 1612 MHz",
+    "spectral_coverage": "1612-MHz OH satellite line; 8-MHz bandwidth (1489 km s-1) centred at 117 km s-1",
+    "sensitivity": "rms 3.4-7.7 mJy at 0.5 km s-1 resolution (Table 2)",
+    "beam": "14 arcminute",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1.1",
+     "quote": "observing the 1612-MHz OH satellite line. With the multibeam receiver and multibeam correlator, we used a dual polarization setup with 8-MHz bandwidth (1489 km s-1 ) and 8192 channels centered at 117 km s-1 yielding a 0.18 km s-1 channel-1 velocity resolution"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "IRAS 00483-7347",
+     "OGLE SMC-LPV-15504",
+     "HV 12149",
+     "BMB-B75",
+     "MSX SMC 018"
+    ],
+    "facility": "ATCA CFB 1M-0.5k zoom bands, 18 cm OH",
+    "spectral_coverage": "1612, 1665, 1667, and 1720 MHz",
+    "sensitivity": "rms 8-10 mJy per field (Table 2), at 0.5 km s-1 resolution",
+    "beam": "synthesized beam ~7\"; primary beam FWHM 29 arcmin",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1.2",
+     "quote": "observed all four OH maser transitions at 18 cm (1612, 1665, 1667, and 1720 MHz). The bandwidth used was 2.5 MHz with 5121 channels"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS 00483-7347",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "Parkes; ATCA",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.7",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise, 1612 MHz)",
+      "method": "1σ rms of combined Parkes observations, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| IRAS 00483-7347          |         660.0 |                     307 |                     71 |       3.7 | 3.6%                 | 97.7%                     |"
+      }
+     },
+     {
+      "kind": "abundance",
+      "value": "5000:1",
+      "error": "",
+      "limit": "none",
+      "unit": "H2:OH ratio (adopted; scaled by 1/5 for SMC metallicity)",
+      "method": "adopted from Olofsson 2005 for expected OH column density estimate, r^-2 outflow, inner OH shell radius 3.0e15 cm",
+      "evidence": {
+       "page": 11,
+       "location": "Sect. 4.4.3",
+       "quote": "Assuming a ratio of 5000:1 for the ratio of H2 to OH (Olofsson"
+      }
+     },
+     {
+      "kind": "other",
+      "value": "2.8",
+      "error": "",
+      "limit": "upper",
+      "unit": "km s-1 (maximum expansion velocity yielding OH column density above maser threshold)",
+      "method": "expected OH column density from SED mass-loss rate, H2:OH 5000:1 scaled by 1/5",
+      "evidence": {
+       "page": 14,
+       "location": "Sect. 4.4.3",
+       "quote": "the fastest expansion velocity that would yield a value above the minimum column density for OH maser emission is 2.8 km s-1"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "3.7",
+       "tokens": [
+        "3.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      },
+      {
+       "value": "5000:1",
+       "tokens": [
+        "5000",
+        "1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 11
+       },
+       "in_quote": true
+      },
+      {
+       "value": "2.8",
+       "tokens": [
+        "2.8"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 14
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "Parkes",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "4.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| IRAS F00486-7308         |          91.1 |                      39 |                      9 |       4.5 | 34.5%                | 40.7%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "4.5",
+       "tokens": [
+        "4.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "Parkes",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "7.7",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| IRAS 00591-7307          |          95.4 |                      44 |                     10 |       7.7 | 52.1%                | 23.3%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "7.7",
+       "tokens": [
+        "7.7"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "Parkes",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "3.4",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| IRAS 01074-7140          |         396.0 |                     235 |                     54 |       3.4 | 4.3%                 | 97.7%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "3.4",
+       "tokens": [
+        "3.4"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "7.1",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise, 1612 MHz)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| OGLE SMC-LPV-15504       |          31.6 |                      13 |                      3 |       7.1 | 158.9%               | 5.8%                      |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "7.1",
+       "tokens": [
+        "7.1"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "HV 12149",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "6.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise, 1612 MHz)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| HV 12149                 |          12.7 |                       7 |                      2 |       6.5 | 278.0%               | 1.2%                      |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "6.5",
+       "tokens": [
+        "6.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "BMB-B75",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "9.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise, 1612 MHz)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| BMB-B75                  |          92.0 |                      43 |                     10 |       9.5 | 66.5%                | 19.7%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "9.5",
+       "tokens": [
+        "9.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "MSX SMC 018",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz",
+     "1720 MHz"
+    ],
+    "region": "circumstellar envelope (OH maser shell)",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "7.2",
+      "error": "",
+      "limit": "upper",
+      "unit": "mJy (1σ flux density noise, 1612 MHz)",
+      "method": "1σ rms, 0.5 km/s resolution",
+      "evidence": {
+       "page": 7,
+       "location": "Table 3",
+       "quote": "| MSX SMC 018              |         262.0 |                     116 |                     27 |       7.2 | 18.7%                | 67.5%                     |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3",
+     "quote": "This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": [
+      {
+       "value": "7.2",
+       "tokens": [
+        "7.2"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 7
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 00483-7347",
+    "param": "spectral_type",
+    "value": "M8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van Loon et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "luminosity",
+    "value": "138",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 5.14,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit",
+    "audit": {
+     "tokens": [
+      "138"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "teff",
+    "value": "3100",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY",
+    "audit": {
+     "tokens": [
+      "3100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "mass_loss_rate",
+    "value": "1.8e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00018,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "gas-to-dust 1000",
+    "audit": {
+     "tokens": [
+      "1.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "expansion_velocity",
+    "value": "5.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 5.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted from Goldman et al. 2017 relation",
+    "audit": {
+     "tokens": [
+      "5.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "initial_mass",
+    "value": "6 - 7",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 6.5,
+    "origin": "adopted",
+    "cited": "Dell'Agli et al. 2015",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "6",
+      "7"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00483-7347",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Szewczyk et al. 2009",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "spectral_type",
+    "value": "M4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van Loon et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "luminosity",
+    "value": "41",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.61,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit",
+    "audit": {
+     "tokens": [
+      "41"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "teff",
+    "value": "3700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY",
+    "audit": {
+     "tokens": [
+      "3700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "mass_loss_rate",
+    "value": "3.9e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.9e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "expansion_velocity",
+    "value": "3.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted",
+    "audit": {
+     "tokens": [
+      "3.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "spectral_type",
+    "value": "M5e",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van Loon et al. 2008",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "luminosity",
+    "value": "78",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.89,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit",
+    "audit": {
+     "tokens": [
+      "78"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "teff",
+    "value": "2800",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2800,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY",
+    "audit": {
+     "tokens": [
+      "2800"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "mass_loss_rate",
+    "value": "3.4e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.4e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "expansion_velocity",
+    "value": "4.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 4.3,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted",
+    "audit": {
+     "tokens": [
+      "4.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "spectral_type",
+    "value": "M5d",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Whitelock et al. 1989",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "luminosity",
+    "value": "34",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.53,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit",
+    "audit": {
+     "tokens": [
+      "34"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "teff",
+    "value": "3100",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3100,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY",
+    "audit": {
+     "tokens": [
+      "3100"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "mass_loss_rate",
+    "value": "5.9e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 5.9e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "5.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "expansion_velocity",
+    "value": "3.1",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.1,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted",
+    "audit": {
+     "tokens": [
+      "3.1"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "spectral_type",
+    "value": "M3-4c",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Massey et al. 2007",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "luminosity",
+    "value": "45",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.65,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit",
+    "audit": {
+     "tokens": [
+      "45"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "teff",
+    "value": "2700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY",
+    "audit": {
+     "tokens": [
+      "2700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "mass_loss_rate",
+    "value": "1.5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "expansion_velocity",
+    "value": "3.4",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.4,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted",
+    "audit": {
+     "tokens": [
+      "3.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "systemic_velocity",
+    "value": "176.8±0.3",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 176.8,
+    "origin": "adopted",
+    "cited": "Massey & Olsen 2003",
+    "note": "Ca II triplet",
+    "audit": {
+     "tokens": [
+      "176.8",
+      "0.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 12149",
+    "param": "spectral_type",
+    "value": "M8b",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "González-Fernández et al. 2015",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 12149",
+    "param": "luminosity",
+    "value": "48",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.68,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit",
+    "audit": {
+     "tokens": [
+      "48"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 12149",
+    "param": "teff",
+    "value": "3000",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3000,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY",
+    "audit": {
+     "tokens": [
+      "3000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 12149",
+    "param": "mass_loss_rate",
+    "value": "1.0e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 1e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "10-5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 12149",
+    "param": "expansion_velocity",
+    "value": "3.5",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.5,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 12149",
+    "param": "initial_mass",
+    "value": "4 - 5",
+    "unit": "M_sun",
+    "limit": "range",
+    "numeric": 4.5,
+    "origin": "adopted",
+    "cited": "González-Fernández et al. 2015; Dell'Agli et al. 2015; Slemer et al. 2017",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "4",
+      "5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BMB-B75",
+    "param": "spectral_type",
+    "value": "M6a",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Blanco, Blanco & McCarthy (1980)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BMB-B75",
+    "param": "luminosity",
+    "value": "58",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.76,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit",
+    "audit": {
+     "tokens": [
+      "58"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BMB-B75",
+    "param": "teff",
+    "value": "3400",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY",
+    "audit": {
+     "tokens": [
+      "3400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BMB-B75",
+    "param": "mass_loss_rate",
+    "value": "3.5e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 3.5e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "3.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BMB-B75",
+    "param": "expansion_velocity",
+    "value": "3.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted",
+    "audit": {
+     "tokens": [
+      "3.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "spectral_type",
+    "value": "M7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Groenewegen et al. 2009",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "luminosity",
+    "value": "60",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 4.78,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "teff",
+    "value": "2700",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 2700,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY",
+    "audit": {
+     "tokens": [
+      "2700"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "mass_loss_rate",
+    "value": "7.0e-5",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 7e-05,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "7.0"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "expansion_velocity",
+    "value": "3.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 3.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "predicted",
+    "audit": {
+     "tokens": [
+      "3.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS F00486-7308",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Szewczyk et al. 2009",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 00591-7307",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Szewczyk et al. 2009",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 01074-7140",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Szewczyk et al. 2009",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "OGLE SMC-LPV-15504",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Szewczyk et al. 2009",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 12149",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Szewczyk et al. 2009",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "BMB-B75",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Szewczyk et al. 2009",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MSX SMC 018",
+    "param": "distance",
+    "value": "60",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 60,
+    "origin": "adopted",
+    "cited": "Szewczyk et al. 2009",
+    "note": "SMC distance",
+    "audit": {
+     "tokens": [
+      "60"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "HV 12149",
+    "param": "spectral_type",
+    "value": "M8.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "González-Fernández et al. (2015)",
+    "note": "Table A1",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2018,
+ "audit_summary": {
+  "exact": 8
+ }
+}

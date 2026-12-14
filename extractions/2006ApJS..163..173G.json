@@ -1,0 +1,455 @@
+{
+ "bibcode": "2006ApJS..163..173G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "07ee2e4fe26fa580b5cbff4d3245d5b6c0c27f5f32b2d4873e90727af404825a",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 74279,
+    "sha256": "25a34649c07e8024263e319bbae18ac9a89305f240746b3a9ddf555a7a4d2c12"
+   }
+  },
+  "source_sha256": "25a34649c07e8024263e319bbae18ac9a89305f240746b3a9ddf555a7a4d2c12",
+  "started": "2026-12-14T15:57:11+00:00",
+  "finished": "2026-12-14T15:58:10+00:00",
+  "conversation_id": "f3789557-74f7-4c01-a517-8ecdb57f9163",
+  "usage": {
+   "input_tokens": 78449,
+   "output_tokens": 4526,
+   "thinking_tokens": 930,
+   "cache_read_tokens": 42486,
+   "cache_write_tokens": 35959,
+   "total_tokens": 82975,
+   "cost_usd": 0.3899549
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T15:57:49+00:00",
+    "seconds": 37.5,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "f3789557-74f7-4c01-a517-8ecdb57f9163",
+    "usage": {
+     "input_tokens": 78449,
+     "output_tokens": 4526,
+     "thinking_tokens": 930,
+     "cache_read_tokens": 42486,
+     "cache_write_tokens": 35959,
+     "total_tokens": 82975,
+     "cost_usd": 0.3899549
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "c3e08441a1656b71ae4584ac313af23a4a1197e0c8d898fc757770971ea3f700",
+   "notes": "I added a possible second H2 column density (an estimated total of ~1e20 cm-2 for the -513 km/s component, a judgement call because only one value per kind is allowed unless the method differs) and three stellar parameters: shell mass over 12 Msun and the sizes of the Homunculus and Little Homunculus.",
+   "added": [
+    "quantity Eta Carinae H2 column_density=1e20",
+    "parameter Eta Carinae shell_mass=12",
+    "parameter Eta Carinae shell_size=10 x 18",
+    "parameter Eta Carinae shell_size=4"
+   ],
+   "attempts": [
+    {
+     "at": "2026-12-14T15:58:10+00:00",
+     "seconds": 21.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "32c86f78-e1ed-41b3-a66a-a168abddb8cb",
+     "usage": {
+      "input_tokens": 134905,
+      "output_tokens": 2564,
+      "thinking_tokens": 519,
+      "cache_read_tokens": 69879,
+      "cache_write_tokens": 65022,
+      "total_tokens": 137469,
+      "cost_usd": 0.591633
+     },
+     "events": {},
+     "models": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2006ApJS..163..173G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new HST/STIS UV spectra of Eta Car's circumstellar ejecta that show molecular absorption (OH, CH, H2) in the -513 km/s Homunculus component.",
+   "evidence": {
+    "page": 6,
+    "location": "Table 2",
+    "quote": "Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH"
+   }
+  },
+  "targets": [
+   "Eta Carinae"
+  ],
+  "paper_notes": "HST/STIS E230H near-UV echelle spectra of Eta Car across the 2003.5 minimum, focused on narrow absorption lines from the circumstellar ejecta. OH and CH appear in the -513 km/s Homunculus component, and the -513 km/s H2 absorption (STIS far-UV) almost vanished during the minimum. The temperature given for OH/CH is cited from Verner et al. (2005b), so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "Eta Carinae"
+    ],
+    "facility": "HST STIS E230H (NUV echelle, MAMA)",
+    "spectral_coverage": "2380-3160 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "with the STIS E230H grating positioned at selected spectral intervals to span the 23803160 8 spectral region"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Eta Carinae",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "-513 km/s component, outer Homunculus shell (~10,000 AU)",
+    "facility": "HST STIS E230H",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH"
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "species": "CH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "-513 km/s component, outer Homunculus shell (~10,000 AU)",
+    "facility": "HST STIS E230H",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH"
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "Lyman bands from high vibrational and rotational states"
+    ],
+    "region": "-513 km/s Homunculus shell; absent from the intermediate-velocity components; nearly disappeared during the 2003.5 minimum",
+    "facility": "HST STIS FUV",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "photoexcited vibrational states, detected only during broad maximum",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.2.2",
+       "quote": "column densities of 10 16 cm  2 are detected only during the broad maximum due to the photoexcited vibrational states"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3",
+     "quote": "However, the  513 km s  1 H2 absorption, of which nearly 900 lines were identified by Nielsen et al. (2005), virtually disappeared during the minimum."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Eta Carinae",
+    "param": "binarity",
+    "value": "massive binary; companion predicted late O or WN supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Verner et al. (2005a)",
+    "note": ""
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2006ApJS..163..173G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper presents new HST/STIS UV spectra of Eta Car's circumstellar ejecta that show molecular absorption (OH, CH, H2) in the -513 km/s Homunculus component.\",\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH\"}},\"targets\":[\"Eta Carinae\"],\"paper_notes\":\"HST/STIS E230H near-UV echelle spectra of Eta Car across the 2003.5 minimum, focused on narrow absorption lines from the circumstellar ejecta. OH and CH appear in the -513 km/s Homunculus component, and the -513 km/s H2 absorption (STIS far-UV) almost vanished during the minimum. The temperature given for OH/CH is cited from Verner et al. (2005b), so it was not extracted.\",\"observations\":[{\"targets\":[\"Eta Carinae\"],\"facility\":\"HST STIS E230H (NUV echelle, MAMA)\",\"spectral_coverage\":\"2380-3160 Å\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":2,\"location\":\"Sect. 2\",\"quote\":\"with the STIS E230H grating positioned at selected spectral intervals to span the 23803160 8 spectral region\"}}],\"records\":[{\"target\":\"Eta Carinae\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"-513 km/s component, outer Homunculus shell (~10,000 AU)\",\"facility\":\"HST STIS E230H\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH\"}},{\"target\":\"Eta Carinae\",\"species\":\"CH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[],\"region\":\"-513 km/s component, outer Homunculus shell (~10,000 AU)\",\"facility\":\"HST STIS E230H\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Table 2\",\"quote\":\"Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH\"}},{\"target\":\"Eta Carinae\",\"species\":\"H2\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"Lyman bands from high vibrational and rotational states\"],\"region\":\"-513 km/s Homunculus shell; absent from the intermediate-velocity components; nearly disappeared during the 2003.5 minimum\",\"facility\":\"HST STIS FUV\",\"observations\":[],\"quantities\":[{\"kind\":\"column_density\",\"value\":\"1e16\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"cm-2\",\"method\":\"photoexcited vibrational states, detected only during broad maximum\",\"evidence\":{\"page\":9,\"location\":\"Sect. 3.2.2\",\"quote\":\"column densities of 10 16 cm  2 are detected only during the broad maximum due to the photoexcited vibrational states\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":6,\"location\":\"Sect. 3\",\"quote\":\"However, the  513 km s  1 H2 absorption, of which nearly 900 lines were identified by Nielsen et al. (2005), virtually disappeared during the minimum.\"}}],\"stellar_parameters\":[{\"target\":\"Eta Carinae\",\"param\":\"binarity\",\"value\":\"massive binary; companion predicted late O or WN supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Verner et al. (2005a)\",\"note\":\"\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2006ApJS..163..173G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper presents new HST/STIS UV spectra of Eta Car's circumstellar ejecta that show molecular absorption (OH, CH, H2) in the -513 km/s Homunculus component.",
+   "evidence": {
+    "page": 6,
+    "location": "Table 2",
+    "quote": "Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "Eta Carinae"
+  ],
+  "paper_notes": "HST/STIS E230H near-UV echelle spectra of Eta Car across the 2003.5 minimum, focused on narrow absorption lines from the circumstellar ejecta. OH and CH appear in the -513 km/s Homunculus component, and the -513 km/s H2 absorption (STIS far-UV) almost vanished during the minimum. The temperature given for OH/CH is cited from Verner et al. (2005b), so it was not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "Eta Carinae"
+    ],
+    "facility": "HST STIS E230H (NUV echelle, MAMA)",
+    "spectral_coverage": "2380-3160 Å",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 2,
+     "location": "Sect. 2",
+     "quote": "with the STIS E230H grating positioned at selected spectral intervals to span the 23803160 8 spectral region"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 2
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "Eta Carinae",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "-513 km/s component, outer Homunculus shell (~10,000 AU)",
+    "facility": "HST STIS E230H",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "species": "CH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [],
+    "region": "-513 km/s component, outer Homunculus shell (~10,000 AU)",
+    "facility": "HST STIS E230H",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Table 2",
+     "quote": "Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "species": "H2",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "Lyman bands from high vibrational and rotational states"
+    ],
+    "region": "-513 km/s Homunculus shell; absent from the intermediate-velocity components; nearly disappeared during the 2003.5 minimum",
+    "facility": "HST STIS FUV",
+    "observations": [],
+    "quantities": [
+     {
+      "kind": "column_density",
+      "value": "1e16",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "photoexcited vibrational states, detected only during broad maximum",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.2.2",
+       "quote": "column densities of 10 16 cm  2 are detected only during the broad maximum due to the photoexcited vibrational states"
+      }
+     },
+     {
+      "kind": "column_density",
+      "value": "1e20",
+      "error": "",
+      "limit": "none",
+      "unit": "cm-2",
+      "method": "approximate estimated total H2 column (\"likely\")",
+      "evidence": {
+       "page": 9,
+       "location": "Sect. 3.2.2",
+       "quote": "This is especially true for the  513 km s  1 component where likely NH2  10 20 cm  2"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 6,
+     "location": "Sect. 3",
+     "quote": "However, the  513 km s  1 H2 absorption, of which nearly 900 lines were identified by Nielsen et al. (2005), virtually disappeared during the minimum."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 6
+     },
+     "values": [
+      {
+       "value": "1e16",
+       "tokens": [
+        "1016"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      },
+      {
+       "value": "1e20",
+       "tokens": [
+        "1020"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "Eta Carinae",
+    "param": "binarity",
+    "value": "massive binary; companion predicted late O or WN supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Verner et al. (2005a)",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "shell_mass",
+    "value": "12",
+    "unit": "M_sun",
+    "limit": "lower",
+    "numeric": 12,
+    "origin": "adopted",
+    "cited": "Smith et al. 2003",
+    "note": "total mass ejected in the 1840s and 1890s events, from IR dust emission and 100:1 gas-to-dust ratio",
+    "audit": {
+     "tokens": [
+      "12"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "shell_size",
+    "value": "10 x 18",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Morse et al. 2001; Davidson et al. 2001",
+    "note": "Homunculus angular extent in 2000",
+    "audit": {
+     "tokens": [
+      "10",
+      "18"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "Eta Carinae",
+    "param": "shell_size",
+    "value": "4",
+    "unit": "arcsec",
+    "limit": "approx",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Ishibashi et al. 2003",
+    "note": "Little Homunculus extent",
+    "audit": {
+     "tokens": [
+      "4"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2006,
+ "audit_summary": {
+  "exact": 3
+ }
+}

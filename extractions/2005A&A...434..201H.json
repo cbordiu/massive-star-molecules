@@ -1,0 +1,348 @@
+{
+ "bibcode": "2005A&A...434..201H",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "0b97fff1c5696c86bc863d65dd39d20747521f5c53996b9bc9e00121da66d8b9",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 63084,
+    "sha256": "88687152af3e83473a42063ee7c73f0685e5c185d1ce4f0430e9ad9dfe02c498"
+   }
+  },
+  "source_sha256": "88687152af3e83473a42063ee7c73f0685e5c185d1ce4f0430e9ad9dfe02c498",
+  "started": "2026-12-14T15:53:57+00:00",
+  "finished": "2026-12-14T15:54:28+00:00",
+  "conversation_id": "19164ad1-710b-4b61-b781-f7d5649d7199",
+  "usage": {
+   "input_tokens": 34765,
+   "output_tokens": 3211,
+   "thinking_tokens": 1148,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 29976,
+   "total_tokens": 37976,
+   "cost_usd": 0.30800669999999997
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T15:54:21+00:00",
+    "seconds": 24.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "19164ad1-710b-4b61-b781-f7d5649d7199",
+    "usage": {
+     "input_tokens": 34765,
+     "output_tokens": 3211,
+     "thinking_tokens": 1148,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 29976,
+     "total_tokens": 37976,
+     "cost_usd": 0.30800669999999997
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "46e7cc0f2a7e7c011836429805daab29a02f8305556b4d722ec4eec8de200cc3",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T15:54:28+00:00",
+     "seconds": 7.0,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "cd36a000-e070-47db-86b9-51c1304c5e02",
+     "usage": {
+      "input_tokens": 61395,
+      "output_tokens": 636,
+      "thinking_tokens": 173,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 58086,
+      "total_tokens": 62031,
+      "cost_usd": 0.48384279999999996
+     },
+     "events": {},
+     "models": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2005A&A...434..201H\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses archival ISO SWS spectra and detects the OH 34.6 µm absorption line in the circumstellar envelopes of three red supergiants.\",\"evidence\":{\"page\":7,\"location\":\"Sect. 3.3\",\"quote\":\"From Table 1 we see that only 5 galactic OH-IR objects definitely show the 34.6µm absorption line ('A' sources). These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa\"}},\"targets\":[\"NML Cyg\",\"IRAS19244+1115\",\"IRAS07209-2540\"],\"paper_notes\":\"The paper reanalyses 178 archival ISO SWS spectra of 87 sources with 1612 MHz OH masers, searching for the OH 34.6 µm pumping line in absorption. It was clearly detected in three red supergiants (NML Cyg, IRC+10420 and VY CMa), and their pump rates are about 0.05. Records were extracted only for these three massive stars; the galactic-centre sources and AGB/YSO objects were left out, and the 1612 MHz maser fluxes were taken from the literature.\",\"observations\":[{\"targets\":[\"NML Cyg\",\"IRAS19244+1115\",\"IRAS07209-2540\"],\"facility\":\"ISO SWS (SWS01/02/06/07 modes)\",\"spectral_coverage\":\"34.3 to 34.9 µm\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2\",\"quote\":\"the 1σ noise level of the 34.6µm spectrum, which is computed as the average of the standard deviations of all the data points in the range from 34.3 to 34.9 µm\"}}],\"records\":[{\"target\":\"NML Cyg\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"34.6 µm doublet\"],\"region\":\"OH maser shell (near side of the circumstellar envelope), absorption\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.052\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"radiative pump rate (1612 MHz maser photons per 34.6 µm absorbed photon)\",\"method\":\"ratio of integrated blue-peak 1612 MHz maser flux to integrated 34.6 µm absorption\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"1154 |      0.052 | priv(fig) ##\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.3\",\"quote\":\"These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa and two sources related to the galactic center\"}},{\"target\":\"IRAS19244+1115\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"34.6 µm doublet\"],\"region\":\"OH maser shell (near side of the circumstellar envelope), absorption\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.042\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"radiative pump rate (1612 MHz maser photons per 34.6 µm absorbed photon)\",\"method\":\"ratio of integrated blue-peak 1612 MHz maser flux to integrated 34.6 µm absorption\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"662 |      0.042 | SYL97\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.3\",\"quote\":\"These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa and two sources related to the galactic center\"}},{\"target\":\"IRAS07209-2540\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"34.6 µm doublet\"],\"region\":\"OH maser shell (near side of the circumstellar envelope), absorption\",\"facility\":\"ISO SWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.052\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"radiative pump rate (1612 MHz maser photons per 34.6 µm absorbed photon)\",\"method\":\"ratio of integrated blue-peak 1612 MHz maser flux to integrated 34.6 µm absorption\",\"evidence\":{\"page\":9,\"location\":\"Table 2\",\"quote\":\"1751 |      0.052 | tL-H(fig) ##\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 3.3\",\"quote\":\"These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa and two sources related to the galactic center\"}}],\"stellar_parameters\":[{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"\"},{\"target\":\"IRAS19244+1115\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"= IRC+10420\"},{\"target\":\"IRAS07209-2540\",\"param\":\"spectral_type\",\"value\":\"red supergiant\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"= VY CMa\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2005A&A...434..201H",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses archival ISO SWS spectra and detects the OH 34.6 µm absorption line in the circumstellar envelopes of three red supergiants.",
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.3",
+    "quote": "From Table 1 we see that only 5 galactic OH-IR objects definitely show the 34.6µm absorption line ('A' sources). These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 7
+   }
+  },
+  "targets": [
+   "NML Cyg",
+   "IRAS19244+1115",
+   "IRAS07209-2540"
+  ],
+  "paper_notes": "The paper reanalyses 178 archival ISO SWS spectra of 87 sources with 1612 MHz OH masers, searching for the OH 34.6 µm pumping line in absorption. It was clearly detected in three red supergiants (NML Cyg, IRC+10420 and VY CMa), and their pump rates are about 0.05. Records were extracted only for these three massive stars; the galactic-centre sources and AGB/YSO objects were left out, and the 1612 MHz maser fluxes were taken from the literature.",
+  "observations": [
+   {
+    "targets": [
+     "NML Cyg",
+     "IRAS19244+1115",
+     "IRAS07209-2540"
+    ],
+    "facility": "ISO SWS (SWS01/02/06/07 modes)",
+    "spectral_coverage": "34.3 to 34.9 µm",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2",
+     "quote": "the 1σ noise level of the 34.6µm spectrum, which is computed as the average of the standard deviations of all the data points in the range from 34.3 to 34.9 µm"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "NML Cyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "34.6 µm doublet"
+    ],
+    "region": "OH maser shell (near side of the circumstellar envelope), absorption",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.052",
+      "error": "",
+      "limit": "none",
+      "unit": "radiative pump rate (1612 MHz maser photons per 34.6 µm absorbed photon)",
+      "method": "ratio of integrated blue-peak 1612 MHz maser flux to integrated 34.6 µm absorption",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "1154 |      0.052 | priv(fig) ##"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.3",
+     "quote": "These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa and two sources related to the galactic center"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "0.052",
+       "tokens": [
+        "0.052"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS19244+1115",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "34.6 µm doublet"
+    ],
+    "region": "OH maser shell (near side of the circumstellar envelope), absorption",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.042",
+      "error": "",
+      "limit": "none",
+      "unit": "radiative pump rate (1612 MHz maser photons per 34.6 µm absorbed photon)",
+      "method": "ratio of integrated blue-peak 1612 MHz maser flux to integrated 34.6 µm absorption",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "662 |      0.042 | SYL97"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.3",
+     "quote": "These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa and two sources related to the galactic center"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "0.042",
+       "tokens": [
+        "0.042"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS07209-2540",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "34.6 µm doublet"
+    ],
+    "region": "OH maser shell (near side of the circumstellar envelope), absorption",
+    "facility": "ISO SWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.052",
+      "error": "",
+      "limit": "none",
+      "unit": "radiative pump rate (1612 MHz maser photons per 34.6 µm absorbed photon)",
+      "method": "ratio of integrated blue-peak 1612 MHz maser flux to integrated 34.6 µm absorption",
+      "evidence": {
+       "page": 9,
+       "location": "Table 2",
+       "quote": "1751 |      0.052 | tL-H(fig) ##"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 3.3",
+     "quote": "These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa and two sources related to the galactic center"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": [
+      {
+       "value": "0.052",
+       "tokens": [
+        "0.052"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS19244+1115",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "= IRC+10420",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS07209-2540",
+    "param": "spectral_type",
+    "value": "red supergiant",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "= VY CMa",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2005,
+ "audit_summary": {
+  "exact": 3
+ }
+}

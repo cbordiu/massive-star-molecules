@@ -1,0 +1,758 @@
+{
+ "bibcode": "2017MNRAS.465..403G",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "90a385f907573990bdf1175c0883da8fa494032dc3448b2f8a31856f9a635e32",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 136065,
+    "sha256": "3987eba77a603fbf143446096a1bab9986be4e94955fb78068cbd0f0c6ced851"
+   }
+  },
+  "source_sha256": "3987eba77a603fbf143446096a1bab9986be4e94955fb78068cbd0f0c6ced851",
+  "started": "2026-12-14T16:06:21+00:00",
+  "finished": "2026-12-14T16:07:07+00:00",
+  "conversation_id": "cace5593-0d67-44f2-bcf7-a7c404516c88",
+  "usage": {
+   "input_tokens": 62675,
+   "output_tokens": 3970,
+   "thinking_tokens": 1522,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 57886,
+   "total_tokens": 66645,
+   "cost_usd": 0.5491441
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T16:06:51+00:00",
+    "seconds": 30.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "cace5593-0d67-44f2-bcf7-a7c404516c88",
+    "usage": {
+     "input_tokens": 62675,
+     "output_tokens": 3970,
+     "thinking_tokens": 1522,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 57886,
+     "total_tokens": 66645,
+     "cost_usd": 0.5491441
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "8fa279ff0b1d2b44f9cbaa8fc79083dee1ed047eeac87bb4d516b65bf411b2c5",
+   "notes": "No molecular records are missing; added the DUSTY-model effective temperatures and model expansion velocities from Table 5 and the approximate current mass (~20 M_sun) stated for the high-luminosity RSGs, for both targets.",
+   "added": [
+    "parameter IRAS 04553-6825 teff=3300",
+    "parameter IRAS 05280-6910 teff=3400",
+    "parameter IRAS 04553-6825 expansion_velocity=24.9",
+    "parameter IRAS 05280-6910 expansion_velocity=13.6",
+    "parameter IRAS 04553-6825 current_mass=20",
+    "parameter IRAS 05280-6910 current_mass=20"
+   ],
+   "attempts": [
+    {
+     "at": "2026-12-14T16:07:07+00:00",
+     "seconds": 16.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "53da338d-0ea1-4bff-9207-489bae3c0fe9",
+     "usage": {
+      "input_tokens": 117730,
+      "output_tokens": 1922,
+      "thinking_tokens": 717,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 114421,
+      "total_tokens": 119652,
+      "cost_usd": 1.0102874
+     },
+     "events": {},
+     "models": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2017MNRAS.465..403G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Parkes and ATCA OH maser observations of LMC OH/IR stars, among them the red supergiants IRAS 04553-6825 and IRAS 05280-6910.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4.1.8",
+    "quote": "We have since observed the source using the ATCA and revealed five maser peaks at 1612 MHz and some interesting structure at 1665 MHz (Fig. 8)."
+   }
+  },
+  "targets": [
+   "IRAS 04553-6825",
+   "IRAS 05280-6910"
+  ],
+  "paper_notes": "This is a Parkes and ATCA survey of OH masers (1612 MHz, plus the 1665, 1667 and 1720 MHz lines with ATCA) toward oxygen-rich AGB stars and RSGs in the LMC, combined with DUSTY SED modelling. Records were extracted only for the two stars the paper explicitly calls red supergiants, IRAS 04553-6825 (WOH G64) and IRAS 05280-6910. The other targets are AGB stars, and the H2O and SiO masers are only cited from earlier work.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 04553-6825"
+    ],
+    "facility": "Parkes 64-m multibeam receiver",
+    "spectral_coverage": "1612 MHz OH satellite line",
+    "sensitivity": "σ = 9.8 mJy (combined 2003+2005 spectrum), 0.18 km s-1 channels",
+    "beam": "12′",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "13 to 22, observing the 1612 MHz OH satellite line. The multibeam receiver used a dual polarisation setup with 8MHz bandwidth and 8192 channels yielding 0.18 km s-1 channel-1 velocity resolution."
+    }
+   },
+   {
+    "targets": [
+     "IRAS 05280-6910"
+    ],
+    "facility": "ATCA (CFB 1M-0.5k zoom bands)",
+    "spectral_coverage": "1612, 1665, 1667, 1720 MHz",
+    "sensitivity": "σ = 11.5 mJy (A 2016)",
+    "beam": "~7″",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "We did targeted integrations observing all four OH transitions (1612, 1665, 1667, 1720 MHz) using the CFB 1M-0.5k correlator configuration with zoom bands."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS 04553-6825",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar OH shell; four peaks, inner two possibly from a second expanding dust shell",
+    "facility": "Parkes",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1.6",
+     "quote": "IRAS 04553-6825 has shown the most prominent OH maser emission in the LMC with a peak over 600 mJy around 253 km s-1 (Fig. 6)."
+    }
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz (not detected)",
+     "1720 MHz (not detected)"
+    ],
+    "region": "circumstellar OH shell; possible bipolar outflows",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1.8",
+     "quote": "We have since observed the source using the ATCA and revealed five maser peaks at 1612 MHz and some interesting structure at 1665 MHz (Fig. 8)."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 04553-6825",
+    "param": "spectral_type",
+    "value": "M7.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van Loon et al. (2005)",
+    "note": "Table 2"
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "teff",
+    "value": "3008",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3008,
+    "origin": "adopted",
+    "cited": "van Loon et al. (2005)",
+    "note": "Table 5 measured Teff"
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "luminosity",
+    "value": "340,000-454,000",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "two DUSTY models"
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "mass_loss_rate",
+    "value": "3.1-5.8 x 10-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.000445,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY models"
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "expansion_velocity",
+    "value": "23.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 23.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH maser"
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "systemic_velocity",
+    "value": "278",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 278,
+    "origin": "adopted",
+    "cited": "van Loon et al. 1996",
+    "note": "from SiO maser"
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "radius",
+    "value": "1540",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 1540,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2009",
+    "note": ""
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "distance",
+    "value": "50",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Feast 2013",
+    "note": "LMC"
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "luminosity",
+    "value": "225",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 5.35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit"
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "mass_loss_rate",
+    "value": "5.4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00054,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 5"
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "expansion_velocity",
+    "value": "20.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH maser"
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "distance",
+    "value": "50",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Feast 2013",
+    "note": "LMC"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2017MNRAS.465..403G\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports new Parkes and ATCA OH maser observations of LMC OH/IR stars, among them the red supergiants IRAS 04553-6825 and IRAS 05280-6910.\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1.8\",\"quote\":\"We have since observed the source using the ATCA and revealed five maser peaks at 1612 MHz and some interesting structure at 1665 MHz (Fig. 8).\"}},\"targets\":[\"IRAS 04553-6825\",\"IRAS 05280-6910\"],\"paper_notes\":\"This is a Parkes and ATCA survey of OH masers (1612 MHz, plus the 1665, 1667 and 1720 MHz lines with ATCA) toward oxygen-rich AGB stars and RSGs in the LMC, combined with DUSTY SED modelling. Records were extracted only for the two stars the paper explicitly calls red supergiants, IRAS 04553-6825 (WOH G64) and IRAS 05280-6910. The other targets are AGB stars, and the H2O and SiO masers are only cited from earlier work.\",\"observations\":[{\"targets\":[\"IRAS 04553-6825\"],\"facility\":\"Parkes 64-m multibeam receiver\",\"spectral_coverage\":\"1612 MHz OH satellite line\",\"sensitivity\":\"σ = 9.8 mJy (combined 2003+2005 spectrum), 0.18 km s-1 channels\",\"beam\":\"12′\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.1\",\"quote\":\"13 to 22, observing the 1612 MHz OH satellite line. The multibeam receiver used a dual polarisation setup with 8MHz bandwidth and 8192 channels yielding 0.18 km s-1 channel-1 velocity resolution.\"}},{\"targets\":[\"IRAS 05280-6910\"],\"facility\":\"ATCA (CFB 1M-0.5k zoom bands)\",\"spectral_coverage\":\"1612, 1665, 1667, 1720 MHz\",\"sensitivity\":\"σ = 11.5 mJy (A 2016)\",\"beam\":\"~7″\",\"evidence\":{\"page\":5,\"location\":\"Sect. 3.2\",\"quote\":\"We did targeted integrations observing all four OH transitions (1612, 1665, 1667, 1720 MHz) using the CFB 1M-0.5k correlator configuration with zoom bands.\"}}],\"records\":[{\"target\":\"IRAS 04553-6825\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"circumstellar OH shell; four peaks, inner two possibly from a second expanding dust shell\",\"facility\":\"Parkes\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":7,\"location\":\"Sect. 4.1.6\",\"quote\":\"IRAS 04553-6825 has shown the most prominent OH maser emission in the LMC with a peak over 600 mJy around 253 km s-1 (Fig. 6).\"}},{\"target\":\"IRAS 05280-6910\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\",\"1665 MHz\",\"1667 MHz (not detected)\",\"1720 MHz (not detected)\"],\"region\":\"circumstellar OH shell; possible bipolar outflows\",\"facility\":\"ATCA\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1.8\",\"quote\":\"We have since observed the source using the ATCA and revealed five maser peaks at 1612 MHz and some interesting structure at 1665 MHz (Fig. 8).\"}}],\"stellar_parameters\":[{\"target\":\"IRAS 04553-6825\",\"param\":\"spectral_type\",\"value\":\"M7.5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"van Loon et al. (2005)\",\"note\":\"Table 2\"},{\"target\":\"IRAS 04553-6825\",\"param\":\"teff\",\"value\":\"3008\",\"unit\":\"K\",\"limit\":\"none\",\"numeric\":3008,\"origin\":\"adopted\",\"cited\":\"van Loon et al. (2005)\",\"note\":\"Table 5 measured Teff\"},{\"target\":\"IRAS 04553-6825\",\"param\":\"luminosity\",\"value\":\"340,000-454,000\",\"unit\":\"L_sun\",\"limit\":\"range\",\"numeric\":5.6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"two DUSTY models\"},{\"target\":\"IRAS 04553-6825\",\"param\":\"mass_loss_rate\",\"value\":\"3.1-5.8 x 10-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"range\",\"numeric\":0.000445,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY models\"},{\"target\":\"IRAS 04553-6825\",\"param\":\"expansion_velocity\",\"value\":\"23.8\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":23.8,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"OH maser\"},{\"target\":\"IRAS 04553-6825\",\"param\":\"systemic_velocity\",\"value\":\"278\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":278,\"origin\":\"adopted\",\"cited\":\"van Loon et al. 1996\",\"note\":\"from SiO maser\"},{\"target\":\"IRAS 04553-6825\",\"param\":\"radius\",\"value\":\"1540\",\"unit\":\"R_sun\",\"limit\":\"approx\",\"numeric\":1540,\"origin\":\"adopted\",\"cited\":\"Levesque et al. 2009\",\"note\":\"\"},{\"target\":\"IRAS 04553-6825\",\"param\":\"distance\",\"value\":\"50\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":50,\"origin\":\"adopted\",\"cited\":\"Feast 2013\",\"note\":\"LMC\"},{\"target\":\"IRAS 05280-6910\",\"param\":\"luminosity\",\"value\":\"225\",\"unit\":\"10^3 L_sun\",\"limit\":\"none\",\"numeric\":5.35,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"DUSTY SED fit\"},{\"target\":\"IRAS 05280-6910\",\"param\":\"mass_loss_rate\",\"value\":\"5.4e-4\",\"unit\":\"M_sun yr-1\",\"limit\":\"none\",\"numeric\":0.00054,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"Table 5\"},{\"target\":\"IRAS 05280-6910\",\"param\":\"expansion_velocity\",\"value\":\"20.6\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":20.6,\"origin\":\"this_paper\",\"cited\":\"\",\"note\":\"OH maser\"},{\"target\":\"IRAS 05280-6910\",\"param\":\"distance\",\"value\":\"50\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":50,\"origin\":\"adopted\",\"cited\":\"Feast 2013\",\"note\":\"LMC\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2017MNRAS.465..403G",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports new Parkes and ATCA OH maser observations of LMC OH/IR stars, among them the red supergiants IRAS 04553-6825 and IRAS 05280-6910.",
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4.1.8",
+    "quote": "We have since observed the source using the ATCA and revealed five maser peaks at 1612 MHz and some interesting structure at 1665 MHz (Fig. 8)."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 9
+   }
+  },
+  "targets": [
+   "IRAS 04553-6825",
+   "IRAS 05280-6910"
+  ],
+  "paper_notes": "This is a Parkes and ATCA survey of OH masers (1612 MHz, plus the 1665, 1667 and 1720 MHz lines with ATCA) toward oxygen-rich AGB stars and RSGs in the LMC, combined with DUSTY SED modelling. Records were extracted only for the two stars the paper explicitly calls red supergiants, IRAS 04553-6825 (WOH G64) and IRAS 05280-6910. The other targets are AGB stars, and the H2O and SiO masers are only cited from earlier work.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 04553-6825"
+    ],
+    "facility": "Parkes 64-m multibeam receiver",
+    "spectral_coverage": "1612 MHz OH satellite line",
+    "sensitivity": "σ = 9.8 mJy (combined 2003+2005 spectrum), 0.18 km s-1 channels",
+    "beam": "12′",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.1",
+     "quote": "13 to 22, observing the 1612 MHz OH satellite line. The multibeam receiver used a dual polarisation setup with 8MHz bandwidth and 8192 channels yielding 0.18 km s-1 channel-1 velocity resolution."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   },
+   {
+    "targets": [
+     "IRAS 05280-6910"
+    ],
+    "facility": "ATCA (CFB 1M-0.5k zoom bands)",
+    "spectral_coverage": "1612, 1665, 1667, 1720 MHz",
+    "sensitivity": "σ = 11.5 mJy (A 2016)",
+    "beam": "~7″",
+    "evidence": {
+     "page": 5,
+     "location": "Sect. 3.2",
+     "quote": "We did targeted integrations observing all four OH transitions (1612, 1665, 1667, 1720 MHz) using the CFB 1M-0.5k correlator configuration with zoom bands."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 5
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS 04553-6825",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar OH shell; four peaks, inner two possibly from a second expanding dust shell",
+    "facility": "Parkes",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 7,
+     "location": "Sect. 4.1.6",
+     "quote": "IRAS 04553-6825 has shown the most prominent OH maser emission in the LMC with a peak over 600 mJy around 253 km s-1 (Fig. 6)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 7
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz",
+     "1665 MHz",
+     "1667 MHz (not detected)",
+     "1720 MHz (not detected)"
+    ],
+    "region": "circumstellar OH shell; possible bipolar outflows",
+    "facility": "ATCA",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1.8",
+     "quote": "We have since observed the source using the ATCA and revealed five maser peaks at 1612 MHz and some interesting structure at 1665 MHz (Fig. 8)."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 9
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 04553-6825",
+    "param": "spectral_type",
+    "value": "M7.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "van Loon et al. (2005)",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "teff",
+    "value": "3008",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3008,
+    "origin": "adopted",
+    "cited": "van Loon et al. (2005)",
+    "note": "Table 5 measured Teff",
+    "audit": {
+     "tokens": [
+      "3008"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "luminosity",
+    "value": "340,000-454,000",
+    "unit": "L_sun",
+    "limit": "range",
+    "numeric": 5.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "two DUSTY models",
+    "audit": {
+     "tokens": [
+      "340000",
+      "454000"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "mass_loss_rate",
+    "value": "3.1-5.8 x 10-4",
+    "unit": "M_sun yr-1",
+    "limit": "range",
+    "numeric": 0.000445,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY models",
+    "audit": {
+     "tokens": [
+      "3.1",
+      "5.8",
+      "10",
+      "4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "expansion_velocity",
+    "value": "23.8",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 23.8,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH maser",
+    "audit": {
+     "tokens": [
+      "23.8"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "systemic_velocity",
+    "value": "278",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 278,
+    "origin": "adopted",
+    "cited": "van Loon et al. 1996",
+    "note": "from SiO maser",
+    "audit": {
+     "tokens": [
+      "278"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "radius",
+    "value": "1540",
+    "unit": "R_sun",
+    "limit": "approx",
+    "numeric": 1540,
+    "origin": "adopted",
+    "cited": "Levesque et al. 2009",
+    "note": "",
+    "audit": {
+     "tokens": [
+      "1540"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "distance",
+    "value": "50",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Feast 2013",
+    "note": "LMC",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "luminosity",
+    "value": "225",
+    "unit": "10^3 L_sun",
+    "limit": "none",
+    "numeric": 5.35,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "DUSTY SED fit",
+    "audit": {
+     "tokens": [
+      "225"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "mass_loss_rate",
+    "value": "5.4e-4",
+    "unit": "M_sun yr-1",
+    "limit": "none",
+    "numeric": 0.00054,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Table 5",
+    "audit": {
+     "tokens": [
+      "5.4"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "expansion_velocity",
+    "value": "20.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 20.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "OH maser",
+    "audit": {
+     "tokens": [
+      "20.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "distance",
+    "value": "50",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 50,
+    "origin": "adopted",
+    "cited": "Feast 2013",
+    "note": "LMC",
+    "audit": {
+     "tokens": [
+      "50"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "teff",
+    "value": "3300",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3300,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY assumed in best-fit DUSTY model (Table 5)",
+    "audit": {
+     "tokens": [
+      "3300"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "teff",
+    "value": "3400",
+    "unit": "K",
+    "limit": "none",
+    "numeric": 3400,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "Teff,DUSTY assumed in best-fit DUSTY model (Table 5)",
+    "audit": {
+     "tokens": [
+      "3400"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "expansion_velocity",
+    "value": "24.9",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 24.9,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vexp,DUSTY model-predicted expansion velocity (Table 5)",
+    "audit": {
+     "tokens": [
+      "24.9"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "expansion_velocity",
+    "value": "13.6",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": 13.6,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "vexp,DUSTY model-predicted expansion velocity (Sect. 5.1.2, Table 5)",
+    "audit": {
+     "tokens": [
+      "13.6"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 04553-6825",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "stated generically for 'our higher luminosity RSGs (~200,000 L_sun)' (Sect. 5.7)",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 05280-6910",
+    "param": "current_mass",
+    "value": "20",
+    "unit": "M_sun",
+    "limit": "approx",
+    "numeric": 20,
+    "origin": "this_paper",
+    "cited": "",
+    "note": "stated generically for 'our higher luminosity RSGs (~200,000 L_sun)' (Sect. 5.7)",
+    "audit": {
+     "tokens": [
+      "20"
+     ],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2017,
+ "audit_summary": {
+  "exact": 2
+ }
+}

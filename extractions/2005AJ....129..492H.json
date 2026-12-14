@@ -1,0 +1,83 @@
+{
+ "bibcode": "2005AJ....129..492H",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "56f2ea1bab82d81cd47bf83d95f95358790ac6ec3e55abe40bd98debdd0f5183",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 102591,
+    "sha256": "eaa1e89c92825e4f90bc687f8b35487defddc7cb9c3399827697efa7bf494e08"
+   }
+  },
+  "source_sha256": "eaa1e89c92825e4f90bc687f8b35487defddc7cb9c3399827697efa7bf494e08",
+  "started": "2026-12-14T15:56:08+00:00",
+  "finished": "2026-12-14T15:56:17+00:00",
+  "conversation_id": "9b66d575-0de1-4619-9904-3f5d3405e551",
+  "usage": {
+   "input_tokens": 44351,
+   "output_tokens": 925,
+   "thinking_tokens": 344,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 39562,
+   "total_tokens": 45276,
+   "cost_usd": 0.3398225
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T15:56:17+00:00",
+    "seconds": 8.8,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "9b66d575-0de1-4619-9904-3f5d3405e551",
+    "usage": {
+     "input_tokens": 44351,
+     "output_tokens": 925,
+     "thinking_tokens": 344,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 39562,
+     "total_tokens": 45276,
+     "cost_usd": 0.3398225
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2005AJ....129..492H\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-CITED\",\"reason\":\"The paper's own Keck/HIRES spectra cover only atomic lines (K I, Ca I], Rb I, Fe I, Ti I, Hα); molecules (ScO, TiO, VO, OH and H2O masers) are mentioned only as results from earlier work.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 3.1\",\"quote\":\"Narrow band heads of ScO (Wallerstein in Hyland et al 1969 and Herbig 1974), and band heads of TiO and VO, plus lines of Fe I, Ti I and Cr I (Wallerstein 1986) are also in emission.\"}},\"targets\":[],\"paper_notes\":\"This paper presents Keck/HIRES long-slit optical spectra of the ejecta of the red supergiant VY CMa, analysing the kinematics of atomic emission and absorption lines (K I, Ca I], Rb I, Fe I, Ti I, Ca II, Hα). No molecular lines are measured: ScO, TiO and VO bands and the OH/H2O masers are only cited from earlier work, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2005AJ....129..492H",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-CITED",
+   "reason": "The paper's own Keck/HIRES spectra cover only atomic lines (K I, Ca I], Rb I, Fe I, Ti I, Hα); molecules (ScO, TiO, VO, OH and H2O masers) are mentioned only as results from earlier work.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3.1",
+    "quote": "Narrow band heads of ScO (Wallerstein in Hyland et al 1969 and Herbig 1974), and band heads of TiO and VO, plus lines of Fe I, Ti I and Cr I (Wallerstein 1986) are also in emission."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [],
+  "paper_notes": "This paper presents Keck/HIRES long-slit optical spectra of the ejecta of the red supergiant VY CMa, analysing the kinematics of atomic emission and absorption lines (K I, Ca I], Rb I, Fe I, Ti I, Ca II, Hα). No molecular lines are measured: ScO, TiO and VO bands and the OH/H2O masers are only cited from earlier work, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2005,
+ "audit_summary": {}
+}

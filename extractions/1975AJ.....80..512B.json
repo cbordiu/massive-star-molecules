@@ -1,0 +1,3056 @@
+{
+ "bibcode": "1975AJ.....80..512B",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 11793,
+    "sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b"
+   }
+  },
+  "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+  "started": "2026-12-14T15:44:00+00:00",
+  "finished": "2026-12-14T15:46:02+00:00",
+  "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052",
+  "usage": {
+   "input_tokens": 15503,
+   "output_tokens": 7952,
+   "thinking_tokens": 1303,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 15501,
+   "total_tokens": 23455,
+   "cost_usd": 0.28439180000000003
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T15:44:55+00:00",
+    "seconds": 55.0,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052",
+    "usage": {
+     "input_tokens": 15503,
+     "output_tokens": 7952,
+     "thinking_tokens": 1303,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 15501,
+     "total_tokens": 23455,
+     "cost_usd": 0.28439180000000003
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "77fc8e5b40fdbb9a29c534c21d479c4959cf4e2153a6be8c71d9215f17f5016d",
+   "notes": "Added the stated ~0.5 Jy (5 rms) OH 1612 MHz upper limit to all named non-detected stars except HS Cas, which already had it, and added S Per's spectral type (M3e Ia, Buscombe) and the Buscombe-based 2.3 kpc distance.",
+   "added": [
+    "quantity MZ Cas OH integrated_intensity=0.5",
+    "quantity AZ Cas OH integrated_intensity=0.5",
+    "quantity WX Cas OH integrated_intensity=0.5",
+    "quantity XX Per OH integrated_intensity=0.5",
+    "quantity KK Per OH integrated_intensity=0.5",
+    "quantity BU Per OH integrated_intensity=0.5",
+    "quantity AD Per OH integrated_intensity=0.5",
+    "quantity RS Per OH integrated_intensity=0.5",
+    "quantity GP Cas OH integrated_intensity=0.5",
+    "quantity YZ Per OH integrated_intensity=0.5",
+    "quantity W Per OH integrated_intensity=0.5",
+    "quantity CE Tau OH integrated_intensity=0.5",
+    "quantity « Ori OH integrated_intensity=0.5",
+    "quantity TV Gem OH integrated_intensity=0.5",
+    "quantity FR Set OH integrated_intensity=0.5",
+    "quantity Y Lyn OH integrated_intensity=0.5",
+    "quantity UY Set OH integrated_intensity=0.5",
+    "quantity XY Lyr OH integrated_intensity=0.5",
+    "quantity UW Aql OH integrated_intensity=0.5",
+    "quantity V492 Aql OH integrated_intensity=0.5",
+    "quantity V717 Cyg OH integrated_intensity=0.5",
+    "quantity KY Cyg OH integrated_intensity=0.5",
+    "quantity RW Cyg OH integrated_intensity=0.5",
+    "quantity Z Mic OH integrated_intensity=0.5",
+    "quantity AZ Cyg OH integrated_intensity=0.5",
+    "quantity fx Cep OH integrated_intensity=0.5",
+    "quantity SW Cep OH integrated_intensity=0.5",
+    "quantity VV Cep OH integrated_intensity=0.5",
+    "quantity AZ Cep OH integrated_intensity=0.5",
+    "quantity ST Cep OH integrated_intensity=0.5",
+    "quantity V358 Cas OH integrated_intensity=0.5",
+    "quantity ULac OH integrated_intensity=0.5",
+    "quantity TZ Cas OH integrated_intensity=0.5",
+    "parameter S Per spectral_type=M3e Ia"
+   ],
+   "attempts": [
+    {
+     "at": "2026-12-14T15:46:02+00:00",
+     "seconds": 67.6,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "172ba1b5-0e98-4aaf-90d3-8eab93d1c54b",
+     "usage": {
+      "input_tokens": 29273,
+      "output_tokens": 10055,
+      "thinking_tokens": 658,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 29271,
+      "total_tokens": 39328,
+      "cost_usd": 0.437698
+     },
+     "events": {},
+     "models": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "1975AJ.....80..512B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own NRAO 300-ft OH 1612 MHz maser survey of 66 M supergiants, with a new detection in S Per and non-detections in the rest.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   }
+  },
+  "targets": [
+   "S Per",
+   "HS Cas",
+   "MZ Cas",
+   "AZ Cas",
+   "WX Cas",
+   "XX Per",
+   "KK Per",
+   "BU Per",
+   "AD Per",
+   "RS Per",
+   "GP Cas",
+   "YZ Per",
+   "W Per",
+   "CE Tau",
+   "« Ori",
+   "TV Gem",
+   "FR Set",
+   "Y Lyn",
+   "UY Set",
+   "XY Lyr",
+   "UW Aql",
+   "V492 Aql",
+   "V717 Cyg",
+   "KY Cyg",
+   "RW Cyg",
+   "Z Mic",
+   "AZ Cyg",
+   "fx Cep",
+   "SW Cep",
+   "VV Cep",
+   "AZ Cep",
+   "ST Cep",
+   "V358 Cas",
+   "ULac",
+   "TZ Cas"
+  ],
+  "paper_notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "HS Cas",
+     "MZ Cas",
+     "AZ Cas",
+     "WX Cas",
+     "XX Per",
+     "KK Per",
+     "BU Per",
+     "AD Per",
+     "RS Per",
+     "GP Cas",
+     "YZ Per",
+     "W Per",
+     "CE Tau",
+     "« Ori",
+     "TV Gem",
+     "FR Set",
+     "Y Lyn",
+     "UY Set",
+     "XY Lyr",
+     "UW Aql",
+     "V492 Aql",
+     "V717 Cyg",
+     "KY Cyg",
+     "RW Cyg",
+     "Z Mic",
+     "AZ Cyg",
+     "fx Cep",
+     "SW Cep",
+     "VV Cep",
+     "AZ Cep",
+     "ST Cep",
+     "V358 Cas",
+     "ULac",
+     "TZ Cas"
+    ],
+    "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+    "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+    "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. I",
+     "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar shell; two velocity components at -53 and -24 km/s",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "HS Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "MZ Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "AZ Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "WX Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "XX Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "KK Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "BU Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "AD Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "RS Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "GP Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "YZ Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "W Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "CE Tau",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "« Ori",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "TV Gem",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "FR Set",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "Y Lyn",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "UY Set",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "XY Lyr",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "UW Aql",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "V492 Aql",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "V717 Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "KY Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "RW Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "Z Mic",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "AZ Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "fx Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "SW Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "VV Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "AZ Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "ST Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "V358 Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "ULac",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   },
+   {
+    "target": "TZ Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Bidelman 1947",
+    "note": "membership in h and χ Persei association; identical to Buscombe (1973)"
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "adopted",
+    "cited": "Humphreys 1974",
+    "note": "kinematic distance"
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -35,
+    "origin": "adopted",
+    "cited": "",
+    "note": "optical velocity, LSR"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"1975AJ.....80..512B\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reports its own NRAO 300-ft OH 1612 MHz maser survey of 66 M supergiants, with a new detection in S Per and non-detections in the rest.\",\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},\"targets\":[\"S Per\",\"HS Cas\",\"MZ Cas\",\"AZ Cas\",\"WX Cas\",\"XX Per\",\"KK Per\",\"BU Per\",\"AD Per\",\"RS Per\",\"GP Cas\",\"YZ Per\",\"W Per\",\"CE Tau\",\"« Ori\",\"TV Gem\",\"FR Set\",\"Y Lyn\",\"UY Set\",\"XY Lyr\",\"UW Aql\",\"V492 Aql\",\"V717 Cyg\",\"KY Cyg\",\"RW Cyg\",\"Z Mic\",\"AZ Cyg\",\"fx Cep\",\"SW Cep\",\"VV Cep\",\"AZ Cep\",\"ST Cep\",\"V358 Cas\",\"ULac\",\"TZ Cas\"],\"paper_notes\":\"I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.\",\"observations\":[{\"targets\":[\"S Per\",\"HS Cas\",\"MZ Cas\",\"AZ Cas\",\"WX Cas\",\"XX Per\",\"KK Per\",\"BU Per\",\"AD Per\",\"RS Per\",\"GP Cas\",\"YZ Per\",\"W Per\",\"CE Tau\",\"« Ori\",\"TV Gem\",\"FR Set\",\"Y Lyn\",\"UY Set\",\"XY Lyr\",\"UW Aql\",\"V492 Aql\",\"V717 Cyg\",\"KY Cyg\",\"RW Cyg\",\"Z Mic\",\"AZ Cyg\",\"fx Cep\",\"SW Cep\",\"VV Cep\",\"AZ Cep\",\"ST Cep\",\"V358 Cas\",\"ULac\",\"TZ Cas\"],\"facility\":\"NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator\",\"spectral_coverage\":\"OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s\",\"sensitivity\":\"rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution\",\"beam\":\"\",\"evidence\":{\"page\":1,\"location\":\"Sect. I\",\"quote\":\"The effective velocity coverage was about\\n\\n210 km sec -1 and the velocity resolution was 1.46 km\\n\\nsec\\\" 1 (7.88 kHz) at 1612 MHz.\"}}],\"records\":[{\"target\":\"S Per\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"circumstellar shell; two velocity components at -53 and -24 km/s\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":true,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"HS Cas\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[{\"kind\":\"integrated_intensity\",\"value\":\"0.5\",\"error\":\"\",\"limit\":\"upper\",\"unit\":\"Jy (peak flux)\",\"method\":\"5 rms limit stated for most stars\",\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Table I shows the limiting\\n\\nsensitivity is about 0.5 Jy for most of the stars.\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"MZ Cas\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"AZ Cas\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"WX Cas\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"XX Per\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"KK Per\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"BU Per\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"AD Per\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"RS Per\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"GP Cas\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"YZ Per\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"W Per\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"CE Tau\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"« Ori\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"TV Gem\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"FR Set\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"Y Lyn\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"UY Set\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"XY Lyr\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"UW Aql\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"V492 Aql\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"V717 Cyg\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"KY Cyg\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"RW Cyg\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"Z Mic\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"AZ Cyg\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"fx Cep\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"SW Cep\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"VV Cep\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"AZ Cep\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"ST Cep\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"V358 Cas\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"ULac\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}},{\"target\":\"TZ Cas\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"maser\",\"transitions\":[\"1612 MHz\"],\"region\":\"\",\"facility\":\"NRAO 300-ft\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":1,\"location\":\"Sect. II\",\"quote\":\"Only one star, S Per (IRC+60088), was found to\\n\\nhave OH emission.\"}}],\"stellar_parameters\":[{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2.3\",\"unit\":\"kpc\",\"limit\":\"approx\",\"numeric\":2.3,\"origin\":\"adopted\",\"cited\":\"Bidelman 1947\",\"note\":\"membership in h and χ Persei association; identical to Buscombe (1973)\"},{\"target\":\"S Per\",\"param\":\"distance\",\"value\":\"2.5\",\"unit\":\"kpc\",\"limit\":\"none\",\"numeric\":2.5,\"origin\":\"adopted\",\"cited\":\"Humphreys 1974\",\"note\":\"kinematic distance\"},{\"target\":\"S Per\",\"param\":\"systemic_velocity\",\"value\":\"-35\",\"unit\":\"km s-1\",\"limit\":\"none\",\"numeric\":-35,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"optical velocity, LSR\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1975AJ.....80..512B",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reports its own NRAO 300-ft OH 1612 MHz maser survey of 66 M supergiants, with a new detection in S Per and non-detections in the rest.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [
+   "S Per",
+   "HS Cas",
+   "MZ Cas",
+   "AZ Cas",
+   "WX Cas",
+   "XX Per",
+   "KK Per",
+   "BU Per",
+   "AD Per",
+   "RS Per",
+   "GP Cas",
+   "YZ Per",
+   "W Per",
+   "CE Tau",
+   "« Ori",
+   "TV Gem",
+   "FR Set",
+   "Y Lyn",
+   "UY Set",
+   "XY Lyr",
+   "UW Aql",
+   "V492 Aql",
+   "V717 Cyg",
+   "KY Cyg",
+   "RW Cyg",
+   "Z Mic",
+   "AZ Cyg",
+   "fx Cep",
+   "SW Cep",
+   "VV Cep",
+   "AZ Cep",
+   "ST Cep",
+   "V358 Cas",
+   "ULac",
+   "TZ Cas"
+  ],
+  "paper_notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+  "observations": [
+   {
+    "targets": [
+     "S Per",
+     "HS Cas",
+     "MZ Cas",
+     "AZ Cas",
+     "WX Cas",
+     "XX Per",
+     "KK Per",
+     "BU Per",
+     "AD Per",
+     "RS Per",
+     "GP Cas",
+     "YZ Per",
+     "W Per",
+     "CE Tau",
+     "« Ori",
+     "TV Gem",
+     "FR Set",
+     "Y Lyn",
+     "UY Set",
+     "XY Lyr",
+     "UW Aql",
+     "V492 Aql",
+     "V717 Cyg",
+     "KY Cyg",
+     "RW Cyg",
+     "Z Mic",
+     "AZ Cyg",
+     "fx Cep",
+     "SW Cep",
+     "VV Cep",
+     "AZ Cep",
+     "ST Cep",
+     "V358 Cas",
+     "ULac",
+     "TZ Cas"
+    ],
+    "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+    "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+    "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+    "beam": "",
+    "evidence": {
+     "page": 1,
+     "location": "Sect. I",
+     "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 1
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "S Per",
+    "species": "OH",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "circumstellar shell; two velocity components at -53 and -24 km/s",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": true,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "HS Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "MZ Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "AZ Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "WX Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "XX Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "KK Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "BU Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "AD Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "RS Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "GP Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "YZ Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "W Per",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "CE Tau",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "« Ori",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "TV Gem",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "FR Set",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Y Lyn",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "UY Set",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "XY Lyr",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "UW Aql",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V492 Aql",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V717 Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "KY Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "RW Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "Z Mic",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "AZ Cyg",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "fx Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "SW Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "VV Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "AZ Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "ST Cep",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "V358 Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "ULac",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "TZ Cas",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "maser",
+    "transitions": [
+     "1612 MHz"
+    ],
+    "region": "",
+    "facility": "NRAO 300-ft",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "integrated_intensity",
+      "value": "0.5",
+      "error": "",
+      "limit": "upper",
+      "unit": "Jy (peak flux)",
+      "method": "5 rms limit stated for most stars",
+      "evidence": {
+       "page": 1,
+       "location": "Sect. II",
+       "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 1,
+     "location": "Sect. II",
+     "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 1
+     },
+     "values": [
+      {
+       "value": "0.5",
+       "tokens": [
+        "0.5"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.3",
+    "unit": "kpc",
+    "limit": "approx",
+    "numeric": 2.3,
+    "origin": "adopted",
+    "cited": "Bidelman 1947",
+    "note": "membership in h and χ Persei association; identical to Buscombe (1973)",
+    "audit": {
+     "tokens": [
+      "2.3"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "distance",
+    "value": "2.5",
+    "unit": "kpc",
+    "limit": "none",
+    "numeric": 2.5,
+    "origin": "adopted",
+    "cited": "Humphreys 1974",
+    "note": "kinematic distance",
+    "audit": {
+     "tokens": [
+      "2.5"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "systemic_velocity",
+    "value": "-35",
+    "unit": "km s-1",
+    "limit": "none",
+    "numeric": -35,
+    "origin": "adopted",
+    "cited": "",
+    "note": "optical velocity, LSR",
+    "audit": {
+     "tokens": [
+      "35"
+     ],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "M3e Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Buscombe 1973",
+    "note": "MK class from Table I (17th entry, matching S Per position in garbled table)",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 1975,
+ "audit_summary": {
+  "exact": 35
+ }
+}

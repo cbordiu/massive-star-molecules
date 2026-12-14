@@ -1,0 +1,1622 @@
+{
+ "bibcode": "2026ApJ..1012..188T",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 220285,
+    "sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04"
+   }
+  },
+  "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+  "started": "2026-12-14T16:15:47+00:00",
+  "finished": "2026-12-14T16:17:26+00:00",
+  "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2",
+  "usage": {
+   "input_tokens": 85328,
+   "output_tokens": 12795,
+   "thinking_tokens": 2626,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 80539,
+   "total_tokens": 98123,
+   "cost_usd": 0.9089602
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T16:17:17+00:00",
+    "seconds": 89.9,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2",
+    "usage": {
+     "input_tokens": 85328,
+     "output_tokens": 12795,
+     "thinking_tokens": 2626,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 80539,
+     "total_tokens": 98123,
+     "cost_usd": 0.9089602
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "f311bf454e93d4d2bf14d22905656d8d50851653ab4723996121e322d580d091",
+   "notes": "nothing missing",
+   "added": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T16:17:26+00:00",
+     "seconds": 9.2,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "d669b665-5864-4657-ac02-afdbded8eed7",
+     "usage": {
+      "input_tokens": 173065,
+      "output_tokens": 865,
+      "thinking_tokens": 389,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 169756,
+      "total_tokens": 173930,
+      "cost_usd": 1.4568443999999998
+     },
+     "events": {},
+     "models": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2026ApJ..1012..188T\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper reanalyses SiO maser spectra (it measures their FWZI) of 36 red supergiants with detected circumstellar SiO maser emission, mostly from the Nobeyama survey archive and partly from literature spectra.\",\"evidence\":{\"page\":6,\"location\":\"Sect. 2.2.1\",\"quote\":\"In total, we compiled 36 RSGs with detected SiO maser emission. Of these, 22 are members of RSGCs, and 14 are isolated field stars. The list of these RSGs is provided in Table 2.\"}},\"targets\":[\"VY CMa\",\"VX Sgr\",\"NML Cyg\",\"S Per\",\"MY Cep\",\"μ Cep\",\"AH Sco\",\"KY Cyg\",\"IO Per\",\"PZ Cas\",\"UY Sct\",\"V719 Cyg\",\"V386 Cep\",\"W Per\",\"IRC-10414\",\"CD-33 12241\",\"2MASS J16470540-4550367\",\"2MASS J16470309-4552189\",\"2MASS J18544742+0025265\",\"2MASS J20211407+3537165\",\"2MASS J18375629-0652322\",\"2MASS J18375528-0652484\",\"2MASS J18375973-0653494\",\"2MASS J18375090-0653382\",\"2MASS J18375890-0652321\",\"2MASS J18203644-1602589\",\"2MASS J18283530-1056364\",\"2MASS J18285207-1057576\",\"2MASS J18285844-1056069\",\"2MASS J18385699-0606459\",\"2MASS J18390238-0605106\",\"2MASS J18390558-0604265\",\"2MASS J18391961-0600408\",\"2MASS J18392891-0556435\",\"2MASS J18535249+0039313\",\"2MASS J18540749+0039039\"],\"paper_notes\":\"This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.\",\"observations\":[{\"targets\":[\"IRC-10414\",\"2MASS J18544742+0025265\",\"2MASS J20211407+3537165\",\"2MASS J18375629-0652322\",\"2MASS J18375528-0652484\",\"2MASS J18375090-0653382\",\"2MASS J18375890-0652321\",\"2MASS J18203644-1602589\",\"2MASS J18283530-1056364\",\"2MASS J18285207-1057576\",\"2MASS J18285844-1056069\",\"2MASS J18385699-0606459\",\"2MASS J18390238-0605106\",\"2MASS J18390558-0604265\",\"2MASS J18391961-0600408\",\"2MASS J18392891-0556435\",\"2MASS J18535249+0039313\",\"2MASS J18540749+0039039\"],\"facility\":\"Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)\",\"spectral_coverage\":\"SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)\",\"sensitivity\":\"\",\"beam\":\"approximately 40″\",\"evidence\":{\"page\":3,\"location\":\"Sect. 2.1\",\"quote\":\"Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)\"}},{\"targets\":[\"VY CMa\",\"VX Sgr\",\"NML Cyg\",\"S Per\",\"MY Cep\",\"μ Cep\",\"AH Sco\",\"KY Cyg\",\"IO Per\",\"PZ Cas\",\"UY Sct\",\"V719 Cyg\",\"V386 Cep\",\"IRC-10414\"],\"facility\":\"KVN (literature spectra)\",\"spectral_coverage\":\"\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 ).\"}},{\"targets\":[\"W Per\",\"CD-33 12241\",\"2MASS J18375973-0653494\"],\"facility\":\"IRAM 30 m (literature spectra)\",\"spectral_coverage\":\"\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 ).\"}},{\"targets\":[\"2MASS J16470540-4550367\",\"2MASS J16470309-4552189\"],\"facility\":\"ATCA (literature spectra)\",\"spectral_coverage\":\"\",\"sensitivity\":\"\",\"beam\":\"\",\"evidence\":{\"page\":9,\"location\":\"Sect. 4.1\",\"quote\":\"For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 ).\"}}],\"records\":[{\"target\":\"VY CMa\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| VY CMa                  |            110.74301 |             -25.76754 | NGC 2362      | M2.5              | KIM10          |\"}},{\"target\":\"VX Sgr\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| VX Sgr                  |            272.01685 |             -22.22406 | ⋯             | M8.5              | KIM10          |\"}},{\"target\":\"NML Cyg\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| NML Cyg                 |            311.60641 |              40.11652 | ⋯             | M7-M8             | KIM10          |\"}},{\"target\":\"S Per\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| S Per                   |             35.71546 |              58.58651 | ⋯             | M4.5              | KIM10          |\"}},{\"target\":\"MY Cep\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| MY Cep                  |            343.63207 |              60.82749 | NGC 7419      | M7.5              | KIM10          |\"}},{\"target\":\"μ Cep\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| μ Cep                   |            325.87694 |              58.78003 | ⋯             | M1                | KIM10          |\"}},{\"target\":\"AH Sco\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| AH Sco                  |            257.82091 |             -32.32519 | ⋯             | M5                | KIM10          |\"}},{\"target\":\"KY Cyg\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| KY Cyg                  |            306.49189 |              38.35212 | NGC 6913      | M3 Ia             | KIM10          |\"}},{\"target\":\"IO Per\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| IO Per                  |             46.69695 |              55.73316 | ⋯             | M3                | KIM13          |\"}},{\"target\":\"PZ Cas\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| PZ Cas                  |            356.01364 |              61.78950 | ⋯             | M3                | KIM13          |\"}},{\"target\":\"UY Sct\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| UY Sct                  |            276.90222 |             -12.46635 | ⋯             | M3.5              | KIM13          |\"}},{\"target\":\"V719 Cyg\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| V719 Cyg                |            300.91037 |              30.46928 | ⋯             | M4                | KIM13          |\"}},{\"target\":\"V386 Cep\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"KVN\",\"observations\":[1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| V386 Cep                |            343.30137 |              61.28344 | ⋯             | M3                | KIM13          |\"}},{\"target\":\"W Per\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"IRAM 30 m\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| W Per                   |             42.65789 |              56.98341 | ⋯             | M4.5              | VER12          |\"}},{\"target\":\"IRC-10414\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m / KVN\",\"observations\":[0,1],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| IRC-10414               |            275.82461 |             -13.71310 | ⋯             | M7                | IMA99, CHO12   |\"}},{\"target\":\"CD-33 12241\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"IRAM 30 m\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| CD-33 12241             |            264.04216 |             -33.49462 | Trumpler 27   | M0                | VER12          |\"}},{\"target\":\"2MASS J16470540-4550367\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"ATCA\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J16470540-4550367 |            251.77252 |             -45.84352 | Westerlund 1  | M2-M5 Ia          | FOK12          |\"}},{\"target\":\"2MASS J16470309-4552189\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"ATCA\",\"observations\":[3],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J16470309-4552189 |            251.76294 |             -45.87195 | Westerlund 1  | M3                | FOK12          |\"}},{\"target\":\"2MASS J18544742+0025265\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18544742+0025265 |            283.69762 |               0.42404 | ⋯             | M4 I              | DEG04A         |\"}},{\"target\":\"2MASS J20211407+3537165\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J20211407+3537165 |            305.30860 |              35.62125 | ⋯             | M2.5 I            | DEG05          |\"}},{\"target\":\"2MASS J18375629-0652322\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18375629-0652322 |            279.48455 |              -6.87562 | RSGC1         | M3                | NAK06          |\"}},{\"target\":\"2MASS J18375528-0652484\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18375528-0652484 |            279.48034 |              -6.88012 | RSGC1         | M4                | NAK06          |\"}},{\"target\":\"2MASS J18375973-0653494\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[],\"region\":\"inner envelope\",\"facility\":\"IRAM 30 m\",\"observations\":[2],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18375973-0653494 |            279.49892 |              -6.89708 | RSGC1         | M4                | VER12          |\"}},{\"target\":\"2MASS J18375090-0653382\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18375090-0653382 |            279.46209 |              -6.89395 | RSGC1         | M0                | NAK06          |\"}},{\"target\":\"2MASS J18375890-0652321\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18375890-0652321 |            279.49543 |              -6.87559 | RSGC1         | M3                | NAK06          |\"}},{\"target\":\"2MASS J18203644-1602589\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18203644-1602589 |            275.15184 |             -16.04970 | [MCM2005b] 4  | ⋯                 | DEG10A         |\"}},{\"target\":\"2MASS J18283530-1056364\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Fig. 2 caption\",\"quote\":\"2MASS J18283530-1056364 (relatively narrowline RSG), and 2MASS J18390558-0604265 (broad-line RSG), respectively.\"}},{\"target\":\"2MASS J18285207-1057576\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18285207-1057576 |            277.21697 |             -10.96601 | [MCM2005b] 8  | ⋯                 | DEG10A         |\"}},{\"target\":\"2MASS J18285844-1056069\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18285844-1056069 |            277.24351 |             -10.93526 | [MCM2005b] 8  | ⋯                 | DEG10A         |\"}},{\"target\":\"2MASS J18385699-0606459\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18385699-0606459 |            279.73747 |              -6.11276 | RSGC2         | ⋯                 | DEG10A         |\"}},{\"target\":\"2MASS J18390238-0605106\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18390238-0605106 |            279.75993 |              -6.08628 | RSGC2         | ⋯                 | DEG10A, VER12  |\"}},{\"target\":\"2MASS J18390558-0604265\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":8,\"location\":\"Fig. 2 caption\",\"quote\":\"2MASS J18283530-1056364 (relatively narrowline RSG), and 2MASS J18390558-0604265 (broad-line RSG), respectively.\"}},{\"target\":\"2MASS J18391961-0600408\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18391961-0600408 |            279.83172 |              -6.01134 | RSGC2         | ⋯                 | DEG10A, VER12  |\"}},{\"target\":\"2MASS J18392891-0556435\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18392891-0556435 |            279.87047 |              -5.94542 | RSGC2         | ⋯                 | DEG10A         |\"}},{\"target\":\"2MASS J18535249+0039313\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18535249+0039313 |            283.46872 |               0.65870 | [MCM2005b] 13 | ⋯                 | DEG10A         |\"}},{\"target\":\"2MASS J18540749+0039039\",\"species\":\"SiO\",\"status\":\"detected\",\"emission\":\"maser\",\"transitions\":[\"J = 1-0, v = 1\",\"J = 1-0, v = 2\"],\"region\":\"inner envelope\",\"facility\":\"Nobeyama 45 m\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":5,\"location\":\"Table 2\",\"quote\":\"| 2MASS J18540749+0039039 |            283.53122 |               0.65109 | [MCM2005b] 13 | ⋯                 | DEG10A         |\"}}],\"stellar_parameters\":[{\"target\":\"VY CMa\",\"param\":\"spectral_type\",\"value\":\"M2.5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"VX Sgr\",\"param\":\"spectral_type\",\"value\":\"M8.5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"NML Cyg\",\"param\":\"spectral_type\",\"value\":\"M7-M8\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"S Per\",\"param\":\"spectral_type\",\"value\":\"M4.5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"MY Cep\",\"param\":\"spectral_type\",\"value\":\"M7.5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"μ Cep\",\"param\":\"spectral_type\",\"value\":\"M1\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"AH Sco\",\"param\":\"spectral_type\",\"value\":\"M5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"KY Cyg\",\"param\":\"spectral_type\",\"value\":\"M3 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"IO Per\",\"param\":\"spectral_type\",\"value\":\"M3\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"PZ Cas\",\"param\":\"spectral_type\",\"value\":\"M3\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"UY Sct\",\"param\":\"spectral_type\",\"value\":\"M3.5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"V719 Cyg\",\"param\":\"spectral_type\",\"value\":\"M4\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"V386 Cep\",\"param\":\"spectral_type\",\"value\":\"M3\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"W Per\",\"param\":\"spectral_type\",\"value\":\"M4.5\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"IRC-10414\",\"param\":\"spectral_type\",\"value\":\"M7\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"CD-33 12241\",\"param\":\"spectral_type\",\"value\":\"M0\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"2MASS J16470540-4550367\",\"param\":\"spectral_type\",\"value\":\"M2-M5 Ia\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"2MASS J16470309-4552189\",\"param\":\"spectral_type\",\"value\":\"M3\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"2MASS J18544742+0025265\",\"param\":\"spectral_type\",\"value\":\"M4 I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"2MASS J20211407+3537165\",\"param\":\"spectral_type\",\"value\":\"M2.5 I\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"2MASS J18375629-0652322\",\"param\":\"spectral_type\",\"value\":\"M3\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"2MASS J18375528-0652484\",\"param\":\"spectral_type\",\"value\":\"M4\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"2MASS J18375973-0653494\",\"param\":\"spectral_type\",\"value\":\"M4\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"2MASS J18375090-0653382\",\"param\":\"spectral_type\",\"value\":\"M0\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"},{\"target\":\"2MASS J18375890-0652321\",\"param\":\"spectral_type\",\"value\":\"M3\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"Table 2\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2026ApJ..1012..188T",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper reanalyses SiO maser spectra (it measures their FWZI) of 36 red supergiants with detected circumstellar SiO maser emission, mostly from the Nobeyama survey archive and partly from literature spectra.",
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 2.2.1",
+    "quote": "In total, we compiled 36 RSGs with detected SiO maser emission. Of these, 22 are members of RSGCs, and 14 are isolated field stars. The list of these RSGs is provided in Table 2."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 6
+   }
+  },
+  "targets": [
+   "VY CMa",
+   "VX Sgr",
+   "NML Cyg",
+   "S Per",
+   "MY Cep",
+   "μ Cep",
+   "AH Sco",
+   "KY Cyg",
+   "IO Per",
+   "PZ Cas",
+   "UY Sct",
+   "V719 Cyg",
+   "V386 Cep",
+   "W Per",
+   "IRC-10414",
+   "CD-33 12241",
+   "2MASS J16470540-4550367",
+   "2MASS J16470309-4552189",
+   "2MASS J18544742+0025265",
+   "2MASS J20211407+3537165",
+   "2MASS J18375629-0652322",
+   "2MASS J18375528-0652484",
+   "2MASS J18375973-0653494",
+   "2MASS J18375090-0653382",
+   "2MASS J18375890-0652321",
+   "2MASS J18203644-1602589",
+   "2MASS J18283530-1056364",
+   "2MASS J18285207-1057576",
+   "2MASS J18285844-1056069",
+   "2MASS J18385699-0606459",
+   "2MASS J18390238-0605106",
+   "2MASS J18390558-0604265",
+   "2MASS J18391961-0600408",
+   "2MASS J18392891-0556435",
+   "2MASS J18535249+0039313",
+   "2MASS J18540749+0039039"
+  ],
+  "paper_notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+  "observations": [
+   {
+    "targets": [
+     "IRC-10414",
+     "2MASS J18544742+0025265",
+     "2MASS J20211407+3537165",
+     "2MASS J18375629-0652322",
+     "2MASS J18375528-0652484",
+     "2MASS J18375090-0653382",
+     "2MASS J18375890-0652321",
+     "2MASS J18203644-1602589",
+     "2MASS J18283530-1056364",
+     "2MASS J18285207-1057576",
+     "2MASS J18285844-1056069",
+     "2MASS J18385699-0606459",
+     "2MASS J18390238-0605106",
+     "2MASS J18390558-0604265",
+     "2MASS J18391961-0600408",
+     "2MASS J18392891-0556435",
+     "2MASS J18535249+0039313",
+     "2MASS J18540749+0039039"
+    ],
+    "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+    "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+    "sensitivity": "",
+    "beam": "approximately 40″",
+    "evidence": {
+     "page": 3,
+     "location": "Sect. 2.1",
+     "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 3
+    }
+   },
+   {
+    "targets": [
+     "VY CMa",
+     "VX Sgr",
+     "NML Cyg",
+     "S Per",
+     "MY Cep",
+     "μ Cep",
+     "AH Sco",
+     "KY Cyg",
+     "IO Per",
+     "PZ Cas",
+     "UY Sct",
+     "V719 Cyg",
+     "V386 Cep",
+     "IRC-10414"
+    ],
+    "facility": "KVN (literature spectra)",
+    "spectral_coverage": "",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1",
+     "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 9
+    }
+   },
+   {
+    "targets": [
+     "W Per",
+     "CD-33 12241",
+     "2MASS J18375973-0653494"
+    ],
+    "facility": "IRAM 30 m (literature spectra)",
+    "spectral_coverage": "",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1",
+     "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 9
+    }
+   },
+   {
+    "targets": [
+     "2MASS J16470540-4550367",
+     "2MASS J16470309-4552189"
+    ],
+    "facility": "ATCA (literature spectra)",
+    "spectral_coverage": "",
+    "sensitivity": "",
+    "beam": "",
+    "evidence": {
+     "page": 9,
+     "location": "Sect. 4.1",
+     "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 9
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "VY CMa",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| VY CMa                  |            110.74301 |             -25.76754 | NGC 2362      | M2.5              | KIM10          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| VX Sgr                  |            272.01685 |             -22.22406 | ⋯             | M8.5              | KIM10          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| NML Cyg                 |            311.60641 |              40.11652 | ⋯             | M7-M8             | KIM10          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "S Per",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| S Per                   |             35.71546 |              58.58651 | ⋯             | M4.5              | KIM10          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "MY Cep",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| MY Cep                  |            343.63207 |              60.82749 | NGC 7419      | M7.5              | KIM10          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "μ Cep",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| μ Cep                   |            325.87694 |              58.78003 | ⋯             | M1                | KIM10          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "AH Sco",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| AH Sco                  |            257.82091 |             -32.32519 | ⋯             | M5                | KIM10          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "KY Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| KY Cyg                  |            306.49189 |              38.35212 | NGC 6913      | M3 Ia             | KIM10          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IO Per",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| IO Per                  |             46.69695 |              55.73316 | ⋯             | M3                | KIM13          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "PZ Cas",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| PZ Cas                  |            356.01364 |              61.78950 | ⋯             | M3                | KIM13          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "UY Sct",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| UY Sct                  |            276.90222 |             -12.46635 | ⋯             | M3.5              | KIM13          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V719 Cyg",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| V719 Cyg                |            300.91037 |              30.46928 | ⋯             | M4                | KIM13          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "V386 Cep",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "KVN",
+    "observations": [
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| V386 Cep                |            343.30137 |              61.28344 | ⋯             | M3                | KIM13          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "W Per",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "IRAM 30 m",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| W Per                   |             42.65789 |              56.98341 | ⋯             | M4.5              | VER12          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "IRC-10414",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m / KVN",
+    "observations": [
+     0,
+     1
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| IRC-10414               |            275.82461 |             -13.71310 | ⋯             | M7                | IMA99, CHO12   |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "CD-33 12241",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "IRAM 30 m",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| CD-33 12241             |            264.04216 |             -33.49462 | Trumpler 27   | M0                | VER12          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J16470540-4550367",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "ATCA",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J16470540-4550367 |            251.77252 |             -45.84352 | Westerlund 1  | M2-M5 Ia          | FOK12          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J16470309-4552189",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "ATCA",
+    "observations": [
+     3
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J16470309-4552189 |            251.76294 |             -45.87195 | Westerlund 1  | M3                | FOK12          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18544742+0025265",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18544742+0025265 |            283.69762 |               0.42404 | ⋯             | M4 I              | DEG04A         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J20211407+3537165",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J20211407+3537165 |            305.30860 |              35.62125 | ⋯             | M2.5 I            | DEG05          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18375629-0652322",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18375629-0652322 |            279.48455 |              -6.87562 | RSGC1         | M3                | NAK06          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18375528-0652484",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18375528-0652484 |            279.48034 |              -6.88012 | RSGC1         | M4                | NAK06          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18375973-0653494",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [],
+    "region": "inner envelope",
+    "facility": "IRAM 30 m",
+    "observations": [
+     2
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18375973-0653494 |            279.49892 |              -6.89708 | RSGC1         | M4                | VER12          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18375090-0653382",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18375090-0653382 |            279.46209 |              -6.89395 | RSGC1         | M0                | NAK06          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18375890-0652321",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18375890-0652321 |            279.49543 |              -6.87559 | RSGC1         | M3                | NAK06          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18203644-1602589",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18203644-1602589 |            275.15184 |             -16.04970 | [MCM2005b] 4  | ⋯                 | DEG10A         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18283530-1056364",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Fig. 2 caption",
+     "quote": "2MASS J18283530-1056364 (relatively narrowline RSG), and 2MASS J18390558-0604265 (broad-line RSG), respectively."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18285207-1057576",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18285207-1057576 |            277.21697 |             -10.96601 | [MCM2005b] 8  | ⋯                 | DEG10A         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18285844-1056069",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18285844-1056069 |            277.24351 |             -10.93526 | [MCM2005b] 8  | ⋯                 | DEG10A         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18385699-0606459",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18385699-0606459 |            279.73747 |              -6.11276 | RSGC2         | ⋯                 | DEG10A         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18390238-0605106",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18390238-0605106 |            279.75993 |              -6.08628 | RSGC2         | ⋯                 | DEG10A, VER12  |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18390558-0604265",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 8,
+     "location": "Fig. 2 caption",
+     "quote": "2MASS J18283530-1056364 (relatively narrowline RSG), and 2MASS J18390558-0604265 (broad-line RSG), respectively."
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 8
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18391961-0600408",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18391961-0600408 |            279.83172 |              -6.01134 | RSGC2         | ⋯                 | DEG10A, VER12  |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18392891-0556435",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18392891-0556435 |            279.87047 |              -5.94542 | RSGC2         | ⋯                 | DEG10A         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18535249+0039313",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18535249+0039313 |            283.46872 |               0.65870 | [MCM2005b] 13 | ⋯                 | DEG10A         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   },
+   {
+    "target": "2MASS J18540749+0039039",
+    "species": "SiO",
+    "status": "detected",
+    "emission": "maser",
+    "transitions": [
+     "J = 1-0, v = 1",
+     "J = 1-0, v = 2"
+    ],
+    "region": "inner envelope",
+    "facility": "Nobeyama 45 m",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 5,
+     "location": "Table 2",
+     "quote": "| 2MASS J18540749+0039039 |            283.53122 |               0.65109 | [MCM2005b] 13 | ⋯                 | DEG10A         |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 5
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "VY CMa",
+    "param": "spectral_type",
+    "value": "M2.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "VX Sgr",
+    "param": "spectral_type",
+    "value": "M8.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NML Cyg",
+    "param": "spectral_type",
+    "value": "M7-M8",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "S Per",
+    "param": "spectral_type",
+    "value": "M4.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "MY Cep",
+    "param": "spectral_type",
+    "value": "M7.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "μ Cep",
+    "param": "spectral_type",
+    "value": "M1",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "AH Sco",
+    "param": "spectral_type",
+    "value": "M5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "KY Cyg",
+    "param": "spectral_type",
+    "value": "M3 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IO Per",
+    "param": "spectral_type",
+    "value": "M3",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "PZ Cas",
+    "param": "spectral_type",
+    "value": "M3",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "UY Sct",
+    "param": "spectral_type",
+    "value": "M3.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V719 Cyg",
+    "param": "spectral_type",
+    "value": "M4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "V386 Cep",
+    "param": "spectral_type",
+    "value": "M3",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "W Per",
+    "param": "spectral_type",
+    "value": "M4.5",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRC-10414",
+    "param": "spectral_type",
+    "value": "M7",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "CD-33 12241",
+    "param": "spectral_type",
+    "value": "M0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "2MASS J16470540-4550367",
+    "param": "spectral_type",
+    "value": "M2-M5 Ia",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "2MASS J16470309-4552189",
+    "param": "spectral_type",
+    "value": "M3",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "2MASS J18544742+0025265",
+    "param": "spectral_type",
+    "value": "M4 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "2MASS J20211407+3537165",
+    "param": "spectral_type",
+    "value": "M2.5 I",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "2MASS J18375629-0652322",
+    "param": "spectral_type",
+    "value": "M3",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "2MASS J18375528-0652484",
+    "param": "spectral_type",
+    "value": "M4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "2MASS J18375973-0653494",
+    "param": "spectral_type",
+    "value": "M4",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "2MASS J18375090-0653382",
+    "param": "spectral_type",
+    "value": "M0",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "2MASS J18375890-0652321",
+    "param": "spectral_type",
+    "value": "M3",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "Table 2",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2026,
+ "audit_summary": {
+  "exact": 36
+ }
+}

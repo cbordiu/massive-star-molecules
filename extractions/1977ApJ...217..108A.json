@@ -1,0 +1,83 @@
+{
+ "bibcode": "1977ApJ...217..108A",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "167119be215fc932faa7cf00869b6c1064545cb58eebed7c68a30d6bf87f74f0",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 53143,
+    "sha256": "ca6741845600bc3100f351d234189ddff52d47b7b89531b47f1a53ac51111fca"
+   }
+  },
+  "source_sha256": "ca6741845600bc3100f351d234189ddff52d47b7b89531b47f1a53ac51111fca",
+  "started": "2026-12-14T15:46:51+00:00",
+  "finished": "2026-12-14T15:47:00+00:00",
+  "conversation_id": "d5fdbf40-316d-4afc-8aab-eb178f43f2e6",
+  "usage": {
+   "input_tokens": 33456,
+   "output_tokens": 835,
+   "thinking_tokens": 298,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 28667,
+   "total_tokens": 34291,
+   "cost_usd": 0.2498024
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T15:47:00+00:00",
+    "seconds": 8.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "d5fdbf40-316d-4afc-8aab-eb178f43f2e6",
+    "usage": {
+     "input_tokens": 33456,
+     "output_tokens": 835,
+     "thinking_tokens": 298,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 28667,
+     "total_tokens": 34291,
+     "cost_usd": 0.2498024
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1977ApJ...217..108A\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-TARGET\",\"reason\":\"The paper's OH detections are of type II OH/IR stars that it takes to be late-M giants or Miras. The evolved massive stars in the sample (the WC stars CRL 2104 and 2179, and a possible F supergiant, CRL 2047) have no molecular data that can be read from the text.\",\"evidence\":{\"page\":18,\"location\":\"Sect. V.d\",\"quote\":\"However, it is likely that both are giants, and CRL 1192 = SS Pup is a Mira variable.\"}},\"targets\":[],\"paper_notes\":\"The paper is an infrared, optical and 1612/1667 MHz OH survey of southern AFCRL point sources with the Parkes telescope. It finds 14 new type II OH/IR sources, which it describes as giant or Mira-like late-M stars, and only cites H2O maser results from Haynes et al. No molecular data are reported for the evolved massive stars it identifies (WC stars, a possible F supergiant), so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1977ApJ...217..108A",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-TARGET",
+   "reason": "The paper's OH detections are of type II OH/IR stars that it takes to be late-M giants or Miras. The evolved massive stars in the sample (the WC stars CRL 2104 and 2179, and a possible F supergiant, CRL 2047) have no molecular data that can be read from the text.",
+   "evidence": {
+    "page": 18,
+    "location": "Sect. V.d",
+    "quote": "However, it is likely that both are giants, and CRL 1192 = SS Pup is a Mira variable."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 18
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper is an infrared, optical and 1612/1667 MHz OH survey of southern AFCRL point sources with the Parkes telescope. It finds 14 new type II OH/IR sources, which it describes as giant or Mira-like late-M stars, and only cites H2O maser results from Haynes et al. No molecular data are reported for the evolved massive stars it identifies (WC stars, a possible F supergiant), so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1977,
+ "audit_summary": {}
+}

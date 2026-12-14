@@ -1,5 +1,95 @@
 [
  {
+  "bibcode": "1975AJ.....80..512B",
+  "title": "1612-MHz survey of M supergiants.",
+  "year": 1975,
+  "first_author": "Bowers, P. F.",
+  "second_author": null,
+  "n_authors": 1,
+  "journal": "The Astronomical Journal",
+  "volume": "80",
+  "page": "512",
+  "doi": "10.1086/111773",
+  "arxiv": null,
+  "citations": 13,
+  "stars": [
+   "s-per",
+   "hs-cas",
+   "mz-cas",
+   "az-cas",
+   "wx-cas",
+   "xx-per",
+   "kk-per",
+   "bu-per",
+   "ad-per",
+   "rs-per",
+   "gp-cas",
+   "yz-per",
+   "w-per",
+   "119-tau",
+   "ori",
+   "tv-gem",
+   "fr-set",
+   "y-lyn",
+   "uy-set",
+   "xy-lyr",
+   "uw-aql",
+   "v492-aql",
+   "v717-cyg",
+   "ky-cyg",
+   "rw-cyg",
+   "z-mic",
+   "az-cyg",
+   "fx-cep",
+   "sw-cep",
+   "vv-cep",
+   "az-cep",
+   "st-cep",
+   "v358-cas",
+   "ulac",
+   "tz-cas"
+  ],
+  "target_ids": {
+   "S Per": "s-per",
+   "HS Cas": "hs-cas",
+   "MZ Cas": "mz-cas",
+   "AZ Cas": "az-cas",
+   "WX Cas": "wx-cas",
+   "XX Per": "xx-per",
+   "KK Per": "kk-per",
+   "BU Per": "bu-per",
+   "AD Per": "ad-per",
+   "RS Per": "rs-per",
+   "GP Cas": "gp-cas",
+   "YZ Per": "yz-per",
+   "W Per": "w-per",
+   "CE Tau": "119-tau",
+   "« Ori": "ori",
+   "TV Gem": "tv-gem",
+   "FR Set": "fr-set",
+   "Y Lyn": "y-lyn",
+   "UY Set": "uy-set",
+   "XY Lyr": "xy-lyr",
+   "UW Aql": "uw-aql",
+   "V492 Aql": "v492-aql",
+   "V717 Cyg": "v717-cyg",
+   "KY Cyg": "ky-cyg",
+   "RW Cyg": "rw-cyg",
+   "Z Mic": "z-mic",
+   "AZ Cyg": "az-cyg",
+   "fx Cep": "fx-cep",
+   "SW Cep": "sw-cep",
+   "VV Cep": "vv-cep",
+   "AZ Cep": "az-cep",
+   "ST Cep": "st-cep",
+   "V358 Cas": "v358-cas",
+   "ULac": "ulac",
+   "TZ Cas": "tz-cas"
+  },
+  "search_year": 1975,
+  "control": false
+ },
+ {
   "bibcode": "1975ApJ...196L..35R",
   "title": "Very long baseline interferometric observations of OH/IR stars.",
   "year": 1975,
@@ -3934,6 +4024,34 @@
   "control": false
  },
  {
+  "bibcode": "2004NewA....9..545H",
+  "title": "Searching for radiative pumping lines of OH masers: II. The 53.3 μm absorption line towards 1612 MHz OH maser sources",
+  "year": 2004,
+  "first_author": "He, J. H.",
+  "second_author": "Chen, P. S.",
+  "n_authors": 2,
+  "journal": "New Astronomy",
+  "volume": "9",
+  "page": "545",
+  "doi": "10.1016/j.newast.2004.03.002",
+  "arxiv": "astro-ph/0406649",
+  "citations": 17,
+  "stars": [
+   "vy-cma",
+   "nmlcyg",
+   "irc-+10420",
+   "mr-22"
+  ],
+  "target_ids": {
+   "IRAS 07209-2540": "vy-cma",
+   "NMLCyg": "nmlcyg",
+   "IRAS 19244+1115": "irc-+10420",
+   "IRAS 10197-5750": "mr-22"
+  },
+  "search_year": 2004,
+  "control": false
+ },
+ {
   "bibcode": "2004PASJ...56..475S",
   "title": "First mm-VLBI Observations between the TRAO 14-m and the NRO 45-m Telescopes: Observations of 86 GHz SiO Masers in VY Canis Majoris",
   "year": 2004,
@@ -3953,6 +4071,32 @@
    "VY CMa": "vy-cma"
   },
   "search_year": 2004,
+  "control": false
+ },
+ {
+  "bibcode": "2005A&A...434..201H",
+  "title": "Search for radiative pumping lines of OH masers. I. The 34.6 m absorption line towards 1612 MHz OH maser sources",
+  "year": 2005,
+  "first_author": "He, J. H.",
+  "second_author": "Szczerba, R.",
+  "n_authors": 4,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "434",
+  "page": "201",
+  "doi": "10.1051/0004-6361:20040569",
+  "arxiv": "astro-ph/0412707",
+  "citations": 15,
+  "stars": [
+   "nml-cyg",
+   "irc-+10420",
+   "vy-cma"
+  ],
+  "target_ids": {
+   "NML Cyg": "nml-cyg",
+   "IRAS19244+1115": "irc-+10420",
+   "IRAS07209-2540": "vy-cma"
+  },
+  "search_year": 2005,
   "control": false
  },
  {
@@ -4496,6 +4640,28 @@
   "control": false
  },
  {
+  "bibcode": "2006ApJS..163..173G",
+  "title": "Eta Carinae across the 2003.5 Minimum: The Character and Variability of the Ejecta Absorption in the Near-Ultraviolet",
+  "year": 2006,
+  "first_author": "Gull, T. R.",
+  "second_author": "Kober, G. Vieira",
+  "n_authors": 3,
+  "journal": "The Astrophysical Journal Supplement Series",
+  "volume": "163",
+  "page": "173",
+  "doi": "10.1086/500113",
+  "arxiv": null,
+  "citations": 33,
+  "stars": [
+   "eta-car"
+  ],
+  "target_ids": {
+   "Eta Carinae": "eta-car"
+  },
+  "search_year": 2006,
+  "control": false
+ },
+ {
   "bibcode": "2006ApJS..165..360K",
   "title": "Time Monitoring Observations of SiO J = 2-1 and J = 3-2 Maser Emission toward Late-Type Stars",
   "year": 2006,
@@ -4621,7 +4787,7 @@
   "page": "L29",
   "doi": "10.1086/521361",
   "arxiv": null,
-  "citations": 151,
+  "citations": 152,
   "stars": [
    "vy-cma"
   ],
@@ -4821,7 +4987,7 @@
   "page": "1055",
   "doi": "10.1051/0004-6361:200810036",
   "arxiv": "0806.3557",
-  "citations": 114,
+  "citations": 113,
   "stars": [
    "pmmr-41",
    "sv-hv-2084",
@@ -4937,7 +5103,7 @@
   "page": "618",
   "doi": "10.1086/589135",
   "arxiv": null,
-  "citations": 105,
+  "citations": 106,
   "stars": [
    "vy-cma"
   ],
@@ -5135,7 +5301,7 @@
   "page": "3558",
   "doi": "10.1088/0004-6256/137/3/3558",
   "arxiv": "0811.3037",
-  "citations": 183,
+  "citations": 184,
   "stars": [
    "alf-ori",
    "vy-cma"
@@ -7356,6 +7522,28 @@
   "control": false
  },
  {
+  "bibcode": "2015A&A...580A..36D",
+  "title": "ALMA observations of TiO<SUB>2</SUB> around VY Canis Majoris",
+  "year": 2015,
+  "first_author": "De Beck, E.",
+  "second_author": "Vlemmings, W.",
+  "n_authors": 10,
+  "journal": "Astronomy and Astrophysics",
+  "volume": "580",
+  "page": "A36",
+  "doi": "10.1051/0004-6361/201525990",
+  "arxiv": "1506.00818",
+  "citations": 36,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2015,
+  "control": false
+ },
+ {
   "bibcode": "2015AJ....149...13M",
   "title": "Evidence of the Evolved Nature of the B[e] Star MWC 137",
   "year": 2015,
@@ -7691,7 +7879,7 @@
   "page": "A9",
   "doi": "10.1051/0004-6361/201629349",
   "arxiv": "1610.01927",
-  "citations": 23,
+  "citations": 24,
   "stars": [
    "hd-119796"
   ],
@@ -7858,6 +8046,30 @@
   "control": false
  },
  {
+  "bibcode": "2017MNRAS.465..403G",
+  "title": "The wind speeds, dust content, and mass-loss rates of evolved AGB and RSG stars at varying metallicity",
+  "year": 2017,
+  "first_author": "Goldman, Steven R.",
+  "second_author": "van Loon, Jacco Th.",
+  "n_authors": 11,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "465",
+  "page": "403",
+  "doi": "10.1093/mnras/stw2708",
+  "arxiv": "1610.05761",
+  "citations": 179,
+  "stars": [
+   "woh-g-64",
+   "oh-279-6-32-6"
+  ],
+  "target_ids": {
+   "IRAS 04553-6825": "woh-g-64",
+   "IRAS 05280-6910": "oh-279-6-32-6"
+  },
+  "search_year": 2017,
+  "control": false
+ },
+ {
   "bibcode": "2017MNRAS.468.2416M",
   "title": "Search for polycyclic aromatic hydrocarbons in the outflows from dust-producing Wolf-Rayet stars",
   "year": 2017,
@@ -7869,7 +8081,7 @@
   "page": "2416",
   "doi": "10.1093/mnras/stx563",
   "arxiv": "1703.01236",
-  "citations": 20,
+  "citations": 21,
   "stars": [
    "wr-48a",
    "wr-98a",
@@ -8135,6 +8347,40 @@
   ],
   "target_ids": {
    "αOri": "alf-ori"
+  },
+  "search_year": 2018,
+  "control": false
+ },
+ {
+  "bibcode": "2018MNRAS.473.3835G",
+  "title": "A dearth of OH/IR stars in the Small Magellanic Cloud",
+  "year": 2018,
+  "first_author": "Goldman, Steven R.",
+  "second_author": "van Loon, Jacco Th.",
+  "n_authors": 10,
+  "journal": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "473",
+  "page": "3835",
+  "doi": "10.1093/mnras/stx2601",
+  "arxiv": "1710.02184",
+  "citations": 21,
+  "stars": [
+   "iras-f00486-7308",
+   "sv-hv-11417",
+   "sv-hv-12956",
+   "ngc-371-le-29",
+   "sv-hv-12149",
+   "bmb-b-75",
+   "ogle-j004631-61-732846-0"
+  ],
+  "target_ids": {
+   "IRAS F00486-7308": "iras-f00486-7308",
+   "IRAS 00591-7307": "sv-hv-11417",
+   "IRAS 01074-7140": "sv-hv-12956",
+   "OGLE SMC-LPV-15504": "ngc-371-le-29",
+   "HV 12149": "sv-hv-12149",
+   "BMB-B75": "bmb-b-75",
+   "MSX SMC 018": "ogle-j004631-61-732846-0"
   },
   "search_year": 2018,
   "control": false
@@ -9736,6 +9982,120 @@
   "control": false
  },
  {
+  "bibcode": "2026ApJ..1012..188T",
+  "title": "SiO Maser Line-width Diagnostics of Asymptotic Giant Branch Stars and Red Supergiants: The Red Supergiant-adjacent Region in the FWZI-Luminosity Plane",
+  "year": 2026,
+  "first_author": "Tao, Qiu-Yu",
+  "second_author": "Nakashima, Jun-ichi",
+  "n_authors": 6,
+  "journal": "The Astrophysical Journal",
+  "volume": "1012",
+  "page": "188",
+  "doi": "10.3847/1538-4357/aeb2dc",
+  "arxiv": null,
+  "citations": 0,
+  "stars": [
+   "vy-cma",
+   "vx-sgr",
+   "nml-cyg",
+   "s-per",
+   "my-cep",
+   "mu-cep",
+   "ah-sco",
+   "ky-cyg",
+   "io-per",
+   "pz-cas",
+   "uy-sct",
+   "v719-cyg",
+   "v386-cep",
+   "w-per",
+   "irc-10414",
+   "cd-33-12241",
+   "2mass-j16470540-4550367",
+   "westerlund-1-w-237",
+   "harochavira-44",
+   "bd+35-4077",
+   "fmr2006-1",
+   "fmr2006-2",
+   "fmr2006-3",
+   "fmr2006-4",
+   "oh-025-284-00-156",
+   "2mass-j18203644-1602589",
+   "iras-18258-1058",
+   "msx6c-g020-6156-00-0476",
+   "msx6c-g020-6545-00-0562",
+   "msx6c-g026-0708-00-0208",
+   "stephenson-2-dfk-1",
+   "stephenson-2-dfk-49",
+   "irc-10447",
+   "msx6c-g026-2800-00-0617",
+   "irc-+00389",
+   "msx6c-g033-8179-00-3008"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "VX Sgr": "vx-sgr",
+   "NML Cyg": "nml-cyg",
+   "S Per": "s-per",
+   "MY Cep": "my-cep",
+   "μ Cep": "mu-cep",
+   "AH Sco": "ah-sco",
+   "KY Cyg": "ky-cyg",
+   "IO Per": "io-per",
+   "PZ Cas": "pz-cas",
+   "UY Sct": "uy-sct",
+   "V719 Cyg": "v719-cyg",
+   "V386 Cep": "v386-cep",
+   "W Per": "w-per",
+   "IRC-10414": "irc-10414",
+   "CD-33 12241": "cd-33-12241",
+   "2MASS J16470540-4550367": "2mass-j16470540-4550367",
+   "2MASS J16470309-4552189": "westerlund-1-w-237",
+   "2MASS J18544742+0025265": "harochavira-44",
+   "2MASS J20211407+3537165": "bd+35-4077",
+   "2MASS J18375629-0652322": "fmr2006-1",
+   "2MASS J18375528-0652484": "fmr2006-2",
+   "2MASS J18375973-0653494": "fmr2006-3",
+   "2MASS J18375090-0653382": "fmr2006-4",
+   "2MASS J18375890-0652321": "oh-025-284-00-156",
+   "2MASS J18203644-1602589": "2mass-j18203644-1602589",
+   "2MASS J18283530-1056364": "iras-18258-1058",
+   "2MASS J18285207-1057576": "msx6c-g020-6156-00-0476",
+   "2MASS J18285844-1056069": "msx6c-g020-6545-00-0562",
+   "2MASS J18385699-0606459": "msx6c-g026-0708-00-0208",
+   "2MASS J18390238-0605106": "stephenson-2-dfk-1",
+   "2MASS J18390558-0604265": "stephenson-2-dfk-49",
+   "2MASS J18391961-0600408": "irc-10447",
+   "2MASS J18392891-0556435": "msx6c-g026-2800-00-0617",
+   "2MASS J18535249+0039313": "irc-+00389",
+   "2MASS J18540749+0039039": "msx6c-g033-8179-00-3008"
+  },
+  "search_year": 2026,
+  "control": false
+ },
+ {
+  "bibcode": "2026ApJ..1012..203R",
+  "title": "Aluminum Chemistry in the Envelope of VY Canis Majoris: An ALMA Perspective",
+  "year": 2026,
+  "first_author": "Ravi, R.",
+  "second_author": "Ziurys, L. M.",
+  "n_authors": 5,
+  "journal": "The Astrophysical Journal",
+  "volume": "1012",
+  "page": "203",
+  "doi": "10.3847/1538-4357/aeb803",
+  "arxiv": null,
+  "citations": 0,
+  "stars": [
+   "vy-cma"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma"
+  },
+  "search_year": 2026,
+  "control": false
+ },
+ {
   "bibcode": "2026MNRAS.546ag012V",
   "title": "A phoenix rises from the ashes: WOH G64 is still a red supergiant, for now",
   "year": 2026,
@@ -9747,7 +10107,7 @@
   "page": "stag012",
   "doi": "10.1093/mnras/stag012",
   "arxiv": "2601.02057",
-  "citations": 11,
+  "citations": 12,
   "stars": [
    "woh-g-64"
   ],

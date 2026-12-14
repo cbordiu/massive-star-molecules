@@ -1,0 +1,622 @@
+{
+ "bibcode": "2004NewA....9..545H",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "5362809bf169a8d17712d3080c630c95bedf4adff561aad91e6bece3e2ab4801",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 84180,
+    "sha256": "377cf7f0420550c11a696eb45580441f4c8b9d6571f44e5f3b1b1dbdd67a48f4"
+   }
+  },
+  "source_sha256": "377cf7f0420550c11a696eb45580441f4c8b9d6571f44e5f3b1b1dbdd67a48f4",
+  "started": "2026-12-14T15:52:43+00:00",
+  "finished": "2026-12-14T15:53:22+00:00",
+  "conversation_id": "216d56ea-088c-4c68-87f6-f7f37b618040",
+  "usage": {
+   "input_tokens": 43376,
+   "output_tokens": 3627,
+   "thinking_tokens": 1198,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 38587,
+   "total_tokens": 47003,
+   "cost_usd": 0.3859771
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T15:53:11+00:00",
+    "seconds": 27.4,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "216d56ea-088c-4c68-87f6-f7f37b618040",
+    "usage": {
+     "input_tokens": 43376,
+     "output_tokens": 3627,
+     "thinking_tokens": 1198,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 38587,
+     "total_tokens": 47003,
+     "cost_usd": 0.3859771
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": {
+   "status": "SUCCESS",
+   "prompt_template_sha256": "466adfb77b70c52697798a02b8fc8f3d7d85f21ab15f475e8dd8ef54881ee4f5",
+   "prompt_sha256": "63ecb3809a8e06b78ece3ba4c5d22d0606d0d1c2ddad908b05a974632166b3a2",
+   "notes": "Added the SIMBAD class 'pAGB' for IRAS 19244+1115, which was previously only in a note; no species, records or quantities are missing.",
+   "added": [
+    "parameter IRAS 19244+1115 spectral_type=pAGB"
+   ],
+   "attempts": [
+    {
+     "at": "2026-12-14T15:53:22+00:00",
+     "seconds": 11.1,
+     "ok": true,
+     "reason": null,
+     "conversation_id": "70bd74a5-6fd7-407a-9810-d0c306ded8a0",
+     "usage": {
+      "input_tokens": 79064,
+      "output_tokens": 1137,
+      "thinking_tokens": 604,
+      "cache_read_tokens": 3307,
+      "cache_write_tokens": 75755,
+      "total_tokens": 80201,
+      "cost_usd": 0.6367740000000001
+     },
+     "events": {},
+     "models": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+     ]
+    }
+   ]
+  }
+ },
+ "first_answer": {
+  "bibcode": "2004NewA....9..545H",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper analyses archival ISO LWS spectra of the 53.3 µm OH absorption line toward OH/IR sources, among them the red supergiants VY CMa (IRAS 07209-2540), NML Cyg and IRAS 19244+1115.",
+   "evidence": {
+    "page": 23,
+    "location": "Sect. 5",
+    "quote": "among the three 'RaBe' type sources, IRAS 07209-2540 and NMLCyg are well known red supergiants (RSGs) while IRAS 03507+1115 is a well studied nearby low mass evolved star"
+   }
+  },
+  "targets": [
+   "IRAS 07209-2540",
+   "NMLCyg",
+   "IRAS 19244+1115",
+   "IRAS 10197-5750"
+  ],
+  "paper_notes": "The paper reanalyses archival ISO LWS spectra of the 53.3 µm OH pumping absorption line toward 47 galactic OH/IR sources. OH records were extracted for the RSGs VY CMa and NML Cyg (detected), for IRAS 19244+1115 (tentative), and for IRAS 10197-5750, which the paper classes as a Wolf-Rayet star and in which the line was probably not detected. The OH 1612 MHz maser fluxes and the 34.6 µm data are cited from other works and were not extracted; the derived pump rates are given as 'other' quantities.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 07209-2540",
+     "NMLCyg",
+     "IRAS 19244+1115",
+     "IRAS 10197-5750"
+    ],
+    "facility": "ISO LWS (LWS01/02/04 modes)",
+    "spectral_coverage": "43 ∼ 196.7µm (53.3µm region analysed)",
+    "sensitivity": "",
+    "beam": "about 80''",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "corresponding to raster scanning of the full working wavelength range (43 ∼ 196.7µm) or individual small line ranges"
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS 07209-2540",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+    ],
+    "region": "circumstellar OH maser shell",
+    "facility": "ISO LWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.079",
+      "error": "",
+      "limit": "none",
+      "unit": "OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)",
+      "method": "integrated OH 1612 MHz maser flux from literature",
+      "evidence": {
+       "page": 30,
+       "location": "Table 4",
+       "quote": "| 07209 - 2540 |               3.96 |           19.4 | -17.6              | (970 + 781)      | 0.079                   | tL-H(fig)               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Table 3",
+     "quote": "| 07209 - 2540     | RSG         | E     | RaBe      | A       | 19          |"
+    }
+   },
+   {
+    "target": "NMLCyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+    ],
+    "region": "circumstellar OH maser shell",
+    "facility": "ISO LWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.041",
+      "error": "",
+      "limit": "none",
+      "unit": "OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)",
+      "method": "integrated OH 1612 MHz maser flux from private communication",
+      "evidence": {
+       "page": 30,
+       "location": "Table 4",
+       "quote": "| NMLCyg       |              -2.08 |          -16.5 | -11.5              | (1130 + 24)      | 0.041                   | priv(fig)               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Table 3",
+     "quote": "| NMLCyg ---       | RSG         | --    | RaBe      | A       | 19          |"
+    }
+   },
+   {
+    "target": "IRAS 19244+1115",
+    "species": "OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+    ],
+    "region": "circumstellar OH maser shell",
+    "facility": "ISO LWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.054",
+      "error": "",
+      "limit": "none",
+      "unit": "OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)",
+      "method": "integrated OH 1612 MHz maser flux from Sylvester et al. 1997",
+      "evidence": {
+       "page": 30,
+       "location": "Table 4",
+       "quote": "| 19244 + 1115 |              -1.12 |          -10.5 | -8.10              | 662              | 0.054                   | SYL97                   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Table 3",
+     "quote": "| 19244 + 1115     | pAGB        | E     | Asymm(t)  | A       | 22          |"
+    }
+   },
+   {
+    "target": "IRAS 10197-5750",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+    ],
+    "region": "",
+    "facility": "ISO LWS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Table 3",
+     "quote": "| 10197 - 5750     | WR*         | H     | U2        | U       | 28          |"
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 07209-2540",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Neufeld et al. 1999",
+    "note": "= VY CMa"
+   },
+   {
+    "target": "NMLCyg",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Justtanont et al. 1996",
+    "note": ""
+   },
+   {
+    "target": "IRAS 19244+1115",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "called an RSG in the text; SIMBAD class in the tables is pAGB"
+   },
+   {
+    "target": "IRAS 10197-5750",
+    "param": "spectral_type",
+    "value": "WR*",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SIMBAD object class"
+   }
+  ]
+ },
+ "raw_response": "{\"bibcode\":\"2004NewA....9..545H\",\"eligibility\":{\"decision\":\"include\",\"code\":\"IN\",\"reason\":\"The paper analyses archival ISO LWS spectra of the 53.3 µm OH absorption line toward OH/IR sources, among them the red supergiants VY CMa (IRAS 07209-2540), NML Cyg and IRAS 19244+1115.\",\"evidence\":{\"page\":23,\"location\":\"Sect. 5\",\"quote\":\"among the three 'RaBe' type sources, IRAS 07209-2540 and NMLCyg are well known red supergiants (RSGs) while IRAS 03507+1115 is a well studied nearby low mass evolved star\"}},\"targets\":[\"IRAS 07209-2540\",\"NMLCyg\",\"IRAS 19244+1115\",\"IRAS 10197-5750\"],\"paper_notes\":\"The paper reanalyses archival ISO LWS spectra of the 53.3 µm OH pumping absorption line toward 47 galactic OH/IR sources. OH records were extracted for the RSGs VY CMa and NML Cyg (detected), for IRAS 19244+1115 (tentative), and for IRAS 10197-5750, which the paper classes as a Wolf-Rayet star and in which the line was probably not detected. The OH 1612 MHz maser fluxes and the 34.6 µm data are cited from other works and were not extracted; the derived pump rates are given as 'other' quantities.\",\"observations\":[{\"targets\":[\"IRAS 07209-2540\",\"NMLCyg\",\"IRAS 19244+1115\",\"IRAS 10197-5750\"],\"facility\":\"ISO LWS (LWS01/02/04 modes)\",\"spectral_coverage\":\"43 ∼ 196.7µm (53.3µm region analysed)\",\"sensitivity\":\"\",\"beam\":\"about 80''\",\"evidence\":{\"page\":4,\"location\":\"Sect. 2\",\"quote\":\"corresponding to raster scanning of the full working wavelength range (43 ∼ 196.7µm) or individual small line ranges\"}}],\"records\":[{\"target\":\"IRAS 07209-2540\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))\"],\"region\":\"circumstellar OH maser shell\",\"facility\":\"ISO LWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.079\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)\",\"method\":\"integrated OH 1612 MHz maser flux from literature\",\"evidence\":{\"page\":30,\"location\":\"Table 4\",\"quote\":\"| 07209 - 2540 |               3.96 |           19.4 | -17.6              | (970 + 781)      | 0.079                   | tL-H(fig)               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":26,\"location\":\"Table 3\",\"quote\":\"| 07209 - 2540     | RSG         | E     | RaBe      | A       | 19          |\"}},{\"target\":\"NMLCyg\",\"species\":\"OH\",\"status\":\"detected\",\"emission\":\"thermal\",\"transitions\":[\"53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))\"],\"region\":\"circumstellar OH maser shell\",\"facility\":\"ISO LWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.041\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)\",\"method\":\"integrated OH 1612 MHz maser flux from private communication\",\"evidence\":{\"page\":30,\"location\":\"Table 4\",\"quote\":\"| NMLCyg       |              -2.08 |          -16.5 | -11.5              | (1130 + 24)      | 0.041                   | priv(fig)               |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":26,\"location\":\"Table 3\",\"quote\":\"| NMLCyg ---       | RSG         | --    | RaBe      | A       | 19          |\"}},{\"target\":\"IRAS 19244+1115\",\"species\":\"OH\",\"status\":\"tentative\",\"emission\":\"thermal\",\"transitions\":[\"53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))\"],\"region\":\"circumstellar OH maser shell\",\"facility\":\"ISO LWS\",\"observations\":[0],\"quantities\":[{\"kind\":\"other\",\"value\":\"0.054\",\"error\":\"\",\"limit\":\"none\",\"unit\":\"OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)\",\"method\":\"integrated OH 1612 MHz maser flux from Sylvester et al. 1997\",\"evidence\":{\"page\":30,\"location\":\"Table 4\",\"quote\":\"| 19244 + 1115 |              -1.12 |          -10.5 | -8.10              | 662              | 0.054                   | SYL97                   |\"}}],\"first_detection_claim\":false,\"evidence\":{\"page\":26,\"location\":\"Table 3\",\"quote\":\"| 19244 + 1115     | pAGB        | E     | Asymm(t)  | A       | 22          |\"}},{\"target\":\"IRAS 10197-5750\",\"species\":\"OH\",\"status\":\"not_detected\",\"emission\":\"thermal\",\"transitions\":[\"53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))\"],\"region\":\"\",\"facility\":\"ISO LWS\",\"observations\":[0],\"quantities\":[],\"first_detection_claim\":false,\"evidence\":{\"page\":26,\"location\":\"Table 3\",\"quote\":\"| 10197 - 5750     | WR*         | H     | U2        | U       | 28          |\"}}],\"stellar_parameters\":[{\"target\":\"IRAS 07209-2540\",\"param\":\"spectral_type\",\"value\":\"RSG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Neufeld et al. 1999\",\"note\":\"= VY CMa\"},{\"target\":\"NMLCyg\",\"param\":\"spectral_type\",\"value\":\"RSG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"Justtanont et al. 1996\",\"note\":\"\"},{\"target\":\"IRAS 19244+1115\",\"param\":\"spectral_type\",\"value\":\"RSG\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"called an RSG in the text; SIMBAD class in the tables is pAGB\"},{\"target\":\"IRAS 10197-5750\",\"param\":\"spectral_type\",\"value\":\"WR*\",\"unit\":\"\",\"limit\":\"none\",\"numeric\":null,\"origin\":\"adopted\",\"cited\":\"\",\"note\":\"SIMBAD object class\"}]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2004NewA....9..545H",
+  "eligibility": {
+   "decision": "include",
+   "code": "IN",
+   "reason": "The paper analyses archival ISO LWS spectra of the 53.3 µm OH absorption line toward OH/IR sources, among them the red supergiants VY CMa (IRAS 07209-2540), NML Cyg and IRAS 19244+1115.",
+   "evidence": {
+    "page": 23,
+    "location": "Sect. 5",
+    "quote": "among the three 'RaBe' type sources, IRAS 07209-2540 and NMLCyg are well known red supergiants (RSGs) while IRAS 03507+1115 is a well studied nearby low mass evolved star"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 23
+   }
+  },
+  "targets": [
+   "IRAS 07209-2540",
+   "NMLCyg",
+   "IRAS 19244+1115",
+   "IRAS 10197-5750"
+  ],
+  "paper_notes": "The paper reanalyses archival ISO LWS spectra of the 53.3 µm OH pumping absorption line toward 47 galactic OH/IR sources. OH records were extracted for the RSGs VY CMa and NML Cyg (detected), for IRAS 19244+1115 (tentative), and for IRAS 10197-5750, which the paper classes as a Wolf-Rayet star and in which the line was probably not detected. The OH 1612 MHz maser fluxes and the 34.6 µm data are cited from other works and were not extracted; the derived pump rates are given as 'other' quantities.",
+  "observations": [
+   {
+    "targets": [
+     "IRAS 07209-2540",
+     "NMLCyg",
+     "IRAS 19244+1115",
+     "IRAS 10197-5750"
+    ],
+    "facility": "ISO LWS (LWS01/02/04 modes)",
+    "spectral_coverage": "43 ∼ 196.7µm (53.3µm region analysed)",
+    "sensitivity": "",
+    "beam": "about 80''",
+    "evidence": {
+     "page": 4,
+     "location": "Sect. 2",
+     "quote": "corresponding to raster scanning of the full working wavelength range (43 ∼ 196.7µm) or individual small line ranges"
+    },
+    "audit": {
+     "verdict": "exact",
+     "page": 4
+    }
+   }
+  ],
+  "records": [
+   {
+    "target": "IRAS 07209-2540",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+    ],
+    "region": "circumstellar OH maser shell",
+    "facility": "ISO LWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.079",
+      "error": "",
+      "limit": "none",
+      "unit": "OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)",
+      "method": "integrated OH 1612 MHz maser flux from literature",
+      "evidence": {
+       "page": 30,
+       "location": "Table 4",
+       "quote": "| 07209 - 2540 |               3.96 |           19.4 | -17.6              | (970 + 781)      | 0.079                   | tL-H(fig)               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Table 3",
+     "quote": "| 07209 - 2540     | RSG         | E     | RaBe      | A       | 19          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 26
+     },
+     "values": [
+      {
+       "value": "0.079",
+       "tokens": [
+        "0.079"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 30
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "NMLCyg",
+    "species": "OH",
+    "status": "detected",
+    "emission": "thermal",
+    "transitions": [
+     "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+    ],
+    "region": "circumstellar OH maser shell",
+    "facility": "ISO LWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.041",
+      "error": "",
+      "limit": "none",
+      "unit": "OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)",
+      "method": "integrated OH 1612 MHz maser flux from private communication",
+      "evidence": {
+       "page": 30,
+       "location": "Table 4",
+       "quote": "| NMLCyg       |              -2.08 |          -16.5 | -11.5              | (1130 + 24)      | 0.041                   | priv(fig)               |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Table 3",
+     "quote": "| NMLCyg ---       | RSG         | --    | RaBe      | A       | 19          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 26
+     },
+     "values": [
+      {
+       "value": "0.041",
+       "tokens": [
+        "0.041"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 30
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS 19244+1115",
+    "species": "OH",
+    "status": "tentative",
+    "emission": "thermal",
+    "transitions": [
+     "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+    ],
+    "region": "circumstellar OH maser shell",
+    "facility": "ISO LWS",
+    "observations": [
+     0
+    ],
+    "quantities": [
+     {
+      "kind": "other",
+      "value": "0.054",
+      "error": "",
+      "limit": "none",
+      "unit": "OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)",
+      "method": "integrated OH 1612 MHz maser flux from Sylvester et al. 1997",
+      "evidence": {
+       "page": 30,
+       "location": "Table 4",
+       "quote": "| 19244 + 1115 |              -1.12 |          -10.5 | -8.10              | 662              | 0.054                   | SYL97                   |"
+      }
+     }
+    ],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Table 3",
+     "quote": "| 19244 + 1115     | pAGB        | E     | Asymm(t)  | A       | 22          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 26
+     },
+     "values": [
+      {
+       "value": "0.054",
+       "tokens": [
+        "0.054"
+       ],
+       "quote": {
+        "verdict": "exact",
+        "page": 30
+       },
+       "in_quote": true
+      }
+     ]
+    }
+   },
+   {
+    "target": "IRAS 10197-5750",
+    "species": "OH",
+    "status": "not_detected",
+    "emission": "thermal",
+    "transitions": [
+     "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+    ],
+    "region": "",
+    "facility": "ISO LWS",
+    "observations": [
+     0
+    ],
+    "quantities": [],
+    "first_detection_claim": false,
+    "evidence": {
+     "page": 26,
+     "location": "Table 3",
+     "quote": "| 10197 - 5750     | WR*         | H     | U2        | U       | 28          |"
+    },
+    "audit": {
+     "quote": {
+      "verdict": "exact",
+      "page": 26
+     },
+     "values": []
+    }
+   }
+  ],
+  "stellar_parameters": [
+   {
+    "target": "IRAS 07209-2540",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Neufeld et al. 1999",
+    "note": "= VY CMa",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "NMLCyg",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "Justtanont et al. 1996",
+    "note": "",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 19244+1115",
+    "param": "spectral_type",
+    "value": "RSG",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "called an RSG in the text; SIMBAD class in the tables is pAGB",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 10197-5750",
+    "param": "spectral_type",
+    "value": "WR*",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SIMBAD object class",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   },
+   {
+    "target": "IRAS 19244+1115",
+    "param": "spectral_type",
+    "value": "pAGB",
+    "unit": "",
+    "limit": "none",
+    "numeric": null,
+    "origin": "adopted",
+    "cited": "",
+    "note": "SIMBAD object class listed in Tables 2 and 3 (text calls it an RSG)",
+    "audit": {
+     "tokens": [],
+     "in_paper": true
+    }
+   }
+  ]
+ },
+ "year": 2004,
+ "audit_summary": {
+  "exact": 4
+ }
+}

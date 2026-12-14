@@ -1,0 +1,83 @@
+{
+ "bibcode": "1997AJ....114.2778H",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "971e98c992a8b333fd0be191e5f0d37fa334f25e64fe4871aaa8c40fe5fea130",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 48946,
+    "sha256": "c6495476f9143f27f164bc858638dc7f499b7a669a05a87765e274af9fcfb1d8"
+   }
+  },
+  "source_sha256": "c6495476f9143f27f164bc858638dc7f499b7a669a05a87765e274af9fcfb1d8",
+  "started": "2026-12-14T15:50:11+00:00",
+  "finished": "2026-12-14T15:50:18+00:00",
+  "conversation_id": "192557d3-3ada-43bc-a4a8-043902368671",
+  "usage": {
+   "input_tokens": 29077,
+   "output_tokens": 730,
+   "thinking_tokens": 278,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 24288,
+   "total_tokens": 29807,
+   "cost_usd": 0.21226440000000002
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T15:50:18+00:00",
+    "seconds": 7.2,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "192557d3-3ada-43bc-a4a8-043902368671",
+    "usage": {
+     "input_tokens": 29077,
+     "output_tokens": 730,
+     "thinking_tokens": 278,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 24288,
+     "total_tokens": 29807,
+     "cost_usd": 0.21226440000000002
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"1997AJ....114.2778H\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-CITED\",\"reason\":\"The paper presents only HST optical and infrared continuum imaging and photometry of IRC+10420; its CO and OH maser information is cited from other works.\",\"evidence\":{\"page\":1,\"location\":\"Sect. 1\",\"quote\":\"IRC+10420 is also a strong and unusual OH maser (see\"}},\"targets\":[],\"paper_notes\":\"The paper presents HST WFPC2 optical images, ground-based near- and mid-infrared images, and infrared photometry of the circumstellar ejecta of the yellow hypergiant IRC+10420. Its only molecular information (the CO-based mass-loss rates and outflow velocity, and the OH maser properties) is cited from earlier work, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "1997AJ....114.2778H",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-CITED",
+   "reason": "The paper presents only HST optical and infrared continuum imaging and photometry of IRC+10420; its CO and OH maser information is cited from other works.",
+   "evidence": {
+    "page": 1,
+    "location": "Sect. 1",
+    "quote": "IRC+10420 is also a strong and unusual OH maser (see"
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 1
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper presents HST WFPC2 optical images, ground-based near- and mid-infrared images, and infrared photometry of the circumstellar ejecta of the yellow hypergiant IRC+10420. Its only molecular information (the CO-based mass-loss rates and outflow velocity, and the OH maser properties) is cited from earlier work, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 1997,
+ "audit_summary": {}
+}

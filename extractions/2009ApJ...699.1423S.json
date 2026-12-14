@@ -1,0 +1,83 @@
+{
+ "bibcode": "2009ApJ...699.1423S",
+ "ok": true,
+ "provenance": {
+  "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+  "model": "claude-opus-5-5",
+  "input_mode": "full text inline (Markdown, pdf_to_md.py), no files, tool use rejected",
+  "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+  "prompt_sha256": "b66627e85ad66f88591943d14b0097e5009206a36acf636b3f05ff0ce47f4fb9",
+  "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+  "sources": {
+   "markdown": {
+    "chars": 65651,
+    "sha256": "52041e1bd255836a19267522766aa6c1529db92b69eab94764530aad282899bc"
+   }
+  },
+  "source_sha256": "52041e1bd255836a19267522766aa6c1529db92b69eab94764530aad282899bc",
+  "started": "2026-12-14T15:59:40+00:00",
+  "finished": "2026-12-14T15:59:47+00:00",
+  "conversation_id": "11eec447-1486-45a4-9aac-0dffb5cc612b",
+  "usage": {
+   "input_tokens": 34378,
+   "output_tokens": 833,
+   "thinking_tokens": 274,
+   "cache_read_tokens": 4787,
+   "cache_write_tokens": 29589,
+   "total_tokens": 35211,
+   "cost_usd": 0.2572444
+  },
+  "status": "SUCCESS",
+  "attempts": [
+   {
+    "at": "2026-12-14T15:59:47+00:00",
+    "seconds": 7.7,
+    "ok": true,
+    "reason": null,
+    "conversation_id": "11eec447-1486-45a4-9aac-0dffb5cc612b",
+    "usage": {
+     "input_tokens": 34378,
+     "output_tokens": 833,
+     "thinking_tokens": 274,
+     "cache_read_tokens": 4787,
+     "cache_write_tokens": 29589,
+     "total_tokens": 35211,
+     "cost_usd": 0.2572444
+    },
+    "events": {},
+    "models": [
+     "claude-haiku-5-5",
+     "claude-opus-5-5"
+    ]
+   }
+  ],
+  "completeness": null
+ },
+ "first_answer": null,
+ "raw_response": "{\"bibcode\":\"2009ApJ...699.1423S\",\"eligibility\":{\"decision\":\"exclude\",\"code\":\"EX-CITED\",\"reason\":\"The paper's own data are mid-IR adaptive-optics dust imaging and broadband photometry; the only molecules mentioned are OH, H2O and SiO masers cited from other works.\",\"evidence\":{\"page\":8,\"location\":\"Sect. 4\",\"quote\":\"NML Cyg's mid-IR envelope orientation is similar to the 130◦ - 150◦ position angles observed in the OH (Masheder et al. 1974; Benson & Mutel 1979; Diamond et al. 1984), H2O (Richards et al. 1996), and SiO (Boboltz & Claussen 2004, and private communication) masers.\"}},\"targets\":[],\"paper_notes\":\"The paper presents MMT/AO mid-IR images (8.8, 9.8 and 11.7 µm) and broadband photometry (Spitzer/IRAC, HST, ground-based) of the dusty circumstellar envelope of NML Cyg. Its only molecular information is OH, H2O and SiO maser results cited from other works, so no records were extracted.\",\"observations\":[],\"records\":[],\"stellar_parameters\":[]}",
+ "structured_output_used": true,
+ "extraction": {
+  "bibcode": "2009ApJ...699.1423S",
+  "eligibility": {
+   "decision": "exclude",
+   "code": "EX-CITED",
+   "reason": "The paper's own data are mid-IR adaptive-optics dust imaging and broadband photometry; the only molecules mentioned are OH, H2O and SiO masers cited from other works.",
+   "evidence": {
+    "page": 8,
+    "location": "Sect. 4",
+    "quote": "NML Cyg's mid-IR envelope orientation is similar to the 130◦ - 150◦ position angles observed in the OH (Masheder et al. 1974; Benson & Mutel 1979; Diamond et al. 1984), H2O (Richards et al. 1996), and SiO (Boboltz & Claussen 2004, and private communication) masers."
+   },
+   "audit": {
+    "verdict": "exact",
+    "page": 8
+   }
+  },
+  "targets": [],
+  "paper_notes": "The paper presents MMT/AO mid-IR images (8.8, 9.8 and 11.7 µm) and broadband photometry (Spitzer/IRAC, HST, ground-based) of the dusty circumstellar envelope of NML Cyg. Its only molecular information is OH, H2O and SiO maser results cited from other works, so no records were extracted.",
+  "observations": [],
+  "records": [],
+  "stellar_parameters": []
+ },
+ "year": 2009,
+ "audit_summary": {}
+}
