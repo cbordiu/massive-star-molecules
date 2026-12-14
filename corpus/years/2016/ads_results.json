@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T20:13:08+00:00",
  "counts": {
-  "Q1": 41,
-  "Q2": 13
+  "Q1": 45,
+  "Q2": 14
  },
  "hits": [
   {
@@ -271,6 +271,28 @@
    "q2_stars": [
     "hd-268835"
    ]
+  },
+  {
+   "bibcode": "2016A&A...594A..94M",
+   "title": "Tracing back the evolution of the candidate LBV HD 168625",
+   "year": 2016,
+   "authors": [
+    "Mahy, L.",
+    "Hutsemékers, D.",
+    "Royer, P."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "594",
+   "page": "A94",
+   "doi": "10.1051/0004-6361/201628584",
+   "doctype": "article",
+   "arxiv": "1608.01087",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2016A&A...595A..72M",
@@ -640,6 +662,27 @@
    "phase": 1
   },
   {
+   "bibcode": "2016ApJS..226...15F",
+   "title": "A Multi-wavelength 3D Model of BD+30°3639",
+   "year": 2016,
+   "authors": [
+    "Freeman, M. J.",
+    "Kastner, Joel H."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "226",
+   "page": "15",
+   "doi": "10.3847/0067-0049/226/2/15",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2016AstL...42..393U",
    "title": "Spectroscopic studies of the classical Cepheid ζ Gem: Analysis of the velocity field in the atmosphere and manifestation of the presence of a circumstellar envelope",
    "year": 2016,
@@ -720,6 +763,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.456L..89C",
+   "title": "Polycyclic aromatic hydrocarbons and molecular hydrogen in oxygen-rich planetary nebulae: the case of NGC 6720",
+   "year": 2016,
+   "authors": [
+    "Cox, N. L. J.",
+    "Pilleri, P.",
+    "Berné, O."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "456",
+   "page": "L89",
+   "doi": "10.1093/mnrasl/slv184",
+   "doctype": "article",
+   "arxiv": "1511.08725",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2016MNRAS.457..351Y",
@@ -828,6 +893,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2016MNRAS.459..841M",
+   "title": "Spitzer mid-infrared spectroscopic observations of planetary nebulae",
+   "year": 2016,
+   "authors": [
+    "Mata, H.",
+    "Ramos-Larios, G.",
+    "Guerrero, M. A."
+   ],
+   "n_authors": 10,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "459",
+   "page": "841",
+   "doi": "10.1093/mnras/stw646",
+   "doctype": "article",
+   "arxiv": "1603.06667",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2016MNRAS.459.2992K",
@@ -942,6 +1029,31 @@
    ]
   },
   {
+   "bibcode": "2016MNRAS.463L.122H",
+   "title": "Seeding the Galactic Centre gas stream: gravitational instabilities set the initial conditions for the formation of protocluster clouds",
+   "year": 2016,
+   "authors": [
+    "Henshaw, J. D.",
+    "Longmore, S. N.",
+    "Kruijssen, J. M. D."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "463",
+   "page": "L122",
+   "doi": "10.1093/mnrasl/slw168",
+   "doctype": "article",
+   "arxiv": "1609.01721",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "lam-vel"
+   ]
+  },
+  {
    "bibcode": "2016NewA...45...84H",
    "title": "Properties of massive stars in four clusters of the VVV survey",
    "year": 2016,
@@ -1010,9 +1122,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:18:16+00:00",
+   "counts": {
+    "Q1": 44
+   },
+   "new": {
+    "Q1": 4
+   }
+  }
+ ]
 }

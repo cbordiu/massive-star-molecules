@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:38+00:00",
  "counts": {
-  "Q1": 51,
+  "Q1": 52,
   "Q2": 17
  },
  "hits": [
@@ -480,6 +480,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2022ApJ...928..158B",
+   "title": "Hubble Space Telescope Imaging of Luminous Extragalactic Infrared Transients and Variables from the Spitzer Infrared Intensive Transients Survey",
+   "year": 2022,
+   "authors": [
+    "Bond, Howard E.",
+    "Jencson, Jacob E.",
+    "Whitelock, Patricia A."
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal",
+   "volume": "928",
+   "page": "158",
+   "doi": "10.3847/1538-4357/ac5832",
+   "doctype": "article",
+   "arxiv": "2202.11040",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2022ApJ...928L...8D",
@@ -1344,9 +1366,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:19:41+00:00",
+   "counts": {
+    "Q1": 49
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

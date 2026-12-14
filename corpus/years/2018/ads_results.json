@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:32:56+00:00",
  "counts": {
-  "Q1": 38,
-  "Q2": 17
+  "Q1": 41,
+  "Q2": 18
  },
  "hits": [
   {
@@ -298,6 +298,36 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2018AJ....155..212G",
+   "title": "Searching for Cool Dust. II. Infrared Imaging of The OH/IR Supergiants, NML Cyg, VX Sgr, S Per, and the Normal Red Supergiants RS Per and T Per",
+   "year": 2018,
+   "authors": [
+    "Gordon, Michael S.",
+    "Humphreys, Roberta M.",
+    "Jones, Terry J."
+   ],
+   "n_authors": 9,
+   "pub": "The Astronomical Journal",
+   "volume": "155",
+   "page": "212",
+   "doi": "10.3847/1538-3881/aab961",
+   "doctype": "article",
+   "arxiv": "1708.00018",
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "nml-cyg",
+    "rs-per",
+    "s-per",
+    "t-per",
+    "vx-sgr"
+   ]
   },
   {
    "bibcode": "2018ARep...62...19K",
@@ -651,6 +681,26 @@
    "phase": 1
   },
   {
+   "bibcode": "2018CoSka..48..187V",
+   "title": "Magnetic fields around evolved stars",
+   "year": 2018,
+   "authors": [
+    "Vlemmings, W. H. T."
+   ],
+   "n_authors": 1,
+   "pub": "Contributions of the Astronomical Observatory Skalnate Pleso",
+   "volume": "48",
+   "page": "187",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2018KPCB...34..123G",
    "title": "Actinium Abundance in the Atmospheres of Three Red Supergiants in the Magellanic Clouds",
    "year": 2018,
@@ -670,6 +720,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2018MNRAS.473.3835G",
+   "title": "A dearth of OH/IR stars in the Small Magellanic Cloud",
+   "year": 2018,
+   "authors": [
+    "Goldman, Steven R.",
+    "van Loon, Jacco Th.",
+    "Gómez, José F."
+   ],
+   "n_authors": 10,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "473",
+   "page": "3835",
+   "doi": "10.1093/mnras/stx2601",
+   "doctype": "article",
+   "arxiv": "1710.02184",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2018MNRAS.473.3863L",
@@ -1123,9 +1195,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:18:43+00:00",
+   "counts": {
+    "Q1": 41
+   },
+   "new": {
+    "Q1": 3
+   }
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:07:42+00:00",
  "counts": {
-  "Q1": 23,
+  "Q1": 27,
   "Q2": 22
  },
  "hits": [
@@ -410,6 +410,27 @@
    ]
   },
   {
+   "bibcode": "2004ApJ...607..865A",
+   "title": "Molecular Hydrogen in the Ionized Region of Planetary Nebulae",
+   "year": 2004,
+   "authors": [
+    "Aleman, Isabel",
+    "Gruenwald, Ruth"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "607",
+   "page": "865",
+   "doi": "10.1086/383562",
+   "doctype": "article",
+   "arxiv": "astro-ph/0403189",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2004ApJ...608..480B",
    "title": "Ground-State SiO Maser Emission toward Evolved Stars",
    "year": 2004,
@@ -810,6 +831,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2004MNRAS.355.1132V",
+   "title": "Nebular and stellar properties of a metal-poor HII galaxy at z= 3.36",
+   "year": 2004,
+   "authors": [
+    "Villar-Martín, M.",
+    "Cerviño, M.",
+    "González Delgado, R. M."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "355",
+   "page": "1132",
+   "doi": "10.1111/j.1365-2966.2004.08395.x",
+   "doctype": "article",
+   "arxiv": "astro-ph/0409352",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2004MNRAS.355.1348M",
    "title": "Asymptotic giant branch superwind speed at low metallicity",
    "year": 2004,
@@ -826,12 +869,34 @@
    "doctype": "article",
    "arxiv": "astro-ph/0410120",
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
     "woh-g-64"
    ]
+  },
+  {
+   "bibcode": "2004NewA....9..545H",
+   "title": "Searching for radiative pumping lines of OH masers: II. The 53.3 μm absorption line towards 1612 MHz OH maser sources",
+   "year": 2004,
+   "authors": [
+    "He, J. H.",
+    "Chen, P. S."
+   ],
+   "n_authors": 2,
+   "pub": "New Astronomy",
+   "volume": "9",
+   "page": "545",
+   "doi": "10.1016/j.newast.2004.03.002",
+   "doctype": "article",
+   "arxiv": "astro-ph/0406649",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2004OAP....17..109V",
@@ -947,9 +1012,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:15:45+00:00",
+   "counts": {
+    "Q1": 27
+   },
+   "new": {
+    "Q1": 3
+   }
+  }
+ ]
 }

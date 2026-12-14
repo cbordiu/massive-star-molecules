@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-15T18:27:21+00:00",
  "counts": {
-  "Q1": 18,
-  "Q2": 4
+  "Q1": 20,
+  "Q2": 5
  },
  "hits": [
   {
@@ -191,6 +191,28 @@
    "phase": 1
   },
   {
+   "bibcode": "1991AnPh...16..497P",
+   "title": "Visible and infrared interferometry before and with the VLT",
+   "year": 1991,
+   "authors": [
+    "Perrier, Ch.",
+    "Foy, R.",
+    "Chalabaev, A."
+   ],
+   "n_authors": 3,
+   "pub": "Annales de Physique",
+   "volume": "16",
+   "page": "497",
+   "doi": "10.1051/anphys:01991001604049700",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "1991Ap&SS.176....9G",
    "title": "Planetary Nebula with a Peculiar Spectrum in the Ultraviolet - CN:3-1",
    "year": 1991,
@@ -231,6 +253,31 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1991ApJ...371..607S",
+   "title": "The Interstellar C-H Stretching Band near 3.4 Microns: Constraints on the Composition of Organic Material in the Diffuse Interstellar Medium",
+   "year": 1991,
+   "authors": [
+    "Sandford, S. A.",
+    "Allamandola, L. J.",
+    "Tielens, A. G. G. M."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "371",
+   "page": "607",
+   "doi": "10.1086/169925",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "oh-32-8-0-3"
+   ]
   },
   {
    "bibcode": "1991ApJ...371..621F",
@@ -358,6 +405,26 @@
    "phase": 1
   },
   {
+   "bibcode": "1991ApJ...382..143R",
+   "title": "Cocoon Stars in the Large Magellanic Cloud",
+   "year": 1991,
+   "authors": [
+    "Reid, Neill"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "382",
+   "page": "143",
+   "doi": "10.1086/170703",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "1991ApJ...382..606R",
    "title": "The Temperature of the Circumstellar Envelope of Alpha Orionis",
    "year": 1991,
@@ -465,9 +532,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:13:34+00:00",
+   "counts": {
+    "Q1": 20
+   },
+   "new": {
+    "Q1": 2
+   }
+  }
+ ]
 }

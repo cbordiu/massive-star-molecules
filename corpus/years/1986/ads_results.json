@@ -5,7 +5,7 @@
  "run": "2026-10-16T16:55:18+00:00",
  "counts": {
   "Q1": 11,
-  "Q2": 15
+  "Q2": 17
  },
  "hits": [
   {
@@ -210,6 +210,32 @@
    ]
   },
   {
+   "bibcode": "1986ApJ...302..675E",
+   "title": "Two Supergiants in the Large Magellanic Cloud with Thick Dust Shells",
+   "year": 1986,
+   "authors": [
+    "Elias, J. H.",
+    "Frogel, J. A.",
+    "Schwering, P. B. W."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "302",
+   "page": "675",
+   "doi": "10.1086/164028",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "iras-05346-6949",
+    "woh-g-64"
+   ]
+  },
+  {
    "bibcode": "1986ApJ...302L..23L",
    "title": "New OH Observations of the Supergiant IRC +10420",
    "year": 1986,
@@ -344,6 +370,31 @@
    "phase": 2,
    "q2_stars": [
     "vx-sgr"
+   ]
+  },
+  {
+   "bibcode": "1986ApJ...310L..39J",
+   "title": "Detection of 12 Micron MG i and OH Lines in Stellar Spectra",
+   "year": 1986,
+   "authors": [
+    "Jennings, D. E.",
+    "Deming, D.",
+    "Wiedemann, G. R."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "310",
+   "page": "L39",
+   "doi": "10.1086/184778",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "alf-ori"
    ]
   },
   {
@@ -561,9 +612,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:12:56+00:00",
+   "counts": {
+    "Q1": 11
+   },
+   "new": {
+    "Q1": 0
+   }
+  }
+ ]
 }

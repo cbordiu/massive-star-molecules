@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:48+00:00",
  "counts": {
-  "Q1": 7,
+  "Q1": 9,
   "Q2": 14
  },
  "hits": [
@@ -122,6 +122,28 @@
     "mu-cep",
     "my-cep"
    ]
+  },
+  {
+   "bibcode": "1979Ap&SS..62..451M",
+   "title": "On the Influence of Mass Loss and Convective Overshooting on the Evolution of Massive Stars",
+   "year": 1979,
+   "authors": [
+    "Massevitch, A. G.",
+    "Popova, E. I.",
+    "Tutukov, A. V."
+   ],
+   "n_authors": 4,
+   "pub": "Astrophysics and Space Science",
+   "volume": "62",
+   "page": "451",
+   "doi": "10.1007/BF00645480",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1979ApJ...227..489F",
@@ -375,6 +397,27 @@
    "phase": 1
   },
   {
+   "bibcode": "1979EExSc...3..161K",
+   "title": "The reddest stars in the Two Micron Sky Survey.",
+   "year": 1979,
+   "authors": [
+    "Kleinmann, S. G.",
+    "Payne-Gaposchkin, C."
+   ],
+   "n_authors": 2,
+   "pub": "Earth and Extraterrestrial Sciences",
+   "volume": "3",
+   "page": "161",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "1979MNRAS.186...21M",
    "title": "Narrow-band polarimetry of the Mira variable R Tri and the semi-regular variable µ Cep.",
    "year": 1979,
@@ -444,9 +487,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:11:47+00:00",
+   "counts": {
+    "Q1": 9
+   },
+   "new": {
+    "Q1": 2
+   }
+  }
+ ]
 }

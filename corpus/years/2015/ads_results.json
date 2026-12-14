@@ -4,8 +4,9 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T20:17:26+00:00",
  "counts": {
-  "Q1": 42,
-  "Q2": 19
+  "Q1": 43,
+  "Q2": 19,
+  "known": 1
  },
  "hits": [
   {
@@ -243,6 +244,30 @@
    ]
   },
   {
+   "bibcode": "2015A&A...580A..36D",
+   "title": "ALMA observations of TiO<SUB>2</SUB> around VY Canis Majoris",
+   "year": 2015,
+   "authors": [
+    "De Beck, E.",
+    "Vlemmings, W.",
+    "Muller, S."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "580",
+   "page": "A36",
+   "doi": "10.1051/0004-6361/201525990",
+   "doctype": "article",
+   "arxiv": "1506.00818",
+   "queries": [
+    "known"
+   ],
+   "phase": "known",
+   "query_version": 6,
+   "source": "prototype corpus (archive/prototype-2026-09-30), recall check of 2026-12-14; neither query returns it (protocol v11)",
+   "added": "2026-12-14T14:58:50+00:00"
+  },
+  {
    "bibcode": "2015A&A...580A..50L",
    "title": "A new nonlocal thermodynamical equilibrium radiative transfer method for cool stars. Method and numerical implementation",
    "year": 2015,
@@ -438,6 +463,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2015AJ....149...78P",
+   "title": "Examining the Infrared Variable Star Population Discovered in the Small Magellanic Cloud Using the SAGE-SMC Survey",
+   "year": 2015,
+   "authors": [
+    "Polsdofer, Elizabeth",
+    "Seale, J.",
+    "Sewiło, M."
+   ],
+   "n_authors": 7,
+   "pub": "The Astronomical Journal",
+   "volume": "149",
+   "page": "78",
+   "doi": "10.1088/0004-6256/149/2/78",
+   "doctype": "article",
+   "arxiv": "1501.01591",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2015ApJ...798L..37F",
@@ -1184,9 +1231,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:18:03+00:00",
+   "counts": {
+    "Q1": 42
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

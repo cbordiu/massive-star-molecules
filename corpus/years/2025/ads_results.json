@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:34:21+00:00",
  "counts": {
-  "Q1": 62,
+  "Q1": 66,
   "Q2": 16
  },
  "hits": [
@@ -285,6 +285,27 @@
    ]
   },
   {
+   "bibcode": "2025A&A...698L..20K",
+   "title": "The Peekaboo galaxy: New SALT spectroscopy and implications of archive HST data",
+   "year": 2025,
+   "authors": [
+    "Kniazev, A. Y.",
+    "Pustilnik, S. A."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "698",
+   "page": "L20",
+   "doi": "10.1051/0004-6361/202554911",
+   "doctype": "article",
+   "arxiv": "2505.16006",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2025A&A...700A..20M",
    "title": "Explodability criteria for the neutrino-driven supernova mechanism",
    "year": 2025,
@@ -518,6 +539,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2025A&A...703L..11G",
+   "title": "SDSS-V LVM: Detectability of Wolf-Rayet stars and their He II ionizing flux in low-metallicity environments: I. The weak-lined, early-type WN3 stars in the SMC",
+   "year": 2025,
+   "authors": [
+    "González-Torà, G.",
+    "Sander, A. A. C.",
+    "Egorova, E."
+   ],
+   "n_authors": 21,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "703",
+   "page": "L11",
+   "doi": "10.1051/0004-6361/202557041",
+   "doctype": "article",
+   "arxiv": "2509.04569",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2025A&A...704A..62T",
    "title": "Supergiant GCIRS 22 in the Milky Way nuclear star cluster: Revised alpha abundances",
    "year": 2025,
@@ -714,6 +757,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2025ApJ...979...87M",
+   "title": "Dissecting the Interstellar Media of a Wolf─Rayet Galaxy at z = 2.76",
+   "year": 2025,
+   "authors": [
+    "Morishita, Takahiro",
+    "Stiavelli, Massimo",
+    "Schuldt, Stefan"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "979",
+   "page": "87",
+   "doi": "10.3847/1538-4357/ad9aa2",
+   "doctype": "article",
+   "arxiv": "2404.10037",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2025ApJ...980...33W",
@@ -1360,6 +1425,28 @@
    ]
   },
   {
+   "bibcode": "2025MNRAS.543.3367F",
+   "title": "New ionization models and the shocking nitrogen excess at z &gt; 5",
+   "year": 2025,
+   "authors": [
+    "Flury, Sophia R.",
+    "Arellano-Córdova, Karla Z.",
+    "Moran, Edward C."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "543",
+   "page": "3367",
+   "doi": "10.1093/mnras/staf1615",
+   "doctype": "article",
+   "arxiv": "2412.06763",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2025MNRAS.544.2860D",
    "title": "Radiative association formation of AlO, a candidate seed of dust nucleation",
    "year": 2025,
@@ -1487,9 +1574,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:20:19+00:00",
+   "counts": {
+    "Q1": 63
+   },
+   "new": {
+    "Q1": 4
+   }
+  }
+ ]
 }

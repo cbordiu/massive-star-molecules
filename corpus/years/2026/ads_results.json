@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-16T16:56:34+00:00",
  "counts": {
-  "Q1": 54,
-  "Q2": 18
+  "Q1": 66,
+  "Q2": 19
  },
  "hits": [
   {
@@ -557,6 +557,28 @@
    ]
   },
   {
+   "bibcode": "2026A&A...714A..90M",
+   "title": "XP-TEAL: Gaia XP tool for emission and absorption lines: II. Gaia-HELIX catalogue of Hα emitters in Gaia BP/RP spectra",
+   "year": 2026,
+   "authors": [
+    "Malhotra, S.",
+    "Weiler, M.",
+    "Anders, F."
+   ],
+   "n_authors": 11,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "714",
+   "page": "A90",
+   "doi": "10.1051/0004-6361/202661499",
+   "doctype": "article",
+   "arxiv": "2606.21420",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2026A&A...714A.203D",
    "title": "ALMA high-resolution observations of Betelgeuse: Persistent structure spanning the inner atmosphere",
    "year": 2026,
@@ -573,12 +595,79 @@
    "doctype": "article",
    "arxiv": "2608.19339",
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
     "alf-ori"
    ]
+  },
+  {
+   "bibcode": "2026A&A...715A..40G",
+   "title": "Shape of the direct-method mass-metallicity relation with JWST: Fast-track nitrogen and helium enrichment",
+   "year": 2026,
+   "authors": [
+    "Giménez-Alcázar, A.",
+    "Amorín, R.",
+    "Vilchez, J. M."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "715",
+   "page": "A40",
+   "doi": "10.1051/0004-6361/202660477",
+   "doctype": "article",
+   "arxiv": "2605.05327",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "2026A&A...715A.161H",
+   "title": "SN 2023fyq: Direct detection of a Type Ibn supernova progenitor and its multiwavelength environmental constraints",
+   "year": 2026,
+   "authors": [
+    "Hong, Xinyi",
+    "Sun, Ning-Chen",
+    "Shao, Yali"
+   ],
+   "n_authors": 12,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "715",
+   "page": "A161",
+   "doi": "10.1051/0004-6361/202660951",
+   "doctype": "article",
+   "arxiv": "2605.16526",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "2026A&A...715A.204F",
+   "title": "CHemical Evolution in MassIve star-forming COres (CHEMICO): II. Molecular ions, electron fraction, and cosmic-ray ionisation rate",
+   "year": 2026,
+   "authors": [
+    "Fontani, F.",
+    "Roueff, E.",
+    "Rivilla, V. M."
+   ],
+   "n_authors": 8,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "715",
+   "page": "A204",
+   "doi": "10.1051/0004-6361/202662409",
+   "doctype": "article",
+   "arxiv": "2610.08981",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2026AJ....172..130N",
@@ -600,6 +689,50 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2026AJ....172..261S",
+   "title": "JWST Observations of Starbursts: A Young Bubble in NGC 253's Central Starburst",
+   "year": 2026,
+   "authors": [
+    "Sheriff, Kaitlyn E.",
+    "Mills, Elisabeth A. C.",
+    "Mai, Xinyu"
+   ],
+   "n_authors": 34,
+   "pub": "The Astronomical Journal",
+   "volume": "172",
+   "page": "261",
+   "doi": "10.3847/1538-3881/aea6ac",
+   "doctype": "article",
+   "arxiv": "2609.16190",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "2026ApJ...997..349H",
+   "title": "Periodic 6.7 GHz CH<SUB>3</SUB>OH Maser Emission in G353.273+0.641: First Candidate for a Pulsating High-mass Protostar",
+   "year": 2026,
+   "authors": [
+    "Harajiri, Sohta",
+    "Motogi, Kazuhito",
+    "Nakamura, Ryota"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "997",
+   "page": "349",
+   "doi": "10.3847/1538-4357/ae30e3",
+   "doctype": "article",
+   "arxiv": "2602.03148",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2026ApJ...998....5Z",
@@ -1047,11 +1180,60 @@
    "doctype": "article",
    "arxiv": "2608.28829",
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
     "v509-cas"
+   ]
+  },
+  {
+   "bibcode": "2026ApJ..1012..188T",
+   "title": "SiO Maser Line-width Diagnostics of Asymptotic Giant Branch Stars and Red Supergiants: The Red Supergiant-adjacent Region in the FWZI-Luminosity Plane",
+   "year": 2026,
+   "authors": [
+    "Tao, Qiu-Yu",
+    "Nakashima, Jun-ichi",
+    "Zhang, Yong"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "1012",
+   "page": "188",
+   "doi": "10.3847/1538-4357/aeb2dc",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "2026ApJ..1012..203R",
+   "title": "Aluminum Chemistry in the Envelope of VY Canis Majoris: An ALMA Perspective",
+   "year": 2026,
+   "authors": [
+    "Ravi, R.",
+    "Ziurys, L. M.",
+    "Richards, A. M. S."
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "volume": "1012",
+   "page": "203",
+   "doi": "10.3847/1538-4357/aeb803",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "vy-cma"
    ]
   },
   {
@@ -1310,6 +1492,50 @@
    "phase": 1
   },
   {
+   "bibcode": "2026MNRAS.553g1728R",
+   "title": "Diverse histories and common origins of nitrogen-enhanced JWST galaxies",
+   "year": 2026,
+   "authors": [
+    "Rusakov, Vadim",
+    "Conselice, Christopher J.",
+    "Harvey, Thomas"
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "553",
+   "page": "stag1728",
+   "doi": "10.1093/mnras/stag1728",
+   "doctype": "article",
+   "arxiv": "2606.18334",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "2026MNRAS.553g1978G",
+   "title": "Hydrodynamic instabilities in long-term three-dimensional simulations of neutrino-driven supernovae of 13 red supergiant progenitors",
+   "year": 2026,
+   "authors": [
+    "Giudici, Beatrice",
+    "Gabler, Michael",
+    "Janka, Hans-Thomas"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "553",
+   "page": "stag1978",
+   "doi": "10.1093/mnras/stag1978",
+   "doctype": "article",
+   "arxiv": "2511.11796",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2026MNRAS.tmp.1597R",
    "title": "Diverse Histories and Common Origins of Nitrogen-enhanced JWST Galaxies",
    "year": 2026,
@@ -1374,9 +1600,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:20:32+00:00",
+   "counts": {
+    "Q1": 65
+   },
+   "new": {
+    "Q1": 10
+   }
+  }
+ ]
 }

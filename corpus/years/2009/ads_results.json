@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-05T10:24:49+00:00",
  "counts": {
-  "Q1": 38,
-  "Q2": 23
+  "Q1": 44,
+  "Q2": 25
  },
  "hits": [
   {
@@ -426,7 +426,8 @@
    "doctype": "article",
    "arxiv": "0903.2260",
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
@@ -562,6 +563,27 @@
    "q2_stars": [
     "vy-cma"
    ]
+  },
+  {
+   "bibcode": "2009ApJ...690.1797I",
+   "title": "Luminous Blue Variable Stars in the two Extremely Metal-Deficient Blue Compact Dwarf Galaxies DDO 68 and PHL 293B",
+   "year": 2009,
+   "authors": [
+    "Izotov, Yuri I.",
+    "Thuan, Trinh X."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "690",
+   "page": "1797",
+   "doi": "10.1088/0004-637X/690/2/1797",
+   "doctype": "article",
+   "arxiv": "0809.3077",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2009ApJ...691.1042L",
@@ -703,6 +725,32 @@
    ]
   },
   {
+   "bibcode": "2009ApJ...695L.154B",
+   "title": "The 2008 Luminous Optical Transient in the Nearby Galaxy NGC 300",
+   "year": 2009,
+   "authors": [
+    "Bond, Howard E.",
+    "Bedin, Luigi R.",
+    "Bonanos, Alceste Z."
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "695",
+   "page": "L154",
+   "doi": "10.1088/0004-637X/695/2/L154",
+   "doctype": "article",
+   "arxiv": "0901.0198",
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
    "bibcode": "2009ApJ...696..729M",
    "title": "The Planetary Nebula Population of M33 and its Metallicity Gradient: A Look Into the Galaxy's Distant Past",
    "year": 2009,
@@ -811,6 +859,26 @@
    "phase": 1
   },
   {
+   "bibcode": "2009ApJ...697.1439D",
+   "title": "The Stellar Disk of M81",
+   "year": 2009,
+   "authors": [
+    "Davidge, T. J."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "697",
+   "page": "1439",
+   "doi": "10.1088/0004-637X/697/2/1439",
+   "doctype": "article",
+   "arxiv": "0904.0026",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2009ApJ...698.1852B",
    "title": "Near-IR Integral Field Spectroscopy Study of the Star Formation and AGN of the LIRG NGC 5135",
    "year": 2009,
@@ -830,6 +898,32 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2009ApJ...699.1423S",
+   "title": "Imaging the Cool Hypergiant NML Cygni's Dusty Circumstellar Envelope with Adaptive Optics",
+   "year": 2009,
+   "authors": [
+    "Schuster, M. T.",
+    "Marengo, M.",
+    "Hora, J. L."
+   ],
+   "n_authors": 9,
+   "pub": "The Astrophysical Journal",
+   "volume": "699",
+   "page": "1423",
+   "doi": "10.1088/0004-637X/699/2/1423",
+   "doctype": "article",
+   "arxiv": "0904.4690",
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "nml-cyg"
+   ]
   },
   {
    "bibcode": "2009ApJ...700..309B",
@@ -1012,6 +1106,28 @@
    ]
   },
   {
+   "bibcode": "2009MNRAS.398....2J",
+   "title": "A VLT VIMOS study of the anomalous BCD Mrk996: mapping the ionized gas kinematics and abundances",
+   "year": 2009,
+   "authors": [
+    "James, B. L.",
+    "Tsamis, Y. G.",
+    "Barlow, M. J."
+   ],
+   "n_authors": 7,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "398",
+   "page": "2",
+   "doi": "10.1111/j.1365-2966.2009.15172.x",
+   "doctype": "article",
+   "arxiv": "0903.2280",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2009MNRAS.398.1339H",
    "title": "Confirmation of simultaneous p and g mode excitation in HD 8801 and γ Peg from time-resolved multicolour photometry of six candidate `hybrid' pulsators",
    "year": 2009,
@@ -1124,9 +1240,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:16:44+00:00",
+   "counts": {
+    "Q1": 42
+   },
+   "new": {
+    "Q1": 5
+   }
+  }
+ ]
 }

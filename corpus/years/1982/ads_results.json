@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:30+00:00",
  "counts": {
-  "Q1": 11,
-  "Q2": 11
+  "Q1": 12,
+  "Q2": 12
  },
  "hits": [
   {
@@ -277,6 +277,7 @@
    "q2_stars": [
     "my-cep",
     "nml-cyg",
+    "rw-cep",
     "s-per",
     "vx-sgr",
     "vy-cma"
@@ -427,6 +428,26 @@
    "phase": 1
   },
   {
+   "bibcode": "1982MNRAS.201..281R",
+   "title": "Double-shell circumstellar dust shells.",
+   "year": 1982,
+   "authors": [
+    "Rowan-Robinson, M."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "201",
+   "page": "281",
+   "doi": "10.1093/mnras/201.2.281",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "1982MNRAS.201..451S",
    "title": "The carbon and nitrogen abundances in WN and WC Wolf-rayet stars.",
    "year": 1982,
@@ -462,15 +483,32 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "bc-cyg"
+   ]
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:12:15+00:00",
+   "counts": {
+    "Q1": 12
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

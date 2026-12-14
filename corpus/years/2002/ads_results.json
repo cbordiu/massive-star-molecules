@@ -4,10 +4,32 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:13:21+00:00",
  "counts": {
-  "Q1": 23,
-  "Q2": 9
+  "Q1": 24,
+  "Q2": 10
  },
  "hits": [
+  {
+   "bibcode": "2002A&A...384..393M",
+   "title": "The Sagittarius dwarf irregular galaxy: Metallicity and stellar populations",
+   "year": 2002,
+   "authors": [
+    "Momany, Y.",
+    "Held, E. V.",
+    "Saviane, I."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "384",
+   "page": "393",
+   "doi": "10.1051/0004-6361:20020047",
+   "doctype": "article",
+   "arxiv": "astro-ph/0201159",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
   {
    "bibcode": "2002A&A...384..965B",
    "title": "CO 1st overtone spectra of cool evolved stars: Diagnostics for hydrodynamic atmosphere models",
@@ -472,6 +494,31 @@
    ]
   },
   {
+   "bibcode": "2002ApJ...580..928S",
+   "title": "Magnetic Fields in Shocked Regions: Very Large Array Observations of H<SUB>2</SUB>O Masers",
+   "year": 2002,
+   "authors": [
+    "Sarma, A. P.",
+    "Troland, T. H.",
+    "Crutcher, R. M."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "580",
+   "page": "928",
+   "doi": "10.1086/343799",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "oh-43-8-0-1"
+   ]
+  },
+  {
    "bibcode": "2002ApJ...581..258F",
    "title": "Massive Stars in the Arches Cluster",
    "year": 2002,
@@ -620,9 +667,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:15:24+00:00",
+   "counts": {
+    "Q1": 23
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

@@ -4,10 +4,31 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:18+00:00",
  "counts": {
-  "Q1": 7,
+  "Q1": 9,
   "Q2": 3
  },
  "hits": [
+  {
+   "bibcode": "1985A&A...142..411K",
+   "title": "Wolf-Rayet stars in \"lazy\" galaxies : a statistical approach.",
+   "year": 1985,
+   "authors": [
+    "Kunth, D.",
+    "Joubert, M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "142",
+   "page": "411",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
   {
    "bibcode": "1985A&A...144..275P",
    "title": "An infrared study of the giant HII region NGC 3603.",
@@ -217,12 +238,47 @@
    "q2_stars": [
     "mu-cep"
    ]
+  },
+  {
+   "bibcode": "1985RMxAA..11..139R",
+   "title": "A search for radio continuum emission from evolved stars with asymmetric OH maser emission.",
+   "year": 1985,
+   "authors": [
+    "Rodriguez, L. F.",
+    "Gomez, Y.",
+    "Garcia-Barreto, J. A."
+   ],
+   "n_authors": 3,
+   "pub": "Revista Mexicana de Astronomia y Astrofisica",
+   "volume": "11",
+   "page": "139",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:12:46+00:00",
+   "counts": {
+    "Q1": 9
+   },
+   "new": {
+    "Q1": 2
+   }
+  }
+ ]
 }

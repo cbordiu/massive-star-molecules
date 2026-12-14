@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T12:14:23+00:00",
  "counts": {
-  "Q1": 25,
+  "Q1": 26,
   "Q2": 14
  },
  "hits": [
@@ -596,6 +596,27 @@
    ]
   },
   {
+   "bibcode": "1999ApJ...522..378G",
+   "title": "On the Chemical Abundances of Multiple-Shell Planetary Nebulae with Halos",
+   "year": 1999,
+   "authors": [
+    "Guerrero, M. A.",
+    "Manchado, A."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "522",
+   "page": "378",
+   "doi": "10.1086/307632",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "1999ApJ...522..387Y",
    "title": "The Molecular Envelope of the Helix Nebula",
    "year": 1999,
@@ -779,9 +800,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:14:53+00:00",
+   "counts": {
+    "Q1": 24
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

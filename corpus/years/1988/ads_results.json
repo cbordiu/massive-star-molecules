@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-16T16:49:54+00:00",
  "counts": {
-  "Q1": 19,
+  "Q1": 20,
   "Q2": 13
  },
  "hits": [
@@ -242,6 +242,26 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1988ApJ...327..128S",
+   "title": "On the Relationship of W-R Star Numbers and Subclass Distribution to OB Star Numbers and Metallicity in Galaxies",
+   "year": 1988,
+   "authors": [
+    "Smith, Lindsey F."
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "volume": "327",
+   "page": "128",
+   "doi": "10.1086/166176",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1988ApJ...327..822H",
@@ -642,9 +662,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:13:13+00:00",
+   "counts": {
+    "Q1": 19
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

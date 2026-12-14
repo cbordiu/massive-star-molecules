@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:52+00:00",
  "counts": {
-  "Q1": 7,
-  "Q2": 10
+  "Q1": 8,
+  "Q2": 11
  },
  "hits": [
   {
@@ -54,6 +54,31 @@
    "phase": 1
   },
   {
+   "bibcode": "1976A&AS...26..399S",
+   "title": "Fluxes and circular polarization of 18 CM OH features over the period 1965-1972",
+   "year": 1976,
+   "authors": [
+    "Sullivan, W. T., III",
+    "Kerstholt, J. H."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics Supplement Series",
+   "volume": "26",
+   "page": "399",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "nml-cyg",
+    "vy-cma"
+   ]
+  },
+  {
    "bibcode": "1976Ap&SS..39L..19P",
    "title": "Models of Cosmic Maser Sources",
    "year": 1976,
@@ -75,6 +100,27 @@
    "q2_stars": [
     "nml-cyg"
    ]
+  },
+  {
+   "bibcode": "1976Ap&SS..45...87V",
+   "title": "Laser Action in Stellar Envelopes",
+   "year": 1976,
+   "authors": [
+    "Varshni, Y. P.",
+    "Lam, C. S."
+   ],
+   "n_authors": 2,
+   "pub": "Astrophysics and Space Science",
+   "volume": "45",
+   "page": "87",
+   "doi": "10.1007/BF00642144",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1976ApJ...204..472S",
@@ -348,9 +394,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:11:20+00:00",
+   "counts": {
+    "Q1": 8
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

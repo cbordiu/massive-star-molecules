@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:21+00:00",
  "counts": {
-  "Q1": 41,
+  "Q1": 46,
   "Q2": 17
  },
  "hits": [
@@ -328,7 +328,8 @@
    "doctype": "article",
    "arxiv": "2008.01108",
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
@@ -461,7 +462,8 @@
    "doctype": "article",
    "arxiv": "2006.15853",
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
@@ -509,6 +511,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2020ApJ...900L..31Z",
+   "title": "Carbon Isotope Ratios in Planetary Nebulae: The Unexpected Enhancement of <SUP>13</SUP>C",
+   "year": 2020,
+   "authors": [
+    "Ziurys, L. M.",
+    "Schmidt, D. R.",
+    "Woolf, N. J."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "900",
+   "page": "L31",
+   "doi": "10.3847/2041-8213/abb082",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2020ApJ...901...22S",
@@ -670,6 +694,27 @@
    "phase": 1
   },
   {
+   "bibcode": "2020E&PSL.54716471H",
+   "title": "Aquifer deformation and active faulting in Salt Lake Valley, Utah, USA",
+   "year": 2020,
+   "authors": [
+    "Hu, Xie",
+    "Bürgmann, Roland"
+   ],
+   "n_authors": 2,
+   "pub": "Earth and Planetary Science Letters",
+   "volume": "547",
+   "page": "116471",
+   "doi": "10.1016/j.epsl.2020.116471",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2020FrASS...7...70B",
    "title": "Asteroseismology of high-mass stars: new insights of stellar interiors with space telescopes",
    "year": 2020,
@@ -687,6 +732,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2020MNRAS.491.1427S",
+   "title": "The MOSDEF survey: direct-method metallicities and ISM conditions at z ∼ 1.5-3.5",
+   "year": 2020,
+   "authors": [
+    "Sanders, Ryan L.",
+    "Shapley, Alice E.",
+    "Reddy, Naveen A."
+   ],
+   "n_authors": 17,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "491",
+   "page": "1427",
+   "doi": "10.1093/mnras/stz3032",
+   "doctype": "article",
+   "arxiv": "1907.00013",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2020MNRAS.492.4369T",
@@ -1075,9 +1142,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:19:14+00:00",
+   "counts": {
+    "Q1": 45
+   },
+   "new": {
+    "Q1": 3
+   }
+  }
+ ]
 }

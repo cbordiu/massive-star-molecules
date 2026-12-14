@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T20:27:22+00:00",
  "counts": {
-  "Q1": 37,
+  "Q1": 41,
   "Q2": 24
  },
  "hits": [
@@ -31,6 +31,28 @@
     "vx-sgr",
     "vy-cma"
    ]
+  },
+  {
+   "bibcode": "2014A&A...561A..64T",
+   "title": "A Gemini/GMOS study of the physical conditions and kinematics of the blue compact dwarf galaxy Mrk 996",
+   "year": 2014,
+   "authors": [
+    "Telles, Eduardo",
+    "Thuan, Trinh X.",
+    "Izotov, Yuri I."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "561",
+   "page": "A64",
+   "doi": "10.1051/0004-6361/201219270",
+   "doctype": "article",
+   "arxiv": "1311.2192",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2014A&A...562A..17E",
@@ -205,6 +227,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2014A&A...566A..79A",
+   "title": "Herschel Planetary Nebula Survey (HerPlaNS). First detection of OH<SUP>+</SUP> in planetary nebulae",
+   "year": 2014,
+   "authors": [
+    "Aleman, I.",
+    "Ueta, T.",
+    "Ladjal, D."
+   ],
+   "n_authors": 18,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "566",
+   "page": "A79",
+   "doi": "10.1051/0004-6361/201322940",
+   "doctype": "article",
+   "arxiv": "1404.2431",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2014A&A...567A..12G",
@@ -659,6 +703,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2014ApJ...791...79E",
+   "title": "Millimeter Observations of CS, HCO<SUP>+</SUP>, and CO toward Five Planetary Nebulae: Following Molecular Abundances with Nebular Age",
+   "year": 2014,
+   "authors": [
+    "Edwards, J. L.",
+    "Cox, E. G.",
+    "Ziurys, L. M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "791",
+   "page": "79",
+   "doi": "10.1088/0004-637X/791/2/79",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2014ApJ...791...95A",
    "title": "η Carinae Baby Homunculus Uncovered by ALMA",
    "year": 2014,
@@ -675,7 +741,8 @@
    "doctype": "article",
    "arxiv": "1406.6297",
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
@@ -1117,9 +1184,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:17:49+00:00",
+   "counts": {
+    "Q1": 41
+   },
+   "new": {
+    "Q1": 3
+   }
+  }
+ ]
 }

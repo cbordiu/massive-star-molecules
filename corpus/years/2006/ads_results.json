@@ -4,8 +4,9 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-06T08:01:02+00:00",
  "counts": {
-  "Q1": 40,
-  "Q2": 22
+  "Q1": 45,
+  "Q2": 24,
+  "known": 1
  },
  "hits": [
   {
@@ -221,6 +222,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2006A&A...454..119P",
+   "title": "Oxygen abundance variations in the system of the two blue compact dwarf galaxies SBS 0335-052E and SBS 0335-052W",
+   "year": 2006,
+   "authors": [
+    "Papaderos, P.",
+    "Izotov, Y. I.",
+    "Guseva, N. G."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "454",
+   "page": "119",
+   "doi": "10.1051/0004-6361:20065110",
+   "doctype": "article",
+   "arxiv": "astro-ph/0604270",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2006A&A...454L.107M",
    "title": "Submillimeter vibrationally excited water emission from the peculiar red supergiant VY Canis Majoris",
    "year": 2006,
@@ -295,6 +318,54 @@
     "ag-car",
     "eta-car"
    ]
+  },
+  {
+   "bibcode": "2006A&A...458..533J",
+   "title": "Near-IR variability properties of a selected sample of AGB stars",
+   "year": 2006,
+   "authors": [
+    "Jiménez-Esteban, F. M.",
+    "García-Lario, P.",
+    "Engels, D."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "458",
+   "page": "533",
+   "doi": "10.1051/0004-6361:20053982",
+   "doctype": "article",
+   "arxiv": "astro-ph/0606380",
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "iras-18576+0341"
+   ]
+  },
+  {
+   "bibcode": "2006A&A...459...71I",
+   "title": "VLT/GIRAFFE spectroscopic observations of the metal-poor blue compact dwarf galaxy SBS 0335-052E",
+   "year": 2006,
+   "authors": [
+    "Izotov, Y. I.",
+    "Schaerer, D.",
+    "Blecha, A."
+   ],
+   "n_authors": 6,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "459",
+   "page": "71",
+   "doi": "10.1051/0004-6361:20065622",
+   "doctype": "article",
+   "arxiv": "astro-ph/0608203",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2006A&A...460..245P",
@@ -466,6 +537,28 @@
    "q2_stars": [
     "fmr2006-1"
    ]
+  },
+  {
+   "bibcode": "2006ApJ...637..741C",
+   "title": "Neon and Oxygen Abundances in M33",
+   "year": 2006,
+   "authors": [
+    "Crockett, Nathan R.",
+    "Garnett, Donald R.",
+    "Massey, Philip"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "637",
+   "page": "741",
+   "doi": "10.1086/498424",
+   "doctype": "article",
+   "arxiv": "astro-ph/0510295",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2006ApJ...637..774C",
@@ -835,6 +928,30 @@
    ]
   },
   {
+   "bibcode": "2006ApJS..163..173G",
+   "title": "Eta Carinae across the 2003.5 Minimum: The Character and Variability of the Ejecta Absorption in the Near-Ultraviolet",
+   "year": 2006,
+   "authors": [
+    "Gull, T. R.",
+    "Kober, G. Vieira",
+    "Nielsen, K. E."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "163",
+   "page": "173",
+   "doi": "10.1086/500113",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "known"
+   ],
+   "phase": "known",
+   "query_version": 6,
+   "source": "prototype corpus (archive/prototype-2026-09-30), recall check of 2026-12-14; neither query returns it (protocol v11)",
+   "added": "2026-12-14T14:58:50+00:00"
+  },
+  {
    "bibcode": "2006ApJS..165..360K",
    "title": "Time Monitoring Observations of SiO J = 2-1 and J = 3-2 Maser Emission toward Late-Type Stars",
    "year": 2006,
@@ -1052,6 +1169,31 @@
    "phase": 1
   },
   {
+   "bibcode": "2006PASP..118.1533T",
+   "title": "The Long-Term Behavior of the Semiregular M Supergiant Variable BC Cygni",
+   "year": 2006,
+   "authors": [
+    "Turner, David G.",
+    "Rohanizadegan, Mina",
+    "Berdnikov, Leonid N."
+   ],
+   "n_authors": 4,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "118",
+   "page": "1533",
+   "doi": "10.1086/508905",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "bc-cyg"
+   ]
+  },
+  {
    "bibcode": "2006PNAS..10312274Z",
    "title": "Interstellar Chemistry Special Feature: The chemistry in circumstellar envelopes of evolved stars: Following the origin of the elements to the origin of life",
    "year": 2006,
@@ -1090,6 +1232,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2006RMxAA..42..131R",
+   "title": "The Use of K_S Band Photometric Excesses to Investigate H(2)  Emission in Planetary Nebulae",
+   "year": 2006,
+   "authors": [
+    "Ramos-Larios, G.",
+    "Kemp, S. N.",
+    "Phillips, J. P."
+   ],
+   "n_authors": 3,
+   "pub": "Revista Mexicana de Astronomia y Astrofisica",
+   "volume": "42",
+   "page": "131",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2006RvMA...19..101H",
    "title": "Stellar evolution of massive stars at very low metallicities (With 10 Figures)",
    "year": 2006,
@@ -1111,9 +1275,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:16:08+00:00",
+   "counts": {
+    "Q1": 44
+   },
+   "new": {
+    "Q1": 5
+   }
+  }
+ ]
 }

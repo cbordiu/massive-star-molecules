@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T12:20:24+00:00",
  "counts": {
-  "Q1": 30,
+  "Q1": 33,
   "Q2": 18
  },
  "hits": [
@@ -77,6 +77,27 @@
    "q2_stars": [
     "irc-+10420"
    ]
+  },
+  {
+   "bibcode": "1998A&A...334..173L",
+   "title": "On the relations between infrared colors and mass loss rates for Mira stars",
+   "year": 1998,
+   "authors": [
+    "Le Bertre, T.",
+    "Winters, J. M."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "334",
+   "page": "173",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1998A&A...334..845S",
@@ -432,6 +453,27 @@
    ]
   },
   {
+   "bibcode": "1998ApJ...493..247K",
+   "title": "A New Look at Carbon Abundances in Planetary Nebulae. III. DDDM1, IC 3568, IC 4593, NGC 6210, NGC 6720, NGC 6826, and NGC 7009",
+   "year": 1998,
+   "authors": [
+    "Kwitter, K. B.",
+    "Henry, R. B. C."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "493",
+   "page": "247",
+   "doi": "10.1086/305094",
+   "doctype": "article",
+   "arxiv": "astro-ph/9708012",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "1998ApJ...494..400D",
    "title": "VLBI Imaging of the 86 GHz SiO Maser Emission in the Circumstellar Envelope of VX Sagittarii",
    "year": 1998,
@@ -559,6 +601,27 @@
    "q2_stars": [
     "alf-ori"
    ]
+  },
+  {
+   "bibcode": "1998ApJ...505..793M",
+   "title": "Evolved Massive Stars in the Local Group. II. A New Survey for Wolf-Rayet Stars in M33 and Its Implications for Massive Star Evolution: Evidence of the ``Conti Scenario'' in Action",
+   "year": 1998,
+   "authors": [
+    "Massey, Philip",
+    "Johnson, Olivia"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "505",
+   "page": "793",
+   "doi": "10.1086/306199",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1998ApJ...505L.131L",
@@ -897,9 +960,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:14:42+00:00",
+   "counts": {
+    "Q1": 32
+   },
+   "new": {
+    "Q1": 3
+   }
+  }
+ ]
 }

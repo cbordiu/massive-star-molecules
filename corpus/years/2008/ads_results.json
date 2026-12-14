@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-06T07:06:31+00:00",
  "counts": {
-  "Q1": 34,
-  "Q2": 23
+  "Q1": 37,
+  "Q2": 25
  },
  "hits": [
   {
@@ -246,6 +246,28 @@
    "q2_stars": [
     "woh-g-64"
    ]
+  },
+  {
+   "bibcode": "2008A&A...485..657B",
+   "title": "Galaxies with Wolf-Rayet signatures in the low-redshift Universe. A survey using the Sloan Digital Sky Survey",
+   "year": 2008,
+   "authors": [
+    "Brinchmann, J.",
+    "Kunth, D.",
+    "Durret, F."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "485",
+   "page": "657",
+   "doi": "10.1051/0004-6361:200809783",
+   "doctype": "article",
+   "arxiv": "0805.1073",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2008A&A...486..165L",
@@ -538,6 +560,31 @@
    "phase": 1
   },
   {
+   "bibcode": "2008ApJ...674..295S",
+   "title": "VLBA Observations of the Zeeman Effect in H<SUB>2</SUB>O Masers in OH 43.8-0.1",
+   "year": 2008,
+   "authors": [
+    "Sarma, A. P.",
+    "Troland, T. H.",
+    "Romney, J. D."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "674",
+   "page": "295",
+   "doi": "10.1086/524939",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "oh-43-8-0-1"
+   ]
+  },
+  {
    "bibcode": "2008ApJ...676.1016D",
    "title": "The Cool Supergiant Population of the Massive Young Star Cluster RSGC1",
    "year": 2008,
@@ -810,6 +857,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2008MNRAS.383..263L",
+   "title": "Anatomy of a young massive star cluster: NGC 1569-B",
+   "year": 2008,
+   "authors": [
+    "Larsen, S. S.",
+    "Origlia, L.",
+    "Brodie, J."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "383",
+   "page": "263",
+   "doi": "10.1111/j.1365-2966.2007.12528.x",
+   "doctype": "article",
+   "arxiv": "0710.0547",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2008MNRAS.386.1464R",
    "title": "A deep X-ray observation of M82 with XMM-Newton",
    "year": 2008,
@@ -829,6 +898,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2008MNRAS.388.1127H",
+   "title": "The blue supergiant Sher 25 and its intriguing hourglass nebula",
+   "year": 2008,
+   "authors": [
+    "Hendry, M. A.",
+    "Smartt, S. J.",
+    "Skillman, E. D."
+   ],
+   "n_authors": 8,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "388",
+   "page": "1127",
+   "doi": "10.1111/j.1365-2966.2008.13347.x",
+   "doctype": "article",
+   "arxiv": "0803.4262",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2008MNRAS.390.1670N",
@@ -914,6 +1005,31 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2008PASJ...60...23S",
+   "title": "Mapping Observations of 6.7 GHz Methanol Masers with the Japanese VLBI Network",
+   "year": 2008,
+   "authors": [
+    "Sugiyama, Koichiro",
+    "Fujisawa, Kenta",
+    "Doi, Akihiro"
+   ],
+   "n_authors": 8,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "60",
+   "page": "23",
+   "doi": "10.1093/pasj/60.1.23",
+   "doctype": "article",
+   "arxiv": "0710.4872",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "oh-43-8-0-1"
+   ]
   },
   {
    "bibcode": "2008PASJ...60.1007C",
@@ -1058,9 +1174,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:16:32+00:00",
+   "counts": {
+    "Q1": 36
+   },
+   "new": {
+    "Q1": 3
+   }
+  }
+ ]
 }

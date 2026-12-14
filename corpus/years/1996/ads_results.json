@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T16:48:29+00:00",
  "counts": {
-  "Q1": 26,
+  "Q1": 29,
   "Q2": 15
  },
  "hits": [
@@ -27,6 +27,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1996A&A...305..944A",
+   "title": "Comparative study of a [WC 6] nucleus with other emission-lines nuclei of planetary nebulae.",
+   "year": 1996,
+   "authors": [
+    "Acker, A.",
+    "Gorny, S. K.",
+    "Cuisinier, F."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "305",
+   "page": "944",
+   "doi": "10.48550/arXiv.astro-ph/9505138",
+   "doctype": "article",
+   "arxiv": "astro-ph/9505138",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1996A&A...306L..29V",
@@ -464,7 +486,8 @@
    "doctype": "article",
    "arxiv": "astro-ph/9511118",
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
@@ -624,6 +647,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1996MNRAS.279...32Z",
+   "title": "Obscured asymptotic giant branch stars in the Magellanic Clouds - II. Near-infrared and mid-infrared counterparts",
+   "year": 1996,
+   "authors": [
+    "Zijlstra, Albert A.",
+    "Loup, Cecile",
+    "Waters, L. B. F. M."
+   ],
+   "n_authors": 6,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "279",
+   "page": "32",
+   "doi": "10.1093/mnras/279.1.32",
+   "doctype": "article",
+   "arxiv": "astro-ph/9510069",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1996MNRAS.279..511L",
@@ -804,9 +849,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:14:19+00:00",
+   "counts": {
+    "Q1": 29
+   },
+   "new": {
+    "Q1": 2
+   }
+  }
+ ]
 }

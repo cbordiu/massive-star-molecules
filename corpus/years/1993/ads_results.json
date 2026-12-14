@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-15T18:23:10+00:00",
  "counts": {
-  "Q1": 30,
-  "Q2": 8
+  "Q1": 33,
+  "Q2": 10
  },
  "hits": [
   {
@@ -351,6 +351,32 @@
    ]
   },
   {
+   "bibcode": "1993ApJ...411..323J",
+   "title": "IRC +10420: A Cool Hypergiant near the Top of the H-R Diagram",
+   "year": 1993,
+   "authors": [
+    "Jones, Terry Jay",
+    "Humphreys, Roberta M.",
+    "Gehrz, Robert D."
+   ],
+   "n_authors": 14,
+   "pub": "The Astrophysical Journal",
+   "volume": "411",
+   "page": "323",
+   "doi": "10.1086/172832",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "irc-+10420"
+   ]
+  },
+  {
    "bibcode": "1993ApJ...415..820T",
    "title": "Evidence for Hydrated Silicates toward SN 1987A",
    "year": 1993,
@@ -494,6 +520,33 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1993MNRAS.262..301R",
+   "title": "Circumstellar dust emission in five Large Magellanic Cloud supergiants.",
+   "year": 1993,
+   "authors": [
+    "Roche, Patrick F.",
+    "Aitken, David K.",
+    "Smith, Craig H."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "262",
+   "page": "301",
+   "doi": "10.1093/mnras/262.2.301",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "hd-37974",
+    "woh-g-64"
+   ]
   },
   {
    "bibcode": "1993MNRAS.264...50K",
@@ -671,7 +724,8 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
@@ -780,9 +834,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:13:51+00:00",
+   "counts": {
+    "Q1": 33
+   },
+   "new": {
+    "Q1": 2
+   }
+  }
+ ]
 }

@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T16:51:09+00:00",
  "counts": {
-  "Q1": 33,
-  "Q2": 15
+  "Q1": 36,
+  "Q2": 16
  },
  "hits": [
   {
@@ -94,6 +94,27 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...295..171K",
+   "title": "DR 1: a WO3 star in IC 1613 and its surrounding nebula, S3.",
+   "year": 1995,
+   "authors": [
+    "Kingsburgh, Robin L.",
+    "Barlow, M. J."
+   ],
+   "n_authors": 2,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "295",
+   "page": "171",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1995A&A...295L..39C",
@@ -291,6 +312,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1995A&A...302..137R",
+   "title": "IRAS 17423-1755: a massive post-AGB star evolving into the planetary nebula stage?",
+   "year": 1995,
+   "authors": [
+    "Riera, A.",
+    "Garcia-Lario, P.",
+    "Manchado, A."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "302",
+   "page": "137",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1995A&A...302..457C",
@@ -777,6 +820,32 @@
    "phase": 1
   },
   {
+   "bibcode": "1995ApJ...452..833K",
+   "title": "The Massive Post--Red Supergiants IRC +10420 and HD 179821",
+   "year": 1995,
+   "authors": [
+    "Kastner, Joel H.",
+    "Weintraub, David A."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "volume": "452",
+   "page": "833",
+   "doi": "10.1086/176352",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "hd-179821",
+    "irc-+10420"
+   ]
+  },
+  {
    "bibcode": "1995ApJ...453..685A",
    "title": "Determination of the Galactic 26Al Source Distribution with a Novel Imaging Telescope",
    "year": 1995,
@@ -982,9 +1051,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:14:10+00:00",
+   "counts": {
+    "Q1": 33
+   },
+   "new": {
+    "Q1": 3
+   }
+  }
+ ]
 }

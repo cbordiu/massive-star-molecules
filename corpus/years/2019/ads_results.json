@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:12+00:00",
  "counts": {
-  "Q1": 31,
+  "Q1": 34,
   "Q2": 16
  },
  "hits": [
@@ -305,6 +305,28 @@
    ]
   },
   {
+   "bibcode": "2019ApJ...871..116S",
+   "title": "Chandra Observations of the Massive Star-forming Region Onsala 2",
+   "year": 2019,
+   "authors": [
+    "Skinner, Stephen L.",
+    "Sokal, Kimberly R.",
+    "Güdel, Manuel"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "volume": "871",
+   "page": "116",
+   "doi": "10.3847/1538-4357/aaf6f0",
+   "doctype": "article",
+   "arxiv": "1812.02210",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2019ApJ...872..103G",
    "title": "Background Infrared Sources for Studying the Galactic Center’s Interstellar Gas",
    "year": 2019,
@@ -463,6 +485,27 @@
    "q2_stars": [
     "s-dor"
    ]
+  },
+  {
+   "bibcode": "2019GeoRL..4614404S",
+   "title": "Heterogeneous Permeability Changes along a Fault Zone Caused by the Xingwen M5.7 Earthquake in SW China",
+   "year": 2019,
+   "authors": [
+    "Sun, Xiaolong",
+    "Xiang, Yang"
+   ],
+   "n_authors": 2,
+   "pub": "Geophysical Research Letters",
+   "volume": "46",
+   "page": "14,404",
+   "doi": "10.1029/2019GL085673",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2019M&PS...54.1647K",
@@ -777,6 +820,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2019NatAs...3..813B",
+   "title": "A sub-Neptune exoplanet with a low-metallicity methane-depleted atmosphere and Mie-scattering clouds",
+   "year": 2019,
+   "authors": [
+    "Benneke, Björn",
+    "Knutson, Heather A.",
+    "Lothringer, Joshua"
+   ],
+   "n_authors": 18,
+   "pub": "Nature Astronomy",
+   "volume": "3",
+   "page": "813",
+   "doi": "10.1038/s41550-019-0800-5",
+   "doctype": "article",
+   "arxiv": "1907.00449",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2019SASS...38...53M",
    "title": "Update on the M31 and M33 Luminous Stars Survey",
    "year": 2019,
@@ -802,9 +867,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:19:02+00:00",
+   "counts": {
+    "Q1": 34
+   },
+   "new": {
+    "Q1": 3
+   }
+  }
+ ]
 }

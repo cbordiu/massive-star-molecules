@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:32:46+00:00",
  "counts": {
-  "Q1": 34,
+  "Q1": 36,
   "Q2": 18
  },
  "hits": [
@@ -646,6 +646,50 @@
    "phase": 1
   },
   {
+   "bibcode": "2017MNRAS.465..403G",
+   "title": "The wind speeds, dust content, and mass-loss rates of evolved AGB and RSG stars at varying metallicity",
+   "year": 2017,
+   "authors": [
+    "Goldman, Steven R.",
+    "van Loon, Jacco Th.",
+    "Zijlstra, Albert A."
+   ],
+   "n_authors": 11,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "465",
+   "page": "403",
+   "doi": "10.1093/mnras/stw2708",
+   "doctype": "article",
+   "arxiv": "1610.05761",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "2017MNRAS.465.4985P",
+   "title": "The extremely metal-poor galaxy DDO 68: the luminous blue variable, Hα shells and the most luminous stars",
+   "year": 2017,
+   "authors": [
+    "Pustilnik, S. A.",
+    "Makarova, L. N.",
+    "Perepelitsyna, Y. A."
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "465",
+   "page": "4985",
+   "doi": "10.1093/mnras/stw3049",
+   "doctype": "article",
+   "arxiv": "1611.08489",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2017MNRAS.466...34L",
    "title": "A study of the low-luminosity Type II-Plateau supernova 2008bk",
    "year": 2017,
@@ -871,9 +915,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:18:29+00:00",
+   "counts": {
+    "Q1": 35
+   },
+   "new": {
+    "Q1": 2
+   }
+  }
+ ]
 }

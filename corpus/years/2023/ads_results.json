@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:49+00:00",
  "counts": {
-  "Q1": 40,
+  "Q1": 41,
   "Q2": 15
  },
  "hits": [
@@ -622,7 +622,8 @@
    "doctype": "article",
    "arxiv": "2308.16078",
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
@@ -1020,9 +1021,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:19:54+00:00",
+   "counts": {
+    "Q1": 40
+   },
+   "new": {
+    "Q1": 0
+   }
+  }
+ ]
 }

@@ -5,7 +5,7 @@
  "run": "2026-10-13T17:10:11+00:00",
  "counts": {
   "Q1": 28,
-  "Q2": 12
+  "Q2": 14
  },
  "hits": [
   {
@@ -518,6 +518,29 @@
    ]
   },
   {
+   "bibcode": "2003JAVSO..31..160T",
+   "title": "The Power of Archival Astronomy",
+   "year": 2003,
+   "authors": [
+    "Turner, David G."
+   ],
+   "n_authors": 1,
+   "pub": "Journal of the American Association of Variable Star Observers (JAAVSO)",
+   "volume": "31",
+   "page": "160",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "bc-cyg"
+   ]
+  },
+  {
    "bibcode": "2003KFNTS...4..197C",
    "title": "Wolf-Rayet stars, neutron stars, and black holes in binary systems",
    "year": 2003,
@@ -734,6 +757,31 @@
    "phase": 1
   },
   {
+   "bibcode": "2003PASJ...55L..57H",
+   "title": "First Fringe Detection with VERA's Dual-Beam System and Its Phase-Referencing Capability",
+   "year": 2003,
+   "authors": [
+    "Honma, Mareki",
+    "Fujii, Takahiro",
+    "Hirota, Tomoya"
+   ],
+   "n_authors": 28,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "volume": "55",
+   "page": "L57",
+   "doi": "10.1093/pasj/55.4.L57",
+   "doctype": "article",
+   "arxiv": "astro-ph/0306060",
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "oh-43-8-0-1"
+   ]
+  },
+  {
    "bibcode": "2003PASP..115..170S",
    "title": "Molecular Hydrogen in the Ring Nebula: Clumpy Photodissociation Regions",
    "year": 2003,
@@ -800,9 +848,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:15:34+00:00",
+   "counts": {
+    "Q1": 27
+   },
+   "new": {
+    "Q1": 0
+   }
+  }
+ ]
 }

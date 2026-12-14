@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T18:33:55+00:00",
  "counts": {
-  "Q1": 62,
+  "Q1": 63,
   "Q2": 21
  },
  "hits": [
@@ -1207,6 +1207,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2024MNRAS.527.3932G",
+   "title": "Monitoring broad emission-line components in spectra of the two low-metallicity dwarf compact star-forming galaxies SBS 1420+540 and J1444+4840",
+   "year": 2024,
+   "authors": [
+    "Guseva, N. G.",
+    "Thuan, T. X.",
+    "Izotov, Y. I."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "527",
+   "page": "3932",
+   "doi": "10.1093/mnras/stad3485",
+   "doctype": "article",
+   "arxiv": "2311.08286",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2024MNRAS.527.7414P",
    "title": "On the stability and pulsation in models of B[e] star MWC 137",
    "year": 2024,
@@ -1532,9 +1554,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:20:07+00:00",
+   "counts": {
+    "Q1": 62
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

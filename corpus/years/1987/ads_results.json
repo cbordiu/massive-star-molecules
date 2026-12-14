@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-16T16:53:49+00:00",
  "counts": {
-  "Q1": 11,
-  "Q2": 10
+  "Q1": 12,
+  "Q2": 11
  },
  "hits": [
   {
@@ -162,6 +162,31 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1987AJ.....94.1280D",
+   "title": "A Radio Continuum Survey of the Coolest M and C Giants",
+   "year": 1987,
+   "authors": [
+    "Drake, Stephen A.",
+    "Linsky, Jeffrey L.",
+    "Elitzur, Moshe"
+   ],
+   "n_authors": 3,
+   "pub": "The Astronomical Journal",
+   "volume": "94",
+   "page": "1280",
+   "doi": "10.1086/114564",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "nml-cyg"
+   ]
   },
   {
    "bibcode": "1987AJ.....94.1538M",
@@ -333,6 +358,27 @@
    "phase": 1
   },
   {
+   "bibcode": "1987ApJ...319L..57W",
+   "title": "Nitrogen Abundances in the Amorphous Galaxy NGC 5253",
+   "year": 1987,
+   "authors": [
+    "Walsh, Jeremy R.",
+    "Roy, Jean-Rene"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "volume": "319",
+   "page": "L57",
+   "doi": "10.1086/184954",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "1987ApJ...321L.151C",
    "title": "Optical Spectroscopy of IRAS Sources with Infrared Emission Bands: IRAS 21282+5050 and the Diffuse Interstellar Bands",
    "year": 1987,
@@ -448,9 +494,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:13:04+00:00",
+   "counts": {
+    "Q1": 12
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

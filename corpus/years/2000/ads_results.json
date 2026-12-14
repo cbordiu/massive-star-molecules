@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:34:31+00:00",
  "counts": {
-  "Q1": 41,
-  "Q2": 15
+  "Q1": 42,
+  "Q2": 16
  },
  "hits": [
   {
@@ -264,6 +264,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2000A&A...362...53S",
+   "title": "Massive star populations and the IMF in metal-rich starbursts",
+   "year": 2000,
+   "authors": [
+    "Schaerer, D.",
+    "Guseva, N. G.",
+    "Izotov, Yu. I."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "362",
+   "page": "53",
+   "doi": "10.48550/arXiv.astro-ph/0008519",
+   "doctype": "article",
+   "arxiv": "astro-ph/0008519",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2000A&A...362..236V",
    "title": "Spectroscopy of the candidate luminous blue variable at the center of the ring nebula G79.29+0.46",
    "year": 2000,
@@ -388,9 +410,13 @@
    "doctype": "article",
    "arxiv": "astro-ph/9912017",
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "lha-115-s-6"
+   ]
   },
   {
    "bibcode": "2000AJ....119.3015P",
@@ -1094,9 +1120,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:15:03+00:00",
+   "counts": {
+    "Q1": 41
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

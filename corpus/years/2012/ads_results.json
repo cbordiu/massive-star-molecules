@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-02T20:32:09+00:00",
  "counts": {
-  "Q1": 56,
+  "Q1": 61,
   "Q2": 23
  },
  "hits": [
@@ -232,6 +232,28 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2012A&A...541A.115G",
+   "title": "VLT/X-shooter observations of blue compact galaxies Haro 11 and ESO 338-IG 004",
+   "year": 2012,
+   "authors": [
+    "Guseva, N. G.",
+    "Izotov, Y. I.",
+    "Fricke, K. J."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "541",
+   "page": "A115",
+   "doi": "10.1051/0004-6361/201118742",
+   "doctype": "article",
+   "arxiv": "1203.5268",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2012A&A...541A.119F",
@@ -1170,6 +1192,49 @@
    "phase": 1
   },
   {
+   "bibcode": "2012MNRAS.420.3091B",
+   "title": "The Wolf-Rayet population of the nearby barred spiral galaxy NGC 5068 uncovered by the Very Large Telescope and Gemini",
+   "year": 2012,
+   "authors": [
+    "Bibby, J. L.",
+    "Crowther, P. A."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "420",
+   "page": "3091",
+   "doi": "10.1111/j.1365-2966.2011.20220.x",
+   "doctype": "article",
+   "arxiv": "1111.0958",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "2012MNRAS.422..367H",
+   "title": "First Very Large Telescope/X-shooter spectroscopy of early-type stars outside the Local Group",
+   "year": 2012,
+   "authors": [
+    "Hartoog, O. E.",
+    "Sana, H.",
+    "de Koter, A."
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "422",
+   "page": "367",
+   "doi": "10.1111/j.1365-2966.2012.20615.x",
+   "doctype": "article",
+   "arxiv": "1201.5145",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2012MNRAS.423..925A",
    "title": "'Distance mapping' and the 3D structure of BD +30° 3639",
    "year": 2012,
@@ -1295,6 +1360,26 @@
    "phase": 1
   },
   {
+   "bibcode": "2012MNRAS.425.1205C",
+   "title": "Evidence of merging in the Seyfert galaxy NGC 3393, revealed by modelling the spectra",
+   "year": 2012,
+   "authors": [
+    "Contini, M."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "425",
+   "page": "1205",
+   "doi": "10.1111/j.1365-2966.2012.21504.x",
+   "doctype": "article",
+   "arxiv": "1206.3060",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2012MNRAS.425.1696M",
    "title": "Modelling the composition of a young star cluster ejecta",
    "year": 2012,
@@ -1385,6 +1470,26 @@
    ]
   },
   {
+   "bibcode": "2012PASP..124...21H",
+   "title": "Abundances in “Green Pea” Star-forming Galaxies",
+   "year": 2012,
+   "authors": [
+    "Hawley, Steven A."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "124",
+   "page": "21",
+   "doi": "10.1086/663866",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2012PASP..124..128K",
    "title": "Galactic Structure Toward the Carina Tangent",
    "year": 2012,
@@ -1451,9 +1556,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:17:20+00:00",
+   "counts": {
+    "Q1": 59
+   },
+   "new": {
+    "Q1": 5
+   }
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:02:53+00:00",
  "counts": {
-  "Q1": 38,
+  "Q1": 42,
   "Q2": 21
  },
  "hits": [
@@ -98,6 +98,50 @@
    "q2_stars": [
     "vx-sgr"
    ]
+  },
+  {
+   "bibcode": "2010A&A...514A...2I",
+   "title": "AKARI's infrared view on nearby stars. Using AKARI infrared camera all-sky survey, 2MASS, and Hipparcos catalogs",
+   "year": 2010,
+   "authors": [
+    "Ita, Y.",
+    "Matsuura, M.",
+    "Ishihara, D."
+   ],
+   "n_authors": 14,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "514",
+   "page": "A2",
+   "doi": "10.1051/0004-6361/200913695",
+   "doctype": "article",
+   "arxiv": "1003.1130",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "2010A&A...514A..24H",
+   "title": "The Wolf-Rayet features and mass-metallicity relation of long-duration gamma-ray burst host galaxies",
+   "year": 2010,
+   "authors": [
+    "Han, X. H.",
+    "Hammer, F.",
+    "Liang, Y. C."
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "514",
+   "page": "A24",
+   "doi": "10.1051/0004-6361/200912475",
+   "doctype": "article",
+   "arxiv": "1001.2476",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2010A&A...515A..12C",
@@ -926,6 +970,28 @@
    "phase": 1
   },
   {
+   "bibcode": "2010MNRAS.401..759J",
+   "title": "A VLT VIMOS integral-field spectroscopic study of perturbed blue compact galaxies: UM 420 and UM 462",
+   "year": 2010,
+   "authors": [
+    "James, B. L.",
+    "Tsamis, Y. G.",
+    "Barlow, M. J."
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "401",
+   "page": "759",
+   "doi": "10.1111/j.1365-2966.2009.15706.x",
+   "doctype": "article",
+   "arxiv": "0909.4735",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "2010MNRAS.403..387C",
    "title": "The radio and infrared counterparts of the ring nebula around HD211564",
    "year": 2010,
@@ -1018,6 +1084,27 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2010MNRAS.405.2737B",
+   "title": "A Very Large Telescope imaging and spectroscopic survey of the Wolf-Rayet population in NGC7793",
+   "year": 2010,
+   "authors": [
+    "Bibby, J. L.",
+    "Crowther, P. A."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "405",
+   "page": "2737",
+   "doi": "10.1111/j.1365-2966.2010.16659.x",
+   "doctype": "article",
+   "arxiv": "1004.1549",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2010MNRAS.407..133S",
@@ -1125,9 +1212,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:16:56+00:00",
+   "counts": {
+    "Q1": 41
+   },
+   "new": {
+    "Q1": 4
+   }
+  }
+ ]
 }

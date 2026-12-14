@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T12:26:57+00:00",
  "counts": {
-  "Q1": 29,
-  "Q2": 17
+  "Q1": 36,
+  "Q2": 19
  },
  "hits": [
   {
@@ -137,6 +137,50 @@
    "phase": 1
   },
   {
+   "bibcode": "1997A&A...324.1123B",
+   "title": "The chemical evolution of planetary nebulae.",
+   "year": 1997,
+   "authors": [
+    "Bachiller, R.",
+    "Forveille, T.",
+    "Huggins, P. J."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "324",
+   "page": "1123",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "1997A&A...327..224H",
+   "title": "Pulsations in red supergiants with high L/M ratio. Implications for the stellar and circumstellar structure of supernova progenitors",
+   "year": 1997,
+   "authors": [
+    "Heger, A.",
+    "Jeannin, L.",
+    "Langer, N."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "327",
+   "page": "224",
+   "doi": "10.48550/arXiv.astro-ph/9705097",
+   "doctype": "article",
+   "arxiv": "astro-ph/9705097",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "1997A&A...328..107P",
    "title": "Wolf-Rayet stars and OB associations as gamma-ray line sources",
    "year": 1997,
@@ -200,6 +244,32 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1997AJ....114.2778H",
+   "title": "HST and Infrared Images of the Circumstellar Environment of the Cool Hypergiant IRC + 10420",
+   "year": 1997,
+   "authors": [
+    "Humphreys, Roberta M.",
+    "Smith, Nathan",
+    "Davidson, Kris"
+   ],
+   "n_authors": 9,
+   "pub": "The Astronomical Journal",
+   "volume": "114",
+   "page": "2778",
+   "doi": "10.1086/118686",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "irc-+10420"
+   ]
   },
   {
    "bibcode": "1997ARA&A..35.....B",
@@ -371,6 +441,50 @@
    "q2_stars": [
     "mwc-349a"
    ]
+  },
+  {
+   "bibcode": "1997ApJ...476..698I",
+   "title": "SBS 0335-052, A Probable Nearby Young Dwarf Galaxy: Evidence Pro and Con",
+   "year": 1997,
+   "authors": [
+    "Izotov, Yuri I.",
+    "Lipovetsky, Valentin A.",
+    "Chaffee, Frederic H."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "volume": "476",
+   "page": "698",
+   "doi": "10.1086/303664",
+   "doctype": "article",
+   "arxiv": "astro-ph/9607119",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "1997ApJ...477..218G",
+   "title": "<SUP>3</SUP>He in Planetary Nebulae: A Challenge to Stellar Evolution Models",
+   "year": 1997,
+   "authors": [
+    "Galli, Daniele",
+    "Stanghellini, Letizia",
+    "Tosi, Monica"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "volume": "477",
+   "page": "218",
+   "doi": "10.1086/303708",
+   "doctype": "article",
+   "arxiv": "astro-ph/9609184",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1997ApJ...477..679K",
@@ -836,7 +950,8 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q2"
+    "Q2",
+    "Q1"
    ],
    "phase": 2,
    "q2_stars": [
@@ -860,9 +975,13 @@
    "doctype": "article",
    "arxiv": null,
    "queries": [
-    "Q1"
+    "Q1",
+    "Q2"
    ],
-   "phase": 1
+   "phase": 1,
+   "q2_stars": [
+    "cpd-75-116"
+   ]
   },
   {
    "bibcode": "1997NuPhA.621..453L",
@@ -884,6 +1003,26 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1997PASP..109...71G",
+   "title": "Spatially Resolved Study of Chemical Abundances in Planetary Nebulae",
+   "year": 1997,
+   "authors": [
+    "Guerrero, Martin A."
+   ],
+   "n_authors": 1,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "volume": "109",
+   "page": "71",
+   "doi": "10.1086/133862",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "1997PASP..109.1069V",
@@ -930,9 +1069,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:14:29+00:00",
+   "counts": {
+    "Q1": 35
+   },
+   "new": {
+    "Q1": 6
+   }
+  }
+ ]
 }

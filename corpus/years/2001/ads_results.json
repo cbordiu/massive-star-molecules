@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-13T17:21:38+00:00",
  "counts": {
-  "Q1": 24,
-  "Q2": 25
+  "Q1": 28,
+  "Q2": 27
  },
  "hits": [
   {
@@ -127,6 +127,54 @@
    "q2_stars": [
     "irc-+10420"
    ]
+  },
+  {
+   "bibcode": "2001A&A...369..142B",
+   "title": "Bispectrum speckle interferometry observations and radiative transfer modelling of the red supergiant <ASTROBJ>NML Cyg</ASTROBJ>. Multiple dust-shell structures evidencing previous superwind phases",
+   "year": 2001,
+   "authors": [
+    "Blöcker, T.",
+    "Balega, Y.",
+    "Hofmann, K.-H."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "369",
+   "page": "142",
+   "doi": "10.1051/0004-6361:20010095",
+   "doctype": "article",
+   "arxiv": "astro-ph/0102092",
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "nml-cyg"
+   ]
+  },
+  {
+   "bibcode": "2001A&A...370....1S",
+   "title": "The evolution of emission lines in H {II} galaxies",
+   "year": 2001,
+   "authors": [
+    "Stasińska, G.",
+    "Schaerer, D.",
+    "Leitherer, C."
+   ],
+   "n_authors": 3,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "370",
+   "page": "1",
+   "doi": "10.1051/0004-6361:20010232",
+   "doctype": "article",
+   "arxiv": "astro-ph/0102228",
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
   },
   {
    "bibcode": "2001A&A...371.1012S",
@@ -279,6 +327,52 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "2001AJ....121..426L",
+   "title": "On 2MASS Identifications for OH/IR Stars",
+   "year": 2001,
+   "authors": [
+    "Lewis, B. M."
+   ],
+   "n_authors": 1,
+   "pub": "The Astronomical Journal",
+   "volume": "121",
+   "page": "426",
+   "doi": "10.1086/318034",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
+   "bibcode": "2001AJ....121.1111S",
+   "title": "The Asymmetric Nebula Surrounding the Extreme Red Supergiant VY Canis Majoris",
+   "year": 2001,
+   "authors": [
+    "Smith, Nathan",
+    "Humphreys, Roberta M.",
+    "Davidson, Kris"
+   ],
+   "n_authors": 6,
+   "pub": "The Astronomical Journal",
+   "volume": "121",
+   "page": "1111",
+   "doi": "10.1086/318748",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "vy-cma"
+   ]
   },
   {
    "bibcode": "2001AJ....121.2664C",
@@ -921,9 +1015,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:15:13+00:00",
+   "counts": {
+    "Q1": 26
+   },
+   "new": {
+    "Q1": 4
+   }
+  }
+ ]
 }

@@ -4,8 +4,8 @@
  "protocol": "docs/protocol.md, version 7 (2026-10-02)",
  "run": "2026-10-14T16:54:21+00:00",
  "counts": {
-  "Q1": 35,
-  "Q2": 13
+  "Q1": 36,
+  "Q2": 15
  },
  "hits": [
   {
@@ -113,6 +113,29 @@
     "Q1"
    ],
    "phase": 1
+  },
+  {
+   "bibcode": "1994A&A...290..544G",
+   "title": "The mass loss rates of OH/IR 32.8-0.3 and OH/IR 44.8-2.3.",
+   "year": 1994,
+   "authors": [
+    "Groenewegen, M. A. T."
+   ],
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
+   "volume": "290",
+   "page": "544",
+   "doi": null,
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q2"
+   ],
+   "phase": 2,
+   "query_version": 6,
+   "q2_stars": [
+    "oh-32-8-0-3"
+   ]
   },
   {
    "bibcode": "1994A&A...291..261C",
@@ -726,6 +749,32 @@
    ]
   },
   {
+   "bibcode": "1994ApJS...93..187B",
+   "title": "The Galactic Open Cluster NGC 7419 and Its Five Red Supergiants",
+   "year": 1994,
+   "authors": [
+    "Beauchamp, Alain",
+    "Moffat, Anthony F. J.",
+    "Drissen, Laurent"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "volume": "93",
+   "page": "187",
+   "doi": "10.1086/192051",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1",
+    "Q2"
+   ],
+   "phase": 1,
+   "query_version": 6,
+   "q2_stars": [
+    "my-cep"
+   ]
+  },
+  {
    "bibcode": "1994ApJS...95..517B",
    "title": "Formation and Evolution of Massive Stars",
    "year": 1994,
@@ -979,9 +1028,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:14:00+00:00",
+   "counts": {
+    "Q1": 35
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }

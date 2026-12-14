@@ -4,7 +4,7 @@
  "protocol": "docs/protocol.md, version 8 (2026-10-18)",
  "run": "2026-10-18T12:44:49+00:00",
  "counts": {
-  "Q1": 6,
+  "Q1": 7,
   "Q2": 15
  },
  "hits": [
@@ -50,6 +50,7 @@
    ],
    "phase": 2,
    "q2_stars": [
+    "oh-43-8-0-1",
     "vy-cma"
    ]
   },
@@ -396,6 +397,26 @@
    "phase": 1
   },
   {
+   "bibcode": "1978MNRAS.182...93G",
+   "title": "An infrared search for OH/IR stars.",
+   "year": 1978,
+   "authors": [
+    "Glass, I. S."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "182",
+   "page": "93",
+   "doi": "10.1093/mnras/182.1.93",
+   "doctype": "article",
+   "arxiv": null,
+   "queries": [
+    "Q1"
+   ],
+   "phase": 1,
+   "query_version": 6
+  },
+  {
    "bibcode": "1978MNRAS.183..111C",
    "title": "Time variations of the 22-GHz H<SUB>2</SUB>O maser emission spectrum of the star S Persei.",
    "year": 1978,
@@ -468,9 +489,22 @@
   }
  ],
  "phase2": {
-  "query_version": 5,
-  "protocol": "docs/protocol.md, version 9 (2026-11-06)",
-  "run": "2026-11-06T09:25:19+00:00",
+  "query_version": 6,
+  "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+  "run": "2026-12-14T14:20:42+00:00",
   "record": "corpus/phase2/q2.json"
- }
+ },
+ "updates": [
+  {
+   "query_version": 6,
+   "protocol": "docs/protocol.md, version 11 (2026-12-14)",
+   "run": "2026-12-14T14:11:38+00:00",
+   "counts": {
+    "Q1": 7
+   },
+   "new": {
+    "Q1": 1
+   }
+  }
+ ]
 }
