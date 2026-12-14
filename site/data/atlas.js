@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-12-14T19:55:41+00:00",
+ "generated": "2026-12-14T20:07:14+00:00",
  "corpus_query": "Query version 6 (docs/protocol.md, version 11 (2026-12-14)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR OH OR hydroxyl OR maser OR masers)",
  "stars": [
   {
@@ -53600,6 +53600,7 @@ window.ATLAS = {
    "found_in": [
     "1975ApJ...196L..35R",
     "1975ApJ...197L..69J",
+    "1976A&AS...26..399S",
     "1977ApJ...211..160M",
     "1978ApJ...220L.113D",
     "1978ApJ...224..512S",
@@ -80147,6 +80148,7 @@ window.ATLAS = {
     "VYCMa"
    ],
    "found_in": [
+    "1976A&AS...26..399S",
     "1976MNRAS.174P..69K",
     "1977ApJ...211..160M",
     "1977ApJ...211..170W",
@@ -105020,6 +105022,170 @@ window.ATLAS = {
       "source_sha256": "0d32fe5b1c0530b12595cfe93db4c532fc4483eb265fc30955d13f23a52110be",
       "finished": "2026-11-06T16:55:50+00:00",
       "conversation_id": "d23c3b97-6034-4660-8c88-0ba00252d638"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 2
+  },
+  {
+   "bibcode": "1976A&AS...26..399S",
+   "title": "Fluxes and circular polarization of 18 CM OH features over the period 1965-1972",
+   "year": 1976,
+   "first_author": "Sullivan, W. T., III",
+   "second_author": "Kerstholt, J. H.",
+   "n_authors": 2,
+   "journal": "Astronomy and Astrophysics Supplement Series",
+   "volume": "26",
+   "page": "399",
+   "doi": null,
+   "arxiv": null,
+   "citations": 4,
+   "stars": [
+    "vy-cma",
+    "nml-cyg"
+   ],
+   "target_ids": {
+    "VY CMa": "vy-cma",
+    "NML Cyg": "nml-cyg"
+   },
+   "search_year": 1976,
+   "control": false,
+   "label": "Sullivan & Kerstholt 1976",
+   "pdf_url": null,
+   "fulltext": false,
+   "text_source": "scan_ocr_local",
+   "by_star": {
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "NML Cyg"
+       ],
+       "facility": "NRAO 140-ft, 18 cm OH (Sullivan and Kerstholt 1976, Ref. 23)",
+       "spectral_coverage": "18 cm OH lines (1612, 1665, 1667, 1720 MHz)",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Abstract",
+        "quote": "Tables giving the value of the total flux density Sy and the circular flux S3 (in many cases) over the period 1965-1972 are presented for 145 18 cm OH emission features"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.666,
+         1.666
+        ],
+        [
+         1.612,
+         1.612
+        ],
+        [
+         1.665,
+         1.665
+        ],
+        [
+         1.667,
+         1.667
+        ],
+        [
+         1.72,
+         1.72
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "Data supplement listing OH 18 cm fluxes and circular polarization from 1965 to 1972, using the authors' own NRAO 140-ft data plus fluxes compiled from the literature. Of the sources, only VY CMa (OH at 1612, 1665 and 1667 MHz) and NML Cyg (OH at 1612 and 1665 MHz) are evolved massive stars; the rest are H II regions and are not recorded. The paper never uses the word 'maser', so the maser label rests on the nature of these OH features, not on the paper's wording. No physical quantities or stellar parameters are given.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "2668db2cff567a99d902e23f935ef37753c2ebb2b1ffc874ccb28f001b646a78",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "0f59ce2e66948858b4e281128fff3f84ae41eb3370a6fc198570e70c2656f92e",
+      "finished": "2026-12-14T20:06:45+00:00",
+      "conversation_id": "bf8d8285-e49c-4380-9339-e7406e3b6b87"
+     }
+    },
+    "nml-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "NML Cyg"
+       ],
+       "facility": "NRAO 140-ft, 18 cm OH (Sullivan and Kerstholt 1976, Ref. 23)",
+       "spectral_coverage": "18 cm OH lines (1612, 1665, 1667, 1720 MHz)",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Abstract",
+        "quote": "Tables giving the value of the total flux density Sy and the circular flux S3 (in many cases) over the period 1965-1972 are presented for 145 18 cm OH emission features"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.666,
+         1.666
+        ],
+        [
+         1.612,
+         1.612
+        ],
+        [
+         1.665,
+         1.665
+        ],
+        [
+         1.667,
+         1.667
+        ],
+        [
+         1.72,
+         1.72
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "Data supplement listing OH 18 cm fluxes and circular polarization from 1965 to 1972, using the authors' own NRAO 140-ft data plus fluxes compiled from the literature. Of the sources, only VY CMa (OH at 1612, 1665 and 1667 MHz) and NML Cyg (OH at 1612 and 1665 MHz) are evolved massive stars; the rest are H II regions and are not recorded. The paper never uses the word 'maser', so the maser label rests on the nature of these OH features, not on the paper's wording. No physical quantities or stellar parameters are given.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "2668db2cff567a99d902e23f935ef37753c2ebb2b1ffc874ccb28f001b646a78",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "0f59ce2e66948858b4e281128fff3f84ae41eb3370a6fc198570e70c2656f92e",
+      "finished": "2026-12-14T20:06:45+00:00",
+      "conversation_id": "bf8d8285-e49c-4380-9339-e7406e3b6b87"
      }
     }
    },
@@ -189989,6 +190155,83 @@ window.ATLAS = {
    },
    "model": "claude-opus-5-5",
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1976A&AS...26..399S#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "1976A&AS...26..399S",
+   "year": 1976,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1612 MHz",
+    "1665 MHz",
+    "1667 MHz"
+   ],
+   "region": "unresolved",
+   "facility": "NRAO 140-ft (plus compiled data from Parkes, Jodrell Bank, Owens Valley and others)",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 4,
+    "location": "Table 2 (continued)",
+    "quote": "VY CMa 1612 +439 SC 68.8 12 99 0 69.0 19 106 +3"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Parkes"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 4
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1976A&AS...26..399S#nml-cyg#1",
+   "star": "nml-cyg",
+   "bibcode": "1976A&AS...26..399S",
+   "year": 1976,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1612 MHz",
+    "1665 MHz"
+   ],
+   "region": "unresolved",
+   "facility": "NRAO 140-ft (plus compiled data from Owens Valley, Onsala and others)",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2 (continued)",
+    "quote": "NML Cyg 1612 -23.8 c 68.5 11 620"
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "1976ApJ...207L.195G#irc-+10420#1",
@@ -317106,13 +317349,13 @@ window.ATLAS = {
      "EX-CITED": 1,
      "EX-TARGET": 1
     },
-    "included": 2,
-    "pending": 1,
-    "done": false,
+    "included": 3,
+    "pending": 0,
+    "done": true,
     "either": 8,
     "joint": 9,
     "outcomes": {
-     "included": 2,
+     "included": 3,
      "excluded": 3,
      "no_fulltext": 0
     },
@@ -317121,7 +317364,7 @@ window.ATLAS = {
     "kept_out": 0,
     "confirmed": 6,
     "confirmed_joint": 0,
-    "awaiting_extraction": 1,
+    "awaiting_extraction": 0,
     "kappa": 0.49,
     "agree": {
      "both": 4,

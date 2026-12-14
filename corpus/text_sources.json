@@ -50,10 +50,14 @@
   }
  },
  "1976A&AS...26..399S": {
-  "source": "scan_no_text",
+  "source": "scan_ocr_local",
   "pages": 5,
   "scanned_pages": 5,
-  "scanned_without_text": 5
+  "scanned_without_text": 5,
+  "ocr": {
+   "sha256": "57539c99c9cdbb73ce2e157a49370acb4743b67843158af0b9d6c4f228532a31",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1976ApJ...204..775V": {
   "source": "scan_ocr",

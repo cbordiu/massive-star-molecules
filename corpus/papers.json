@@ -136,6 +136,30 @@
   "control": false
  },
  {
+  "bibcode": "1976A&AS...26..399S",
+  "title": "Fluxes and circular polarization of 18 CM OH features over the period 1965-1972",
+  "year": 1976,
+  "first_author": "Sullivan, W. T., III",
+  "second_author": "Kerstholt, J. H.",
+  "n_authors": 2,
+  "journal": "Astronomy and Astrophysics Supplement Series",
+  "volume": "26",
+  "page": "399",
+  "doi": null,
+  "arxiv": null,
+  "citations": 4,
+  "stars": [
+   "vy-cma",
+   "nml-cyg"
+  ],
+  "target_ids": {
+   "VY CMa": "vy-cma",
+   "NML Cyg": "nml-cyg"
+  },
+  "search_year": 1976,
+  "control": false
+ },
+ {
   "bibcode": "1976ApJ...207L.195G",
   "title": "IRC +10420: a hot supergiant maser.",
   "year": 1976,

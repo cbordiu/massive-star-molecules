@@ -2,6 +2,7 @@
 1975AJ.....80..512B  s-per,hs-cas,mz-cas,az-cas,wx-cas,xx-per,kk-per,bu-per,ad-per,rs-per,gp-cas,yz-per,w-per,119-tau,alf-ori,tv-gem,fr-sct,y-lyn,uy-sct,xy-lyr,uw-aql,v492-aql,v717-cyg,ky-cyg,rw-cyg,v419-cep,az-cyg,mu-cep,sw-cep,vv-cep,az-cep,st-cep,v358-cas,u-lac,tz-cas # 1612-MHz survey of M supergiants.
 1975ApJ...196L..35R  nml-cyg                                  # Very long baseline interferometric observations of OH/IR stars.
 1975ApJ...197L..69J  nml-cyg,s-per                            # Observations of circular polarization of the J = 2-1, ν = 1 transition
+1976A&AS...26..399S  vy-cma,nml-cyg                           # Fluxes and circular polarization of 18 CM OH features over the period 
 1976ApJ...207L.195G  irc-+10420,rw-cep,w-cep                  # IRC +10420: a hot supergiant maser.
 1976MNRAS.174P..69K  vy-cma                                   # On the existence of symmetrical radial velocity structure in water vap
 1977A&A....54..593B  s-per,ah-sco,tw-peg                      # The supergiant OH stars S Per and AH Sco. Conditions for OH emission i
