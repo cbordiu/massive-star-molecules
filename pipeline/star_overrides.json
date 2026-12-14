@@ -692,5 +692,25 @@
   "LHA 120-S 59": {
     "type": "B[e] supergiant candidate",
     "reason": "2013A&A...558A..17O, Table 1: type 'B[e]SG', spectral type 'B5 II'; Sect. 2.5: 'Of the LMC B[e]SGs, we find 6 of the 10 do not show CO emission, three of which are below this \"luminosity limit\" (LHA 120-S 59, LHA 120-S 93, and LHA 120-137)'. A bright giant by its spectral type; B[e] supergiant candidate by cbordiu, 2026-11-30."
+  },
+  "« Ori": {
+    "simbad_query": "alf Ori",
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'α Ori' (« for α). The paper's B1950 position 05 52 28 +07 23 57 precesses to within 5\" of SIMBAD's * alf Ori (checked 2026-12-14)."
+  },
+  "UY Set": {
+    "simbad_query": "UY Sct",
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'UY Sct' (e for c). The paper's B1950 position 18 24 48 -12 29 54 precesses to within 7\" of SIMBAD's V* UY Sct (checked 2026-12-14)."
+  },
+  "FR Set": {
+    "simbad_query": "FR Sct",
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'FR Sct' (e for c). The paper's B1950 position 18 20 34 -12 42 36 precesses to within 14\" of SIMBAD's V* FR Sct (approximate precession; checked 2026-12-14). SIMBAD: symbiotic star (Sy*), M0/2 II; the paper surveys it as an M supergiant and gives no class of its own, so SIMBAD's type stands (cbordiu, 2026-12-14)."
+  },
+  "ULac": {
+    "simbad_query": "U Lac",
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'U Lac' (space lost). The paper's B1950 position 22 45 40 +54 53 36 precesses to within 4\" of SIMBAD's V* U Lac (checked 2026-12-14)."
+  },
+  "NMLCyg": {
+    "simbad_query": "NML Cyg",
+    "reason": "2004NewA....9..545H writes the star both ways: 'NML Cyg: Justtanont et al. [1996] took it as a RSG' (Table 3 notes) and 'the three well known RSGs: 07209-2540, 19244+1115 and NML Cyg'."
   }
 }

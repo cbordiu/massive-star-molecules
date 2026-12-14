@@ -1225,11 +1225,13 @@
    "Alpha Orionis",
    "Betelgeuse",
    "a Ori",
+   "« Ori",
    "α Ori",
    "α Orionis",
    "αOri"
   ],
   "found_in": [
+   "1975AJ.....80..512B",
    "1978ApJ...221..854L",
    "1979ApJ...233L.135B",
    "1980ApJ...242L..25K",
@@ -1302,6 +1304,10 @@
    "αOri": {
     "simbad_query": "alf Ori",
     "reason": "2018ApJ...869..157C writes 'αOri' without a space, which SIMBAD does not parse."
+   },
+   "« Ori": {
+    "simbad_query": "alf Ori",
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'α Ori' (« for α). The paper's B1950 position 05 52 28 +07 23 57 precesses to within 5\" of SIMBAD's * alf Ori (checked 2026-12-14)."
    }
   }
  },
@@ -3276,7 +3282,7 @@
   "ascii": "[FMR2006] 9"
  },
  {
-  "id": "fr-set",
+  "id": "fr-sct",
   "status": "queued",
   "names_seen": [
    "FR Set"
@@ -3286,11 +3292,39 @@
   ],
   "summary": "",
   "distance_kpc": null,
-  "resolved": false,
-  "name": "FR Set",
+  "resolved": true,
+  "simbad_id": "V* FR Sct",
+  "resolved_by": "FR Sct",
+  "name": "FR Sct",
+  "otype": "Sy*",
   "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "FR Set"
+  "ra": "18 23 22.79",
+  "dec": "-12 40 51.7",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20FR%20Sct",
+  "aliases": [
+   "2MASS J18232280-1240518",
+   "AAVSO 1817-12",
+   "ASAS J182323-1240.9",
+   "CSV 4059",
+   "GSC 05698-02284",
+   "Gaia DR2 4152794914909611904",
+   "Gaia DR3 4152794914909611904",
+   "HIC 90115",
+   "HIP 90115",
+   "IRAS 18205-1242",
+   "IRC -10415",
+   "JP11 5558",
+   "PPM 719229",
+   "RAFGL 5228S",
+   "SS73 161"
+  ],
+  "overrides": {
+   "FR Set": {
+    "simbad_query": "FR Sct",
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'FR Sct' (e for c). The paper's B1950 position 18 20 34 -12 42 36 precesses to within 14\" of SIMBAD's V* FR Sct (approximate precession; checked 2026-12-14). SIMBAD: symbiotic star (Sy*), M0/2 II; the paper surveys it as an M supergiant and gives no class of its own, so SIMBAD's type stands (cbordiu, 2026-12-14)."
+   }
+  },
+  "ascii": "FR Sct"
  },
  {
   "id": "fx-cep",
@@ -7453,7 +7487,8 @@
   "status": "queued",
   "names_seen": [
    "NML Cyg",
-   "NML Cygni"
+   "NML Cygni",
+   "NMLCyg"
   ],
   "found_in": [
    "1975ApJ...196L..35R",
@@ -7491,6 +7526,7 @@
    "2004ApJ...608..480B",
    "2004ApJ...610..427Z",
    "2004MNRAS.348...34E",
+   "2004NewA....9..545H",
    "2005A&A...434..201H",
    "2007ApJ...666L.101S",
    "2008PASJ...60.1069N",
@@ -7542,25 +7578,12 @@
    "NML Cygni": {
     "simbad_query": "NML Cyg",
     "reason": "1975ApJ...197L..69J spells out the constellation; SIMBAD resolves 'NML Cyg' but not 'NML Cygni'."
+   },
+   "NMLCyg": {
+    "simbad_query": "NML Cyg",
+    "reason": "2004NewA....9..545H writes the star both ways: 'NML Cyg: Justtanont et al. [1996] took it as a RSG' (Table 3 notes) and 'the three well known RSGs: 07209-2540, 19244+1115 and NML Cyg'."
    }
   }
- },
- {
-  "id": "nmlcyg",
-  "status": "queued",
-  "names_seen": [
-   "NMLCyg"
-  ],
-  "found_in": [
-   "2004NewA....9..545H"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "NMLCyg",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "NMLCyg"
  },
  {
   "id": "ogle-j004631-61-732846-0",
@@ -7781,23 +7804,6 @@
    }
   },
   "ascii": "omi01 CMa"
- },
- {
-  "id": "ori",
-  "status": "queued",
-  "names_seen": [
-   "« Ori"
-  ],
-  "found_in": [
-   "1975AJ.....80..512B"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "« Ori",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "« Ori"
  },
  {
   "id": "pmmr-41",
@@ -9521,7 +9527,7 @@
   "ascii": "TZ Cas"
  },
  {
-  "id": "ulac",
+  "id": "u-lac",
   "status": "queued",
   "names_seen": [
    "ULac"
@@ -9531,11 +9537,39 @@
   ],
   "summary": "",
   "distance_kpc": null,
-  "resolved": false,
-  "name": "ULac",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "ULac"
+  "resolved": true,
+  "simbad_id": "V* U Lac",
+  "resolved_by": "U Lac",
+  "name": "U Lac",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "22 47 43.42",
+  "dec": "+55 09 30.3",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20U%20Lac",
+  "aliases": [
+   "2MASS J22474341+5509303",
+   "AAVSO 2243+54",
+   "AG+54 1592",
+   "AN 2.1902",
+   "BD+54 2863",
+   "DO 41988",
+   "GCRV 73542",
+   "GEN# +1.00215924",
+   "GSC 03988-01641",
+   "Gaia DR1 2003598051698663808",
+   "Gaia DR2 2003598056004201600",
+   "Gaia DR3 2003598056004201600",
+   "HD 215924",
+   "HIC 112545",
+   "HIP 112545"
+  ],
+  "overrides": {
+   "ULac": {
+    "simbad_query": "U Lac",
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'U Lac' (space lost). The paper's B1950 position 22 45 40 +54 53 36 precesses to within 4\" of SIMBAD's V* U Lac (checked 2026-12-14)."
+   }
+  },
+  "ascii": "U Lac"
  },
  {
   "id": "uw-aql",
@@ -9580,9 +9614,11 @@
   "id": "uy-sct",
   "status": "queued",
   "names_seen": [
-   "UY Sct"
+   "UY Sct",
+   "UY Set"
   ],
   "found_in": [
+   "1975AJ.....80..512B",
    "2013A&A...554A..76A",
    "2026ApJ..1012..188T"
   ],
@@ -9614,24 +9650,13 @@
    "TYC 5698-5176-1",
    "UBV M 5387"
   ],
-  "ascii": "UY Sct"
- },
- {
-  "id": "uy-set",
-  "status": "queued",
-  "names_seen": [
-   "UY Set"
-  ],
-  "found_in": [
-   "1975AJ.....80..512B"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": false,
-  "name": "UY Set",
-  "type": "Evolved massive star",
-  "aliases": [],
-  "ascii": "UY Set"
+  "ascii": "UY Sct",
+  "overrides": {
+   "UY Set": {
+    "simbad_query": "UY Sct",
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'UY Sct' (e for c). The paper's B1950 position 18 24 48 -12 29 54 precesses to within 7\" of SIMBAD's V* UY Sct (checked 2026-12-14)."
+   }
+  }
  },
  {
   "id": "v358-cas",

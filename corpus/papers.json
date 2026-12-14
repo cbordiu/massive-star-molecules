@@ -27,11 +27,11 @@
    "yz-per",
    "w-per",
    "119-tau",
-   "ori",
+   "alf-ori",
    "tv-gem",
-   "fr-set",
+   "fr-sct",
    "y-lyn",
-   "uy-set",
+   "uy-sct",
    "xy-lyr",
    "uw-aql",
    "v492-aql",
@@ -46,7 +46,7 @@
    "az-cep",
    "st-cep",
    "v358-cas",
-   "ulac",
+   "u-lac",
    "tz-cas"
   ],
   "target_ids": {
@@ -64,11 +64,11 @@
    "YZ Per": "yz-per",
    "W Per": "w-per",
    "CE Tau": "119-tau",
-   "« Ori": "ori",
+   "« Ori": "alf-ori",
    "TV Gem": "tv-gem",
-   "FR Set": "fr-set",
+   "FR Set": "fr-sct",
    "Y Lyn": "y-lyn",
-   "UY Set": "uy-set",
+   "UY Set": "uy-sct",
    "XY Lyr": "xy-lyr",
    "UW Aql": "uw-aql",
    "V492 Aql": "v492-aql",
@@ -83,7 +83,7 @@
    "AZ Cep": "az-cep",
    "ST Cep": "st-cep",
    "V358 Cas": "v358-cas",
-   "ULac": "ulac",
+   "ULac": "u-lac",
    "TZ Cas": "tz-cas"
   },
   "search_year": 1975,
@@ -4038,13 +4038,13 @@
   "citations": 17,
   "stars": [
    "vy-cma",
-   "nmlcyg",
+   "nml-cyg",
    "irc-+10420",
    "mr-22"
   ],
   "target_ids": {
    "IRAS 07209-2540": "vy-cma",
-   "NMLCyg": "nmlcyg",
+   "NMLCyg": "nml-cyg",
    "IRAS 19244+1115": "irc-+10420",
    "IRAS 10197-5750": "mr-22"
   },
