@@ -52,3 +52,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 |---|---|---|---|---|---|---|
 | 22 | 2026A&A...714A.203D | ALMA high-resolution observations of Betelgeuse: Persistent structure spanning t | A include IN; B include IN | continuum emission and lines of SiO and CO and their isotopomers were observed at 0.6--1.4 mm | agree |  |
 | 23 | 2026ApJ..1010..128A | The Hot, Continuum-compact State of the Yellow Hypergiant V509 Cassiopeiae: CHAR | A include IN; B include IN | The CO first-overtone channels give a weighted mean CO-to-continuum diameter ratio of 1.011 ± 0.004, below the adopted 3σ detection criterion. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 24 | 2026ApJ..1012..188T | SiO Maser Line-width Diagnostics of Asymptotic Giant Branch Stars and Red Superg | **maser** A exclude EX-MASER; B exclude EX-MASER | We compiled 2956 detected SiO maser spectra for 1551 objects and constructed reference samples of 1068 O-rich AGB stars and 36 RSGs. | agree |  |
+| 25 | 2026ApJ..1012..203R | Aluminum Chemistry in the Envelope of VY Canis Majoris: An ALMA Perspective | A include IN; B include IN | have been imaged at 1.2 mm in the envelope of hypergiant star VY Canis Majoris (VY CMa) using the Atacama Large Millimeter Array (ALMA) | agree |  |

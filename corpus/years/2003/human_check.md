@@ -60,3 +60,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 29 | 2003A&A...412..767R | Search for molecular emission from V838 Monocerotis | **split** A maybe MAYBE; B exclude EX-TARGET | We present a search for <SUP>12</SUP>CO and SiO emission in V838 Mon. | agree |  |
 | 30 | 2003AsUAI...2...65D | Sorveglianza spettroscopica di stelle variabili luminose | **split** A exclude EX-PHOT; B maybe MAYBE | we systematically study γ Cas, β Lyr and α Ori between 400 and 1000 nm. | overturn | no molecular detections |
 | 31 | 2003MNRAS.343.1054E | V838 Mon: an L supergiant? | **split** A maybe MAYBE; B exclude EX-PHOT | with deep water bands and other spectral signatures normally associated with very late L and T brown dwarfs | agree | needs full text assessment |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 32 | 2003PASJ...55L..57H | First Fringe Detection with VERA's Dual-Beam System and Its Phase-Referencing Ca | **split** **maser** A exclude EX-TARGET; B exclude EX-MASER | fringes of the H<SUB>2</SUB>O maser lines at 22GHz were successfully detected. | overturn | no massive star |

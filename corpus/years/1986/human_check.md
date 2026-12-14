@@ -61,3 +61,23 @@ Rows this check did not list before: papers a later screener passed, maser paper
 |---|---|---|---|---|---|---|
 | 24 | 1986ApJ...307..261D | On the Polarization of Alpha Orionis | A exclude EX-THEORY; B exclude EX-THEORY | The transfer of polarized continuum radiation in cool model atmospheres has been treated fully. | agree |  |
 | 25 | 1986ApJ...310L..83N | Refractory Grain Processing in Circumstellar Shells: Diagnostic Infrared Signatu | A exclude EX-THEORY; B exclude EX-THEORY | Stochastic heating events might provide sufficient energy to produce hydrated silicates from orginally amorphous grains | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 26 | 1986ApJ...302..675E | Two Supergiants in the Large Magellanic Cloud with Thick Dust Shells | **split** A maybe MAYBE; B exclude EX-NOMOL | Ground-based observations from 0.6 to 20 microns have identified two luminous, evolved stars surrounded by thick dust shells | overturn | no molecular detections |
+
+### Excluded by both screeners: sample top-up, 1 more for 12 of 12 (seed 1986)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 27 | 1986ApJ...310L..39J | Detection of 12 Micron MG i and OH Lines in Stellar Spectra | A exclude EX-PHOT; B exclude EX-PHOT | The OH equivalent widths are sensitive to the temperature structure of the upper photosphere of Alpha Ori | agree |  |

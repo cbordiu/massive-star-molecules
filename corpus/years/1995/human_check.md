@@ -52,3 +52,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 21 | 1995Ap&SS.224..521M | Mid-Infrared Imaging Polarimetry and Circumstellar Magnetic Fields | **split** A exclude EX-NOMOL; B maybe MAYBE | Mid-Infrared Imaging Polarimetry and Circumstellar Magnetic Fields | overturn | no molecular detections |
 | 22 | 1995ApJ...449..365G | Interferometric Observations of the SiO Masers and Dust Shell of VX Sagittarii | **maser** A exclude EX-MASER; B exclude EX-MASER | VLBI observations at 7 mm wavelength of the SiO maser emission (J = 1 → 0, υ = 1) in the circumstellar envelope of the late-type variable star VX Sagittarii | agree |  |
 | 23 | 1995MNRAS.277L..67G | Detection of SiO J=7-6 maser emission | **split** **maser** A exclude EX-MASER; B exclude EX-TARGET | The first detections of the v=1 and v=2, J=7-6 SiO maser transitions at 300 GHz are reported. | overturn | not massive star related |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 24 | 1995A&A...302..137R | IRAS 17423-1755: a massive post-AGB star evolving into the planetary nebula stag | **split** **maser** A exclude EX-MASER; B exclude EX-TARGET | The characteristics of the OH maser emission found in IRAS 17423-1755 are consistent with the presence of an equatorial disk of neutral material | agree |  |

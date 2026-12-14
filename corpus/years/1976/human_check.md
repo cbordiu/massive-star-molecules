@@ -51,3 +51,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 13 | 1976Ap&SS..39L..19P | Models of Cosmic Maser Sources | A exclude EX-THEORY; B exclude EX-THEORY | Models of Cosmic Maser Sources | agree |  |
 | 14 | 1976ApJ...205..841G | A lower limit on the surface <SUP>12</SUP>C/<SUP>13</SUP>C ratio in Alpha Orioni | A exclude EX-PHOT; B exclude EX-PHOT | The second overtone CO bands near 1.6 microns were analyzed in Alpha Ori using synthetic spectra. | agree |  |
 | 15 | 1976ApJ...207..174L | Digital image reconstruction applied to Alpha Orionis. | A exclude EX-PHOT; B exclude EX-PHOT | Optical passbands were chosen which isolate a temperature-sensitive TiO band and, for comparison, a nearby section of continuum. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 16 | 1976A&AS...26..399S | Fluxes and circular polarization of 18 CM OH features over the period 1965-1972 | **maser** A exclude EX-MASER; B exclude EX-MASER | Tables giving the value of the total flux density S0 and the circular flux S3 (in many cases) over the period 1965-1972 are presented for 145 18 cm OH emission  | agree |  |
+| 17 | 1976Ap&SS..45...87V | Laser Action in Stellar Envelopes | **split** A exclude EX-THEORY; B maybe MAYBE | Laser Action in Stellar Envelopes | overturn | theoretical work |

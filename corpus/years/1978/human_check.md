@@ -56,3 +56,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 18 | 1978ApJ...220..516P | Abundance gradients in the Galaxy derived from H II regions. | A exclude EX-NOMOL; B exclude EX-NOMOL | Photoelectric spectrophotometry of emission lines in the 3700-7400-A range is presented for the Eta Carinae nebula, NGC 2359, and NGC 2467. | agree |  |
 | 19 | 1978ApJ...225..482V | The effect of an expanding dust cloud on radial velocity measurements. | A exclude EX-THEORY; B exclude EX-THEORY | A Monte Carlo computation of this process is performed. | agree |  |
 | 20 | 1978MNRAS.185..771A | The condensation of dust around eta Carinae. | A exclude EX-NOMOL; B exclude EX-NOMOL | A study is made of the present condensation process of solid material around Car. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 21 | 1978MNRAS.182...93G | An infrared search for OH/IR stars. | **split** **maser** A exclude EX-NOMOL; B exclude EX-MASER | candidate OH/IR stars discovered during a 1612-MHz radio survey | agree |  |

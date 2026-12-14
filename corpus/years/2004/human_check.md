@@ -62,3 +62,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 31 | 2004PASJ...56..193N | Study of the Bipolar Nebula IRAS 19312+1950. I. Mapping Observations | **split** A include IN; B exclude EX-TARGET | We conclude that IRAS 19312+1950 is an AGB/post-AGB star that evolved from a massive progenitor. | overturn | no massive star related |
 | 32 | 2004PASJ...56..475S | First mm-VLBI Observations between the TRAO 14-m and the NRO 45-m Telescopes: Ob | **maser** A exclude EX-MASER; B exclude EX-MASER | successful detections of SiO v = 1, J = 2 - 1 maser emissions from VY CMa and Orion KL in 2001 June | agree |  |
 | 33 | 2004PASJ...56.1083D | Study of the Bipolar Nebula IRAS 19312+1950. II. Circumstellar Chemistry | **split** A maybe MAYBE; B exclude EX-TARGET | IRAS 19312+1950 is an exotic mass-losing evolved star embedded in a low-mass (∼ M<SUB>odot</SUB>) dark cloud | overturn | not a massive star |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 34 | 2004NewA....9..545H | Searching for radiative pumping lines of OH masers: II. The 53.3 μm absorption l | A include IN; B include IN | red supergiants (RSGs) and AGB stars tend to show strong blue-shifted filling emission in their 53.3 μm absorption line profiles | agree |  |

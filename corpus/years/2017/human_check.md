@@ -57,3 +57,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 26 | 2017A&A...598A..53D | Search for aluminium monoxide in the winds of oxygen-rich AGB stars | **split** A include IN; B exclude EX-TARGET | We present definite detections of one rotational transition of AlO for o Cet and R Aqr | agree | needs full text assessment (verify source nature) |
 | 27 | 2017ApJ...837...53Z | Angular Momentum in Disk Wind Revealed in the Young Star MWC 349A | **split** **maser** A exclude EX-MASER; B exclude EX-TARGET | We present Submillimeter Array (SMA) observations of the young star MWC 349A in the H26α and H30α recombination lines. | agree | needs full text assessment |
 | 28 | 2017ApJ...843...94N | SOFIA/GREAT Discovery of Terahertz Water Masers | **maser** A exclude EX-MASER; B include IN | We report the discovery of water maser emission at frequencies above 1 THz. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 29 | 2017MNRAS.465..403G | The wind speeds, dust content, and mass-loss rates of evolved AGB and RSG stars  | **maser** A exclude EX-MASER; B exclude EX-MASER | We present the results of our survey of 1612-MHz circumstellar OH maser emission from asymptotic giant branch (AGB) stars and red supergiants (RSGs) in the Larg | agree |  |

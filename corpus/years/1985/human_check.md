@@ -46,3 +46,23 @@ Rows this check did not list before: papers a later screener passed, maser paper
 |---|---|---|---|---|---|---|
 | 9 | 1985ApJ...295L..21R | An image reconstruction of alpha Orionis. | A exclude EX-NOMOL; B exclude EX-NOMOL | The interferometric image reconstruction indicates that dust condensation may well occur close to the stellar disk. | agree |  |
 | 10 | 1985PJAB...61..237F | μ Cep as an Indicator of the Telluric H<SUB>2</SUB>O Lines in the Photographic I | A exclude EX-ISM; B exclude EX-ISM | μ Cep as an Indicator of the Telluric H<SUB>2</SUB>O Lines in the Photographic Infrared Spectral Region | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 11 | 1985RMxAA..11..139R | A search for radio continuum emission from evolved stars with asymmetric OH mase | **maser** A exclude EX-MASER; B exclude EX-MASER | Using the VLA at 6 and 2 - cm we searched for radio continuum emission in a list of OH/IR stars with such an asymmetric OH maser emission. | agree |  |
+
+### Excluded by both screeners: sample top-up, 1 more for 10 of 10 (seed 1985)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 12 | 1985A&A...142..411K | Wolf-Rayet stars in "lazy" galaxies : a statistical approach. | A exclude EX-TARGET; B exclude EX-TARGET | Spectra of 45 'lazy galaxies', which are blue emission-line galaxies forming stars by intermittent short bursts, have been reanalyzed to search for Wolf-Rayet ( | agree |  |

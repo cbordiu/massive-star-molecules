@@ -65,3 +65,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 34 | 2001ChPhL..18..458J | Does the Masing Gas Fall Inward VY CMa? | **maser** A exclude EX-MASER; B exclude EX-MASER | The water maser emission from the unusual supergiant, VY CMa, has been observed with the Urumqi 25 m radio telescope. | agree |  |
 | 35 | 2001PASJ...53..259I | Snapshot VLBI Observations of SiO v=1 and v=2 (J=1 - 0) Maser Sources | **split** **maser** A exclude EX-MASER; B exclude EX-TARGET | We have made snapshot VLBI observations of SiO masers of the J=1-0 transition at two vibrational levels v=1 and v=2 using the Kashima-Nobeyama Interferometer (K | agree |  |
 | 36 | 2001PASP..113..954W | The Spectrum of VY Canis Majoris in 2000 February | A include IN; B include IN | with low-lying atomic lines as well as the molecules TiO and ScO in emission | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 37 | 2001A&A...369..142B | Bispectrum speckle interferometry observations and radiative transfer modelling  | **split** A exclude EX-NOMOL; B maybe MAYBE | Radiative transfer calculations have been carried out to model the spectral energy distribution, given by ground-based photometry and ISO spectroscopy, and our  | overturn | no molecular detections |

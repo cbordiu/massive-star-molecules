@@ -54,3 +54,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 23 | 2016A&A...596A..96E | On the properties of dust and gas in the environs of V838 Monocerotis | **split** A maybe MAYBE; B exclude EX-TARGET | We fit the far-infrared lines of CO arising from the point source, from an extended environment around V838 Mon. | agree |  |
 | 24 | 2016BAAA...58..120T | Exploring the circumstellar disk-like structure of the B[e] supergiant LHA 120-S | A include IN; B include IN | the first-overtone bands of CO for the inner border of the molecular disk | agree |  |
 | 25 | 2016MNRAS.461.2309R | Simultaneous VLBA polarimetric observations of the v = {1,2} J = 1-0 and v = 1,  | **maser** A exclude EX-MASER; B exclude EX-MASER | component-level comparison of the polarized v = 1 J = 1-0, v = 2 J = 1-0 and v = 1 J = 2-1 SiO maser emission towards the supergiant star VY CMa | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 26 | 2016A&A...594A..94M | Tracing back the evolution of the candidate LBV HD 168625 | A maybe MAYBE; B maybe MAYBE | We have obtained far-infrared Herschel/PACS imaging and spectroscopic observations of the nebula surrounding the candidate LBV HD 168625. | agree |  |

@@ -63,3 +63,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 32 | 1993AcASn..34...26Y | The study about the structure of VX SGR circumstellar envelope. | A include IN; B include IN | the emission line of CO(2-1), we have studied the complex space structure of VX Sgr circumstellar envelope | agree |  |
 | 33 | 1993ApJ...407L..33C | High-Excitation SiO Maser Emission in VY Canis Majoris: Detection of the V = 4 J | **maser** A exclude EX-MASER; B exclude EX-MASER | We report the detection of the v = 4 J = 5-4 transition of SiO in VY CMa, together with 13 maser lines of the same molecule | agree |  |
 | 34 | 1993SSRv...66..225N | The gradual acceleration of the outflow of VX-Sagittarii: A stellar evolutionary | **maser** A exclude EX-MASER; B exclude EX-MASER | VX-Sagittarii is a red supergiant with a superwind which is observed in several maser lines. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 35 | 1993ApJ...411..323J | IRC +10420: A Cool Hypergiant near the Top of the H-R Diagram | A maybe MAYBE; B maybe MAYBE | New observations were obtained for the OH/IR star IRC +10420, including optical/infrared imaging, spectroscopy, polarimetry, and photometry. | agree |  |
+| 36 | 1993MNRAS.262..301R | Circumstellar dust emission in five Large Magellanic Cloud supergiants. | **split** A exclude EX-NOMOL; B maybe MAYBE | Spectra at 8-13 microns are presented of five Large Magellanic Cloud supergiant stars with circumstellar dust emission. | agree |  |

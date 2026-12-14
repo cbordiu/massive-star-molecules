@@ -55,3 +55,23 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 17 | 1979A&A....73..346Y | TiH in M type stars and sunspots. | A exclude EX-PHOT; B exclude EX-PHOT | The TiH molecular spectrum is identified in Delta Vir, and strong features are observed in spectra of Alpha Sco and Alpha Ori. | agree |  |
 | 18 | 1979A&A....79..306B | The role of plasma effects in generating high-velocity and symmetric spectral fe | A exclude EX-THEORY; B exclude EX-THEORY | The role of plasma effects in originating of w0 + w, maser emission satellites is discussed. | agree |  |
 | 19 | 1979ApJ...227..489F | Carbon monoxide emission and the eta Carinae stage of nova NQ Vulpculae. | A exclude EX-TARGET; B exclude EX-TARGET | The detection of first-overtone vibration-rotation emission bands of CO at 2.3 microns from Nova NQ Vul is reported. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 20 | 1979EExSc...3..161K | The reddest stars in the Two Micron Sky Survey. | **split** **maser** A exclude EX-TARGET; B exclude EX-MASER | Both the frequency of detections of maser emission and photometry of these stars in the range 2-20 microns | agree | |
+
+### Excluded by both screeners: sample top-up, 1 more for 10 of 10 (seed 1979)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 21 | 1979Ap&SS..62..451M | On the Influence of Mass Loss and Convective Overshooting on the Evolution of Ma | A exclude EX-THEORY; B exclude EX-THEORY | On the Influence of Mass Loss and Convective Overshooting on the Evolution of Massive Stars | agree |  |

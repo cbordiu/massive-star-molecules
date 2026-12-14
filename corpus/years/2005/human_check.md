@@ -69,3 +69,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 38 | 2005MNRAS.359..624R | Infall and SiO emission in V838 Mon | A include IN; B include IN | the spectrum also revealed strong and variable SiO first overtone emission | agree |  |
 | 39 | 2005MNRAS.360.1281R | Spectral evolution of V838 Monocerotis in the optical and near-infrared in early | **split** A maybe MAYBE; B exclude EX-TARGET | bands of CO and circumstellar H<SUB>2</SUB>O in the near-infrared | agree |  |
 | 40 | 2005PASJ...57..341K | Time Variation of SiO Masers in VX Sagittarii over an Optically Quiescent Phase | **maser** A exclude EX-MASER; B exclude EX-MASER | The time variation of SiO masers in a semi-regular variable, VX Sgr, was investigated in the period between 1994 and 2004 | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 41 | 2005A&A...434..201H | Search for radiative pumping lines of OH masers. I. The 34.6 m absorption line t | A include IN; B include IN | Only 5 objects from the sample (3 red supergiants and 2 galactic center sources) are found to show clear 34.6 μm absorption | agree |  |
+| 42 | 2005AJ....129..492H | High-Resolution, Long-Slit Spectroscopy of VY Canis Majoris: The Evidence for Lo | A maybe MAYBE; B maybe MAYBE | High spatial and spectral resolution spectroscopy of the OH/IR supergiant VY CMa and its circumstellar ejecta | agree |  |

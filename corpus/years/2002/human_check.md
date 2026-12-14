@@ -64,3 +64,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 |---|---|---|---|---|---|---|
 | 27 | 2002A&A...395..161B | Near infra-red spectroscopy of V838 Monocerotis | A exclude EX-TARGET; B exclude EX-TARGET | The spectra also show the strong presence of the first and second overtone <SUP>12</SUP>CO bands seen in the K and H bands. | agree |  |
 | 28 | 2002ApJ...567..391M | Observations of H<SUB>3</SUB><SUP>+</SUP> in the Diffuse Interstellar Medium | A exclude EX-ISM; B exclude EX-ISM | Surprisingly large column densities of H<SUB>3</SUB><SUP>+</SUP> have been detected using infrared absorption spectroscopy in seven diffuse cloud sight lines | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Excluded by both screeners: sample top-up, 2 more for 20 of 20 (seed 2002)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 29 | 2002A&A...384..393M | The Sagittarius dwarf irregular galaxy: Metallicity and stellar populations | A exclude EX-TARGET; B exclude EX-TARGET | We present deep BVI observations of the dwarf irregular galaxy UKS 1927-177 in Sagittarius (SagDIG). | agree |  |
+| 30 | 2002ApJ...580..928S | Magnetic Fields in Shocked Regions: Very Large Array Observations of H<SUB>2</SU | A exclude EX-TARGET; B exclude EX-TARGET | We present VLA observations of the Zeeman effect in 22 GHz H<SUB>2</SUB>O masers in several high-mass star-forming regions. | agree |  |

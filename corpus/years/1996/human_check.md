@@ -60,3 +60,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 29 | 1996AJ....112..301L | Circumstellar HCN Emission From Two Unusual Carbon Stars: IRC+10401 and AFGL 223 | **split** A include IN; B exclude EX-TARGET | Interferometric observations of HCN (J=1-0) emission from the circumstellar envelopes of two enshrouded carbon stars have been performed. | agree |  |
 | 30 | 1996ApJ...472..806J | Dust Particle Size Distributions around Oxygen-rich Mass-losing Red Giants | **maser** A exclude EX-MASER; B exclude EX-MASER | by using published data for the spatial extents of the circumstellar OH masers to compare with measures of the near-infrared sizes | overturn | no molecular detections |
 | 31 | 1996MNRAS.282..665R | Proper motions of water vapour masers and bipolar outflow from NML Cygni | **maser** A exclude EX-MASER; B exclude EX-MASER | MERLIN observations of the 22-GHz H_2O masers in the circumstellar envelope of the supergiant NML Cyg | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 32 | 1996MNRAS.279...32Z | Obscured asymptotic giant branch stars in the Magellanic Clouds - II. Near-infra | **split** **maser** A exclude EX-TARGET; B exclude EX-MASER | We present a new way to calculate mass-loss rates from the OH maser emission. | overturn | no new observations |

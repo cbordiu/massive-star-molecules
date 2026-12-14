@@ -54,3 +54,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 16 | 1984ApJ...284..223L | Carbon, nitrogen and oxygen abundances in Betelgeuse. | A exclude EX-PHOT; B exclude EX-PHOT | The discussion is based on previous data on weak CO second-overtone V-R lines near 1.6 micron, the NH fundamental V-R 1-0 and 2-1 bands between 3 and 4 microns | agree |  |
 | 17 | 1984ApJS...54..177R | An atlas of late-type stellar spectra, 2400-2778 inverse centimeters. | A exclude EX-PHOT; B exclude EX-PHOT | Molecular identifications are given for OH, CH, NH, SiO, CS, and HCl. | agree |  |
 | 18 | 1984PASA....5..562N | A search for OH emission from symbiotic stars. | A exclude EX-TARGET; B exclude EX-TARGET | A search for OH emission from symbiotic stars. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 19 | 1984MNRAS.209P..33R | OH 32.8-0.3 A second source with absorption features of pure water ice. | **split** A maybe MAYBE; B exclude EX-TARGET | attributed to relatively pure water ice formed in the outflow from an evolved star | agree |  |

@@ -58,3 +58,17 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | # | Bibcode | Title | Screening | Quote | Verdict | Note |
 |---|---|---|---|---|---|---|
 | 22 | 1991ApJ...382..606R | The Temperature of the Circumstellar Envelope of Alpha Orionis | A exclude EX-THEORY; B exclude EX-THEORY | The processes that heat and cool the circumstellar envelope of Alpha Ori are analyzed and the temperature calculated as a function of distance from the star. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Excluded by both screeners: sample top-up, 3 more for 20 of 20 (seed 1991)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 23 | 1991AnPh...16..497P | Visible and infrared interferometry before and with the VLT | A exclude EX-TARGET; B exclude EX-TARGET | late type evolved stars like mira variables, protoplanetary nebulae and the supernova SN 1987a | agree |  |
+| 24 | 1991ApJ...371..607S | The Interstellar C-H Stretching Band near 3.4 Microns: Constraints on the Compos | A exclude EX-ISM; B exclude EX-PHOT | The composition and history of dust in the diffuse ISM was studied using 3600-2700/cm absorption spectra of objects which have widely varying amounts of visual  | agree |  |
+| 25 | 1991ApJ...382..143R | Cocoon Stars in the Large Magellanic Cloud | A exclude EX-NOMOL; B exclude EX-NOMOL | We present near-infrared (JHK) photometry of 13 of the 29 IRAS sources toward the northern LMC | agree |  |

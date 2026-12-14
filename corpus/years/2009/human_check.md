@@ -56,3 +56,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 25 | 2009ApJ...694L..59T | Millimeter Detection of AlO (X <SUP>2</SUP>Σ<SUP>+</SUP>): Metal Oxide Chemistry | A include IN; B include IN | A new circumstellar molecule, the radical AlO (X 2Σ+), has been detected toward the envelope of the oxygen-rich supergiant star VY Canis Majoris (VY CMa) | agree |  |
 | 26 | 2009ApJS..181..473N | Eta Carinae Across the 2003.5 Minimum: Analysis in the Visible and Near-Infrared | A include IN; B include IN | enables equivalent width measurements of atomic and molecular absorption lines for elements with no transitions at the shorter wavelengths | agree |  |
 | 27 | 2009PhST..134a4002N | Eta Carinae: an Astrophysical Laboratory | A include IN; B include IN | multiple narrow absorption lines are observed from environments with densities around 10<SUP>7</SUP> cm<SUP>- 3</SUP> and temperatures ranging from 60 to 7000 K | agree | needs full text asssessment |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 28 | 2009ApJ...695L.154B | The 2008 Luminous Optical Transient in the Nearby Galaxy NGC 300 | **split** A exclude EX-NOMOL; B maybe MAYBE | We conclude that the NGC 300 OT was a heavily dust-enshrouded luminous star, of ~10-15 M <SUB>sun</SUB>, which experienced an eruption that cleared the surround | overturn | no molecular detections |
+| 29 | 2009ApJ...699.1423S | Imaging the Cool Hypergiant NML Cygni's Dusty Circumstellar Envelope with Adapti | **split** A maybe MAYBE; B exclude EX-NOMOL | deep 10 μm silicate dust absorption feature | agree | needs full text assessment |

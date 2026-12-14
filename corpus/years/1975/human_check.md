@@ -47,3 +47,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 |---|---|---|---|---|---|---|
 | 10 | 1975ApJ...201L..29B | Is there a maser in the silicon monoxide ground state? | A exclude EX-TARGET; B exclude EX-TARGET | Observations are reported of weak emission from the ground vibrational state of SiO in the Orion molecular cloud. | agree |  |
 | 11 | 1975MNRAS.170..447H | Formation of molecular lines in stellar atmospheres. | A exclude EX-THEORY; B exclude EX-THEORY | Statistical equilibrium of electronic states of diatomic molecules in stellar atmospheres is examined. | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 12 | 1975AJ.....80..512B | 1612-MHz survey of M supergiants. | **maser** A exclude EX-MASER; B exclude EX-MASER | A total of 66 M supergiants have been surveyed for OH emission at 1612 MHz. | agree |  |

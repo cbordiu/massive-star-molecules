@@ -65,3 +65,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 27 | 1988MNRAS.232..661T | The interstellar extinction in the open clusters TR 14, TR 15, TR 16/Cr 232 and  | A exclude EX-TARGET; B exclude EX-TARGET | Near-infrared JHKL photometry of more than 200 stars, members of the open clusters Tr 14, Tr 15, Tr 16, Cr 228 and Cr 232 in the Carina Nebula are presented. | agree |  |
 | 28 | 1988MNRAS.233...33K | Twisted accretion discs - IV. Alignment in polytropic discs and low alpha limit. | A exclude EX-THEORY; B exclude EX-THEORY | Now the author sees how polytropic discs affect earlier results for discs around compact objects and around close binaries. | agree |  |
 | 29 | 1988RvMA....1..231G | Nonequilibrium chemistry in circumstellar shells. | A exclude EX-THEORY; B exclude EX-THEORY | the detailed chemical structure of the shell of α Ori has been calculated with the physical and chemical parameters taken from Clegg et al. (1983) | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Excluded by both screeners: sample top-up, 1 more for 22 of 22 (seed 1988)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 30 | 1988ApJ...327..128S | On the Relationship of W-R Star Numbers and Subclass Distribution to OB Star Num | A exclude EX-NOMOL; B exclude EX-TARGET | The populations of W-R stars in local group galaxies are compared on the basis of quantities expected to be little affected by incompleteness of the surveys. | agree |  |

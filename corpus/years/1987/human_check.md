@@ -56,3 +56,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 |---|---|---|---|---|---|---|
 | 19 | 1987A&A...188..131M | A model for the intrinsic linear polarization of cool giant and supergiant stars | A exclude EX-THEORY; B exclude EX-THEORY | A model for the intrinsic linear polarization of cool giant and supergiant stars is developed. | agree |  |
 | 20 | 1987ApJ...315..305B | Detection of H i Emission from the Circumstellar Envelope of Alpha Orionis | A exclude EX-NOMOL; B exclude EX-CITED | Detection of H i Emission from the Circumstellar Envelope of Alpha Orionis | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Excluded by both screeners: sample top-up, 2 more for 14 of 14 (seed 1987)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 21 | 1987AJ.....94.1280D | A Radio Continuum Survey of the Coolest M and C Giants | A exclude EX-NOMOL; B exclude EX-NOMOL | The authors present the results of a sensitive VLA continuum survey of 22 cool M and C type giants and supergiants | agree |  |
+| 22 | 1987ApJ...319L..57W | Nitrogen Abundances in the Amorphous Galaxy NGC 5253 | A exclude EX-TARGET; B exclude EX-TARGET | The central complex of ionized gas in the amorphous galaxy NGC 5253 was scanned with the slit of the RGO spectrograph | agree |  |

@@ -57,3 +57,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 19 | 1982Afz....18..375B | The atmosphere of Canopus. I - Model of the atmosphere and distribution of the m | A exclude EX-NOMOL; B exclude EX-NOMOL | lines of the ions Ti II, Cr II, and Fe II lead to higher values of the microturbulence velocity than the Fe I lines | agree |  |
 | 20 | 1982ApJ...256..189L | Lithium in late-type giants. II. 31 M giants and supergiants. | A exclude EX-PHOT; B exclude EX-PHOT | A spectrum-synthesis technique accounting for TiO line blanketing and extracting Li abundances was developed | agree |  |
 | 21 | 1982MNRAS.198..385L | The light and spectrum variations of VX Sgr, an exctremely cool supergiant. | A exclude EX-PHOT; B exclude EX-PHOT | The spectral type from near-IR bands of TiO and VO ranges from M5.5 at maximum light to M9.8 at minimum | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Excluded by both screeners: sample top-up, 1 more for 15 of 15 (seed 1982)
+
+`agree` keeps the paper excluded; `overturn` sends it to full text. More than one overturn here means the prompt or criteria are fixed and the year is re-screened.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 22 | 1982MNRAS.201..281R | Double-shell circumstellar dust shells. | A exclude EX-THEORY; B exclude EX-THEORY | Models are presented for high optical depth Type II OH-IR sources with deep silicate absorption. | agree |  |

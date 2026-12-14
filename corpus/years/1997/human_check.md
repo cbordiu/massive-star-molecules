@@ -66,3 +66,15 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 35 | 1997MNRAS.288..945S | Polarization structure of the OH 1612-MHz maser envelope of VXSagittarii | **maser** A exclude EX-MASER; B exclude EX-MASER | OH maser emission from the supergiant star VXSgr has been mapped in both senses of circular polarization at 1612MHz | agree |  |
 | 36 | 1997MNRAS.291L..42S | Detection by ISO of the far-infrared OH maser pumping lines in IRC+10420 | A include IN; B include IN | The SWS spectrum clearly shows the 34.6-μm doublet in absorption, and the ensuing rotational cascade lines at 98.7, 163 and 79 μm are clearly detected in emissi | agree |  |
 | 37 | 1997PASP..109.1286M | The Circumstellar Environment of Evolved Stars as Revealed by Studies of Circums | **maser** A exclude EX-MASER; B exclude EX-MASER | multi-epoch very long baseline interferometric (VLBI) study of water masers located in the extended atmospheres of seven evolved stars | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (1)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 38 | 1997AJ....114.2778H | HST and Infrared Images of the Circumstellar Environment of the Cool Hypergiant  | A maybe MAYBE; B maybe MAYBE | HST WFPC2 and ground-based infrared images of the very evolved, luminous OH/IR star IRC+10420 | agree |  |

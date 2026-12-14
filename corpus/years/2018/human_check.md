@@ -55,3 +55,16 @@ Rows this check did not list before: papers a later screener passed, maser paper
 | 24 | 2018ApJ...869..157C | The Advanced Spectral Library (ASTRAL): Reference Spectra for Evolved M Stars | A maybe MAYBE; B include IN | It includes identifications of the significant atomic and molecular emission and absorption features | agree | needs full text assessment |
 | 25 | 2018MNRAS.474.4988S | A disrupted molecular torus around Eta Carinae as seen in <SUP>12</SUP>CO with A | A include IN; B include IN | We present Atacama Large Millimeter Array (ALMA) observations of <SUP>12</SUP>CO 2-1 emission from circumstellar material around the massive star Eta Carinae (η | agree |  |
 | 26 | 2018NatCo...9.2534Y | Astrometrically registered maps of H<SUB>2</SUB>O and SiO masers toward VX Sagit | **maser** A exclude EX-MASER; B exclude EX-MASER | Astrometrically registered maps of H<SUB>2</SUB>O and SiO masers toward VX Sagittarii | agree |  |
+
+## Added after the check was filled (docs/protocol.md)
+
+Rows this check did not list before: papers a later screener passed, maser papers (in scope from v5), or a top-up of the exclusion sample. The verdicts above are kept.
+
+### Passed by either screener, not listed above (2)
+
+`agree` sends the paper to full text; `overturn` drops it. **split** marks a paper one screener passed and the other excluded; **maser** one coded `EX-MASER`, in scope from v5.
+
+| # | Bibcode | Title | Screening | Quote | Verdict | Note |
+|---|---|---|---|---|---|---|
+| 27 | 2018CoSka..48..187V | Magnetic fields around evolved stars | **split** A maybe MAYBE; B exclude EX-NOMOL | There has long been evidence of magnetic fields in the extended envelopes of asymptotic giant branch (AGB) and red supergiant (RSG) stars. | overturn | no molecular detections |
+| 28 | 2018MNRAS.473.3835G | A dearth of OH/IR stars in the Small Magellanic Cloud | **maser** A exclude EX-MASER; B exclude EX-MASER | targeted observations and a survey of 1612-, 1665- and 1667-MHz circumstellar OH maser emission from asymptotic giant branch (AGB) stars and red supergiants (RS | agree |  |
