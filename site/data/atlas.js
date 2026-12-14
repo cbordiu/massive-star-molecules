@@ -1,7 +1,53 @@
 window.ATLAS = {
- "generated": "2026-12-11T20:43:24+00:00",
- "corpus_query": "Query version 5 (docs/protocol.md, version 9 (2026-11-06)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
+ "generated": "2026-12-14T19:55:41+00:00",
+ "corpus_query": "Query version 6 (docs/protocol.md, version 11 (2026-12-14)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR OH OR hydroxyl OR maser OR masers)",
  "stars": [
+  {
+   "id": "119-tau",
+   "status": "curated",
+   "names_seen": [
+    "CE Tau"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "* 119 Tau",
+   "resolved_by": "CE Tau",
+   "name": "119 Tau",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "05 32 12.75",
+   "dec": "+18 35 39.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=%2A%20119%20Tau",
+   "aliases": [
+    "119 Tau",
+    "2MASS J05321276+1835394",
+    "AAVSO 0526+18",
+    "AG+18 459",
+    "BD+18 875",
+    "DO 11336",
+    "GC 6841",
+    "GCRV 3354",
+    "GEN# +1.00036389",
+    "GSC 01301-00707",
+    "Gaia DR2 3400796031718128256",
+    "Gaia DR3 3400796031719045632",
+    "HD 36389",
+    "HIC 25945",
+    "HIP 25945"
+   ],
+   "ascii": "119 Tau",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
   {
    "id": "2mass-j00451346+4132332",
    "status": "curated",
@@ -307,10 +353,12 @@ window.ATLAS = {
    "id": "2mass-j16470540-4550367",
    "status": "curated",
    "names_seen": [
+    "2MASS J16470540-4550367",
     "W 26"
    ],
    "found_in": [
-    "2012ApJ...760...65F"
+    "2012ApJ...760...65F",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -519,6 +567,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "2MASS J16470540-4550367",
+     "param": "spectral_type",
+     "value": "M2-M5 Ia",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -527,7 +591,7 @@ window.ATLAS = {
     "bibcode": "2012ApJ...760...65F"
    },
    "simbad_type": "Red supergiant",
-   "sp_class": null
+   "sp_class": "M"
   },
   {
    "id": "2mass-j16470892-4549585",
@@ -962,6 +1026,51 @@ window.ATLAS = {
     "reason": "2012A&A...541A..36V, Table 3, group 'Comerón et al. (2004, RSGs in the inner Galaxy)'; Sect. 6.11: 'Comerón et al. (2004) identified 18 RSGs located in the Inner Galaxy. We observed nine of these RSGs, but maser emission was not detected.'"
    },
    "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "2mass-j18203644-1602589",
+   "status": "curated",
+   "names_seen": [
+    "2MASS J18203644-1602589"
+   ],
+   "found_in": [
+    "2026ApJ..1012..188T"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "2MASS J18203644-1602589",
+   "resolved_by": "2MASS J18203644-1602589",
+   "name": "2MASS J18203644-1602589",
+   "otype": "sg?",
+   "type": "Red supergiant candidate",
+   "ra": "18 20 36.44",
+   "dec": "-16 02 58.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18203644-1602589",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18203644-1602589",
+    "DENIS J182036.4-160259",
+    "M17WF 26",
+    "MSX6C G015.1831-00.6482",
+    "TIC 116431698",
+    "[DNZ2010] Mc4-2"
+   ],
+   "ascii": "2MASS J18203644-1602589",
+   "overrides": {
+    "2MASS J18203644-1602589": {
+     "type": "Red supergiant candidate",
+     "reason": "2026ApJ..1012..188T, Table 2 ('RSGs with Detected SiO Maser Emission Used in This Study'): '[MCM2005b] 4 | DEG10A'; Sect. 2.2.1: Deguchi et al. (2010a) 'selected RSG candidates using infrared color criteria [...] In [MCM2005b] 4, six RSG candidates were found, one of which was detected in SiO maser emission.' It is Mc4-02 in 2010PASJ...62..391D. SIMBAD: sg?. Red supergiant candidate by cbordiu, 2026-12-14, as the other Mercer-cluster stars."
+    }
+   },
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "2MASS J18203644-1602589",
+    "reason": "2026ApJ..1012..188T, Table 2 ('RSGs with Detected SiO Maser Emission Used in This Study'): '[MCM2005b] 4 | DEG10A'; Sect. 2.2.1: Deguchi et al. (2010a) 'selected RSG candidates using infrared color criteria [...] In [MCM2005b] 4, six RSG candidates were found, one of which was detected in SiO maser emission.' It is Mc4-02 in 2010PASJ...62..391D. SIMBAD: sg?. Red supergiant candidate by cbordiu, 2026-12-14, as the other Mercer-cluster stars."
+   },
+   "simbad_type": "Red supergiant candidate",
    "sp_class": null
   },
   {
@@ -1963,6 +2072,7 @@ window.ATLAS = {
     "AD Per"
    ],
    "found_in": [
+    "1975AJ.....80..512B",
     "2012A&A...541A..36V"
    ],
    "summary": "",
@@ -2926,7 +3036,8 @@ window.ATLAS = {
     "2022A&A...660A..94G",
     "2023A&A...674A.125B",
     "2024A&A...681A..50W",
-    "2024A&A...683A..19G"
+    "2024A&A...683A..19G",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -4177,6 +4288,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2024A&A...683A..19G"
+    },
+    {
+     "target": "AH Sco",
+     "param": "spectral_type",
+     "value": "M5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -4486,11 +4613,13 @@ window.ATLAS = {
     "Alpha Orionis",
     "Betelgeuse",
     "a Ori",
+    "« Ori",
     "α Ori",
     "α Orionis",
     "αOri"
    ],
    "found_in": [
+    "1975AJ.....80..512B",
     "1978ApJ...221..854L",
     "1979ApJ...233L.135B",
     "1980ApJ...242L..25K",
@@ -4563,6 +4692,10 @@ window.ATLAS = {
     "αOri": {
      "simbad_query": "alf Ori",
      "reason": "2018ApJ...869..157C writes 'αOri' without a space, which SIMBAD does not parse."
+    },
+    "« Ori": {
+     "simbad_query": "alf Ori",
+     "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'α Ori' (« for α). The paper's B1950 position 05 52 28 +07 23 57 precesses to within 5\" of SIMBAD's * alf Ori (checked 2026-12-14)."
     }
    },
    "params": [
@@ -10299,6 +10432,144 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
+   "id": "az-cas",
+   "status": "curated",
+   "names_seen": [
+    "AZ Cas"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* AZ Cas",
+   "resolved_by": "AZ Cas",
+   "name": "AZ Cas",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "01 42 16.51",
+   "dec": "+61 25 16.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20AZ%20Cas",
+   "aliases": [
+    "2MASS J01421649+6125164",
+    "ALS 6689",
+    "AN 373.1931",
+    "BD+60 310",
+    "DO 24636",
+    "MWC 427",
+    "GCRV 51893",
+    "GEN# +0.06000310",
+    "GSC 04031-00507",
+    "Gaia DR1 511449000577112576",
+    "Gaia DR2 511449004878863616",
+    "Gaia DR3 511449004878863616",
+    "IRAS 01388+6110",
+    "IRCO 3142",
+    "JP11 216"
+   ],
+   "ascii": "AZ Cas",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "az-cep",
+   "status": "curated",
+   "names_seen": [
+    "AZ Cep"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* AZ Cep",
+   "resolved_by": "AZ Cep",
+   "name": "AZ Cep",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "22 08 38.49",
+   "dec": "+59 33 01.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20AZ%20Cep",
+   "aliases": [
+    "2MASS J22083849+5933013",
+    "AG+59 1496",
+    "AN 41.1939",
+    "BD+58 2396",
+    "DO 40830",
+    "GEN# +0.05802396",
+    "GSC 03981-01028",
+    "Gaia DR1 2199947944836987264",
+    "Gaia DR2 2199947949140348288",
+    "Gaia DR3 2199947949140348288",
+    "IRAS 22069+5918",
+    "IRC +60343",
+    "IRCO 115",
+    "JP11 212",
+    "PPM 40275"
+   ],
+   "ascii": "AZ Cep",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "az-cyg",
+   "status": "curated",
+   "names_seen": [
+    "AZ Cyg"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* AZ Cyg",
+   "resolved_by": "AZ Cyg",
+   "name": "AZ Cyg",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "20 57 59.44",
+   "dec": "+46 28 00.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20AZ%20Cyg",
+   "aliases": [
+    "2MASS J20575942+4628004",
+    "AAVSO 2054+46",
+    "AG+46 1732",
+    "BD+45 3349",
+    "GEN# +0.04503349",
+    "GSC 03575-00553",
+    "Gaia DR2 2163751614044043136",
+    "Gaia DR3 2163751614044043136",
+    "IRC +50351",
+    "JP11 187",
+    "PPM 60766",
+    "RAFGL 2683",
+    "SAO 50296",
+    "TIC 329185487",
+    "TYC 3575-553-1"
+   ],
+   "ascii": "AZ Cyg",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
    "id": "ba-1-425",
    "status": "curated",
    "names_seen": [
@@ -11036,6 +11307,71 @@ window.ATLAS = {
    "sp_class": "B"
   },
   {
+   "id": "bd+35-4077",
+   "status": "curated",
+   "names_seen": [
+    "2MASS J20211407+3537165"
+   ],
+   "found_in": [
+    "2026ApJ..1012..188T"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "BD+35  4077",
+   "resolved_by": "2MASS J20211407+3537165",
+   "name": "BD+35 4077",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "20 21 14.06",
+   "dec": "+35 37 16.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=BD%2B35%20%204077",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J20211407+3537165",
+    "BD+35 4077",
+    "BDS 10152 A",
+    "CCDM J20212+3537A",
+    "CSI+35 4077 1",
+    "DO 18895",
+    "GEN# +0.03504077",
+    "GSC 02680-00828",
+    "Gaia DR2 2057249756670027520",
+    "Gaia DR3 2057249756670027520",
+    "IDS 20174+3518 A",
+    "IRAS 20193+3527",
+    "IRC +40406",
+    "JP11 151",
+    "MSX6C G074.2263-00.6124"
+   ],
+   "ascii": "BD+35 4077",
+   "params": [
+    {
+     "target": "2MASS J20211407+3537165",
+     "param": "spectral_type",
+     "value": "M2.5 I",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "M2.5 I",
+    "bibcode": "2026ApJ..1012..188T"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
    "id": "bsd96-1",
    "status": "curated",
    "names_seen": [
@@ -11161,6 +11497,7 @@ window.ATLAS = {
     "BU Per"
    ],
    "found_in": [
+    "1975AJ.....80..512B",
     "2012A&A...541A..36V"
    ],
    "summary": "",
@@ -11556,10 +11893,12 @@ window.ATLAS = {
    "id": "cd-33-12241",
    "status": "curated",
    "names_seen": [
+    "CD-33 12241",
     "Cl Trumpler 27 1"
    ],
    "found_in": [
-    "2012A&A...541A..36V"
+    "2012A&A...541A..36V",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -11662,6 +12001,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2012A&A...541A..36V"
+    },
+    {
+     "target": "CD-33 12241",
+     "param": "spectral_type",
+     "value": "M0",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -11669,7 +12024,7 @@ window.ATLAS = {
     "otype": "s*r"
    },
    "simbad_type": "Red supergiant",
-   "sp_class": null
+   "sp_class": "M"
   },
   {
    "id": "cd-57-3107",
@@ -13553,6 +13908,7 @@ window.ATLAS = {
     "2005ApJS..157..138N",
     "2006ApJ...644.1151S",
     "2006ApJ...645L..41S",
+    "2006ApJS..163..173G",
     "2009ApJS..181..473N",
     "2009PhST..134a4002N",
     "2011AJ....141..202A",
@@ -14565,6 +14921,79 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2006ApJ...645L..41S"
+    },
+    {
+     "target": "Eta Carinae",
+     "param": "binarity",
+     "value": "massive binary; companion predicted late O or WN supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Verner et al. (2005a)",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2006ApJS..163..173G",
+     "multiplicity": "binary",
+     "key_number": null
+    },
+    {
+     "target": "Eta Carinae",
+     "param": "shell_mass",
+     "value": "12",
+     "unit": "M_sun",
+     "limit": "lower",
+     "numeric": 12,
+     "origin": "adopted",
+     "cited": "Smith et al. 2003",
+     "note": "total mass ejected in the 1840s and 1890s events, from IR dust emission and 100:1 gas-to-dust ratio",
+     "audit": {
+      "tokens": [
+       "12"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2006ApJS..163..173G"
+    },
+    {
+     "target": "Eta Carinae",
+     "param": "shell_size",
+     "value": "10 x 18",
+     "unit": "arcsec",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Morse et al. 2001; Davidson et al. 2001",
+     "note": "Homunculus angular extent in 2000",
+     "audit": {
+      "tokens": [
+       "10",
+       "18"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2006ApJS..163..173G"
+    },
+    {
+     "target": "Eta Carinae",
+     "param": "shell_size",
+     "value": "4",
+     "unit": "arcsec",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Ishibashi et al. 2003",
+     "note": "Little Homunculus extent",
+     "audit": {
+      "tokens": [
+       "4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2006ApJS..163..173G"
     },
     {
      "target": "η Car",
@@ -17923,13 +18352,15 @@ window.ATLAS = {
    "id": "fmr2006-1",
    "status": "curated",
    "names_seen": [
+    "2MASS J18375629-0652322",
     "F01",
     "FMR2006 1"
    ],
    "found_in": [
     "2006ApJ...647L.139N",
     "2012A&A...541A..36V",
-    "2024A&A...681A..17D"
+    "2024A&A...681A..17D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -18350,6 +18781,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "2MASS J18375629-0652322",
+     "param": "spectral_type",
+     "value": "M3",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -19266,11 +19713,13 @@ window.ATLAS = {
    "id": "fmr2006-2",
    "status": "curated",
    "names_seen": [
+    "2MASS J18375528-0652484",
     "F02"
    ],
    "found_in": [
     "2006ApJ...647L.139N",
-    "2024A&A...681A..17D"
+    "2024A&A...681A..17D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -19601,6 +20050,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "2MASS J18375528-0652484",
+     "param": "spectral_type",
+     "value": "M4",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -19615,13 +20080,15 @@ window.ATLAS = {
    "id": "fmr2006-3",
    "status": "curated",
    "names_seen": [
+    "2MASS J18375973-0653494",
     "F03",
     "FMR2006 3"
    ],
    "found_in": [
     "2006ApJ...647L.139N",
     "2012A&A...541A..36V",
-    "2024A&A...681A..17D"
+    "2024A&A...681A..17D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -19987,6 +20454,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "2MASS J18375973-0653494",
+     "param": "spectral_type",
+     "value": "M4",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -20001,13 +20484,15 @@ window.ATLAS = {
    "id": "fmr2006-4",
    "status": "curated",
    "names_seen": [
+    "2MASS J18375090-0653382",
     "F04",
     "FMR2006 4"
    ],
    "found_in": [
     "2006ApJ...647L.139N",
     "2012A&A...541A..36V",
-    "2024A&A...681A..17D"
+    "2024A&A...681A..17D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -20393,6 +20878,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "2MASS J18375090-0653382",
+     "param": "spectral_type",
+     "value": "M0",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -20967,6 +21468,60 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
+   "id": "fr-sct",
+   "status": "curated",
+   "names_seen": [
+    "FR Set"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* FR Sct",
+   "resolved_by": "FR Sct",
+   "name": "FR Sct",
+   "otype": "Sy*",
+   "type": "Red supergiant candidate",
+   "ra": "18 23 22.79",
+   "dec": "-12 40 51.7",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20FR%20Sct",
+   "aliases": [
+    "2MASS J18232280-1240518",
+    "AAVSO 1817-12",
+    "ASAS J182323-1240.9",
+    "CSV 4059",
+    "GSC 05698-02284",
+    "Gaia DR2 4152794914909611904",
+    "Gaia DR3 4152794914909611904",
+    "HIC 90115",
+    "HIP 90115",
+    "IRAS 18205-1242",
+    "IRC -10415",
+    "JP11 5558",
+    "PPM 719229",
+    "RAFGL 5228S",
+    "SS73 161"
+   ],
+   "overrides": {
+    "FR Set": {
+     "simbad_query": "FR Sct",
+     "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'FR Sct' (e for c). The paper's B1950 position 18 20 34 -12 42 36 precesses to within 14\" of SIMBAD's V* FR Sct (approximate precession; checked 2026-12-14). Table I gives 'FR Sct | -10415 | 18 20 34 | -12 42 36 | M2.5 Iab'; SIMBAD: symbiotic star (Sy*), M0/2 II (1978A&AS...34..409S). Red supergiant candidate by cbordiu, 2026-12-14.",
+     "type": "Red supergiant candidate"
+    }
+   },
+   "ascii": "FR Sct",
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "FR Set",
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'FR Sct' (e for c). The paper's B1950 position 18 20 34 -12 42 36 precesses to within 14\" of SIMBAD's V* FR Sct (approximate precession; checked 2026-12-14). Table I gives 'FR Sct | -10415 | 18 20 34 | -12 42 36 | M2.5 Iab'; SIMBAD: symbiotic star (Sy*), M0/2 II (1978A&AS...34..409S). Red supergiant candidate by cbordiu, 2026-12-14."
+   },
+   "simbad_type": "Red supergiant candidate",
+   "sp_class": null
+  },
+  {
    "id": "fz-per",
    "status": "curated",
    "names_seen": [
@@ -21338,6 +21893,7 @@ window.ATLAS = {
     "GP Cas"
    ],
    "found_in": [
+    "1975AJ.....80..512B",
     "2012A&A...541A..36V"
    ],
    "summary": "",
@@ -21376,6 +21932,67 @@ window.ATLAS = {
    },
    "simbad_type": "Red supergiant",
    "sp_class": null
+  },
+  {
+   "id": "harochavira-44",
+   "status": "curated",
+   "names_seen": [
+    "2MASS J18544742+0025265"
+   ],
+   "found_in": [
+    "2026ApJ..1012..188T"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "HaroChavira  44",
+   "resolved_by": "2MASS J18544742+0025265",
+   "name": "HaroChavira 44",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 54 47.42",
+   "dec": "+00 25 26.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HaroChavira%20%2044",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J18544742+0025265",
+    "ATO J283.6976+00.4240",
+    "Gaia DR2 4266670200325378560",
+    "Gaia DR3 4266670200325378560",
+    "HaroChavira 44",
+    "IRAS 18522+0021",
+    "IRC +00392",
+    "MSX5C G033.6915-00.5524",
+    "NSV 11511",
+    "RAFGL 5321S",
+    "TIC 226893734"
+   ],
+   "ascii": "HaroChavira 44",
+   "params": [
+    {
+     "target": "2MASS J18544742+0025265",
+     "param": "spectral_type",
+     "value": "M4 I",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "M4 I",
+    "bibcode": "2026ApJ..1012..188T"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "hd-117688",
@@ -34110,6 +34727,52 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
+   "id": "hs-cas",
+   "status": "curated",
+   "names_seen": [
+    "HS Cas"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* HS Cas",
+   "resolved_by": "HS Cas",
+   "name": "HS Cas",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "01 08 19.92",
+   "dec": "+63 35 11.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20HS%20Cas",
+   "aliases": [
+    "2MASS J01081992+6335115",
+    "AG+63 104",
+    "BD+62 207",
+    "CSI+62 207 2",
+    "GCRV 51234",
+    "GEN# +0.06200207",
+    "GSC 04021-00407",
+    "Gaia DR2 523314350250639744",
+    "Gaia DR3 523314350250639744",
+    "IRAS 01051+6319",
+    "IRC +60039",
+    "JP11 228",
+    "PPM 12752",
+    "RAFGL 160",
+    "SAO 11591"
+   ],
+   "ascii": "HS Cas",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
    "id": "hs80-b416",
    "status": "curated",
    "names_seen": [
@@ -34272,6 +34935,70 @@ window.ATLAS = {
    },
    "simbad_type": "Blue supergiant",
    "sp_class": null
+  },
+  {
+   "id": "io-per",
+   "status": "curated",
+   "names_seen": [
+    "IO Per"
+   ],
+   "found_in": [
+    "2026ApJ..1012..188T"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* IO Per",
+   "resolved_by": "IO Per",
+   "name": "IO Per",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "03 06 47.26",
+   "dec": "+55 43 59.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20IO%20Per",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "SC 7B",
+    "2MASS J03064728+5543593",
+    "CCDM J03068+5544B",
+    "Gaia DR2 459552193479656320",
+    "Gaia DR3 459552193479656320",
+    "IRAS 03030+5532",
+    "IRC +60110",
+    "IRCO 4283",
+    "RAFGL 434",
+    "SV* SVS 1147",
+    "TIC 251726060",
+    "IO Per",
+    "WDS J03068+5545B",
+    "[NBM54] 33",
+    "[PCC93] 37"
+   ],
+   "ascii": "IO Per",
+   "params": [
+    {
+     "target": "IO Per",
+     "param": "spectral_type",
+     "value": "M3",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
   },
   {
    "id": "iras-04530-6916",
@@ -36230,10 +36957,12 @@ window.ATLAS = {
    "id": "iras-f00486-7308",
    "status": "curated",
    "names_seen": [
-    "GM103"
+    "GM103",
+    "IRAS F00486-7308"
    ],
    "found_in": [
-    "2010AJ....139.1553V"
+    "2010AJ....139.1553V",
+    "2018MNRAS.473.3835G"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -36341,6 +37070,112 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2010AJ....139.1553V"
+    },
+    {
+     "target": "IRAS F00486-7308",
+     "param": "spectral_type",
+     "value": "M4",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "van Loon et al. 2008",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "IRAS F00486-7308",
+     "param": "luminosity",
+     "value": "41",
+     "unit": "10^3 L_sun",
+     "limit": "none",
+     "numeric": 4.61,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "DUSTY SED fit",
+     "audit": {
+      "tokens": [
+       "41"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "IRAS F00486-7308",
+     "param": "teff",
+     "value": "3700",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3700,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Teff,DUSTY",
+     "audit": {
+      "tokens": [
+       "3700"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "IRAS F00486-7308",
+     "param": "mass_loss_rate",
+     "value": "3.9e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 3.9e-05,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3.9"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "IRAS F00486-7308",
+     "param": "expansion_velocity",
+     "value": "3.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 3.3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "predicted",
+     "audit": {
+      "tokens": [
+       "3.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "IRAS F00486-7308",
+     "param": "distance",
+     "value": "60",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 60,
+     "origin": "adopted",
+     "cited": "Szewczyk et al. 2009",
+     "note": "SMC distance",
+     "audit": {
+      "tokens": [
+       "60"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
     }
    ],
    "type_source": {
@@ -36355,12 +37190,14 @@ window.ATLAS = {
    "id": "irc-+00389",
    "status": "curated",
    "names_seen": [
+    "2MASS J18535249+0039313",
     "MDI2009 GLIMPSE13 1",
     "Mc13-5"
    ],
    "found_in": [
     "2010PASJ...62..391D",
-    "2012A&A...541A..36V"
+    "2012A&A...541A..36V",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -36481,6 +37318,8 @@ window.ATLAS = {
    "id": "irc-+10420",
    "status": "curated",
    "names_seen": [
+    "IRAS 19244+1115",
+    "IRAS19244+1115",
     "IRC +10 420",
     "IRC +10420",
     "IRC 10420",
@@ -36510,6 +37349,8 @@ window.ATLAS = {
     "2001A&A...368L..34C",
     "2001A&A...377..868B",
     "2003A&A...407..609K",
+    "2004NewA....9..545H",
+    "2005A&A...434..201H",
     "2007A&A...465..457C",
     "2007A&A...471..551Q",
     "2009ApJ...690..837M",
@@ -39946,6 +40787,54 @@ window.ATLAS = {
      "bibcode": "2003A&A...407..609K"
     },
     {
+     "target": "IRAS 19244+1115",
+     "param": "spectral_type",
+     "value": "RSG",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "called an RSG in the text; SIMBAD class in the tables is pAGB",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2004NewA....9..545H"
+    },
+    {
+     "target": "IRAS 19244+1115",
+     "param": "spectral_type",
+     "value": "pAGB",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "SIMBAD object class listed in Tables 2 and 3 (text calls it an RSG)",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2004NewA....9..545H"
+    },
+    {
+     "target": "IRAS19244+1115",
+     "param": "spectral_type",
+     "value": "red supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "= IRC+10420",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2005A&A...434..201H"
+    },
+    {
      "target": "IRC+10420",
      "param": "spectral_type",
      "value": "A5Ia",
@@ -42002,7 +42891,8 @@ window.ATLAS = {
     "2006A&AT...25..399P",
     "2008PASJ...60.1051U",
     "2008PASJ...60.1057M",
-    "2014MNRAS.437..843G"
+    "2014MNRAS.437..843G",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -43272,6 +44162,22 @@ window.ATLAS = {
      "bibcode": "2014MNRAS.437..843G",
      "multiplicity": "suspected",
      "key_number": null
+    },
+    {
+     "target": "IRC-10414",
+     "param": "spectral_type",
+     "value": "M7",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -43286,12 +44192,14 @@ window.ATLAS = {
    "id": "irc-10447",
    "status": "curated",
    "names_seen": [
+    "2MASS J18391961-0600408",
     "St2-03",
     "Stephenson 2 DFK 2"
    ],
    "found_in": [
     "2010PASJ...62..391D",
-    "2012A&A...541A..36V"
+    "2012A&A...541A..36V",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -43489,6 +44397,7 @@ window.ATLAS = {
     "KK Per"
    ],
    "found_in": [
+    "1975AJ.....80..512B",
     "1998Ap&SS.255..293T"
    ],
    "summary": "",
@@ -44296,6 +45205,71 @@ window.ATLAS = {
     "from": "spectral_type",
     "value": "M1.5 Iab",
     "bibcode": "2013A&A...554A..76A"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "ky-cyg",
+   "status": "curated",
+   "names_seen": [
+    "KY Cyg"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B",
+    "2026ApJ..1012..188T"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* KY Cyg",
+   "resolved_by": "KY Cyg",
+   "name": "KY Cyg",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "20 25 58.04",
+   "dec": "+38 21 07.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20KY%20Cyg",
+   "aliases": [
+    "2MASS J20255805+3821076",
+    "AN 339.1929",
+    "DO 18999",
+    "GSC 03152-01140",
+    "Gaia DR2 2058131491974019968",
+    "Gaia DR3 2058131491974019968",
+    "IRAS 20241+3811",
+    "IRC +40415",
+    "LEE 220",
+    "RAFGL 2575",
+    "TIC 15065085",
+    "TYC 3152-1140-1",
+    "UCAC2 45230193",
+    "KY Cyg",
+    "WISE J202558.21+382106.6"
+   ],
+   "ascii": "KY Cyg",
+   "params": [
+    {
+     "target": "KY Cyg",
+     "param": "spectral_type",
+     "value": "M3 Ia",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
+    }
+   ],
+   "type_source": {
+    "from": "spectral_type",
+    "value": "M3 Ia",
+    "bibcode": "2026ApJ..1012..188T"
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
@@ -48442,10 +49416,12 @@ window.ATLAS = {
    "id": "msx6c-g020-6156-00-0476",
    "status": "curated",
    "names_seen": [
+    "2MASS J18285207-1057576",
     "Mc8-03"
    ],
    "found_in": [
-    "2010PASJ...62..391D"
+    "2010PASJ...62..391D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -48508,10 +49484,12 @@ window.ATLAS = {
    "id": "msx6c-g020-6545-00-0562",
    "status": "curated",
    "names_seen": [
+    "2MASS J18285844-1056069",
     "Mc8-05"
    ],
    "found_in": [
-    "2010PASJ...62..391D"
+    "2010PASJ...62..391D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -48575,10 +49553,12 @@ window.ATLAS = {
    "id": "msx6c-g026-0708-00-0208",
    "status": "curated",
    "names_seen": [
+    "2MASS J18385699-0606459",
     "St2-26"
    ],
    "found_in": [
-    "2010PASJ...62..391D"
+    "2010PASJ...62..391D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -49034,10 +50014,12 @@ window.ATLAS = {
    "id": "msx6c-g033-8179-00-3008",
    "status": "curated",
    "names_seen": [
+    "2MASS J18540749+0039039",
     "Mc13-6"
    ],
    "found_in": [
-    "2010PASJ...62..391D"
+    "2010PASJ...62..391D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -49102,14 +50084,17 @@ window.ATLAS = {
    "status": "curated",
    "names_seen": [
     "Mu Cep",
+    "fx Cep",
     "k Cep",
     "mu Cephei",
     "u Cep",
     "uCep",
     "µ Cep",
-    "µ Cephei"
+    "µ Cephei",
+    "μ Cep"
    ],
    "found_in": [
+    "1975AJ.....80..512B",
     "1992PASJ...44L.259M",
     "1994JKAS...27..133L",
     "1995A&A...293..594B",
@@ -49122,7 +50107,8 @@ window.ATLAS = {
     "2010A&A...523A..18D",
     "2019MNRAS.485.2417M",
     "2024A&A...681A..17D",
-    "2024A&A...688A.143M"
+    "2024A&A...688A.143M",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -49165,6 +50151,10 @@ window.ATLAS = {
     "u Cep": {
      "simbad_query": "mu. Cep",
      "reason": "The text layer of 1995A&A...293..594B reads the Greek mu as 'u'; its Table 2 gives the position '21 | 43 | 30446 | 58 | 46 | 48.40' (J2000), which is mu Cep, not u Cep (HD 5679)."
+    },
+    "fx Cep": {
+     "simbad_query": "mu Cep",
+     "reason": "1975AJ.....80..512B, Table I (scan): the row reads 'μ Cep | +60325 | 21 41 56 | +58 32 43 | M2e Ia'; the OCR reads μ as 'fx'. IRC +60325 is * mu. Cep, and the B1950 position precesses to within 28\" of it; V* FX Cep (a cataclysmic variable at +66°) matches no row. Confirmed by cbordiu, 2026-12-14."
     }
    },
    "params": [
@@ -50718,6 +51708,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2024A&A...688A.143M"
+    },
+    {
+     "target": "μ Cep",
+     "param": "spectral_type",
+     "value": "M1",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -52026,7 +53032,8 @@ window.ATLAS = {
    ],
    "found_in": [
     "1978AJ.....83...32D",
-    "2012A&A...541A..36V"
+    "2012A&A...541A..36V",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -52143,6 +53150,240 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2012A&A...541A..36V"
+    },
+    {
+     "target": "MY Cep",
+     "param": "spectral_type",
+     "value": "M7.5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "mz-cas",
+   "status": "curated",
+   "names_seen": [
+    "MZ Cas"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* MZ Cas",
+   "resolved_by": "MZ Cas",
+   "name": "MZ Cas",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "00 21 24.28",
+   "dec": "+59 57 11.1",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20MZ%20Cas",
+   "aliases": [
+    "2MASS J00212427+5957110",
+    "BD+59 38",
+    "CSV 41",
+    "DO 23156",
+    "GCRV 50292",
+    "GEN# +0.05900038",
+    "GSC 03665-00409",
+    "Gaia DR1 428379728866650368",
+    "Gaia DR2 428379733171150336",
+    "Gaia DR3 428379733171150336",
+    "IRAS 00186+5940",
+    "IRC +60008",
+    "RAFGL 4024S",
+    "TIC 428423373",
+    "TYC 3665-409-1"
+   ],
+   "ascii": "MZ Cas",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "ngc-371-le-29",
+   "status": "curated",
+   "names_seen": [
+    "OGLE SMC-LPV-15504"
+   ],
+   "found_in": [
+    "2018MNRAS.473.3835G"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "Cl* NGC  371     LE      29",
+   "resolved_by": "OGLE SMC-LPV-15504",
+   "name": "NGC 371 LE 29",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "01 03 02.45",
+   "dec": "-72 01 53.0",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Cl%2A%20NGC%20%20371%20%20%20%20%20LE%20%20%20%20%20%2029",
+   "aliases": [
+    "2MASS J01030245-7201529",
+    "AKARI-IRC-V1 J0103024-720152",
+    "AP J01030245-7201529",
+    "NGC 371 LE 29",
+    "EV* SMC V1758",
+    "Gaia DR2 4690513447315142016",
+    "Gaia DR3 4690513447315142016",
+    "OGLE SMC-LPV-15504",
+    "SSTISAGE1C J010302.41-720152.9",
+    "SSTISAGEMA J010302.42-720153.0",
+    "TIC 182730281",
+    "UCAC2 1163325",
+    "WISE J010302.45-720153.0",
+    "WISEA J010302.46-720153.0",
+    "[GB98] S26"
+   ],
+   "ascii": "NGC 371 LE 29",
+   "params": [
+    {
+     "target": "OGLE SMC-LPV-15504",
+     "param": "spectral_type",
+     "value": "M3-4c",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Massey et al. 2007",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "OGLE SMC-LPV-15504",
+     "param": "luminosity",
+     "value": "45",
+     "unit": "10^3 L_sun",
+     "limit": "none",
+     "numeric": 4.65,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "DUSTY SED fit",
+     "audit": {
+      "tokens": [
+       "45"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "OGLE SMC-LPV-15504",
+     "param": "teff",
+     "value": "2700",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 2700,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Teff,DUSTY",
+     "audit": {
+      "tokens": [
+       "2700"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "OGLE SMC-LPV-15504",
+     "param": "mass_loss_rate",
+     "value": "1.5e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 1.5e-05,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "OGLE SMC-LPV-15504",
+     "param": "expansion_velocity",
+     "value": "3.4",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 3.4,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "predicted",
+     "audit": {
+      "tokens": [
+       "3.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "OGLE SMC-LPV-15504",
+     "param": "systemic_velocity",
+     "value": "176.8±0.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 176.8,
+     "origin": "adopted",
+     "cited": "Massey & Olsen 2003",
+     "note": "Ca II triplet",
+     "audit": {
+      "tokens": [
+       "176.8",
+       "0.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "OGLE SMC-LPV-15504",
+     "param": "distance",
+     "value": "60",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 60,
+     "origin": "adopted",
+     "cited": "Szewczyk et al. 2009",
+     "note": "SMC distance",
+     "audit": {
+      "tokens": [
+       "60"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
     }
    ],
    "type_source": {
@@ -52353,7 +53594,8 @@ window.ATLAS = {
    "status": "curated",
    "names_seen": [
     "NML Cyg",
-    "NML Cygni"
+    "NML Cygni",
+    "NMLCyg"
    ],
    "found_in": [
     "1975ApJ...196L..35R",
@@ -52391,6 +53633,8 @@ window.ATLAS = {
     "2004ApJ...608..480B",
     "2004ApJ...610..427Z",
     "2004MNRAS.348...34E",
+    "2004NewA....9..545H",
+    "2005A&A...434..201H",
     "2007ApJ...666L.101S",
     "2008PASJ...60.1069N",
     "2009ApJ...690..837M",
@@ -52405,7 +53649,8 @@ window.ATLAS = {
     "2021ApJ...920L..38S",
     "2022AJ....164..230S",
     "2022MNRAS.510..383A",
-    "2025A&A...698A.179D"
+    "2025A&A...698A.179D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -52440,6 +53685,10 @@ window.ATLAS = {
     "NML Cygni": {
      "simbad_query": "NML Cyg",
      "reason": "1975ApJ...197L..69J spells out the constellation; SIMBAD resolves 'NML Cyg' but not 'NML Cygni'."
+    },
+    "NMLCyg": {
+     "simbad_query": "NML Cyg",
+     "reason": "2004NewA....9..545H writes the star both ways: 'NML Cyg: Justtanont et al. [1996] took it as a RSG' (Table 3 notes) and 'the three well known RSGs: 07209-2540, 19244+1115 and NML Cyg'."
     }
    },
    "params": [
@@ -55595,6 +56844,38 @@ window.ATLAS = {
      "bibcode": "2004MNRAS.348...34E"
     },
     {
+     "target": "NMLCyg",
+     "param": "spectral_type",
+     "value": "RSG",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Justtanont et al. 1996",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2004NewA....9..545H"
+    },
+    {
+     "target": "NML Cyg",
+     "param": "spectral_type",
+     "value": "red supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2005A&A...434..201H"
+    },
+    {
      "target": "NML Cyg",
      "param": "spectral_type",
      "value": "hypergiant",
@@ -57833,6 +59114,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2025A&A...698A.179D"
+    },
+    {
+     "target": "NML Cyg",
+     "param": "spectral_type",
+     "value": "M7-M8",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -57847,6 +59144,7 @@ window.ATLAS = {
    "id": "oh-025-284-00-156",
    "status": "curated",
    "names_seen": [
+    "2MASS J18375890-0652321",
     "F13",
     "FMR2006 13"
    ],
@@ -57854,7 +59152,8 @@ window.ATLAS = {
     "2006ApJ...647L.139N",
     "2008ApJ...676.1016D",
     "2012A&A...541A..36V",
-    "2024A&A...681A..17D"
+    "2024A&A...681A..17D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -58429,6 +59728,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2024A&A...681A..17D"
+    },
+    {
+     "target": "2MASS J18375890-0652321",
+     "param": "spectral_type",
+     "value": "M3",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -58443,12 +59758,14 @@ window.ATLAS = {
    "id": "oh-279-6-32-6",
    "status": "curated",
    "names_seen": [
+    "IRAS 05280-6910",
     "IRAS 05280−6910",
     "IRAS05280-6910"
    ],
    "found_in": [
     "2001A&A...368..950V",
-    "2016MNRAS.462.2995M"
+    "2016MNRAS.462.2995M",
+    "2017MNRAS.465..403G"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -58731,6 +60048,132 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 05280-6910",
+     "param": "luminosity",
+     "value": "225",
+     "unit": "10^3 L_sun",
+     "limit": "none",
+     "numeric": 5.35,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "DUSTY SED fit",
+     "audit": {
+      "tokens": [
+       "225"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 05280-6910",
+     "param": "mass_loss_rate",
+     "value": "5.4e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.00054,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Table 5",
+     "audit": {
+      "tokens": [
+       "5.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 05280-6910",
+     "param": "expansion_velocity",
+     "value": "20.6",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 20.6,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "OH maser",
+     "audit": {
+      "tokens": [
+       "20.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 05280-6910",
+     "param": "distance",
+     "value": "50",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 50,
+     "origin": "adopted",
+     "cited": "Feast 2013",
+     "note": "LMC",
+     "audit": {
+      "tokens": [
+       "50"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 05280-6910",
+     "param": "teff",
+     "value": "3400",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3400,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Teff,DUSTY assumed in best-fit DUSTY model (Table 5)",
+     "audit": {
+      "tokens": [
+       "3400"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 05280-6910",
+     "param": "expansion_velocity",
+     "value": "13.6",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 13.6,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "vexp,DUSTY model-predicted expansion velocity (Sect. 5.1.2, Table 5)",
+     "audit": {
+      "tokens": [
+       "13.6"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 05280-6910",
+     "param": "current_mass",
+     "value": "20",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 20,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "stated generically for 'our higher luminosity RSGs (~200,000 L_sun)' (Sect. 5.7)",
+     "audit": {
+      "tokens": [
+       "20"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
     }
    ],
    "type_source": {
@@ -58994,7 +60437,8 @@ window.ATLAS = {
    "found_in": [
     "1977PASP...89..391W",
     "1986ApJ...304..394Z",
-    "2013ApJ...774..107K"
+    "2013ApJ...774..107K",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -59381,6 +60825,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2013ApJ...774..107K"
+    },
+    {
+     "target": "PZ Cas",
+     "param": "spectral_type",
+     "value": "M3",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -60942,6 +62402,7 @@ window.ATLAS = {
     "RS Per"
    ],
    "found_in": [
+    "1975AJ.....80..512B",
     "2012A&A...541A..36V"
    ],
    "summary": "",
@@ -61045,6 +62506,52 @@ window.ATLAS = {
    },
    "simbad_type": "Red supergiant",
    "sp_class": "G"
+  },
+  {
+   "id": "rw-cyg",
+   "status": "curated",
+   "names_seen": [
+    "RW Cyg"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* RW Cyg",
+   "resolved_by": "RW Cyg",
+   "name": "RW Cyg",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "20 28 50.59",
+   "dec": "+39 58 54.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20RW%20Cyg",
+   "aliases": [
+    "2MASS J20285059+3958543",
+    "AAVSO 2025+39",
+    "AG+39 2148",
+    "BD+39 4208",
+    "GCRV 27289",
+    "GEN# +0.03904208",
+    "GSC 03156-00747",
+    "Gaia DR2 2067323928874639872",
+    "Gaia DR3 2067323928874639872",
+    "HIC 101023",
+    "HIP 101023",
+    "IRAS 20270+3948",
+    "IRC +40424",
+    "JP11 163",
+    "PPM 85033"
+   ],
+   "ascii": "RW Cyg",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
   },
   {
    "id": "s-dor",
@@ -61217,6 +62724,7 @@ window.ATLAS = {
     "S Persei"
    ],
    "found_in": [
+    "1975AJ.....80..512B",
     "1975ApJ...197L..69J",
     "1977A&A....54..593B",
     "1977PASP...89..391W",
@@ -61241,7 +62749,8 @@ window.ATLAS = {
     "2011A&A...525A..56R",
     "2012A&A...541A..36V",
     "2012A&A...546A..16R",
-    "2016A&A...589A..74D"
+    "2016A&A...589A..74D",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -61273,6 +62782,76 @@ window.ATLAS = {
    ],
    "ascii": "S Per",
    "params": [
+    {
+     "target": "S Per",
+     "param": "distance",
+     "value": "2.3",
+     "unit": "kpc",
+     "limit": "approx",
+     "numeric": 2.3,
+     "origin": "adopted",
+     "cited": "Bidelman 1947",
+     "note": "membership in h and χ Persei association; identical to Buscombe (1973)",
+     "audit": {
+      "tokens": [
+       "2.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1975AJ.....80..512B"
+    },
+    {
+     "target": "S Per",
+     "param": "distance",
+     "value": "2.5",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 2.5,
+     "origin": "adopted",
+     "cited": "Humphreys 1974",
+     "note": "kinematic distance",
+     "audit": {
+      "tokens": [
+       "2.5"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1975AJ.....80..512B"
+    },
+    {
+     "target": "S Per",
+     "param": "systemic_velocity",
+     "value": "-35",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": -35,
+     "origin": "adopted",
+     "cited": "",
+     "note": "optical velocity, LSR",
+     "audit": {
+      "tokens": [
+       "35"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "1975AJ.....80..512B"
+    },
+    {
+     "target": "S Per",
+     "param": "spectral_type",
+     "value": "M3e Ia",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Buscombe 1973",
+     "note": "MK class from Table I (17th entry, matching S Per position in garbled table)",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "1975AJ.....80..512B"
+    },
     {
      "target": "S Per",
      "param": "spectral_type",
@@ -64202,6 +65781,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2016A&A...589A..74D"
+    },
+    {
+     "target": "S Per",
+     "param": "spectral_type",
+     "value": "M4.5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -64284,15 +65879,63 @@ window.ATLAS = {
    "sp_class": "K"
   },
   {
+   "id": "st-cep",
+   "status": "curated",
+   "names_seen": [
+    "ST Cep"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* ST Cep",
+   "resolved_by": "ST Cep",
+   "name": "ST Cep",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "22 30 10.73",
+   "dec": "+57 00 03.0",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20ST%20Cep",
+   "aliases": [
+    "2MASS J22301074+5700032",
+    "AAVSO 2226+56",
+    "AG+56 1586",
+    "AN 25.1910",
+    "BD+56 2793",
+    "GEN# +0.05602793",
+    "GSC 03991-00213",
+    "Gaia DR1 2007597284728864768",
+    "Gaia DR2 2007597289039287680",
+    "Gaia DR3 2007597289039287680",
+    "HD 239978",
+    "IRAS 22282+5644",
+    "IRC +60357",
+    "JP11 206",
+    "PPM 40757"
+   ],
+   "ascii": "ST Cep",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
    "id": "stephenson-2-dfk-1",
    "status": "curated",
    "names_seen": [
+    "2MASS J18390238-0605106",
     "St2-18",
     "Stephenson 2 DFK 1"
    ],
    "found_in": [
     "2010PASJ...62..391D",
-    "2012A&A...541A..36V"
+    "2012A&A...541A..36V",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -65065,12 +66708,14 @@ window.ATLAS = {
    "id": "stephenson-2-dfk-49",
    "status": "curated",
    "names_seen": [
+    "2MASS J18390558-0604265",
     "St2-11",
     "Stephenson 2 DFK 49"
    ],
    "found_in": [
     "2010PASJ...62..391D",
-    "2012A&A...541A..36V"
+    "2012A&A...541A..36V",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -65916,10 +67561,12 @@ window.ATLAS = {
    "id": "sv-hv-11417",
    "status": "curated",
    "names_seen": [
+    "IRAS 00591-7307",
     "IRAS00591-7307"
    ],
    "found_in": [
-    "2004MNRAS.355.1348M"
+    "2004MNRAS.355.1348M",
+    "2018MNRAS.473.3835G"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -66003,6 +67650,112 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2004MNRAS.355.1348M"
+    },
+    {
+     "target": "IRAS 00591-7307",
+     "param": "spectral_type",
+     "value": "M5e",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "van Loon et al. 2008",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "IRAS 00591-7307",
+     "param": "luminosity",
+     "value": "78",
+     "unit": "10^3 L_sun",
+     "limit": "none",
+     "numeric": 4.89,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "DUSTY SED fit",
+     "audit": {
+      "tokens": [
+       "78"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "IRAS 00591-7307",
+     "param": "teff",
+     "value": "2800",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 2800,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Teff,DUSTY",
+     "audit": {
+      "tokens": [
+       "2800"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "IRAS 00591-7307",
+     "param": "mass_loss_rate",
+     "value": "3.4e-5",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 3.4e-05,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "3.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "IRAS 00591-7307",
+     "param": "expansion_velocity",
+     "value": "4.3",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 4.3,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "predicted",
+     "audit": {
+      "tokens": [
+       "4.3"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
+    },
+    {
+     "target": "IRAS 00591-7307",
+     "param": "distance",
+     "value": "60",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 60,
+     "origin": "adopted",
+     "cited": "Szewczyk et al. 2009",
+     "note": "SMC distance",
+     "audit": {
+      "tokens": [
+       "60"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2018MNRAS.473.3835G"
     }
    ],
    "type_source": {
@@ -66244,6 +67997,59 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
+   "id": "sw-cep",
+   "status": "curated",
+   "names_seen": [
+    "SW Cep"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* SW Cep",
+   "resolved_by": "SW Cep",
+   "name": "SW Cep",
+   "otype": "AB*",
+   "type": "Red supergiant candidate",
+   "ra": "21 25 45.91",
+   "dec": "+62 34 26.4",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20SW%20Cep",
+   "aliases": [
+    "2MASS J21254592+6234261",
+    "AAVSO 2123+62",
+    "AG+62 1236",
+    "BD+61 2134",
+    "GEN# +1.00204409",
+    "GSC 04253-01735",
+    "Gaia DR1 2216985461619865856",
+    "Gaia DR2 2216985465919735680",
+    "Gaia DR3 2216985465919735680",
+    "HD 204409",
+    "IRAS 21245+6221",
+    "IRC +60317",
+    "JP11 3353",
+    "PPM 22882",
+    "RAFGL 2765"
+   ],
+   "ascii": "SW Cep",
+   "overrides": {
+    "SW Cep": {
+     "type": "Red supergiant candidate",
+     "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'SW Cep | +60317 | 21 24 33 | +62 21 22 | M3.5 I'. SIMBAD: AB*, M5 (1967ApJ...150..349A, no luminosity class); IRC +60317 is V* SW Cep. Red supergiant candidate by cbordiu, 2026-12-14."
+    }
+   },
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "SW Cep",
+    "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'SW Cep | +60317 | 21 24 33 | +62 21 22 | M3.5 I'. SIMBAD: AB*, M5 (1967ApJ...150..349A, no luminosity class); IRC +60317 is V* SW Cep. Red supergiant candidate by cbordiu, 2026-12-14."
+   },
+   "simbad_type": "Red supergiant candidate",
+   "sp_class": null
+  },
+  {
    "id": "t-per",
    "status": "curated",
    "names_seen": [
@@ -66281,6 +68087,52 @@ window.ATLAS = {
     "IRAS 02157+5843"
    ],
    "ascii": "T Per",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "tv-gem",
+   "status": "curated",
+   "names_seen": [
+    "TV Gem"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* TV Gem",
+   "resolved_by": "TV Gem",
+   "name": "TV Gem",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "06 11 51.41",
+   "dec": "+21 52 05.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20TV%20Gem",
+   "aliases": [
+    "OCC 878",
+    "2MASS J06115141+2152055",
+    "AAVSO 0605+21",
+    "AG+21 635",
+    "AGKR 5532",
+    "BD+21 1146",
+    "DO 11997",
+    "GC 7881",
+    "GCRV 3906",
+    "GEN# +1.00042475",
+    "GSC 01326-01733",
+    "Gaia DR2 3375442118216324864",
+    "Gaia DR3 3375442118216324864",
+    "HD 42475",
+    "HIC 29416"
+   ],
+   "ascii": "TV Gem",
    "params": [],
    "type_source": {
     "from": "simbad",
@@ -66344,13 +68196,160 @@ window.ATLAS = {
    "sp_class": null
   },
   {
+   "id": "tz-cas",
+   "status": "curated",
+   "names_seen": [
+    "TZ Cas"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* TZ Cas",
+   "resolved_by": "TZ Cas",
+   "name": "TZ Cas",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "23 52 56.23",
+   "dec": "+61 00 08.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20TZ%20Cas",
+   "aliases": [
+    "2MASS J23525623+6100083",
+    "AAVSO 2348+60",
+    "AG+60 1595",
+    "AN 82.1911",
+    "BD+60 2634",
+    "GCRV 74676",
+    "GEN# +0.06002634",
+    "GSC 04281-02517",
+    "Gaia DR2 2011915724030139136",
+    "Gaia DR3 2011915724030139136",
+    "HIC 117763",
+    "HIP 117763",
+    "IRAS 23504+6043",
+    "IRC +60428",
+    "JP11 221"
+   ],
+   "ascii": "TZ Cas",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "u-lac",
+   "status": "curated",
+   "names_seen": [
+    "ULac"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* U Lac",
+   "resolved_by": "U Lac",
+   "name": "U Lac",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "22 47 43.42",
+   "dec": "+55 09 30.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20U%20Lac",
+   "aliases": [
+    "2MASS J22474341+5509303",
+    "AAVSO 2243+54",
+    "AG+54 1592",
+    "AN 2.1902",
+    "BD+54 2863",
+    "DO 41988",
+    "GCRV 73542",
+    "GEN# +1.00215924",
+    "GSC 03988-01641",
+    "Gaia DR1 2003598051698663808",
+    "Gaia DR2 2003598056004201600",
+    "Gaia DR3 2003598056004201600",
+    "HD 215924",
+    "HIC 112545",
+    "HIP 112545"
+   ],
+   "overrides": {
+    "ULac": {
+     "simbad_query": "U Lac",
+     "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'U Lac' (space lost). The paper's B1950 position 22 45 40 +54 53 36 precesses to within 4\" of SIMBAD's V* U Lac (checked 2026-12-14)."
+    }
+   },
+   "ascii": "U Lac",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "uw-aql",
+   "status": "curated",
+   "names_seen": [
+    "UW Aql"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* UW Aql",
+   "resolved_by": "UW Aql",
+   "name": "UW Aql",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 57 33.55",
+   "dec": "+00 27 19.8",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20UW%20Aql",
+   "aliases": [
+    "2MASS J18573356+0027199",
+    "AAVSO 1852+00",
+    "AG+00 2275",
+    "AN 69.1911",
+    "BD+00 4064",
+    "GEN# +0.00004064",
+    "GSC 00449-00508",
+    "Gaia DR2 4266638069673095936",
+    "Gaia DR3 4266638069673095936",
+    "IRAS 18550+0023",
+    "IRC +00398",
+    "JP11 4",
+    "PPM 166875",
+    "RAFGL 5327S",
+    "SV* HV 3333"
+   ],
+   "ascii": "UW Aql",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
    "id": "uy-sct",
    "status": "curated",
    "names_seen": [
-    "UY Sct"
+    "UY Sct",
+    "UY Set"
    ],
    "found_in": [
-    "2013A&A...554A..76A"
+    "1975AJ.....80..512B",
+    "2013A&A...554A..76A",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -66381,6 +68380,12 @@ window.ATLAS = {
     "UBV M 5387"
    ],
    "ascii": "UY Sct",
+   "overrides": {
+    "UY Set": {
+     "simbad_query": "UY Sct",
+     "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'UY Sct' (e for c). The paper's B1950 position 18 24 48 -12 29 54 precesses to within 7\" of SIMBAD's V* UY Sct (checked 2026-12-14)."
+    }
+   },
    "params": [
     {
      "target": "UY Sct",
@@ -66530,12 +68535,138 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2013A&A...554A..76A"
+    },
+    {
+     "target": "UY Sct",
+     "param": "spectral_type",
+     "value": "M3.5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
     "from": "spectral_type",
     "value": "M4 Ia",
     "bibcode": "2013A&A...554A..76A"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "v358-cas",
+   "status": "curated",
+   "names_seen": [
+    "V358 Cas"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* V358 Cas",
+   "resolved_by": "V358 Cas",
+   "name": "V358 Cas",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "23 30 27.37",
+   "dec": "+57 58 33.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V358%20Cas",
+   "aliases": [
+    "2MASS J23302735+5758334",
+    "AAVSO 2325+57",
+    "BD+57 2750",
+    "CSV 5743",
+    "GCRV 74318",
+    "GEN# +0.05702750",
+    "GSC 04007-00414",
+    "Gaia DR2 2010886718578724992",
+    "Gaia DR3 2010886718578724992",
+    "HIC 116018",
+    "HIP 116018",
+    "IRAS 23281+5742",
+    "IRC +60410",
+    "JP11 209",
+    "RAFGL 3110"
+   ],
+   "ascii": "V358 Cas",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "v386-cep",
+   "status": "curated",
+   "names_seen": [
+    "V386 Cep"
+   ],
+   "found_in": [
+    "2026ApJ..1012..188T"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* V386 Cep",
+   "resolved_by": "V386 Cep",
+   "name": "V386 Cep",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "22 53 12.33",
+   "dec": "+61 17 00.5",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V386%20Cep",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J22531232+6117003",
+    "AAVSO 2249+60",
+    "CSS 1314",
+    "DO 42141",
+    "GSC 04278-00479",
+    "Gaia DR2 2206826700034196480",
+    "Gaia DR3 2206826700034196480",
+    "IRAS 22512+6100",
+    "IRC +60374",
+    "IRCO 723",
+    "MSX6C G109.2152+01.6007",
+    "RAFGL 2982",
+    "TIC 12954390",
+    "V386 Cep",
+    "ZTF J225312.33+611700.5"
+   ],
+   "ascii": "V386 Cep",
+   "params": [
+    {
+     "target": "V386 Cep",
+     "param": "spectral_type",
+     "value": "M3",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
@@ -66603,6 +68734,58 @@ window.ATLAS = {
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
+  },
+  {
+   "id": "v419-cep",
+   "status": "curated",
+   "names_seen": [
+    "Z Mic"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* V419 Cep",
+   "resolved_by": "V419 Cep",
+   "name": "V419 Cep",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "21 12 47.24",
+   "dec": "+60 05 52.8",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V419%20Cep",
+   "aliases": [
+    "2MASS J21124723+6005527",
+    "AAVSO 2110+59",
+    "AG+59 1417",
+    "BD+59 2342",
+    "CSV 102073",
+    "Cl Trumpler 37 1651",
+    "GC 29684",
+    "GCRV 13343",
+    "GEN# +1.00202380",
+    "GSC 04248-01430",
+    "Gaia DR2 2192289403968737280",
+    "Gaia DR3 2192289403968737280",
+    "HD 202380",
+    "HIC 104719",
+    "HIP 104719"
+   ],
+   "overrides": {
+    "Z Mic": {
+     "simbad_query": "V419 Cep",
+     "reason": "1975AJ.....80..512B, Table I (scan): the row reads 'Z Mic | +60305 | 21 11 34 | +59 54 21 | M3 Ib'. The name contradicts the row: V* Z Mic is an RR Lyrae star at -30°, matching no row. IRC +60305 is V* V419 Cep (M2 Ib), and the B1950 position precesses to within about 1' of it. Confirmed by cbordiu, 2026-12-14."
+    }
+   },
+   "ascii": "V419 Cep",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
   },
   {
    "id": "v460-car",
@@ -67243,6 +69426,51 @@ window.ATLAS = {
     "reason": "The paper names the star by its nebula ('The ring nebula around the LBV star G24.73+0.69 (hereafter G24) was discovered by Clark et al. (2003)') and gives no coordinates; SIMBAD lists V481 Sct as 'GAL 024.73+00.69', 5.9\" from the position of l=24.73, b=+0.69 (rounded to 0.01 deg), spectral type LBV_B[e]:, and no other candidate within 70\". Type: 'the luminous blue variable star G24.73+0.69' (abstract)."
    },
    "simbad_type": "LBV",
+   "sp_class": null
+  },
+  {
+   "id": "v492-aql",
+   "status": "curated",
+   "names_seen": [
+    "V492 Aql"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* V492 Aql",
+   "resolved_by": "V492 Aql",
+   "name": "V492 Aql",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "18 59 27.23",
+   "dec": "+05 22 40.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V492%20Aql",
+   "aliases": [
+    "2MASS J18592724+0522401",
+    "AN 333.1936",
+    "EIC 726",
+    "GSC 00457-00227",
+    "Gaia DR2 4281749864862122624",
+    "Gaia DR3 4281749864862122624",
+    "IRAS 18569+0518",
+    "IRC +10391",
+    "RAFGL 2296",
+    "TIC 228054674",
+    "TYC 457-227-1",
+    "V492 Aql",
+    "[AHB74] V 3",
+    "[NBM54] 55"
+   ],
+   "ascii": "V492 Aql",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
    "sp_class": null
   },
   {
@@ -68423,6 +70651,115 @@ window.ATLAS = {
     "from": "spectral_type",
     "value": "M3-M4 I",
     "bibcode": "2015A&A...575A..50A"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": "M"
+  },
+  {
+   "id": "v717-cyg",
+   "status": "curated",
+   "names_seen": [
+    "V717 Cyg"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* V717 Cyg",
+   "resolved_by": "V717 Cyg",
+   "name": "V717 Cyg",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "20 01 05.02",
+   "dec": "+30 49 52.3",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V717%20Cyg",
+   "aliases": [
+    "2MASS J20010501+3049523",
+    "AAVSO 1957+30",
+    "CSV 4979",
+    "GSC 02670-03884",
+    "Gaia DR1 2030845255502341248",
+    "Gaia DR2 2030845259840532608",
+    "Gaia DR3 2030845259840532608",
+    "IRAS 19590+3041",
+    "SV* SON 3843",
+    "TIC 103989925",
+    "TYC 2670-3884-1",
+    "UCAC2 42644783",
+    "V717 Cyg",
+    "[NBM54] 61"
+   ],
+   "ascii": "V717 Cyg",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
+   "id": "v719-cyg",
+   "status": "curated",
+   "names_seen": [
+    "V719 Cyg"
+   ],
+   "found_in": [
+    "2026ApJ..1012..188T"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* V719 Cyg",
+   "resolved_by": "V719 Cyg",
+   "name": "V719 Cyg",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "20 03 38.48",
+   "dec": "+30 28 09.6",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V719%20Cyg",
+   "sesame": "vizier.cfa.harvard.edu",
+   "aliases": [
+    "2MASS J20033849+3028094",
+    "AKARI-IRC-V1 J2003384+302809",
+    "CSV 5001",
+    "GSC 02670-04596",
+    "Gaia DR2 2030588798738484224",
+    "Gaia DR3 2030588798738484224",
+    "IRAS 20015+3019",
+    "IRC +30409",
+    "MSX5C G067.8975-00.3709",
+    "MSX6C G067.8975-00.3708",
+    "OH 067.8-00.3",
+    "RAFGL 2500",
+    "SV* SON 4478",
+    "TIC 105905375",
+    "UCAC4 603-105841"
+   ],
+   "ascii": "V719 Cyg",
+   "params": [
+    {
+     "target": "V719 Cyg",
+     "param": "spectral_type",
+     "value": "M4",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
+    }
+   ],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
    },
    "simbad_type": "Red supergiant",
    "sp_class": "M"
@@ -70508,6 +72845,52 @@ window.ATLAS = {
    "sp_class": "M"
   },
   {
+   "id": "vv-cep",
+   "status": "curated",
+   "names_seen": [
+    "VV Cep"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* VV Cep",
+   "resolved_by": "VV Cep",
+   "name": "VV Cep",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "21 56 39.14",
+   "dec": "+63 37 31.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20VV%20Cep",
+   "aliases": [
+    "WRH 36",
+    "2MASS J21563917+6337319",
+    "AAVSO 2153+63",
+    "AG+63 1207",
+    "BD+62 2007",
+    "CCDM J21567+6338AB",
+    "CSI+62 2007 1",
+    "DO 40453",
+    "FK5 3756",
+    "GC 30731",
+    "GCRV 13794",
+    "GEN# +1.00208816",
+    "GSC 04266-03252",
+    "Gaia DR2 2216536246703152256",
+    "Gaia DR3 2216536246703152256"
+   ],
+   "ascii": "VV Cep",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
    "id": "vx-sgr",
    "status": "curated",
    "names_seen": [
@@ -70585,7 +72968,8 @@ window.ATLAS = {
     "2024A&A...681A..17D",
     "2024A&A...681A..50W",
     "2024AJ....168...53Y",
-    "2026A&A...711A.259J"
+    "2026A&A...711A.259J",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -77726,6 +80110,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2026A&A...711A.259J"
+    },
+    {
+     "target": "VX Sgr",
+     "param": "spectral_type",
+     "value": "M8.5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -77740,6 +80140,8 @@ window.ATLAS = {
    "id": "vy-cma",
    "status": "curated",
    "names_seen": [
+    "IRAS 07209-2540",
+    "IRAS07209-2540",
     "VY CMa",
     "VY Cma",
     "VYCMa"
@@ -77811,7 +80213,9 @@ window.ATLAS = {
     "2003A&A...407..609K",
     "2004ApJ...610..427Z",
     "2004ApJ...616L..47S",
+    "2004NewA....9..545H",
     "2004PASJ...56..475S",
+    "2005A&A...434..201H",
     "2006A&A...454L.107M",
     "2006A&A...456..549D",
     "2006ApJS..165..360K",
@@ -77848,6 +80252,7 @@ window.ATLAS = {
     "2014A&A...561A..47O",
     "2014A&A...572L...9R",
     "2014MNRAS.437..532M",
+    "2015A&A...580A..36D",
     "2016A&A...589A..74D",
     "2016A&A...592A..76D",
     "2016MNRAS.461.2309R",
@@ -77870,7 +80275,9 @@ window.ATLAS = {
     "2024AJ....167...94H",
     "2024ApJ...971L..43R",
     "2025AJ....169..230H",
-    "2025PASJ...77..459S"
+    "2025PASJ...77..459S",
+    "2026ApJ..1012..188T",
+    "2026ApJ..1012..203R"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -82359,6 +84766,22 @@ window.ATLAS = {
      "bibcode": "2004ApJ...616L..47S"
     },
     {
+     "target": "IRAS 07209-2540",
+     "param": "spectral_type",
+     "value": "RSG",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Neufeld et al. 1999",
+     "note": "= VY CMa",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2004NewA....9..545H"
+    },
+    {
      "target": "VY CMa",
      "param": "luminosity",
      "value": "5e5",
@@ -82463,6 +84886,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2004PASJ...56..475S"
+    },
+    {
+     "target": "IRAS07209-2540",
+     "param": "spectral_type",
+     "value": "red supergiant",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "= VY CMa",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2005A&A...434..201H"
     },
     {
      "target": "VY CMa",
@@ -88090,6 +90529,112 @@ window.ATLAS = {
     },
     {
      "target": "VY CMa",
+     "param": "distance",
+     "value": "1.2",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.2,
+     "origin": "adopted",
+     "cited": "Zhang et al., 2012",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2015A&A...580A..36D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "systemic_velocity",
+     "value": "22",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 22,
+     "origin": "adopted",
+     "cited": "K+13b",
+     "note": "stellar vLSR",
+     "audit": {
+      "tokens": [
+       "22"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2015A&A...580A..36D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "2e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0002,
+     "origin": "adopted",
+     "cited": "De Beck et al., 2010",
+     "note": "average mass-loss rate assumed for the abundance estimate",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2015A&A...580A..36D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "1e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0001,
+     "origin": "adopted",
+     "cited": "",
+     "note": "assumed in the critical-density discussion (Sect. 4.1)",
+     "audit": {
+      "tokens": [
+       "10-4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2015A&A...580A..36D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "expansion_velocity",
+     "value": "20",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 20,
+     "origin": "adopted",
+     "cited": "",
+     "note": "average velocity assumed for the abundance estimate",
+     "audit": {
+      "tokens": [
+       "20"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2015A&A...580A..36D"
+    },
+    {
+     "target": "VY CMa",
+     "param": "spectral_type",
+     "value": "M2.5-M5e Ia",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "Houk & Smith-Moore, 1988",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2015A&A...580A..36D"
+    },
+    {
+     "target": "VY CMa",
      "param": "systemic_velocity",
      "value": "17.2",
      "unit": "km s-1",
@@ -90918,6 +93463,165 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2025PASJ...77..459S"
+    },
+    {
+     "target": "VY CMa",
+     "param": "spectral_type",
+     "value": "M2.5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
+    },
+    {
+     "target": "VY CMa",
+     "param": "distance",
+     "value": "1.15",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 1.15,
+     "origin": "adopted",
+     "cited": "Y. K. Choi et al. 2008; Zhang et al. 2012",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1.15"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..203R"
+    },
+    {
+     "target": "VY CMa",
+     "param": "initial_mass",
+     "value": "40",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 40,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "40"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..203R"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "2-4e-4",
+     "unit": "M_sun yr-1",
+     "limit": "range",
+     "numeric": 0.0003,
+     "origin": "adopted",
+     "cited": "D. Shenoy et al. 2016",
+     "note": "variable mass-loss rate",
+     "audit": {
+      "tokens": [
+       "2",
+       "4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..203R"
+    },
+    {
+     "target": "VY CMa",
+     "param": "mass_loss_rate",
+     "value": "2e-4",
+     "unit": "M_sun yr-1",
+     "limit": "none",
+     "numeric": 0.0002,
+     "origin": "adopted",
+     "cited": "",
+     "note": "average mass-loss rate assumed in the radiative transfer model",
+     "audit": {
+      "tokens": [
+       "2"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..203R"
+    },
+    {
+     "target": "VY CMa",
+     "param": "systemic_velocity",
+     "value": "20.0",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 20,
+     "origin": "adopted",
+     "cited": "",
+     "note": "VLSR based on CO observations, ±2 km/s",
+     "audit": {
+      "tokens": [
+       "20.0"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..203R"
+    },
+    {
+     "target": "VY CMa",
+     "param": "radius",
+     "value": "1.4e14",
+     "unit": "cm",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "M. Matsuura et al. 2014",
+     "note": "used in modeling",
+     "audit": {
+      "tokens": [
+       "1.4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..203R"
+    },
+    {
+     "target": "VY CMa",
+     "param": "radius",
+     "value": "1e14",
+     "unit": "cm",
+     "limit": "approx",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "M. Wittkowski et al. 2012",
+     "note": "from VLT visibility measurements",
+     "audit": {
+      "tokens": [
+       "1014"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..203R"
+    },
+    {
+     "target": "VY CMa",
+     "param": "spectral_type",
+     "value": "Hypergiant / RSG",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..203R"
     }
    ],
    "type_source": {
@@ -91017,7 +93721,9 @@ window.ATLAS = {
     "W Per"
    ],
    "found_in": [
-    "2012A&A...541A..36V"
+    "1975AJ.....80..512B",
+    "2012A&A...541A..36V",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -91084,6 +93790,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2012A&A...541A..36V"
+    },
+    {
+     "target": "W Per",
+     "param": "spectral_type",
+     "value": "M4.5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -91091,7 +93813,7 @@ window.ATLAS = {
     "otype": "s*r"
    },
    "simbad_type": "Red supergiant",
-   "sp_class": null
+   "sp_class": "M"
   },
   {
    "id": "wb92a-895",
@@ -91386,10 +94108,12 @@ window.ATLAS = {
    "id": "westerlund-1-w-237",
    "status": "curated",
    "names_seen": [
+    "2MASS J16470309-4552189",
     "W 237"
    ],
    "found_in": [
-    "2012ApJ...760...65F"
+    "2012ApJ...760...65F",
+    "2026ApJ..1012..188T"
    ],
    "summary": "",
    "distance_kpc": null,
@@ -91597,6 +94321,22 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2012ApJ...760...65F"
+    },
+    {
+     "target": "2MASS J16470309-4552189",
+     "param": "spectral_type",
+     "value": "M3",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2026ApJ..1012..188T"
     }
    ],
    "type_source": {
@@ -91605,7 +94345,7 @@ window.ATLAS = {
     "bibcode": "2012ApJ...760...65F"
    },
    "simbad_type": "Red supergiant",
-   "sp_class": null
+   "sp_class": "M"
   },
   {
    "id": "woh-g-64",
@@ -91624,6 +94364,7 @@ window.ATLAS = {
     "2004MNRAS.355.1348M",
     "2008A&A...484..371O",
     "2016MNRAS.462.2995M",
+    "2017MNRAS.465..403G",
     "2026MNRAS.546ag012V"
    ],
    "summary": "",
@@ -92754,6 +95495,206 @@ window.ATLAS = {
       "in_paper": true
      },
      "bibcode": "2016MNRAS.462.2995M"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "spectral_type",
+     "value": "M7.5",
+     "unit": "",
+     "limit": "none",
+     "numeric": null,
+     "origin": "adopted",
+     "cited": "van Loon et al. (2005)",
+     "note": "Table 2",
+     "audit": {
+      "tokens": [],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "teff",
+     "value": "3008",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3008,
+     "origin": "adopted",
+     "cited": "van Loon et al. (2005)",
+     "note": "Table 5 measured Teff",
+     "audit": {
+      "tokens": [
+       "3008"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "luminosity",
+     "value": "340,000-454,000",
+     "unit": "L_sun",
+     "limit": "range",
+     "numeric": 5.6,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "two DUSTY models",
+     "audit": {
+      "tokens": [
+       "340000",
+       "454000"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "mass_loss_rate",
+     "value": "3.1-5.8 x 10-4",
+     "unit": "M_sun yr-1",
+     "limit": "range",
+     "numeric": 0.000445,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "DUSTY models",
+     "audit": {
+      "tokens": [
+       "3.1",
+       "5.8",
+       "10",
+       "4"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "expansion_velocity",
+     "value": "23.8",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 23.8,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "OH maser",
+     "audit": {
+      "tokens": [
+       "23.8"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "systemic_velocity",
+     "value": "278",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 278,
+     "origin": "adopted",
+     "cited": "van Loon et al. 1996",
+     "note": "from SiO maser",
+     "audit": {
+      "tokens": [
+       "278"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "radius",
+     "value": "1540",
+     "unit": "R_sun",
+     "limit": "approx",
+     "numeric": 1540,
+     "origin": "adopted",
+     "cited": "Levesque et al. 2009",
+     "note": "",
+     "audit": {
+      "tokens": [
+       "1540"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "distance",
+     "value": "50",
+     "unit": "kpc",
+     "limit": "none",
+     "numeric": 50,
+     "origin": "adopted",
+     "cited": "Feast 2013",
+     "note": "LMC",
+     "audit": {
+      "tokens": [
+       "50"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "teff",
+     "value": "3300",
+     "unit": "K",
+     "limit": "none",
+     "numeric": 3300,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "Teff,DUSTY assumed in best-fit DUSTY model (Table 5)",
+     "audit": {
+      "tokens": [
+       "3300"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "expansion_velocity",
+     "value": "24.9",
+     "unit": "km s-1",
+     "limit": "none",
+     "numeric": 24.9,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "vexp,DUSTY model-predicted expansion velocity (Table 5)",
+     "audit": {
+      "tokens": [
+       "24.9"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
+    },
+    {
+     "target": "IRAS 04553-6825",
+     "param": "current_mass",
+     "value": "20",
+     "unit": "M_sun",
+     "limit": "approx",
+     "numeric": 20,
+     "origin": "this_paper",
+     "cited": "",
+     "note": "stated generically for 'our higher luminosity RSGs (~200,000 L_sun)' (Sect. 5.7)",
+     "audit": {
+      "tokens": [
+       "20"
+      ],
+      "in_paper": true
+     },
+     "bibcode": "2017MNRAS.465..403G"
     },
     {
      "target": "WOHG64",
@@ -96185,12 +99126,59 @@ window.ATLAS = {
    "sp_class": null
   },
   {
+   "id": "wx-cas",
+   "status": "curated",
+   "names_seen": [
+    "WX Cas"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* WX Cas",
+   "resolved_by": "WX Cas",
+   "name": "WX Cas",
+   "otype": "s*r",
+   "type": "Red supergiant",
+   "ra": "01 54 03.73",
+   "dec": "+61 06 32.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20WX%20Cas",
+   "aliases": [
+    "2MASS J01540372+6106330",
+    "AAVSO 0147+60",
+    "BD+60 375",
+    "GCRV 52094",
+    "GEN# +0.06000375",
+    "Gaia DR1 508283815837259776",
+    "Gaia DR2 508283820140890496",
+    "Gaia DR3 508283820140890496",
+    "IRAS 01505+6051",
+    "IRCO 3246",
+    "RAFGL 4147S",
+    "TIC 10422142",
+    "TYC 4032-1301-1",
+    "UBV M 4312",
+    "WX Cas"
+   ],
+   "ascii": "WX Cas",
+   "params": [],
+   "type_source": {
+    "from": "simbad",
+    "otype": "s*r"
+   },
+   "simbad_type": "Red supergiant",
+   "sp_class": null
+  },
+  {
    "id": "xx-per",
    "status": "curated",
    "names_seen": [
     "XX Per"
    ],
    "found_in": [
+    "1975AJ.....80..512B",
     "2012A&A...541A..36V"
    ],
    "summary": "",
@@ -96231,12 +99219,119 @@ window.ATLAS = {
    "sp_class": null
   },
   {
+   "id": "xy-lyr",
+   "status": "curated",
+   "names_seen": [
+    "XY Lyr"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* XY Lyr",
+   "resolved_by": "XY Lyr",
+   "name": "XY Lyr",
+   "otype": "LP*",
+   "type": "Red supergiant candidate",
+   "ra": "18 38 06.47",
+   "dec": "+39 40 05.9",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20XY%20Lyr",
+   "aliases": [
+    "2MASS J18380648+3940061",
+    "AAVSO 1834+39",
+    "AG+39 1817",
+    "AN 21.1919",
+    "BD+39 3476",
+    "DO 16921",
+    "GC 25502",
+    "GCRV 11100",
+    "GEN# +1.00172380",
+    "GSC 03109-02453",
+    "Gaia DR2 2098074279806975488",
+    "Gaia DR3 2098074279806975488",
+    "HD 172380",
+    "HIC 91373",
+    "HIP 91373"
+   ],
+   "ascii": "XY Lyr",
+   "overrides": {
+    "XY Lyr": {
+     "type": "Red supergiant candidate",
+     "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'XY Lyr | +40323 | 18 36 27 | +39 37 35 | M4 Ib'. SIMBAD: LP*, M4.5-M5+II (1989ApJS...71..245K), a bright giant. Red supergiant candidate by cbordiu, 2026-12-14."
+    }
+   },
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "XY Lyr",
+    "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'XY Lyr | +40323 | 18 36 27 | +39 37 35 | M4 Ib'. SIMBAD: LP*, M4.5-M5+II (1989ApJS...71..245K), a bright giant. Red supergiant candidate by cbordiu, 2026-12-14."
+   },
+   "simbad_type": "Red supergiant candidate",
+   "sp_class": null
+  },
+  {
+   "id": "y-lyn",
+   "status": "curated",
+   "names_seen": [
+    "Y Lyn"
+   ],
+   "found_in": [
+    "1975AJ.....80..512B"
+   ],
+   "summary": "",
+   "distance_kpc": null,
+   "resolved": true,
+   "simbad_id": "V* Y Lyn",
+   "resolved_by": "Y Lyn",
+   "name": "Y Lyn",
+   "otype": "S*",
+   "type": "Red supergiant candidate",
+   "ra": "07 28 11.61",
+   "dec": "+45 59 26.2",
+   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20Y%20Lyn",
+   "aliases": [
+    "2MASS J07281161+4559261",
+    "AAVSO 0720+46",
+    "AG+46 648",
+    "AN 50.1901",
+    "BD+46 1271",
+    "CSS 347",
+    "DO 31566",
+    "GC 9951",
+    "GCRV 27394",
+    "GEN# +1.00058521",
+    "GSC 03393-02020",
+    "Gaia DR2 973871915835139328",
+    "Gaia DR3 973871911539040000",
+    "HD 58521",
+    "HIC 36288"
+   ],
+   "ascii": "Y Lyn",
+   "overrides": {
+    "Y Lyn": {
+     "type": "Red supergiant candidate",
+     "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'Y Lyn | +50180 | 07 24 36 | +46 05 36 | M5 I'. SIMBAD: S*, M6S (1954ApJ...120..484K), an S-type star. Red supergiant candidate by cbordiu, 2026-12-14."
+    }
+   },
+   "params": [],
+   "type_source": {
+    "from": "paper",
+    "name": "Y Lyn",
+    "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'Y Lyn | +50180 | 07 24 36 | +46 05 36 | M5 I'. SIMBAD: S*, M6S (1954ApJ...120..484K), an S-type star. Red supergiant candidate by cbordiu, 2026-12-14."
+   },
+   "simbad_type": "Red supergiant candidate",
+   "sp_class": null
+  },
+  {
    "id": "yz-per",
    "status": "curated",
    "names_seen": [
     "YZ Per"
    ],
    "found_in": [
+    "1975AJ.....80..512B",
     "2012A&A...541A..36V"
    ],
    "summary": "",
@@ -98717,6 +101812,3009 @@ window.ATLAS = {
   }
  },
  "papers": [
+  {
+   "bibcode": "1975AJ.....80..512B",
+   "title": "1612-MHz survey of M supergiants.",
+   "year": 1975,
+   "first_author": "Bowers, P. F.",
+   "second_author": null,
+   "n_authors": 1,
+   "journal": "The Astronomical Journal",
+   "volume": "80",
+   "page": "512",
+   "doi": "10.1086/111773",
+   "arxiv": null,
+   "citations": 13,
+   "stars": [
+    "s-per",
+    "hs-cas",
+    "mz-cas",
+    "az-cas",
+    "wx-cas",
+    "xx-per",
+    "kk-per",
+    "bu-per",
+    "ad-per",
+    "rs-per",
+    "gp-cas",
+    "yz-per",
+    "w-per",
+    "119-tau",
+    "alf-ori",
+    "tv-gem",
+    "fr-sct",
+    "y-lyn",
+    "uy-sct",
+    "xy-lyr",
+    "uw-aql",
+    "v492-aql",
+    "v717-cyg",
+    "ky-cyg",
+    "rw-cyg",
+    "v419-cep",
+    "az-cyg",
+    "mu-cep",
+    "sw-cep",
+    "vv-cep",
+    "az-cep",
+    "st-cep",
+    "v358-cas",
+    "u-lac",
+    "tz-cas"
+   ],
+   "target_ids": {
+    "S Per": "s-per",
+    "HS Cas": "hs-cas",
+    "MZ Cas": "mz-cas",
+    "AZ Cas": "az-cas",
+    "WX Cas": "wx-cas",
+    "XX Per": "xx-per",
+    "KK Per": "kk-per",
+    "BU Per": "bu-per",
+    "AD Per": "ad-per",
+    "RS Per": "rs-per",
+    "GP Cas": "gp-cas",
+    "YZ Per": "yz-per",
+    "W Per": "w-per",
+    "CE Tau": "119-tau",
+    "« Ori": "alf-ori",
+    "TV Gem": "tv-gem",
+    "FR Set": "fr-sct",
+    "Y Lyn": "y-lyn",
+    "UY Set": "uy-sct",
+    "XY Lyr": "xy-lyr",
+    "UW Aql": "uw-aql",
+    "V492 Aql": "v492-aql",
+    "V717 Cyg": "v717-cyg",
+    "KY Cyg": "ky-cyg",
+    "RW Cyg": "rw-cyg",
+    "Z Mic": "v419-cep",
+    "AZ Cyg": "az-cyg",
+    "fx Cep": "mu-cep",
+    "SW Cep": "sw-cep",
+    "VV Cep": "vv-cep",
+    "AZ Cep": "az-cep",
+    "ST Cep": "st-cep",
+    "V358 Cas": "v358-cas",
+    "ULac": "u-lac",
+    "TZ Cas": "tz-cas"
+   },
+   "search_year": 1975,
+   "control": false,
+   "label": "Bowers 1975",
+   "pdf_url": null,
+   "fulltext": false,
+   "text_source": "scan_ocr",
+   "by_star": {
+    "s-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "hs-cas": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "mz-cas": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "az-cas": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "wx-cas": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "xx-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "kk-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "bu-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "ad-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "rs-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "gp-cas": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "yz-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "w-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "119-tau": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "alf-ori": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "tv-gem": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "fr-sct": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "y-lyn": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "uy-sct": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "xy-lyr": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "uw-aql": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "v492-aql": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "v717-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "ky-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "rw-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "v419-cep": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "az-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "mu-cep": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "sw-cep": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "vv-cep": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "az-cep": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "st-cep": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "v358-cas": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "u-lac": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    },
+    "tz-cas": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "S Per",
+        "HS Cas",
+        "MZ Cas",
+        "AZ Cas",
+        "WX Cas",
+        "XX Per",
+        "KK Per",
+        "BU Per",
+        "AD Per",
+        "RS Per",
+        "GP Cas",
+        "YZ Per",
+        "W Per",
+        "CE Tau",
+        "« Ori",
+        "TV Gem",
+        "FR Set",
+        "Y Lyn",
+        "UY Set",
+        "XY Lyr",
+        "UW Aql",
+        "V492 Aql",
+        "V717 Cyg",
+        "KY Cyg",
+        "RW Cyg",
+        "Z Mic",
+        "AZ Cyg",
+        "fx Cep",
+        "SW Cep",
+        "VV Cep",
+        "AZ Cep",
+        "ST Cep",
+        "V358 Cas",
+        "ULac",
+        "TZ Cas"
+       ],
+       "facility": "NRAO 300-ft (92 m) telescope, OH 1612 MHz, 384-channel autocorrelator",
+       "spectral_coverage": "OH 1612 MHz; bandwidth 1.25 MHz, effective velocity coverage about 210 km/s",
+       "sensitivity": "rms 0.05-0.18 K (unpolarized), detection limit about 0.5 Jy (5 rms) for most stars; 1.46 km/s resolution",
+       "beam": "",
+       "evidence": {
+        "page": 1,
+        "location": "Sect. I",
+        "quote": "The effective velocity coverage was about\n\n210 km sec -1 and the velocity resolution was 1.46 km\n\nsec\" 1 (7.88 kHz) at 1612 MHz."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 1
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": []
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "I extracted the paper's 1612 MHz OH maser survey of 66 M supergiants with the NRAO 300-ft telescope. OH was detected only in S Per, as a double-peaked maser profile. Non-detection records cover only the stars named as variables, as legible in the garbled Table I. I left out the DM/HD-designated stars because their identifiers are scrambled in the text. I took the stated ~0.5 Jy (5σ) limit for most stars as the upper limit.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "daf1be4b9c969fda60115826c13f4ffa7bce0cf5039ddb2cbdaf9fd14b401566",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "c1c3e3075bc644dc5addbb711ab7c96971f1a6eb0fb7537ec474af1a93edd01b",
+      "finished": "2026-12-14T15:46:02+00:00",
+      "conversation_id": "a488016e-5839-4be0-95a5-39a01683a052"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 35
+  },
   {
    "bibcode": "1975ApJ...196L..35R",
    "title": "Very long baseline interferometric observations of OH/IR stars.",
@@ -124503,6 +130601,214 @@ window.ATLAS = {
    "n_records": 2
   },
   {
+   "bibcode": "2004NewA....9..545H",
+   "title": "Searching for radiative pumping lines of OH masers: II. The 53.3 μm absorption line towards 1612 MHz OH maser sources",
+   "year": 2004,
+   "first_author": "He, J. H.",
+   "second_author": "Chen, P. S.",
+   "n_authors": 2,
+   "journal": "New Astronomy",
+   "volume": "9",
+   "page": "545",
+   "doi": "10.1016/j.newast.2004.03.002",
+   "arxiv": "astro-ph/0406649",
+   "citations": 17,
+   "stars": [
+    "vy-cma",
+    "nml-cyg",
+    "irc-+10420"
+   ],
+   "target_ids": {
+    "IRAS 07209-2540": "vy-cma",
+    "NMLCyg": "nml-cyg",
+    "IRAS 19244+1115": "irc-+10420"
+   },
+   "search_year": 2004,
+   "control": false,
+   "label": "He & Chen 2004",
+   "pdf_url": "https://arxiv.org/pdf/astro-ph/0406649",
+   "fulltext": false,
+   "text_source": "text_layer",
+   "by_star": {
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 07209-2540",
+        "NMLCyg",
+        "IRAS 19244+1115",
+        "IRAS 10197-5750"
+       ],
+       "facility": "ISO LWS (LWS01/02/04 modes)",
+       "spectral_coverage": "43 ∼ 196.7µm (53.3µm region analysed)",
+       "sensitivity": "",
+       "beam": "about 80''",
+       "evidence": {
+        "page": 4,
+        "location": "Sect. 2",
+        "quote": "corresponding to raster scanning of the full working wavelength range (43 ∼ 196.7µm) or individual small line ranges"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "ghz": [
+        [
+         1524.11,
+         1524.11
+        ],
+        [
+         5624.624,
+         5624.624
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper reanalyses archival ISO LWS spectra of the 53.3 µm OH pumping absorption line toward 47 galactic OH/IR sources. OH records were extracted for the RSGs VY CMa and NML Cyg (detected), for IRAS 19244+1115 (tentative), and for IRAS 10197-5750, which the paper classes as a Wolf-Rayet star and in which the line was probably not detected. The OH 1612 MHz maser fluxes and the 34.6 µm data are cited from other works and were not extracted; the derived pump rates are given as 'other' quantities.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "5362809bf169a8d17712d3080c630c95bedf4adff561aad91e6bece3e2ab4801",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "377cf7f0420550c11a696eb45580441f4c8b9d6571f44e5f3b1b1dbdd67a48f4",
+      "finished": "2026-12-14T15:53:22+00:00",
+      "conversation_id": "216d56ea-088c-4c68-87f6-f7f37b618040"
+     }
+    },
+    "nml-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 07209-2540",
+        "NMLCyg",
+        "IRAS 19244+1115",
+        "IRAS 10197-5750"
+       ],
+       "facility": "ISO LWS (LWS01/02/04 modes)",
+       "spectral_coverage": "43 ∼ 196.7µm (53.3µm region analysed)",
+       "sensitivity": "",
+       "beam": "about 80''",
+       "evidence": {
+        "page": 4,
+        "location": "Sect. 2",
+        "quote": "corresponding to raster scanning of the full working wavelength range (43 ∼ 196.7µm) or individual small line ranges"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "ghz": [
+        [
+         1524.11,
+         1524.11
+        ],
+        [
+         5624.624,
+         5624.624
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper reanalyses archival ISO LWS spectra of the 53.3 µm OH pumping absorption line toward 47 galactic OH/IR sources. OH records were extracted for the RSGs VY CMa and NML Cyg (detected), for IRAS 19244+1115 (tentative), and for IRAS 10197-5750, which the paper classes as a Wolf-Rayet star and in which the line was probably not detected. The OH 1612 MHz maser fluxes and the 34.6 µm data are cited from other works and were not extracted; the derived pump rates are given as 'other' quantities.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "5362809bf169a8d17712d3080c630c95bedf4adff561aad91e6bece3e2ab4801",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "377cf7f0420550c11a696eb45580441f4c8b9d6571f44e5f3b1b1dbdd67a48f4",
+      "finished": "2026-12-14T15:53:22+00:00",
+      "conversation_id": "216d56ea-088c-4c68-87f6-f7f37b618040"
+     }
+    },
+    "irc-+10420": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 07209-2540",
+        "NMLCyg",
+        "IRAS 19244+1115",
+        "IRAS 10197-5750"
+       ],
+       "facility": "ISO LWS (LWS01/02/04 modes)",
+       "spectral_coverage": "43 ∼ 196.7µm (53.3µm region analysed)",
+       "sensitivity": "",
+       "beam": "about 80''",
+       "evidence": {
+        "page": 4,
+        "location": "Sect. 2",
+        "quote": "corresponding to raster scanning of the full working wavelength range (43 ∼ 196.7µm) or individual small line ranges"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 4
+       },
+       "ghz": [
+        [
+         1524.11,
+         1524.11
+        ],
+        [
+         5624.624,
+         5624.624
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper reanalyses archival ISO LWS spectra of the 53.3 µm OH pumping absorption line toward 47 galactic OH/IR sources. OH records were extracted for the RSGs VY CMa and NML Cyg (detected), for IRAS 19244+1115 (tentative), and for IRAS 10197-5750, which the paper classes as a Wolf-Rayet star and in which the line was probably not detected. The OH 1612 MHz maser fluxes and the 34.6 µm data are cited from other works and were not extracted; the derived pump rates are given as 'other' quantities.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "5362809bf169a8d17712d3080c630c95bedf4adff561aad91e6bece3e2ab4801",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "377cf7f0420550c11a696eb45580441f4c8b9d6571f44e5f3b1b1dbdd67a48f4",
+      "finished": "2026-12-14T15:53:22+00:00",
+      "conversation_id": "216d56ea-088c-4c68-87f6-f7f37b618040"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 3
+  },
+  {
    "bibcode": "2004PASJ...56..475S",
    "title": "First mm-VLBI Observations between the TRAO 14-m and the NRO 45-m Telescopes: Observations of 86 GHz SiO Masers in VY Canis Majoris",
    "year": 2004,
@@ -124582,6 +130888,199 @@ window.ATLAS = {
    },
    "extraction_status": "done",
    "n_records": 1
+  },
+  {
+   "bibcode": "2005A&A...434..201H",
+   "title": "Search for radiative pumping lines of OH masers. I. The 34.6 m absorption line towards 1612 MHz OH maser sources",
+   "year": 2005,
+   "first_author": "He, J. H.",
+   "second_author": "Szczerba, R.",
+   "n_authors": 4,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "434",
+   "page": "201",
+   "doi": "10.1051/0004-6361:20040569",
+   "arxiv": "astro-ph/0412707",
+   "citations": 15,
+   "stars": [
+    "nml-cyg",
+    "irc-+10420",
+    "vy-cma"
+   ],
+   "target_ids": {
+    "NML Cyg": "nml-cyg",
+    "IRAS19244+1115": "irc-+10420",
+    "IRAS07209-2540": "vy-cma"
+   },
+   "search_year": 2005,
+   "control": false,
+   "label": "He et al. 2005",
+   "pdf_url": "https://arxiv.org/pdf/astro-ph/0412707",
+   "fulltext": false,
+   "text_source": "text_layer",
+   "by_star": {
+    "nml-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "NML Cyg",
+        "IRAS19244+1115",
+        "IRAS07209-2540"
+       ],
+       "facility": "ISO SWS (SWS01/02/06/07 modes)",
+       "spectral_coverage": "34.3 to 34.9 µm",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2",
+        "quote": "the 1σ noise level of the 34.6µm spectrum, which is computed as the average of the standard deviations of all the data points in the range from 34.3 to 34.9 µm"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         8590.042,
+         8740.305
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper reanalyses 178 archival ISO SWS spectra of 87 sources with 1612 MHz OH masers, searching for the OH 34.6 µm pumping line in absorption. It was clearly detected in three red supergiants (NML Cyg, IRC+10420 and VY CMa), and their pump rates are about 0.05. Records were extracted only for these three massive stars; the galactic-centre sources and AGB/YSO objects were left out, and the 1612 MHz maser fluxes were taken from the literature.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "0b97fff1c5696c86bc863d65dd39d20747521f5c53996b9bc9e00121da66d8b9",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "88687152af3e83473a42063ee7c73f0685e5c185d1ce4f0430e9ad9dfe02c498",
+      "finished": "2026-12-14T15:54:28+00:00",
+      "conversation_id": "19164ad1-710b-4b61-b781-f7d5649d7199"
+     }
+    },
+    "irc-+10420": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "NML Cyg",
+        "IRAS19244+1115",
+        "IRAS07209-2540"
+       ],
+       "facility": "ISO SWS (SWS01/02/06/07 modes)",
+       "spectral_coverage": "34.3 to 34.9 µm",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2",
+        "quote": "the 1σ noise level of the 34.6µm spectrum, which is computed as the average of the standard deviations of all the data points in the range from 34.3 to 34.9 µm"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         8590.042,
+         8740.305
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper reanalyses 178 archival ISO SWS spectra of 87 sources with 1612 MHz OH masers, searching for the OH 34.6 µm pumping line in absorption. It was clearly detected in three red supergiants (NML Cyg, IRC+10420 and VY CMa), and their pump rates are about 0.05. Records were extracted only for these three massive stars; the galactic-centre sources and AGB/YSO objects were left out, and the 1612 MHz maser fluxes were taken from the literature.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "0b97fff1c5696c86bc863d65dd39d20747521f5c53996b9bc9e00121da66d8b9",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "88687152af3e83473a42063ee7c73f0685e5c185d1ce4f0430e9ad9dfe02c498",
+      "finished": "2026-12-14T15:54:28+00:00",
+      "conversation_id": "19164ad1-710b-4b61-b781-f7d5649d7199"
+     }
+    },
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "NML Cyg",
+        "IRAS19244+1115",
+        "IRAS07209-2540"
+       ],
+       "facility": "ISO SWS (SWS01/02/06/07 modes)",
+       "spectral_coverage": "34.3 to 34.9 µm",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2",
+        "quote": "the 1σ noise level of the 34.6µm spectrum, which is computed as the average of the standard deviations of all the data points in the range from 34.3 to 34.9 µm"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         8590.042,
+         8740.305
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ISO"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper reanalyses 178 archival ISO SWS spectra of 87 sources with 1612 MHz OH masers, searching for the OH 34.6 µm pumping line in absorption. It was clearly detected in three red supergiants (NML Cyg, IRC+10420 and VY CMa), and their pump rates are about 0.05. Records were extracted only for these three massive stars; the galactic-centre sources and AGB/YSO objects were left out, and the 1612 MHz maser fluxes were taken from the literature.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "0b97fff1c5696c86bc863d65dd39d20747521f5c53996b9bc9e00121da66d8b9",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "88687152af3e83473a42063ee7c73f0685e5c185d1ce4f0430e9ad9dfe02c498",
+      "finished": "2026-12-14T15:54:28+00:00",
+      "conversation_id": "19164ad1-710b-4b61-b781-f7d5649d7199"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 3
   },
   {
    "bibcode": "2005A&A...434.1029V",
@@ -128408,6 +134907,87 @@ window.ATLAS = {
    "n_records": 7
   },
   {
+   "bibcode": "2006ApJS..163..173G",
+   "title": "Eta Carinae across the 2003.5 Minimum: The Character and Variability of the Ejecta Absorption in the Near-Ultraviolet",
+   "year": 2006,
+   "first_author": "Gull, T. R.",
+   "second_author": "Kober, G. Vieira",
+   "n_authors": 3,
+   "journal": "The Astrophysical Journal Supplement Series",
+   "volume": "163",
+   "page": "173",
+   "doi": "10.1086/500113",
+   "arxiv": null,
+   "citations": 33,
+   "stars": [
+    "eta-car"
+   ],
+   "target_ids": {
+    "Eta Carinae": "eta-car"
+   },
+   "search_year": 2006,
+   "control": false,
+   "label": "Gull et al. 2006",
+   "pdf_url": null,
+   "fulltext": true,
+   "text_source": "text_layer",
+   "by_star": {
+    "eta-car": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "Eta Carinae"
+       ],
+       "facility": "HST STIS E230H (NUV echelle, MAMA)",
+       "spectral_coverage": "2380-3160 Å",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "with the STIS E230H grating positioned at selected spectral intervals to span the 23803160 8 spectral region"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         948710.31,
+         1259632.176
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "HST"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 3,
+     "notes": "HST/STIS E230H near-UV echelle spectra of Eta Car across the 2003.5 minimum, focused on narrow absorption lines from the circumstellar ejecta. OH and CH appear in the -513 km/s Homunculus component, and the -513 km/s H2 absorption (STIS far-UV) almost vanished during the minimum. The temperature given for OH/CH is cited from Verner et al. (2005b), so it was not extracted.",
+     "audit_summary": {
+      "exact": 3
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "07ee2e4fe26fa580b5cbff4d3245d5b6c0c27f5f32b2d4873e90727af404825a",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "25a34649c07e8024263e319bbae18ac9a89305f240746b3a9ddf555a7a4d2c12",
+      "finished": "2026-12-14T15:58:10+00:00",
+      "conversation_id": "f3789557-74f7-4c01-a517-8ecdb57f9163"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 3
+  },
+  {
    "bibcode": "2006ApJS..165..360K",
    "title": "Time Monitoring Observations of SiO J = 2-1 and J = 3-2 Maser Emission toward Late-Type Stars",
    "year": 2006,
@@ -129336,7 +135916,7 @@ window.ATLAS = {
    "page": "L29",
    "doi": "10.1086/521361",
    "arxiv": null,
-   "citations": 151,
+   "citations": 152,
    "stars": [
     "vy-cma"
    ],
@@ -130410,7 +136990,7 @@ window.ATLAS = {
    "page": "1055",
    "doi": "10.1051/0004-6361:200810036",
    "arxiv": "0806.3557",
-   "citations": 114,
+   "citations": 113,
    "stars": [
     "pmmr-41",
     "sv-hv-2084",
@@ -131115,7 +137695,7 @@ window.ATLAS = {
    "page": "618",
    "doi": "10.1086/589135",
    "arxiv": null,
-   "citations": 105,
+   "citations": 106,
    "stars": [
     "vy-cma"
    ],
@@ -132023,7 +138603,7 @@ window.ATLAS = {
    "page": "3558",
    "doi": "10.1088/0004-6256/137/3/3558",
    "arxiv": "0811.3037",
-   "citations": 183,
+   "citations": 184,
    "stars": [
     "alf-ori",
     "vy-cma"
@@ -161138,6 +167718,255 @@ window.ATLAS = {
    "n_records": 4
   },
   {
+   "bibcode": "2015A&A...580A..36D",
+   "title": "ALMA observations of TiO<SUB>2</SUB> around VY Canis Majoris",
+   "year": 2015,
+   "first_author": "De Beck, E.",
+   "second_author": "Vlemmings, W.",
+   "n_authors": 10,
+   "journal": "Astronomy and Astrophysics",
+   "volume": "580",
+   "page": "A36",
+   "doi": "10.1051/0004-6361/201525990",
+   "arxiv": "1506.00818",
+   "citations": 36,
+   "stars": [
+    "vy-cma"
+   ],
+   "target_ids": {
+    "VY CMa": "vy-cma"
+   },
+   "search_year": 2015,
+   "control": false,
+   "label": "De Beck et al. 2015",
+   "pdf_url": "https://arxiv.org/pdf/1506.00818",
+   "fulltext": true,
+   "text_source": "text_layer",
+   "by_star": {
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 7 (321 GHz setting, window 1)",
+       "spectral_coverage": "309.501-310.437 GHz",
+       "sensitivity": "3 mJy beam-1 at 0.98 MHz",
+       "beam": "0.23\" x 0.13\"",
+       "evidence": {
+        "page": 2,
+        "location": "Table 1",
+        "quote": "309:501 � 310:437"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         309.501,
+         310.437
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 7 (321 GHz setting, window 2)",
+       "spectral_coverage": "310.501-311.437 GHz",
+       "sensitivity": "2 mJy beam-1 at 0.98 MHz",
+       "beam": "0.23\" x 0.13\"",
+       "evidence": {
+        "page": 2,
+        "location": "Table 1",
+        "quote": "310:501 � 311:437"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         310.501,
+         311.437
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 7 (325 GHz setting, window 1)",
+       "spectral_coverage": "312.035-313.908 GHz",
+       "sensitivity": "3 mJy beam-1 at 1.9 MHz",
+       "beam": "0.24\" x 0.13\"",
+       "evidence": {
+        "page": 2,
+        "location": "Table 1",
+        "quote": "312:035 � 313:908"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         312.035,
+         313.908
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 7 (321 GHz setting, window 3)",
+       "spectral_coverage": "320.725-321.662 GHz",
+       "sensitivity": "3 mJy beam-1 at 0.98 MHz",
+       "beam": "0.22\" x 0.13\"",
+       "evidence": {
+        "page": 2,
+        "location": "Table 1",
+        "quote": "320:725 � 321:662"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         320.725,
+         321.662
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 7 (321 GHz setting, window 4)",
+       "spectral_coverage": "321.986-322.923 GHz",
+       "sensitivity": "3 mJy beam-1 at 0.98 MHz",
+       "beam": "0.22\" x 0.13\"",
+       "evidence": {
+        "page": 2,
+        "location": "Table 1",
+        "quote": "321:986 � 322:923"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         321.986,
+         322.923
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 7 (325 GHz setting, window 2)",
+       "spectral_coverage": "324.181-326.054 GHz",
+       "sensitivity": "6 mJy beam-1 at 1.9 MHz",
+       "beam": "0.22\" x 0.12\"",
+       "evidence": {
+        "page": 2,
+        "location": "Table 1",
+        "quote": "324:181 � 326:054"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         324.181,
+         326.054
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 9 (658 GHz setting)",
+       "spectral_coverage": "657.002-658.873 GHz",
+       "sensitivity": "15 mJy beam-1 at 3.9 MHz",
+       "beam": "0.11\" x 0.06\"",
+       "evidence": {
+        "page": 2,
+        "location": "Table 1",
+        "quote": "657:002 � 658:873"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         657.002,
+         658.873
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 8,
+     "notes": "The paper reanalyses ALMA science verification data (Bands 7 and 9) of VY CMa. It detects and maps 15 TiO2 lines and uses a rotational diagram to derive the column density, rotational temperature and abundance. Other species are only marked as blends in the Fig. 1 labels, so they are recorded without quantities. Ti isotopic variants of TiO2 were not detected.",
+     "audit_summary": {
+      "exact": 8
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "842a1248a719572a6daa05edab9463600fb6aabc98cd64683b63723720a0244a",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05eac590c921f05724146e5136e1624b08ae266f190ed1277047bfaa739b21a6",
+      "finished": "2026-12-14T16:01:49+00:00",
+      "conversation_id": "9f0b99cf-6e2d-43ff-bb2d-ce9b5cd4f111"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 8
+  },
+  {
    "bibcode": "2015AJ....149...13M",
    "title": "Evidence of the Evolved Nature of the B[e] Star MWC 137",
    "year": 2015,
@@ -163242,7 +170071,7 @@ window.ATLAS = {
    "page": "A9",
    "doi": "10.1051/0004-6361/201629349",
    "arxiv": "1610.01927",
-   "citations": 23,
+   "citations": 24,
    "stars": [
     "hd-119796"
    ],
@@ -164222,6 +171051,152 @@ window.ATLAS = {
    "n_records": 1
   },
   {
+   "bibcode": "2017MNRAS.465..403G",
+   "title": "The wind speeds, dust content, and mass-loss rates of evolved AGB and RSG stars at varying metallicity",
+   "year": 2017,
+   "first_author": "Goldman, Steven R.",
+   "second_author": "van Loon, Jacco Th.",
+   "n_authors": 11,
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "465",
+   "page": "403",
+   "doi": "10.1093/mnras/stw2708",
+   "arxiv": "1610.05761",
+   "citations": 179,
+   "stars": [
+    "woh-g-64",
+    "oh-279-6-32-6"
+   ],
+   "target_ids": {
+    "IRAS 04553-6825": "woh-g-64",
+    "IRAS 05280-6910": "oh-279-6-32-6"
+   },
+   "search_year": 2017,
+   "control": false,
+   "label": "Goldman et al. 2017",
+   "pdf_url": "https://arxiv.org/pdf/1610.05761",
+   "fulltext": false,
+   "text_source": "text_layer",
+   "by_star": {
+    "woh-g-64": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 04553-6825"
+       ],
+       "facility": "Parkes 64-m multibeam receiver",
+       "spectral_coverage": "1612 MHz OH satellite line",
+       "sensitivity": "σ = 9.8 mJy (combined 2003+2005 spectrum), 0.18 km s-1 channels",
+       "beam": "12′",
+       "evidence": {
+        "page": 5,
+        "location": "Sect. 3.1",
+        "quote": "13 to 22, observing the 1612 MHz OH satellite line. The multibeam receiver used a dual polarisation setup with 8MHz bandwidth and 8192 channels yielding 0.18 km s-1 channel-1 velocity resolution."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a Parkes and ATCA survey of OH masers (1612 MHz, plus the 1665, 1667 and 1720 MHz lines with ATCA) toward oxygen-rich AGB stars and RSGs in the LMC, combined with DUSTY SED modelling. Records were extracted only for the two stars the paper explicitly calls red supergiants, IRAS 04553-6825 (WOH G64) and IRAS 05280-6910. The other targets are AGB stars, and the H2O and SiO masers are only cited from earlier work.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "90a385f907573990bdf1175c0883da8fa494032dc3448b2f8a31856f9a635e32",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "3987eba77a603fbf143446096a1bab9986be4e94955fb78068cbd0f0c6ced851",
+      "finished": "2026-12-14T16:07:07+00:00",
+      "conversation_id": "cace5593-0d67-44f2-bcf7-a7c404516c88"
+     }
+    },
+    "oh-279-6-32-6": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 05280-6910"
+       ],
+       "facility": "ATCA (CFB 1M-0.5k zoom bands)",
+       "spectral_coverage": "1612, 1665, 1667, 1720 MHz",
+       "sensitivity": "σ = 11.5 mJy (A 2016)",
+       "beam": "~7″",
+       "evidence": {
+        "page": 5,
+        "location": "Sect. 3.2",
+        "quote": "We did targeted integrations observing all four OH transitions (1612, 1665, 1667, 1720 MHz) using the CFB 1M-0.5k correlator configuration with zoom bands."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 5
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ],
+        [
+         1.665,
+         1.665
+        ],
+        [
+         1.667,
+         1.667
+        ],
+        [
+         1.72,
+         1.72
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a Parkes and ATCA survey of OH masers (1612 MHz, plus the 1665, 1667 and 1720 MHz lines with ATCA) toward oxygen-rich AGB stars and RSGs in the LMC, combined with DUSTY SED modelling. Records were extracted only for the two stars the paper explicitly calls red supergiants, IRAS 04553-6825 (WOH G64) and IRAS 05280-6910. The other targets are AGB stars, and the H2O and SiO masers are only cited from earlier work.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "90a385f907573990bdf1175c0883da8fa494032dc3448b2f8a31856f9a635e32",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "3987eba77a603fbf143446096a1bab9986be4e94955fb78068cbd0f0c6ced851",
+      "finished": "2026-12-14T16:07:07+00:00",
+      "conversation_id": "cace5593-0d67-44f2-bcf7-a7c404516c88"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 2
+  },
+  {
    "bibcode": "2017MNRAS.468.2416M",
    "title": "Search for polycyclic aromatic hydrocarbons in the outflows from dust-producing Wolf-Rayet stars",
    "year": 2017,
@@ -164233,7 +171208,7 @@ window.ATLAS = {
    "page": "2416",
    "doi": "10.1093/mnras/stx563",
    "arxiv": "1703.01236",
-   "citations": 20,
+   "citations": 21,
    "stars": [
     "wr-48a",
     "wr-98a",
@@ -166488,6 +173463,215 @@ window.ATLAS = {
       "source_sha256": "2d9c67db81915b1c5d849bc895973154659a124cbd07133342cbc8b2d4515c1c",
       "finished": "2026-11-07T09:32:29+00:00",
       "conversation_id": "15f1211a-fe0a-49f8-af08-a267630d0f4e"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 3
+  },
+  {
+   "bibcode": "2018MNRAS.473.3835G",
+   "title": "A dearth of OH/IR stars in the Small Magellanic Cloud",
+   "year": 2018,
+   "first_author": "Goldman, Steven R.",
+   "second_author": "van Loon, Jacco Th.",
+   "n_authors": 10,
+   "journal": "Monthly Notices of the Royal Astronomical Society",
+   "volume": "473",
+   "page": "3835",
+   "doi": "10.1093/mnras/stx2601",
+   "arxiv": "1710.02184",
+   "citations": 21,
+   "stars": [
+    "iras-f00486-7308",
+    "sv-hv-11417",
+    "ngc-371-le-29"
+   ],
+   "target_ids": {
+    "IRAS F00486-7308": "iras-f00486-7308",
+    "IRAS 00591-7307": "sv-hv-11417",
+    "OGLE SMC-LPV-15504": "ngc-371-le-29"
+   },
+   "search_year": 2018,
+   "control": false,
+   "label": "Goldman et al. 2018",
+   "pdf_url": "https://arxiv.org/pdf/1710.02184",
+   "fulltext": false,
+   "text_source": "text_layer",
+   "by_star": {
+    "iras-f00486-7308": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 00483-7347",
+        "IRAS F00486-7308",
+        "IRAS 00591-7307",
+        "IRAS 01074-7140"
+       ],
+       "facility": "Parkes multibeam receiver, OH 1612 MHz",
+       "spectral_coverage": "1612-MHz OH satellite line; 8-MHz bandwidth (1489 km s-1) centred at 117 km s-1",
+       "sensitivity": "rms 3.4-7.7 mJy at 0.5 km s-1 resolution (Table 2)",
+       "beam": "14 arcminute",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1.1",
+        "quote": "observing the 1612-MHz OH satellite line. With the multibeam receiver and multibeam correlator, we used a dual polarization setup with 8-MHz bandwidth (1489 km s-1 ) and 8192 channels centered at 117 km s-1 yielding a 0.18 km s-1 channel-1 velocity resolution"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper reports targeted Parkes 1612-MHz and ATCA 18-cm (1612, 1665, 1667 and 1720 MHz) OH maser searches toward luminous oxygen-rich AGB stars and RSGs in the SMC, none detected. One not-detected OH maser record was extracted per oxygen-rich luminous target, with the 1σ noise from Table 3 as the limit; the four low-luminosity sources that are likely carbon stars were left out as not evolved massive stars.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "c08595bd5a9c8a9dad1b2e8f732d5ea81044b8f6d40e46dc77b0e42702a0a5f7",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "528632bd815d1131e7be7d25b37ecda0285bb03664d836f75b0cf1d42dc00c2e",
+      "finished": "2026-12-14T16:09:47+00:00",
+      "conversation_id": "3e193c81-04ea-455c-a291-033dc44db00c"
+     }
+    },
+    "sv-hv-11417": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 00483-7347",
+        "IRAS F00486-7308",
+        "IRAS 00591-7307",
+        "IRAS 01074-7140"
+       ],
+       "facility": "Parkes multibeam receiver, OH 1612 MHz",
+       "spectral_coverage": "1612-MHz OH satellite line; 8-MHz bandwidth (1489 km s-1) centred at 117 km s-1",
+       "sensitivity": "rms 3.4-7.7 mJy at 0.5 km s-1 resolution (Table 2)",
+       "beam": "14 arcminute",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1.1",
+        "quote": "observing the 1612-MHz OH satellite line. With the multibeam receiver and multibeam correlator, we used a dual polarization setup with 8-MHz bandwidth (1489 km s-1 ) and 8192 channels centered at 117 km s-1 yielding a 0.18 km s-1 channel-1 velocity resolution"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Parkes"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper reports targeted Parkes 1612-MHz and ATCA 18-cm (1612, 1665, 1667 and 1720 MHz) OH maser searches toward luminous oxygen-rich AGB stars and RSGs in the SMC, none detected. One not-detected OH maser record was extracted per oxygen-rich luminous target, with the 1σ noise from Table 3 as the limit; the four low-luminosity sources that are likely carbon stars were left out as not evolved massive stars.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "c08595bd5a9c8a9dad1b2e8f732d5ea81044b8f6d40e46dc77b0e42702a0a5f7",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "528632bd815d1131e7be7d25b37ecda0285bb03664d836f75b0cf1d42dc00c2e",
+      "finished": "2026-12-14T16:09:47+00:00",
+      "conversation_id": "3e193c81-04ea-455c-a291-033dc44db00c"
+     }
+    },
+    "ngc-371-le-29": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRAS 00483-7347",
+        "OGLE SMC-LPV-15504",
+        "HV 12149",
+        "BMB-B75",
+        "MSX SMC 018"
+       ],
+       "facility": "ATCA CFB 1M-0.5k zoom bands, 18 cm OH",
+       "spectral_coverage": "1612, 1665, 1667, and 1720 MHz",
+       "sensitivity": "rms 8-10 mJy per field (Table 2), at 0.5 km s-1 resolution",
+       "beam": "synthesized beam ~7\"; primary beam FWHM 29 arcmin",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1.2",
+        "quote": "observed all four OH maser transitions at 18 cm (1612, 1665, 1667, and 1720 MHz). The bandwidth used was 2.5 MHz with 5121 channels"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         1.612,
+         1.612
+        ],
+        [
+         1.665,
+         1.665
+        ],
+        [
+         1.667,
+         1.667
+        ],
+        [
+         1.72,
+         1.72
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ATCA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "The paper reports targeted Parkes 1612-MHz and ATCA 18-cm (1612, 1665, 1667 and 1720 MHz) OH maser searches toward luminous oxygen-rich AGB stars and RSGs in the SMC, none detected. One not-detected OH maser record was extracted per oxygen-rich luminous target, with the 1σ noise from Table 3 as the limit; the four low-luminosity sources that are likely carbon stars were left out as not evolved massive stars.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "c08595bd5a9c8a9dad1b2e8f732d5ea81044b8f6d40e46dc77b0e42702a0a5f7",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "528632bd815d1131e7be7d25b37ecda0285bb03664d836f75b0cf1d42dc00c2e",
+      "finished": "2026-12-14T16:09:47+00:00",
+      "conversation_id": "3e193c81-04ea-455c-a291-033dc44db00c"
      }
     }
    },
@@ -177996,6 +185180,2408 @@ window.ATLAS = {
    "n_records": 1
   },
   {
+   "bibcode": "2026ApJ..1012..188T",
+   "title": "SiO Maser Line-width Diagnostics of Asymptotic Giant Branch Stars and Red Supergiants: The Red Supergiant-adjacent Region in the FWZI-Luminosity Plane",
+   "year": 2026,
+   "first_author": "Tao, Qiu-Yu",
+   "second_author": "Nakashima, Jun-ichi",
+   "n_authors": 6,
+   "journal": "The Astrophysical Journal",
+   "volume": "1012",
+   "page": "188",
+   "doi": "10.3847/1538-4357/aeb2dc",
+   "arxiv": null,
+   "citations": 0,
+   "stars": [
+    "vy-cma",
+    "vx-sgr",
+    "nml-cyg",
+    "s-per",
+    "my-cep",
+    "mu-cep",
+    "ah-sco",
+    "ky-cyg",
+    "io-per",
+    "pz-cas",
+    "uy-sct",
+    "v719-cyg",
+    "v386-cep",
+    "w-per",
+    "irc-10414",
+    "cd-33-12241",
+    "2mass-j16470540-4550367",
+    "westerlund-1-w-237",
+    "harochavira-44",
+    "bd+35-4077",
+    "fmr2006-1",
+    "fmr2006-2",
+    "fmr2006-3",
+    "fmr2006-4",
+    "oh-025-284-00-156",
+    "2mass-j18203644-1602589",
+    "msx6c-g020-6156-00-0476",
+    "msx6c-g020-6545-00-0562",
+    "msx6c-g026-0708-00-0208",
+    "stephenson-2-dfk-1",
+    "stephenson-2-dfk-49",
+    "irc-10447",
+    "irc-+00389",
+    "msx6c-g033-8179-00-3008"
+   ],
+   "target_ids": {
+    "VY CMa": "vy-cma",
+    "VX Sgr": "vx-sgr",
+    "NML Cyg": "nml-cyg",
+    "S Per": "s-per",
+    "MY Cep": "my-cep",
+    "μ Cep": "mu-cep",
+    "AH Sco": "ah-sco",
+    "KY Cyg": "ky-cyg",
+    "IO Per": "io-per",
+    "PZ Cas": "pz-cas",
+    "UY Sct": "uy-sct",
+    "V719 Cyg": "v719-cyg",
+    "V386 Cep": "v386-cep",
+    "W Per": "w-per",
+    "IRC-10414": "irc-10414",
+    "CD-33 12241": "cd-33-12241",
+    "2MASS J16470540-4550367": "2mass-j16470540-4550367",
+    "2MASS J16470309-4552189": "westerlund-1-w-237",
+    "2MASS J18544742+0025265": "harochavira-44",
+    "2MASS J20211407+3537165": "bd+35-4077",
+    "2MASS J18375629-0652322": "fmr2006-1",
+    "2MASS J18375528-0652484": "fmr2006-2",
+    "2MASS J18375973-0653494": "fmr2006-3",
+    "2MASS J18375090-0653382": "fmr2006-4",
+    "2MASS J18375890-0652321": "oh-025-284-00-156",
+    "2MASS J18203644-1602589": "2mass-j18203644-1602589",
+    "2MASS J18285207-1057576": "msx6c-g020-6156-00-0476",
+    "2MASS J18285844-1056069": "msx6c-g020-6545-00-0562",
+    "2MASS J18385699-0606459": "msx6c-g026-0708-00-0208",
+    "2MASS J18390238-0605106": "stephenson-2-dfk-1",
+    "2MASS J18390558-0604265": "stephenson-2-dfk-49",
+    "2MASS J18391961-0600408": "irc-10447",
+    "2MASS J18535249+0039313": "irc-+00389",
+    "2MASS J18540749+0039039": "msx6c-g033-8179-00-3008"
+   },
+   "search_year": 2026,
+   "control": false,
+   "label": "Tao et al. 2026",
+   "pdf_url": null,
+   "fulltext": false,
+   "text_source": "text_layer",
+   "by_star": {
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "vx-sgr": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "nml-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "s-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "my-cep": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "mu-cep": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "ah-sco": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "ky-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "io-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "pz-cas": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "uy-sct": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "v719-cyg": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "v386-cep": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "w-per": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "W Per",
+        "CD-33 12241",
+        "2MASS J18375973-0653494"
+       ],
+       "facility": "IRAM 30 m (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "irc-10414": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa",
+        "VX Sgr",
+        "NML Cyg",
+        "S Per",
+        "MY Cep",
+        "μ Cep",
+        "AH Sco",
+        "KY Cyg",
+        "IO Per",
+        "PZ Cas",
+        "UY Sct",
+        "V719 Cyg",
+        "V386 Cep",
+        "IRC-10414"
+       ],
+       "facility": "KVN (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "KVN / KaVA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "cd-33-12241": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "W Per",
+        "CD-33 12241",
+        "2MASS J18375973-0653494"
+       ],
+       "facility": "IRAM 30 m (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "2mass-j16470540-4550367": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "2MASS J16470540-4550367",
+        "2MASS J16470309-4552189"
+       ],
+       "facility": "ATCA (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "ATCA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "westerlund-1-w-237": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "2MASS J16470540-4550367",
+        "2MASS J16470309-4552189"
+       ],
+       "facility": "ATCA (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "ATCA"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "harochavira-44": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "bd+35-4077": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "fmr2006-1": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "fmr2006-2": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "fmr2006-3": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "W Per",
+        "CD-33 12241",
+        "2MASS J18375973-0653494"
+       ],
+       "facility": "IRAM 30 m (literature spectra)",
+       "spectral_coverage": "",
+       "sensitivity": "",
+       "beam": "",
+       "evidence": {
+        "page": 9,
+        "location": "Sect. 4.1",
+        "quote": "For the 32 RSGs, the adopted measurements comprise 14 Nobeyama spectra (approximately 0.3 km s-1 ), 13 KVN spectra (0.22 km s-1 ), three IRAM 30 m spectra (0.14 km s-1 ), and two ATCA spectra (0.87 km s-1 )."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 9
+       },
+       "ghz": [],
+       "ghz_from": "",
+       "telescopes": [
+        "IRAM 30 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "fmr2006-4": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "oh-025-284-00-156": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "2mass-j18203644-1602589": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "msx6c-g020-6156-00-0476": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "msx6c-g020-6545-00-0562": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "msx6c-g026-0708-00-0208": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "stephenson-2-dfk-1": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "stephenson-2-dfk-49": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "irc-10447": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "irc-+00389": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    },
+    "msx6c-g033-8179-00-3008": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "IRC-10414",
+        "2MASS J18544742+0025265",
+        "2MASS J20211407+3537165",
+        "2MASS J18375629-0652322",
+        "2MASS J18375528-0652484",
+        "2MASS J18375090-0653382",
+        "2MASS J18375890-0652321",
+        "2MASS J18203644-1602589",
+        "2MASS J18283530-1056364",
+        "2MASS J18285207-1057576",
+        "2MASS J18285844-1056069",
+        "2MASS J18385699-0606459",
+        "2MASS J18390238-0605106",
+        "2MASS J18390558-0604265",
+        "2MASS J18391961-0600408",
+        "2MASS J18392891-0556435",
+        "2MASS J18535249+0039313",
+        "2MASS J18540749+0039039"
+       ],
+       "facility": "Nobeyama 45 m (43 GHz SiO J=1-0 v=1, v=2)",
+       "spectral_coverage": "SiO J = 1-0, v = 1 (43.122 GHz) and v = 2 (42.821 GHz)",
+       "sensitivity": "",
+       "beam": "approximately 40″",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2.1",
+        "quote": "Across the published and unpublished datasets, we used 1472 spectra of the SiO J = 1-0, v = 1 line (rest frequency: 43.122 GHz), 1446 spectra of the SiO J = 1-0, v = 2 line (rest frequency: 42.821 GHz)"
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         43.122,
+         43.122
+        ],
+        [
+         42.821,
+         42.821
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "Nobeyama 45 m"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 1,
+     "notes": "This is a statistical study of SiO maser line widths (FWZI) in 1551 sources. It includes 36 RSGs whose SiO maser spectra (mostly Nobeyama 43 GHz, plus KVN, IRAM 30 m and ATCA spectra from the literature) were reanalysed to measure FWZI. Each RSG gets one SiO maser record with no quantities. The 10 AGB-classified sources are not massive stars, and their OH/H2O masers are only cited, so they are not extracted.",
+     "audit_summary": {
+      "exact": 1
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "d945ef8211ca8db9875d088c8eae2c6ffef81efe00373995eb7b27a59f0b11b8",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "05a8929e8925a45bd0168c9da57e7ccd2e362179d1b1ae11226a028c58b2ca04",
+      "finished": "2026-12-14T16:17:26+00:00",
+      "conversation_id": "b08a9629-791c-41db-bdd4-46605b45f3a2"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 34
+  },
+  {
+   "bibcode": "2026ApJ..1012..203R",
+   "title": "Aluminum Chemistry in the Envelope of VY Canis Majoris: An ALMA Perspective",
+   "year": 2026,
+   "first_author": "Ravi, R.",
+   "second_author": "Ziurys, L. M.",
+   "n_authors": 5,
+   "journal": "The Astrophysical Journal",
+   "volume": "1012",
+   "page": "203",
+   "doi": "10.3847/1538-4357/aeb803",
+   "arxiv": null,
+   "citations": 0,
+   "stars": [
+    "vy-cma"
+   ],
+   "target_ids": {
+    "VY CMa": "vy-cma"
+   },
+   "search_year": 2026,
+   "control": false,
+   "label": "Ravi et al. 2026",
+   "pdf_url": null,
+   "fulltext": false,
+   "text_source": "text_layer",
+   "by_star": {
+    "vy-cma": {
+     "status": "done",
+     "observations": [
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ALMA Band 6",
+       "spectral_coverage": "216.0-269.3 GHz",
+       "sensitivity": "off-source rms noise per channel <1 mJy; image rms 2-3 mJy",
+       "beam": "0.2\" and 1.5\"",
+       "evidence": {
+        "page": 2,
+        "location": "Sect. 2",
+        "quote": "These observations form part of a broader spectral survey covering 216.0-269.3 GHz, conducted with angular resolutions of 0.″2 and 1.″5, with a maximum recoverable scale of ∼11″."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 2
+       },
+       "ghz": [
+        [
+         216.0,
+         269.3
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ALMA"
+       ]
+      },
+      {
+       "targets": [
+        "VY CMa"
+       ],
+       "facility": "ARO SMT 1.2 mm (ALMA Band 6 SBS mixers)",
+       "spectral_coverage": "1.2 mm; AlCl J = 16 → 15 (233,116.4 MHz)",
+       "sensitivity": "",
+       "beam": "~30\"",
+       "evidence": {
+        "page": 3,
+        "location": "Sect. 2",
+        "quote": "These observations were conducted at 1.2 mm using dual-polarization ALMA Band 6 sideband-separating (SBS) mixers with typical image rejection �18 dB."
+       },
+       "audit": {
+        "verdict": "exact",
+        "page": 3
+       },
+       "ghz": [
+        [
+         249.827,
+         249.827
+        ],
+        [
+         233.116,
+         233.116
+        ]
+       ],
+       "ghz_from": "text",
+       "telescopes": [
+        "ARO SMT"
+       ]
+      }
+     ],
+     "has_coverage": true,
+     "n_records": 7,
+     "notes": "The paper reports ALMA Band 6 images, combined with ARO SMT single-dish data, of AlO, AlOH, AlCl and AlF toward VY CMa, with non-LTE (ESCAPADE) abundances. AlO is split into a central/NW Arc component and an SW Fan component, because the paper links the SW Fan to a separate mass-loss event. NaCl v=2 and 13CO lines also appear in the data as blends or neighbouring lines, so they are recorded without quantities.",
+     "audit_summary": {
+      "exact": 7
+     },
+     "skipped_species": [],
+     "dropped_records": [],
+     "provenance": {
+      "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default",
+      "model": "claude-opus-5-5",
+      "prompt_sha256": "43dada0cbf8d19d5c7c4d04a5b0d905c55c685d35652c0283f5fdb9c95f60659",
+      "prompt_template_sha256": "5af7d6e19035b6dcd28d5d83caa6c4ea778b88c01d93534f2bcc17c4e43b371b",
+      "schema_sha256": "e6ee200d57b0e2a52a6763751977d54dcdc99a6a2382f29b9e3ff415a42906a7",
+      "source_sha256": "44eb42b171246d4769ac1867914a61b2261fd8817c0eb66c19ae96ab798e3085",
+      "finished": "2026-12-14T16:12:48+00:00",
+      "conversation_id": "141ea8c2-72ad-4602-a8fc-df47d0bc1af7"
+     }
+    }
+   },
+   "extraction_status": "done",
+   "n_records": 7
+  },
+  {
    "bibcode": "2026MNRAS.546ag012V",
    "title": "A phoenix rises from the ashes: WOH G64 is still a red supergiant, for now",
    "year": 2026,
@@ -178007,7 +187593,7 @@ window.ATLAS = {
    "page": "stag012",
    "doi": "10.1093/mnras/stag012",
    "arxiv": "2601.02057",
-   "citations": 11,
+   "citations": 12,
    "stars": [
     "woh-g-64"
    ],
@@ -178152,6 +187738,2150 @@ window.ATLAS = {
   }
  ],
  "records": [
+  {
+   "id": "1975AJ.....80..512B#s-per#1",
+   "star": "s-per",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "circumstellar shell; two velocity components at -53 and -24 km/s",
+   "facility": "NRAO 300-ft",
+   "quantities": [],
+   "first_detection_claim": true,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#hs-cas#1",
+   "star": "hs-cas",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#mz-cas#1",
+   "star": "mz-cas",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#az-cas#1",
+   "star": "az-cas",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#wx-cas#1",
+   "star": "wx-cas",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#xx-per#1",
+   "star": "xx-per",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#kk-per#1",
+   "star": "kk-per",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#bu-per#1",
+   "star": "bu-per",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#ad-per#1",
+   "star": "ad-per",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#rs-per#1",
+   "star": "rs-per",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#gp-cas#1",
+   "star": "gp-cas",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#yz-per#1",
+   "star": "yz-per",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#w-per#1",
+   "star": "w-per",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#119-tau#1",
+   "star": "119-tau",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#alf-ori#1",
+   "star": "alf-ori",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#tv-gem#1",
+   "star": "tv-gem",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#fr-sct#1",
+   "star": "fr-sct",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#y-lyn#1",
+   "star": "y-lyn",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#uy-sct#1",
+   "star": "uy-sct",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#xy-lyr#1",
+   "star": "xy-lyr",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#uw-aql#1",
+   "star": "uw-aql",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#v492-aql#1",
+   "star": "v492-aql",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#v717-cyg#1",
+   "star": "v717-cyg",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#ky-cyg#1",
+   "star": "ky-cyg",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#rw-cyg#1",
+   "star": "rw-cyg",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#v419-cep#1",
+   "star": "v419-cep",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#az-cyg#1",
+   "star": "az-cyg",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#mu-cep#1",
+   "star": "mu-cep",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#sw-cep#1",
+   "star": "sw-cep",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#vv-cep#1",
+   "star": "vv-cep",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#az-cep#1",
+   "star": "az-cep",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#st-cep#1",
+   "star": "st-cep",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#v358-cas#1",
+   "star": "v358-cas",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#u-lac#1",
+   "star": "u-lac",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "1975AJ.....80..512B#tz-cas#1",
+   "star": "tz-cas",
+   "bibcode": "1975AJ.....80..512B",
+   "year": 1975,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "",
+   "facility": "NRAO 300-ft",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "0.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "Jy (peak flux)",
+     "method": "5 rms limit stated for most stars",
+     "evidence": {
+      "page": 1,
+      "location": "Sect. II",
+      "quote": "Table I shows the limiting\n\nsensitivity is about 0.5 Jy for most of the stars."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 1,
+    "location": "Sect. II",
+    "quote": "Only one star, S Per (IRC+60088), was found to\n\nhave OH emission."
+   },
+   "emission": "maser",
+   "telescopes": [],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 1
+    },
+    "values": [
+     {
+      "value": "0.5",
+      "tokens": [
+       "0.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 1
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
   {
    "id": "1975ApJ...196L..35R#nml-cyg#1",
    "star": "nml-cyg",
@@ -204693,6 +216423,198 @@ window.ATLAS = {
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
   },
   {
+   "id": "2004NewA....9..545H#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "2004NewA....9..545H",
+   "year": 2004,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+   ],
+   "region": "circumstellar OH maser shell",
+   "facility": "ISO LWS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.079",
+     "error": "",
+     "limit": "none",
+     "unit": "OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)",
+     "method": "integrated OH 1612 MHz maser flux from literature",
+     "evidence": {
+      "page": 30,
+      "location": "Table 4",
+      "quote": "| 07209 - 2540 |               3.96 |           19.4 | -17.6              | (970 + 781)      | 0.079                   | tL-H(fig)               |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 26,
+    "location": "Table 3",
+    "quote": "| 07209 - 2540     | RSG         | E     | RaBe      | A       | 19          |"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 26
+    },
+    "values": [
+     {
+      "value": "0.079",
+      "tokens": [
+       "0.079"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 30
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2004NewA....9..545H#nml-cyg#1",
+   "star": "nml-cyg",
+   "bibcode": "2004NewA....9..545H",
+   "year": 2004,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+   ],
+   "region": "circumstellar OH maser shell",
+   "facility": "ISO LWS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.041",
+     "error": "",
+     "limit": "none",
+     "unit": "OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)",
+     "method": "integrated OH 1612 MHz maser flux from private communication",
+     "evidence": {
+      "page": 30,
+      "location": "Table 4",
+      "quote": "| NMLCyg       |              -2.08 |          -16.5 | -11.5              | (1130 + 24)      | 0.041                   | priv(fig)               |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 26,
+    "location": "Table 3",
+    "quote": "| NMLCyg ---       | RSG         | --    | RaBe      | A       | 19          |"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 26
+    },
+    "values": [
+     {
+      "value": "0.041",
+      "tokens": [
+       "0.041"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 30
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2004NewA....9..545H#irc-+10420#1",
+   "star": "irc-+10420",
+   "bibcode": "2004NewA....9..545H",
+   "year": 2004,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "tentative",
+   "transitions": [
+    "53.3µm (2Π3/2(J = 3/2) - 2Π1/2(J = 3/2))"
+   ],
+   "region": "circumstellar OH maser shell",
+   "facility": "ISO LWS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.054",
+     "error": "",
+     "limit": "none",
+     "unit": "OH maser pump rate (maser photon flux / 34.6+53.3 µm absorbed photon flux)",
+     "method": "integrated OH 1612 MHz maser flux from Sylvester et al. 1997",
+     "evidence": {
+      "page": 30,
+      "location": "Table 4",
+      "quote": "| 19244 + 1115 |              -1.12 |          -10.5 | -8.10              | 662              | 0.054                   | SYL97                   |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 26,
+    "location": "Table 3",
+    "quote": "| 19244 + 1115     | pAGB        | E     | Asymm(t)  | A       | 22          |"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 26
+    },
+    "values": [
+     {
+      "value": "0.054",
+      "tokens": [
+       "0.054"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 30
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
    "id": "2004PASJ...56..475S#vy-cma#1",
    "star": "vy-cma",
    "bibcode": "2004PASJ...56..475S",
@@ -204729,6 +216651,198 @@ window.ATLAS = {
    },
    "model": "claude-opus-5-5",
    "extractor": "2.1.323 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2005A&A...434..201H#nml-cyg#1",
+   "star": "nml-cyg",
+   "bibcode": "2005A&A...434..201H",
+   "year": 2005,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "34.6 µm doublet"
+   ],
+   "region": "OH maser shell (near side of the circumstellar envelope), absorption",
+   "facility": "ISO SWS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.052",
+     "error": "",
+     "limit": "none",
+     "unit": "radiative pump rate (1612 MHz maser photons per 34.6 µm absorbed photon)",
+     "method": "ratio of integrated blue-peak 1612 MHz maser flux to integrated 34.6 µm absorption",
+     "evidence": {
+      "page": 9,
+      "location": "Table 2",
+      "quote": "1154 |      0.052 | priv(fig) ##"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.3",
+    "quote": "These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa and two sources related to the galactic center"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": [
+     {
+      "value": "0.052",
+      "tokens": [
+       "0.052"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2005A&A...434..201H#irc-+10420#1",
+   "star": "irc-+10420",
+   "bibcode": "2005A&A...434..201H",
+   "year": 2005,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "34.6 µm doublet"
+   ],
+   "region": "OH maser shell (near side of the circumstellar envelope), absorption",
+   "facility": "ISO SWS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.042",
+     "error": "",
+     "limit": "none",
+     "unit": "radiative pump rate (1612 MHz maser photons per 34.6 µm absorbed photon)",
+     "method": "ratio of integrated blue-peak 1612 MHz maser flux to integrated 34.6 µm absorption",
+     "evidence": {
+      "page": 9,
+      "location": "Table 2",
+      "quote": "662 |      0.042 | SYL97"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.3",
+    "quote": "These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa and two sources related to the galactic center"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": [
+     {
+      "value": "0.042",
+      "tokens": [
+       "0.042"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2005A&A...434..201H#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "2005A&A...434..201H",
+   "year": 2005,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "34.6 µm doublet"
+   ],
+   "region": "OH maser shell (near side of the circumstellar envelope), absorption",
+   "facility": "ISO SWS",
+   "quantities": [
+    {
+     "kind": "other",
+     "value": "0.052",
+     "error": "",
+     "limit": "none",
+     "unit": "radiative pump rate (1612 MHz maser photons per 34.6 µm absorbed photon)",
+     "method": "ratio of integrated blue-peak 1612 MHz maser flux to integrated 34.6 µm absorption",
+     "evidence": {
+      "page": 9,
+      "location": "Table 2",
+      "quote": "1751 |      0.052 | tL-H(fig) ##"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 3.3",
+    "quote": "These are three red supergiants: NMLCyg, IRAS19244+1115 = IRC+10420 and IRAS07209-2540 = VYCMa and two sources related to the galactic center"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ISO"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": [
+     {
+      "value": "0.052",
+      "tokens": [
+       "0.052"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2005A&A...434.1029V#vx-sgr#1",
@@ -208628,6 +220742,164 @@ window.ATLAS = {
    },
    "model": "claude-opus-5-5",
    "extractor": "2.1.296 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2006ApJS..163..173G#eta-car#1",
+   "star": "eta-car",
+   "bibcode": "2006ApJS..163..173G",
+   "year": 2006,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "-513 km/s component, outer Homunculus shell (~10,000 AU)",
+   "facility": "HST STIS E230H",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Table 2",
+    "quote": "Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "HST"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2006ApJS..163..173G#eta-car#2",
+   "star": "eta-car",
+   "bibcode": "2006ApJS..163..173G",
+   "year": 2006,
+   "species": "CH",
+   "species_raw": "CH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "-513 km/s component, outer Homunculus shell (~10,000 AU)",
+   "facility": "HST STIS E230H",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Table 2",
+    "quote": "Na i, c Mg i, Mg ii, Si i, Sc ii, c Ti ii, V ii, Cr ii, Mn ii, Fe i, Fe ii, Ni i, OH, CH"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "HST"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2006ApJS..163..173G#eta-car#3",
+   "star": "eta-car",
+   "bibcode": "2006ApJS..163..173G",
+   "year": 2006,
+   "species": "H2",
+   "species_raw": "H2",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "Lyman bands from high vibrational and rotational states"
+   ],
+   "region": "-513 km/s Homunculus shell; absent from the intermediate-velocity components; nearly disappeared during the 2003.5 minimum",
+   "facility": "HST STIS FUV",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "1e16",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "photoexcited vibrational states, detected only during broad maximum",
+     "evidence": {
+      "page": 9,
+      "location": "Sect. 3.2.2",
+      "quote": "column densities of 10 16 cm  2 are detected only during the broad maximum due to the photoexcited vibrational states"
+     }
+    },
+    {
+     "kind": "column_density",
+     "value": "1e20",
+     "error": "",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "approximate estimated total H2 column (\"likely\")",
+     "evidence": {
+      "page": 9,
+      "location": "Sect. 3.2.2",
+      "quote": "This is especially true for the  513 km s  1 component where likely NH2  10 20 cm  2"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Sect. 3",
+    "quote": "However, the  513 km s  1 H2 absorption, of which nearly 900 lines were identified by Nielsen et al. (2005), virtually disappeared during the minimum."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "HST"
+   ],
+   "observations": [],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": [
+     {
+      "value": "1e16",
+      "tokens": [
+       "1016"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1e20",
+      "tokens": [
+       "1020"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 9
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2006ApJS..165..360K#vy-cma#1",
@@ -254663,6 +266935,427 @@ window.ATLAS = {
    "extractor": "2.1.289 (Claude Code) print mode, no tools, effort default"
   },
   {
+   "id": "2015A&A...580A..36D#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "2015A&A...580A..36D",
+   "year": 2015,
+   "species": "TiO2",
+   "species_raw": "TiO2",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "22(1,21)-21(2,20)",
+    "23(1,23)-22(0,22)",
+    "40(8,32)-39(9,31)",
+    "7(5,3)-6(4,2)",
+    "10(4,6)-9(3,7)",
+    "30(3,27)-30(2,28)",
+    "11(4,8)-10(3,7)",
+    "28(2,26)-28(1,27)",
+    "35(8,28)-35(7,29)",
+    "33(8,26)-33(7,27)",
+    "23(2,22)-22(1,21)",
+    "37(8,30)-37(7,31)",
+    "26(1,25)-26(0,26)",
+    "26(4,22)-25(5,21)",
+    "28(8,20)-28(7,21)"
+   ],
+   "region": "Clumpy, anisotropic outflow within ~0.9\" of the star: an accelerating bipolar-like E-W outflow whose blue component breaks up around continuum clump C, plus a south-west tail reaching ~1\"",
+   "facility": "ALMA Band 7",
+   "quantities": [
+    {
+     "kind": "column_density",
+     "value": "5.65e15",
+     "error": "1.33e15",
+     "limit": "none",
+     "unit": "cm-2",
+     "method": "rotational diagram, source-averaged",
+     "evidence": {
+      "page": 4,
+      "location": "Sect. 3.2",
+      "quote": "source-averaged column density Ncol = 5.65 ± 1.33 × 1015 cm−2"
+     }
+    },
+    {
+     "kind": "rotational_temperature",
+     "value": "198.0",
+     "error": "28.5",
+     "limit": "none",
+     "unit": "K",
+     "method": "rotational diagram",
+     "evidence": {
+      "page": 4,
+      "location": "Sect. 3.2",
+      "quote": "and a rotational temperature T rot = 198.0 ± 28.5 K, in agreement with K+13a."
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "3.8e-8",
+     "error": "0.9e-8",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "from the rotational-diagram column density, assuming a mass-loss rate of 2e-4 Msun/yr, a velocity of 20 km/s, a 0.9\" extent and a distance of 1.2 kpc",
+     "evidence": {
+      "page": 4,
+      "location": "Sect. 3.2",
+      "quote": "find an abundance TiO2 /H2 ≈ 3.8 ± 0.9 × 10−8"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "We detect 15 lines with upper-level energies Eup=k in the range 48�676 K and signal-tonoise ratios S=N � 5�17 at velocity resolutions 0:9�7:6 km s �1 (Table 2, Fig. 1)."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "values": [
+     {
+      "value": "5.65e15",
+      "tokens": [
+       "5.65"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 4
+      },
+      "in_quote": true
+     },
+     {
+      "value": "198.0",
+      "tokens": [
+       "198.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 4
+      },
+      "in_quote": true
+     },
+     {
+      "value": "3.8e-8",
+      "tokens": [
+       "3.8"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 4
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2015A&A...580A..36D#vy-cma#2",
+   "star": "vy-cma",
+   "bibcode": "2015A&A...580A..36D",
+   "year": 2015,
+   "species": "TiO2",
+   "species_raw": "TiO2 (Ti isotopic variants)",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [],
+   "region": "",
+   "facility": "ALMA Band 7",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 2,
+    "location": "Sect. 3",
+    "quote": "We detect no isotopic variants of Ti, consistent with the solar isotopic abundance ratios."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 2
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2015A&A...580A..36D#vy-cma#3",
+   "star": "vy-cma",
+   "bibcode": "2015A&A...580A..36D",
+   "year": 2015,
+   "species": "SO2",
+   "species_raw": "SO2",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v2=1"
+   ],
+   "region": "unresolved, within the 1\" extraction aperture",
+   "facility": "ALMA Band 7",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Fig. 1, line labels",
+    "quote": "Si17O,v=2\nSO2\nSO2,v2=1"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2015A&A...580A..36D#vy-cma#4",
+   "star": "vy-cma",
+   "bibcode": "2015A&A...580A..36D",
+   "year": 2015,
+   "species": "SO18O",
+   "species_raw": "SO18O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "unresolved, within the 1\" extraction aperture",
+   "facility": "ALMA Band 7",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Fig. 1, line labels",
+    "quote": "SO18O\nSO2\nSO18O H2CO"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2015A&A...580A..36D#vy-cma#5",
+   "star": "vy-cma",
+   "bibcode": "2015A&A...580A..36D",
+   "year": 2015,
+   "species": "H2CO",
+   "species_raw": "H2CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "unresolved, within the 1\" extraction aperture",
+   "facility": "ALMA Band 7",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Fig. 1, line labels",
+    "quote": "SO18O\nSO2\nSO18O H2CO"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2015A&A...580A..36D#vy-cma#6",
+   "star": "vy-cma",
+   "bibcode": "2015A&A...580A..36D",
+   "year": 2015,
+   "species": "Si17O",
+   "species_raw": "Si17O",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=2"
+   ],
+   "region": "unresolved, within the 1\" extraction aperture",
+   "facility": "ALMA Band 7",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Fig. 1, line labels",
+    "quote": "SO18O H2CO\nSi17O,v=2\nSO2"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2015A&A...580A..36D#vy-cma#7",
+   "star": "vy-cma",
+   "bibcode": "2015A&A...580A..36D",
+   "year": 2015,
+   "species": "NaCl",
+   "species_raw": "NaCl",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=1"
+   ],
+   "region": "unresolved, within the 1\" extraction aperture",
+   "facility": "ALMA Band 7",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Fig. 1, line labels",
+    "quote": "SO2,v2=1\nNaCl,v=1\nSiS,v=1"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2015A&A...580A..36D#vy-cma#8",
+   "star": "vy-cma",
+   "bibcode": "2015A&A...580A..36D",
+   "year": 2015,
+   "species": "SiS",
+   "species_raw": "SiS",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "v=1"
+   ],
+   "region": "unresolved, within the 1\" extraction aperture",
+   "facility": "ALMA Band 7",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Fig. 1, line labels",
+    "quote": "SO2,v2=1\nNaCl,v=1\nSiS,v=1"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
    "id": "2015AJ....149...13M#mwc-137#1",
    "star": "mwc-137",
    "bibcode": "2015AJ....149...13M",
@@ -261044,6 +273737,85 @@ window.ATLAS = {
    "extractor": "2.1.288 (Claude Code) print mode, no tools, effort default"
   },
   {
+   "id": "2017MNRAS.465..403G#woh-g-64#1",
+   "star": "woh-g-64",
+   "bibcode": "2017MNRAS.465..403G",
+   "year": 2017,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "circumstellar OH shell; four peaks, inner two possibly from a second expanding dust shell",
+   "facility": "Parkes",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 7,
+    "location": "Sect. 4.1.6",
+    "quote": "IRAS 04553-6825 has shown the most prominent OH maser emission in the LMC with a peak over 600 mJy around 253 km s-1 (Fig. 6)."
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Parkes"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 7
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2017MNRAS.465..403G#oh-279-6-32-6#1",
+   "star": "oh-279-6-32-6",
+   "bibcode": "2017MNRAS.465..403G",
+   "year": 2017,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "1612 MHz",
+    "1665 MHz",
+    "1667 MHz (not detected)",
+    "1720 MHz (not detected)"
+   ],
+   "region": "circumstellar OH shell; possible bipolar outflows",
+   "facility": "ATCA",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 9,
+    "location": "Sect. 4.1.8",
+    "quote": "We have since observed the source using the ATCA and revealed five maser peaks at 1612 MHz and some interesting structure at 1665 MHz (Fig. 8)."
+   },
+   "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 9
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
    "id": "2017MNRAS.468.2416M#wr-48a#1",
    "star": "wr-48a",
    "bibcode": "2017MNRAS.468.2416M",
@@ -263503,6 +276275,201 @@ window.ATLAS = {
    },
    "model": "claude-opus-5-5",
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018MNRAS.473.3835G#iras-f00486-7308#1",
+   "star": "iras-f00486-7308",
+   "bibcode": "2018MNRAS.473.3835G",
+   "year": 2018,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "circumstellar envelope (OH maser shell)",
+   "facility": "Parkes",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "4.5",
+     "error": "",
+     "limit": "upper",
+     "unit": "mJy (1σ flux density noise)",
+     "method": "1σ rms, 0.5 km/s resolution",
+     "evidence": {
+      "page": 7,
+      "location": "Table 3",
+      "quote": "| IRAS F00486-7308         |          91.1 |                      39 |                      9 |       4.5 | 34.5%                | 40.7%                     |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3",
+    "quote": "Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission."
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Parkes"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": [
+     {
+      "value": "4.5",
+      "tokens": [
+       "4.5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018MNRAS.473.3835G#sv-hv-11417#1",
+   "star": "sv-hv-11417",
+   "bibcode": "2018MNRAS.473.3835G",
+   "year": 2018,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz"
+   ],
+   "region": "circumstellar envelope (OH maser shell)",
+   "facility": "Parkes",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "7.7",
+     "error": "",
+     "limit": "upper",
+     "unit": "mJy (1σ flux density noise)",
+     "method": "1σ rms, 0.5 km/s resolution",
+     "evidence": {
+      "page": 7,
+      "location": "Table 3",
+      "quote": "| IRAS 00591-7307          |          95.4 |                      44 |                     10 |       7.7 | 52.1%                | 23.3%                     |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3",
+    "quote": "Our targeted and blind maser searches within the SMC have yielded no clear OH maser emission."
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Parkes"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": [
+     {
+      "value": "7.7",
+      "tokens": [
+       "7.7"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2018MNRAS.473.3835G#ngc-371-le-29#1",
+   "star": "ngc-371-le-29",
+   "bibcode": "2018MNRAS.473.3835G",
+   "year": 2018,
+   "species": "OH",
+   "species_raw": "OH",
+   "variant": "",
+   "status": "not_detected",
+   "transitions": [
+    "1612 MHz",
+    "1665 MHz",
+    "1667 MHz",
+    "1720 MHz"
+   ],
+   "region": "circumstellar envelope (OH maser shell)",
+   "facility": "ATCA",
+   "quantities": [
+    {
+     "kind": "integrated_intensity",
+     "value": "7.1",
+     "error": "",
+     "limit": "upper",
+     "unit": "mJy (1σ flux density noise, 1612 MHz)",
+     "method": "1σ rms, 0.5 km/s resolution",
+     "evidence": {
+      "page": 7,
+      "location": "Table 3",
+      "quote": "| OGLE SMC-LPV-15504       |          31.6 |                      13 |                      3 |       7.1 | 158.9%               | 5.8%                      |"
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Sect. 3",
+    "quote": "This is the case for the 1612-MHz OH observations (Fig. 2), as well as the 1665-, 1667-, and 1720-MHz OH maser observations"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": [
+     {
+      "value": "7.1",
+      "tokens": [
+       "7.1"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
   },
   {
    "id": "2018MNRAS.474.4988S#eta-car#1",
@@ -298593,6 +311560,2015 @@ window.ATLAS = {
    "extractor": "2.1.319 (Claude Code) print mode, no tools, effort default"
   },
   {
+   "id": "2026ApJ..1012..188T#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| VY CMa                  |            110.74301 |             -25.76754 | NGC 2362      | M2.5              | KIM10          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#vx-sgr#1",
+   "star": "vx-sgr",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| VX Sgr                  |            272.01685 |             -22.22406 | ⋯             | M8.5              | KIM10          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#nml-cyg#1",
+   "star": "nml-cyg",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| NML Cyg                 |            311.60641 |              40.11652 | ⋯             | M7-M8             | KIM10          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#s-per#1",
+   "star": "s-per",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| S Per                   |             35.71546 |              58.58651 | ⋯             | M4.5              | KIM10          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#my-cep#1",
+   "star": "my-cep",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| MY Cep                  |            343.63207 |              60.82749 | NGC 7419      | M7.5              | KIM10          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#mu-cep#1",
+   "star": "mu-cep",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| μ Cep                   |            325.87694 |              58.78003 | ⋯             | M1                | KIM10          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#ah-sco#1",
+   "star": "ah-sco",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| AH Sco                  |            257.82091 |             -32.32519 | ⋯             | M5                | KIM10          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#ky-cyg#1",
+   "star": "ky-cyg",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| KY Cyg                  |            306.49189 |              38.35212 | NGC 6913      | M3 Ia             | KIM10          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#io-per#1",
+   "star": "io-per",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| IO Per                  |             46.69695 |              55.73316 | ⋯             | M3                | KIM13          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#pz-cas#1",
+   "star": "pz-cas",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| PZ Cas                  |            356.01364 |              61.78950 | ⋯             | M3                | KIM13          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#uy-sct#1",
+   "star": "uy-sct",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| UY Sct                  |            276.90222 |             -12.46635 | ⋯             | M3.5              | KIM13          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#v719-cyg#1",
+   "star": "v719-cyg",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| V719 Cyg                |            300.91037 |              30.46928 | ⋯             | M4                | KIM13          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#v386-cep#1",
+   "star": "v386-cep",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| V386 Cep                |            343.30137 |              61.28344 | ⋯             | M3                | KIM13          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#w-per#1",
+   "star": "w-per",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "IRAM 30 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| W Per                   |             42.65789 |              56.98341 | ⋯             | M4.5              | VER12          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#irc-10414#1",
+   "star": "irc-10414",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m / KVN",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| IRC-10414               |            275.82461 |             -13.71310 | ⋯             | M7                | IMA99, CHO12   |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m",
+    "KVN / KaVA"
+   ],
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#cd-33-12241#1",
+   "star": "cd-33-12241",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "IRAM 30 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| CD-33 12241             |            264.04216 |             -33.49462 | Trumpler 27   | M0                | VER12          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#2mass-j16470540-4550367#1",
+   "star": "2mass-j16470540-4550367",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "ATCA",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J16470540-4550367 |            251.77252 |             -45.84352 | Westerlund 1  | M2-M5 Ia          | FOK12          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#westerlund-1-w-237#1",
+   "star": "westerlund-1-w-237",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "ATCA",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J16470309-4552189 |            251.76294 |             -45.87195 | Westerlund 1  | M3                | FOK12          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "ATCA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#harochavira-44#1",
+   "star": "harochavira-44",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18544742+0025265 |            283.69762 |               0.42404 | ⋯             | M4 I              | DEG04A         |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#bd+35-4077#1",
+   "star": "bd+35-4077",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J20211407+3537165 |            305.30860 |              35.62125 | ⋯             | M2.5 I            | DEG05          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#fmr2006-1#1",
+   "star": "fmr2006-1",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18375629-0652322 |            279.48455 |              -6.87562 | RSGC1         | M3                | NAK06          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#fmr2006-2#1",
+   "star": "fmr2006-2",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18375528-0652484 |            279.48034 |              -6.88012 | RSGC1         | M4                | NAK06          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#fmr2006-3#1",
+   "star": "fmr2006-3",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [],
+   "region": "inner envelope",
+   "facility": "IRAM 30 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18375973-0653494 |            279.49892 |              -6.89708 | RSGC1         | M4                | VER12          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "IRAM 30 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#fmr2006-4#1",
+   "star": "fmr2006-4",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18375090-0653382 |            279.46209 |              -6.89395 | RSGC1         | M0                | NAK06          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#oh-025-284-00-156#1",
+   "star": "oh-025-284-00-156",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18375890-0652321 |            279.49543 |              -6.87559 | RSGC1         | M3                | NAK06          |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#2mass-j18203644-1602589#1",
+   "star": "2mass-j18203644-1602589",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18203644-1602589 |            275.15184 |             -16.04970 | [MCM2005b] 4  | ⋯                 | DEG10A         |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#msx6c-g020-6156-00-0476#1",
+   "star": "msx6c-g020-6156-00-0476",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18285207-1057576 |            277.21697 |             -10.96601 | [MCM2005b] 8  | ⋯                 | DEG10A         |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#msx6c-g020-6545-00-0562#1",
+   "star": "msx6c-g020-6545-00-0562",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18285844-1056069 |            277.24351 |             -10.93526 | [MCM2005b] 8  | ⋯                 | DEG10A         |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#msx6c-g026-0708-00-0208#1",
+   "star": "msx6c-g026-0708-00-0208",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18385699-0606459 |            279.73747 |              -6.11276 | RSGC2         | ⋯                 | DEG10A         |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#stephenson-2-dfk-1#1",
+   "star": "stephenson-2-dfk-1",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18390238-0605106 |            279.75993 |              -6.08628 | RSGC2         | ⋯                 | DEG10A, VER12  |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#stephenson-2-dfk-49#1",
+   "star": "stephenson-2-dfk-49",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 8,
+    "location": "Fig. 2 caption",
+    "quote": "2MASS J18283530-1056364 (relatively narrowline RSG), and 2MASS J18390558-0604265 (broad-line RSG), respectively."
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 8
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#irc-10447#1",
+   "star": "irc-10447",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18391961-0600408 |            279.83172 |              -6.01134 | RSGC2         | ⋯                 | DEG10A, VER12  |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#irc-+00389#1",
+   "star": "irc-+00389",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18535249+0039313 |            283.46872 |               0.65870 | [MCM2005b] 13 | ⋯                 | DEG10A         |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..188T#msx6c-g033-8179-00-3008#1",
+   "star": "msx6c-g033-8179-00-3008",
+   "bibcode": "2026ApJ..1012..188T",
+   "year": 2026,
+   "species": "SiO",
+   "species_raw": "SiO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 1-0, v = 1",
+    "J = 1-0, v = 2"
+   ],
+   "region": "inner envelope",
+   "facility": "Nobeyama 45 m",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 5,
+    "location": "Table 2",
+    "quote": "| 2MASS J18540749+0039039 |            283.53122 |               0.65109 | [MCM2005b] 13 | ⋯                 | DEG10A         |"
+   },
+   "emission": "maser",
+   "telescopes": [
+    "Nobeyama 45 m"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 5
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..203R#vy-cma#1",
+   "star": "vy-cma",
+   "bibcode": "2026ApJ..1012..203R",
+   "year": 2026,
+   "species": "AlO",
+   "species_raw": "AlO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "N = 7 → 6 (J = 6.5 → 5.5 and J = 7.5 → 6.5, blended)"
+   ],
+   "region": "compact emission centred on the star (r ~50 R*), with an asymmetric red-shifted NW Feature at the base of the NW Arc",
+   "facility": "ALMA Band 6 + ARO SMT",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "6.8e-8",
+     "error": "± 2.0e-8",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "ESCAPADE non-LTE radiative transfer, spherical Gaussian distribution",
+     "evidence": {
+      "page": 6,
+      "location": "Table 2",
+      "quote": "| AlO        | Spherical   | 50 ± 5          | (6.8 ± 2.0) × 10-8   |"
+     }
+    },
+    {
+     "kind": "other",
+     "value": "50",
+     "error": "± 5",
+     "limit": "none",
+     "unit": "R* (e-folding radius router)",
+     "method": "ESCAPADE model",
+     "evidence": {
+      "page": 6,
+      "location": "Table 2",
+      "quote": "| AlO        | Spherical   | 50 ± 5          | (6.8 ± 2.0) × 10-8   |"
+     }
+    },
+    {
+     "kind": "kinetic_temperature",
+     "value": "230",
+     "error": "",
+     "limit": "none",
+     "unit": "K at r = 1e16 cm",
+     "method": "adopted profile from H2O modeling (Zubko et al. 2004)",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 4",
+      "quote": "Here 230 K is the kinetic temperature at r 10 16 = cm."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "AlO is the most intense of the four molecules, followed by AlOH, AlCl, and AlF."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": [
+     {
+      "value": "6.8e-8",
+      "tokens": [
+       "6.8"
+      ],
+      "quote": {
+       "verdict": "exact_moved",
+       "page": 7,
+       "claimed_page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "50",
+      "tokens": [
+       "50"
+      ],
+      "quote": {
+       "verdict": "exact_moved",
+       "page": 7,
+       "claimed_page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "230",
+      "tokens": [
+       "230"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..203R#vy-cma#2",
+   "star": "vy-cma",
+   "bibcode": "2026ApJ..1012..203R",
+   "year": 2026,
+   "species": "AlO",
+   "species_raw": "AlO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "N = 7 → 6"
+   ],
+   "region": "edge of the SW Fan (peak ~132 R*, extending to 188 R*)",
+   "facility": "ALMA Band 6",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "1.4e-9",
+     "error": "± 1.0e-9",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "ESCAPADE non-isotropic outflow model",
+     "evidence": {
+      "page": 7,
+      "location": "Table 2",
+      "quote": "|            | SW Fan      | 188 ± 30 b      | (1.4 ± 1.0) × 10-9   |"
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "5e-10",
+     "error": "",
+     "limit": "upper",
+     "unit": "relative to H2",
+     "method": "LTE thermochemical model prediction (updated Tsuji 1973 code), maximum over T ~1400-2600 K; fails to reproduce observed value",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 5.2",
+      "quote": "The LTE model, however, fails to reproduce the AlO abundance and suggests a maximum value of f (AlO) ∼5 × 10-10 across the temperature range of T ∼1400-2600 K-about 2 orders of magnitude below the observed abundance."
+     }
+    },
+    {
+     "kind": "other",
+     "value": "188",
+     "error": "± 30",
+     "limit": "none",
+     "unit": "R* (outer radius router of SW Fan outflow component; rpeak = 132 R*)",
+     "method": "ESCAPADE non-isotropic outflow model",
+     "evidence": {
+      "page": 7,
+      "location": "Table 2",
+      "quote": "|            | SW Fan      | 188 ± 30 b      | (1.4 ± 1.0) × 10-9   |"
+     }
+    },
+    {
+     "kind": "kinetic_temperature",
+     "value": "230",
+     "error": "",
+     "limit": "none",
+     "unit": "K at r = 1e16 cm",
+     "method": "adopted profile from H2O modeling (Zubko et al. 2004)",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 4",
+      "quote": "Here 230 K is the kinetic temperature at r 10 16 = cm."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "There is also faint emission in AlO to the southwest, apparent in the region of the \"SW Fan\" (see R. Ravi et al. 2024)."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": [
+     {
+      "value": "1.4e-9",
+      "tokens": [
+       "1.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     },
+     {
+      "value": "5e-10",
+      "tokens": [
+       "5"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
+     },
+     {
+      "value": "188",
+      "tokens": [
+       "188"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     },
+     {
+      "value": "230",
+      "tokens": [
+       "230"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..203R#vy-cma#3",
+   "star": "vy-cma",
+   "bibcode": "2026ApJ..1012..203R",
+   "year": 2026,
+   "species": "AlOH",
+   "species_raw": "AlOH",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 7 → 6"
+   ],
+   "region": "confined, centred on the star (r ~40 R*), with a red-shifted shoulder slightly to the NW",
+   "facility": "ALMA Band 6 + ARO SMT",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "9.0e-8",
+     "error": "± 2.0e-8",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "ESCAPADE non-LTE radiative transfer, spherical Gaussian distribution",
+     "evidence": {
+      "page": 7,
+      "location": "Table 2",
+      "quote": "| AlOH       | Spherical   | 40 ± 5          | (9.0 ± 2.0) × 10-8   |"
+     }
+    },
+    {
+     "kind": "other",
+     "value": "40",
+     "error": "± 5",
+     "limit": "none",
+     "unit": "R* (e-folding radius router)",
+     "method": "ESCAPADE model",
+     "evidence": {
+      "page": 7,
+      "location": "Table 2",
+      "quote": "| AlOH       | Spherical   | 40 ± 5          | (9.0 ± 2.0) × 10-8   |"
+     }
+    },
+    {
+     "kind": "kinetic_temperature",
+     "value": "230",
+     "error": "",
+     "limit": "none",
+     "unit": "K at r = 1e16 cm",
+     "method": "adopted profile from H2O modeling (Zubko et al. 2004)",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 4",
+      "quote": "Here 230 K is the kinetic temperature at r 10 16 = cm."
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "8e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "LTE thermochemical model prediction (updated Tsuji 1973 code, C/O = 0.5) at T ~1100 K",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 5.2",
+      "quote": "Near T ∼1100 K (about 6 R*), the abundance predictions are very close to the observed values, with f (AlOH) ∼8 × 10-8 , f (AlCl) ∼2 × 10-8 , and f (AlF) ∼10-8 ."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Table 1",
+    "quote": "| AlOH       | J = 7 → 6 d  |         42.3 | Spherical     | 07:22:58.326   | -25:46:03.360           | 20.0 ± 2.8        | 5.2 ± 0.2  | 18.2 ± 2.8         |       387.9 |"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": [
+     {
+      "value": "9.0e-8",
+      "tokens": [
+       "9.0"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     },
+     {
+      "value": "40",
+      "tokens": [
+       "40"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     },
+     {
+      "value": "230",
+      "tokens": [
+       "230"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "8e-8",
+      "tokens": [
+       "8"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..203R#vy-cma#4",
+   "star": "vy-cma",
+   "bibcode": "2026ApJ..1012..203R",
+   "year": 2026,
+   "species": "AlCl",
+   "species_raw": "AlCl",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 16 → 15"
+   ],
+   "region": "confined, centred on the star (r ~35 R*), with a red-shifted shoulder",
+   "facility": "ALMA Band 6 + ARO SMT",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "2.4e-8",
+     "error": "± 1.5e-8",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "ESCAPADE non-LTE radiative transfer, spherical Gaussian distribution",
+     "evidence": {
+      "page": 7,
+      "location": "Table 2",
+      "quote": "| AlCl       | Spherical   | 35 ± 10         | (2.4 ± 1.5) × 10-8   |"
+     }
+    },
+    {
+     "kind": "other",
+     "value": "35",
+     "error": "± 10",
+     "limit": "none",
+     "unit": "R* (e-folding radius router)",
+     "method": "ESCAPADE model",
+     "evidence": {
+      "page": 7,
+      "location": "Table 2",
+      "quote": "| AlCl       | Spherical   | 35 ± 10         | (2.4 ± 1.5) × 10-8   |"
+     }
+    },
+    {
+     "kind": "kinetic_temperature",
+     "value": "230",
+     "error": "",
+     "limit": "none",
+     "unit": "K at r = 1e16 cm",
+     "method": "adopted profile from H2O modeling (Zubko et al. 2004)",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 4",
+      "quote": "Here 230 K is the kinetic temperature at r 10 16 = cm."
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "2e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "LTE thermochemical model prediction (updated Tsuji 1973 code, C/O = 0.5) at T ~1100 K",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 5.2",
+      "quote": "Near T ∼1100 K (about 6 R*), the abundance predictions are very close to the observed values, with f (AlOH) ∼8 × 10-8 , f (AlCl) ∼2 × 10-8 , and f (AlF) ∼10-8 ."
+     }
+    }
+   ],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 6,
+    "location": "Table 1",
+    "quote": "| AlCl       | J = 16 → 15  |         95.1 | Spherical     | 07:22:58.327   | -25:46:03.036           | 18.5 ± 2.6        | 4.7 ± 0.2  | 21.3 ± 2.6         |       361.9 |"
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA",
+    "ARO SMT"
+   ],
+   "observations": [
+    0,
+    1
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 6
+    },
+    "values": [
+     {
+      "value": "2.4e-8",
+      "tokens": [
+       "2.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     },
+     {
+      "value": "35",
+      "tokens": [
+       "35"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     },
+     {
+      "value": "230",
+      "tokens": [
+       "230"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "2e-8",
+      "tokens": [
+       "2"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..203R#vy-cma#5",
+   "star": "vy-cma",
+   "bibcode": "2026ApJ..1012..203R",
+   "year": 2026,
+   "species": "AlF",
+   "species_raw": "AlF",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 7 → 6"
+   ],
+   "region": "confined, centred on the star (r ~25 R*)",
+   "facility": "ALMA Band 6",
+   "quantities": [
+    {
+     "kind": "abundance",
+     "value": "9.4e-9",
+     "error": "± 3.0e-9",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "ESCAPADE non-LTE radiative transfer, spherical Gaussian distribution",
+     "evidence": {
+      "page": 7,
+      "location": "Table 2",
+      "quote": "| AlF        | Spherical   | 25 ± 10         | (9.4 ± 3.0) × 10-9   |"
+     }
+    },
+    {
+     "kind": "other",
+     "value": "25",
+     "error": "± 10",
+     "limit": "none",
+     "unit": "R* (e-folding radius router)",
+     "method": "ESCAPADE model",
+     "evidence": {
+      "page": 7,
+      "location": "Table 2",
+      "quote": "| AlF        | Spherical   | 25 ± 10         | (9.4 ± 3.0) × 10-9   |"
+     }
+    },
+    {
+     "kind": "kinetic_temperature",
+     "value": "230",
+     "error": "",
+     "limit": "none",
+     "unit": "K at r = 1e16 cm",
+     "method": "adopted profile from H2O modeling (Zubko et al. 2004)",
+     "evidence": {
+      "page": 6,
+      "location": "Sect. 4",
+      "quote": "Here 230 K is the kinetic temperature at r 10 16 = cm."
+     }
+    },
+    {
+     "kind": "abundance",
+     "value": "1e-8",
+     "error": "",
+     "limit": "none",
+     "unit": "relative to H2",
+     "method": "LTE thermochemical model prediction (updated Tsuji 1973 code, C/O = 0.5) at T ~1100 K",
+     "evidence": {
+      "page": 8,
+      "location": "Sect. 5.2",
+      "quote": "Near T ∼1100 K (about 6 R*), the abundance predictions are very close to the observed values, with f (AlOH) ∼8 × 10-8 , f (AlCl) ∼2 × 10-8 , and f (AlF) ∼10-8 ."
+     }
+    }
+   ],
+   "first_detection_claim": true,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "AlF had not been previously identified in VY CMa; in our ALMA data, it is a \"one-line\" detection."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": [
+     {
+      "value": "9.4e-9",
+      "tokens": [
+       "9.4"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     },
+     {
+      "value": "25",
+      "tokens": [
+       "25"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 7
+      },
+      "in_quote": true
+     },
+     {
+      "value": "230",
+      "tokens": [
+       "230"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 6
+      },
+      "in_quote": true
+     },
+     {
+      "value": "1e-8",
+      "tokens": [
+       "10-8"
+      ],
+      "quote": {
+       "verdict": "exact",
+       "page": 8
+      },
+      "in_quote": true
+     }
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..203R#vy-cma#6",
+   "star": "vy-cma",
+   "bibcode": "2026ApJ..1012..203R",
+   "year": 2026,
+   "species": "NaCl",
+   "species_raw": "NaCl",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 18 → 17 (v = 2)"
+   ],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "The AlF image is somewhat compromised because of contamination from the J = 18 → 17 transition of NaCl (v = 2)."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
+   "id": "2026ApJ..1012..203R#vy-cma#7",
+   "star": "vy-cma",
+   "bibcode": "2026ApJ..1012..203R",
+   "year": 2026,
+   "species": "13CO",
+   "species_raw": "13CO",
+   "variant": "",
+   "status": "detected",
+   "transitions": [
+    "J = 2 → 1"
+   ],
+   "region": "",
+   "facility": "ALMA Band 6",
+   "quantities": [],
+   "first_detection_claim": false,
+   "evidence": {
+    "page": 3,
+    "location": "Sect. 3",
+    "quote": "The AlOH transition lies next to the J = 2 → 1 line of 13 CO, which has been truncated."
+   },
+   "emission": "thermal",
+   "telescopes": [
+    "ALMA"
+   ],
+   "observations": [
+    0
+   ],
+   "audit": {
+    "quote": {
+     "verdict": "exact",
+     "page": 3
+    },
+    "values": []
+   },
+   "model": "claude-opus-5-5",
+   "extractor": "2.1.346 (Claude Code) print mode, no tools, effort default"
+  },
+  {
    "id": "2026MNRAS.546ag012V#woh-g-64#1",
    "star": "woh-g-64",
    "bibcode": "2026MNRAS.546ag012V",
@@ -298676,9 +313652,14 @@ window.ATLAS = {
  ],
  "method": {
   "protocol": {
-   "version": "10",
-   "date": "2026-11-14",
+   "version": "11",
+   "date": "2026-12-14",
    "changes": [
+    {
+     "version": "v11",
+     "date": "2026-12-14",
+     "text": "query version 6."
+    },
     {
      "version": "v10",
      "date": "2026-11-14",
@@ -298771,10 +313752,10 @@ window.ATLAS = {
    }
   ],
   "queries": {
-   "version": 5,
+   "version": 6,
    "filter": "collection:astronomy doctype:article property:refereed year:{year}",
-   "Q1": "abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO)",
-   "Q2": "-collection:earthscience (title:({names}) OR abs:({names}) OR ((title:({context_names}) OR abs:({context_names})) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers)"
+   "Q1": "abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR OH OR hydroxyl OR maser OR masers)",
+   "Q2": "-collection:earthscience (title:({names}) OR abs:({names}) OR ((title:({context_names}) OR abs:({context_names})) abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\" OR supergiant OR supergiants))) abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR maser OR masers OR OH OR hydroxyl)"
   },
   "screeners": {
    "A": {
@@ -298806,28 +313787,30 @@ window.ATLAS = {
     "year": 2026,
     "query_version": 4,
     "run": "2026-10-16T16:56:34+00:00",
-    "hits": 62,
+    "hits": 72,
     "screened": {
-     "A": 62,
-     "B": 62
+     "A": 72,
+     "B": 72
     },
     "passed": {
-     "A": 11,
-     "B": 11
+     "A": 12,
+     "B": 12
     },
     "codes": {
      "A": {
-      "EX-THEORY": 12,
-      "EX-TARGET": 29,
-      "EX-NOMOL": 8,
-      "EX-ISM": 1,
-      "EX-PHOT": 1
+      "EX-THEORY": 13,
+      "EX-TARGET": 34,
+      "EX-NOMOL": 9,
+      "EX-ISM": 2,
+      "EX-PHOT": 1,
+      "EX-MASER": 1
      },
      "B": {
-      "EX-TARGET": 39,
+      "EX-TARGET": 47,
       "EX-THEORY": 5,
       "EX-NOMOL": 6,
-      "EX-ISM": 1
+      "EX-ISM": 1,
+      "EX-MASER": 1
      }
     },
     "check": "passed",
@@ -298835,44 +313818,44 @@ window.ATLAS = {
     "overturned_inclusions": 2,
     "overturned_exclusions": 0,
     "sampled": 10,
-    "to_fulltext": 11,
+    "to_fulltext": 13,
     "no_fulltext": 0,
     "excluded_fulltext": 1,
     "fulltext_codes": {
      "EX-NOMOL": 1
     },
-    "included": 10,
+    "included": 12,
     "pending": 0,
     "done": true,
-    "either": 13,
-    "joint": 49,
+    "either": 15,
+    "joint": 57,
     "outcomes": {
-     "included": 10,
+     "included": 12,
      "excluded": 1,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 2,
     "kept_out": 0,
-    "confirmed": 11,
+    "confirmed": 13,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.78,
+    "kappa": 0.81,
     "agree": {
-     "both": 9,
+     "both": 11,
      "a_only": 2,
      "b_only": 2,
-     "neither": 49
+     "neither": 57
     }
    },
    {
     "year": 2025,
     "query_version": 4,
     "run": "2026-10-02T18:34:21+00:00",
-    "hits": 68,
+    "hits": 72,
     "screened": {
-     "A": 68,
-     "B": 68
+     "A": 72,
+     "B": 72
     },
     "passed": {
      "A": 8,
@@ -298882,8 +313865,8 @@ window.ATLAS = {
      "A": {
       "EX-PHOT": 6,
       "EX-THEORY": 19,
-      "EX-TARGET": 23,
-      "EX-NOMOL": 7,
+      "EX-TARGET": 26,
+      "EX-NOMOL": 8,
       "EX-ISM": 1,
       "EX-CITED": 1,
       "EX-MASER": 3
@@ -298891,8 +313874,8 @@ window.ATLAS = {
      "B": {
       "EX-THEORY": 10,
       "EX-PHOT": 5,
-      "EX-TARGET": 33,
-      "EX-NOMOL": 6,
+      "EX-TARGET": 36,
+      "EX-NOMOL": 7,
       "EX-ISM": 1,
       "EX-CITED": 2,
       "EX-MASER": 2
@@ -298914,7 +313897,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 13,
-    "joint": 55,
+    "joint": 59,
     "outcomes": {
      "included": 7,
      "excluded": 2,
@@ -298926,22 +313909,22 @@ window.ATLAS = {
     "confirmed": 9,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.78,
+    "kappa": 0.79,
     "agree": {
      "both": 9,
      "a_only": 2,
      "b_only": 2,
-     "neither": 55
+     "neither": 59
     }
    },
    {
     "year": 2024,
     "query_version": 4,
     "run": "2026-10-02T18:33:55+00:00",
-    "hits": 69,
+    "hits": 70,
     "screened": {
-     "A": 69,
-     "B": 69
+     "A": 70,
+     "B": 70
     },
     "passed": {
      "A": 10,
@@ -298949,7 +313932,7 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 29,
+      "EX-TARGET": 30,
       "EX-THEORY": 20,
       "EX-MASER": 2,
       "EX-PHOT": 2,
@@ -298962,7 +313945,7 @@ window.ATLAS = {
       "EX-THEORY": 16,
       "EX-MASER": 2,
       "EX-PHOT": 4,
-      "EX-NOMOL": 3,
+      "EX-NOMOL": 4,
       "EX-CITED": 1
      }
     },
@@ -298981,7 +313964,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 12,
-    "joint": 57,
+    "joint": 58,
     "outcomes": {
      "included": 9,
      "excluded": 1,
@@ -298998,7 +313981,7 @@ window.ATLAS = {
      "both": 11,
      "a_only": 1,
      "b_only": 0,
-     "neither": 57
+     "neither": 58
     }
    },
    {
@@ -299068,10 +314051,10 @@ window.ATLAS = {
     "year": 2022,
     "query_version": 4,
     "run": "2026-10-02T18:33:38+00:00",
-    "hits": 61,
+    "hits": 62,
     "screened": {
-     "A": 61,
-     "B": 61
+     "A": 62,
+     "B": 62
     },
     "passed": {
      "A": 14,
@@ -299082,13 +314065,13 @@ window.ATLAS = {
       "EX-TARGET": 24,
       "EX-THEORY": 11,
       "EX-PHOT": 5,
-      "EX-NOMOL": 4,
+      "EX-NOMOL": 5,
       "EX-ISM": 3
      },
      "B": {
       "EX-TARGET": 24,
       "EX-PHOT": 2,
-      "EX-NOMOL": 8,
+      "EX-NOMOL": 9,
       "EX-ISM": 4,
       "EX-THEORY": 9
      }
@@ -299109,7 +314092,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 15,
-    "joint": 46,
+    "joint": 47,
     "outcomes": {
      "included": 9,
      "excluded": 2,
@@ -299126,7 +314109,7 @@ window.ATLAS = {
      "both": 13,
      "a_only": 1,
      "b_only": 1,
-     "neither": 46
+     "neither": 47
     }
    },
    {
@@ -299199,10 +314182,10 @@ window.ATLAS = {
     "year": 2020,
     "query_version": 4,
     "run": "2026-10-02T18:33:21+00:00",
-    "hits": 48,
+    "hits": 51,
     "screened": {
-     "A": 48,
-     "B": 48
+     "A": 51,
+     "B": 51
     },
     "passed": {
      "A": 8,
@@ -299210,7 +314193,7 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 16,
+      "EX-TARGET": 19,
       "EX-THEORY": 7,
       "EX-NOMOL": 10,
       "EX-PHOT": 3,
@@ -299219,7 +314202,7 @@ window.ATLAS = {
       "EX-MASER": 2
      },
      "B": {
-      "EX-TARGET": 22,
+      "EX-TARGET": 25,
       "EX-NOMOL": 8,
       "EX-THEORY": 4,
       "EX-PHOT": 2,
@@ -299243,7 +314226,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 11,
-    "joint": 37,
+    "joint": 40,
     "outcomes": {
      "included": 9,
      "excluded": 1,
@@ -299255,22 +314238,22 @@ window.ATLAS = {
     "confirmed": 10,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.87,
+    "kappa": 0.88,
     "agree": {
      "both": 9,
      "a_only": 1,
      "b_only": 1,
-     "neither": 37
+     "neither": 40
     }
    },
    {
     "year": 2019,
     "query_version": 4,
     "run": "2026-10-02T18:33:12+00:00",
-    "hits": 35,
+    "hits": 38,
     "screened": {
-     "A": 35,
-     "B": 35
+     "A": 38,
+     "B": 38
     },
     "passed": {
      "A": 10,
@@ -299278,17 +314261,17 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 8,
+      "EX-TARGET": 10,
       "EX-THEORY": 6,
-      "EX-NOMOL": 6,
+      "EX-NOMOL": 7,
       "EX-PHOT": 2,
       "EX-ISM": 3
      },
      "B": {
-      "EX-TARGET": 12,
+      "EX-TARGET": 14,
       "EX-THEORY": 4,
       "EX-PHOT": 3,
-      "EX-NOMOL": 6,
+      "EX-NOMOL": 7,
       "EX-ISM": 1
      }
     },
@@ -299305,7 +314288,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 10,
-    "joint": 25,
+    "joint": 28,
     "outcomes": {
      "included": 7,
      "excluded": 0,
@@ -299322,79 +314305,79 @@ window.ATLAS = {
      "both": 9,
      "a_only": 1,
      "b_only": 0,
-     "neither": 25
+     "neither": 28
     }
    },
    {
     "year": 2018,
     "query_version": 4,
     "run": "2026-10-02T18:32:56+00:00",
-    "hits": 51,
+    "hits": 54,
     "screened": {
-     "A": 51,
-     "B": 51
+     "A": 54,
+     "B": 54
     },
     "passed": {
-     "A": 12,
+     "A": 13,
      "B": 12
     },
     "codes": {
      "A": {
       "EX-THEORY": 15,
-      "EX-NOMOL": 3,
+      "EX-NOMOL": 4,
       "EX-TARGET": 16,
       "EX-PHOT": 1,
-      "EX-MASER": 3,
+      "EX-MASER": 4,
       "EX-ISM": 1
      },
      "B": {
       "EX-THEORY": 10,
       "EX-TARGET": 22,
-      "EX-NOMOL": 4,
-      "EX-MASER": 3
+      "EX-NOMOL": 6,
+      "EX-MASER": 4
      }
     },
     "check": "passed",
     "check_passed": true,
-    "overturned_inclusions": 3,
+    "overturned_inclusions": 4,
     "overturned_exclusions": 0,
     "sampled": 10,
-    "to_fulltext": 13,
+    "to_fulltext": 14,
     "no_fulltext": 0,
     "excluded_fulltext": 0,
     "fulltext_codes": {},
-    "included": 13,
+    "included": 14,
     "pending": 0,
     "done": true,
-    "either": 16,
-    "joint": 35,
+    "either": 18,
+    "joint": 36,
     "outcomes": {
-     "included": 13,
+     "included": 14,
      "excluded": 0,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
-    "dropped": 3,
+    "dropped": 4,
     "kept_out": 0,
-    "confirmed": 13,
+    "confirmed": 14,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.91,
+    "kappa": 0.87,
     "agree": {
-     "both": 14,
-     "a_only": 1,
+     "both": 15,
+     "a_only": 2,
      "b_only": 1,
-     "neither": 35
+     "neither": 36
     }
    },
    {
     "year": 2017,
     "query_version": 4,
     "run": "2026-10-02T18:32:46+00:00",
-    "hits": 38,
+    "hits": 40,
     "screened": {
-     "A": 38,
-     "B": 38
+     "A": 40,
+     "B": 40
     },
     "passed": {
      "A": 14,
@@ -299404,17 +314387,18 @@ window.ATLAS = {
      "A": {
       "EX-THEORY": 6,
       "EX-TARGET": 6,
-      "EX-NOMOL": 6,
+      "EX-NOMOL": 7,
       "EX-PHOT": 3,
       "EX-ISM": 1,
-      "EX-MASER": 2
+      "EX-MASER": 3
      },
      "B": {
       "EX-TARGET": 13,
       "EX-THEORY": 2,
       "EX-PHOT": 1,
       "EX-ISM": 1,
-      "EX-NOMOL": 5
+      "EX-NOMOL": 6,
+      "EX-MASER": 1
      }
     },
     "check": "passed",
@@ -299422,7 +314406,7 @@ window.ATLAS = {
     "overturned_inclusions": 3,
     "overturned_exclusions": 0,
     "sampled": 10,
-    "to_fulltext": 15,
+    "to_fulltext": 16,
     "no_fulltext": 0,
     "excluded_fulltext": 4,
     "fulltext_codes": {
@@ -299430,54 +314414,54 @@ window.ATLAS = {
      "EX-TARGET": 2,
      "EX-PHOT": 1
     },
-    "included": 11,
+    "included": 12,
     "pending": 0,
     "done": true,
-    "either": 18,
-    "joint": 20,
+    "either": 19,
+    "joint": 21,
     "outcomes": {
-     "included": 11,
+     "included": 12,
      "excluded": 4,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 3,
     "kept_out": 0,
-    "confirmed": 15,
+    "confirmed": 16,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.78,
+    "kappa": 0.8,
     "agree": {
-     "both": 14,
+     "both": 15,
      "a_only": 2,
      "b_only": 2,
-     "neither": 20
+     "neither": 21
     }
    },
    {
     "year": 2016,
     "query_version": 4,
     "run": "2026-10-02T20:13:08+00:00",
-    "hits": 46,
+    "hits": 51,
     "screened": {
-     "A": 46,
-     "B": 46
+     "A": 51,
+     "B": 51
     },
     "passed": {
-     "A": 13,
-     "B": 11
+     "A": 14,
+     "B": 12
     },
     "codes": {
      "A": {
       "EX-THEORY": 4,
       "EX-PHOT": 5,
-      "EX-TARGET": 16,
+      "EX-TARGET": 20,
       "EX-NOMOL": 7,
       "EX-MASER": 1
      },
      "B": {
       "EX-PHOT": 3,
-      "EX-TARGET": 22,
+      "EX-TARGET": 26,
       "EX-NOMOL": 6,
       "EX-THEORY": 2,
       "EX-CITED": 1,
@@ -299489,61 +314473,61 @@ window.ATLAS = {
     "overturned_inclusions": 3,
     "overturned_exclusions": 0,
     "sampled": 10,
-    "to_fulltext": 12,
+    "to_fulltext": 13,
     "no_fulltext": 0,
-    "excluded_fulltext": 2,
+    "excluded_fulltext": 3,
     "fulltext_codes": {
-     "EX-NOMOL": 1,
+     "EX-NOMOL": 2,
      "EX-TARGET": 1
     },
     "included": 10,
     "pending": 0,
     "done": true,
-    "either": 15,
-    "joint": 31,
+    "either": 16,
+    "joint": 35,
     "outcomes": {
      "included": 10,
-     "excluded": 2,
+     "excluded": 3,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 3,
     "kept_out": 0,
-    "confirmed": 12,
+    "confirmed": 13,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.79,
+    "kappa": 0.8,
     "agree": {
-     "both": 11,
+     "both": 12,
      "a_only": 3,
      "b_only": 1,
-     "neither": 31
+     "neither": 35
     }
    },
    {
     "year": 2015,
     "query_version": 4,
     "run": "2026-10-02T20:17:26+00:00",
-    "hits": 53,
+    "hits": 55,
     "screened": {
-     "A": 53,
-     "B": 53
+     "A": 55,
+     "B": 55
     },
     "passed": {
-     "A": 11,
-     "B": 10
+     "A": 12,
+     "B": 11
     },
     "codes": {
      "A": {
       "EX-THEORY": 8,
-      "EX-TARGET": 23,
+      "EX-TARGET": 24,
       "EX-NOMOL": 7,
       "EX-PHOT": 3,
       "EX-ISM": 1
      },
      "B": {
       "EX-THEORY": 6,
-      "EX-NOMOL": 8,
+      "EX-NOMOL": 9,
       "EX-TARGET": 25,
       "EX-ISM": 2,
       "EX-PHOT": 2
@@ -299554,7 +314538,7 @@ window.ATLAS = {
     "overturned_inclusions": 1,
     "overturned_exclusions": 1,
     "sampled": 10,
-    "to_fulltext": 11,
+    "to_fulltext": 12,
     "no_fulltext": 0,
     "excluded_fulltext": 5,
     "fulltext_codes": {
@@ -299562,38 +314546,38 @@ window.ATLAS = {
      "EX-PHOT": 2,
      "EX-NOMOL": 2
     },
-    "included": 6,
+    "included": 7,
     "pending": 0,
     "done": true,
-    "either": 11,
-    "joint": 42,
+    "either": 12,
+    "joint": 43,
     "outcomes": {
-     "included": 6,
+     "included": 7,
      "excluded": 5,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 1,
     "kept_out": 0,
-    "confirmed": 11,
+    "confirmed": 12,
     "confirmed_joint": 1,
     "awaiting_extraction": 0,
-    "kappa": 0.94,
+    "kappa": 0.95,
     "agree": {
-     "both": 10,
+     "both": 11,
      "a_only": 1,
      "b_only": 0,
-     "neither": 42
+     "neither": 43
     }
    },
    {
     "year": 2014,
     "query_version": 4,
     "run": "2026-10-02T20:27:22+00:00",
-    "hits": 49,
+    "hits": 52,
     "screened": {
-     "A": 49,
-     "B": 49
+     "A": 52,
+     "B": 52
     },
     "passed": {
      "A": 15,
@@ -299601,14 +314585,14 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 16,
+      "EX-TARGET": 19,
       "EX-THEORY": 8,
       "EX-NOMOL": 7,
       "EX-MASER": 2,
       "EX-PHOT": 1
      },
      "B": {
-      "EX-TARGET": 20,
+      "EX-TARGET": 23,
       "EX-NOMOL": 7,
       "EX-MASER": 2,
       "EX-THEORY": 4,
@@ -299630,7 +314614,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 17,
-    "joint": 32,
+    "joint": 35,
     "outcomes": {
      "included": 14,
      "excluded": 2,
@@ -299647,7 +314631,7 @@ window.ATLAS = {
      "both": 17,
      "a_only": 0,
      "b_only": 0,
-     "neither": 32
+     "neither": 35
     }
    },
    {
@@ -299722,10 +314706,10 @@ window.ATLAS = {
     "year": 2012,
     "query_version": 4,
     "run": "2026-10-02T20:32:09+00:00",
-    "hits": 65,
+    "hits": 70,
     "screened": {
-     "A": 65,
-     "B": 65
+     "A": 70,
+     "B": 70
     },
     "passed": {
      "A": 18,
@@ -299733,15 +314717,15 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 18,
+      "EX-TARGET": 21,
       "EX-THEORY": 11,
-      "EX-NOMOL": 11,
+      "EX-NOMOL": 13,
       "EX-MASER": 5,
       "EX-PHOT": 2
      },
      "B": {
-      "EX-NOMOL": 8,
-      "EX-TARGET": 25,
+      "EX-NOMOL": 10,
+      "EX-TARGET": 28,
       "EX-THEORY": 6,
       "EX-MASER": 6,
       "EX-CITED": 1
@@ -299760,7 +314744,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 26,
-    "joint": 39,
+    "joint": 44,
     "outcomes": {
      "included": 22,
      "excluded": 0,
@@ -299777,17 +314761,17 @@ window.ATLAS = {
      "both": 22,
      "a_only": 1,
      "b_only": 3,
-     "neither": 39
+     "neither": 44
     }
    },
    {
     "year": 2011,
     "query_version": 4,
     "run": "2026-10-04T10:57:32+00:00",
-    "hits": 41,
+    "hits": 43,
     "screened": {
-     "A": 41,
-     "B": 41
+     "A": 43,
+     "B": 43
     },
     "passed": {
      "A": 8,
@@ -299796,15 +314780,15 @@ window.ATLAS = {
     "codes": {
      "A": {
       "EX-MASER": 2,
-      "EX-NOMOL": 12,
-      "EX-TARGET": 13,
+      "EX-NOMOL": 13,
+      "EX-TARGET": 14,
       "EX-ISM": 3,
       "EX-THEORY": 3
      },
      "B": {
       "EX-MASER": 2,
-      "EX-NOMOL": 8,
-      "EX-TARGET": 15,
+      "EX-NOMOL": 9,
+      "EX-TARGET": 16,
       "EX-THEORY": 2,
       "EX-CITED": 1,
       "EX-ISM": 1
@@ -299826,7 +314810,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 14,
-    "joint": 27,
+    "joint": 29,
     "outcomes": {
      "included": 7,
      "excluded": 2,
@@ -299843,17 +314827,17 @@ window.ATLAS = {
      "both": 10,
      "a_only": 0,
      "b_only": 4,
-     "neither": 27
+     "neither": 29
     }
    },
    {
     "year": 2010,
     "query_version": 4,
     "run": "2026-10-13T17:02:53+00:00",
-    "hits": 50,
+    "hits": 54,
     "screened": {
-     "A": 50,
-     "B": 50
+     "A": 54,
+     "B": 54
     },
     "passed": {
      "A": 16,
@@ -299861,16 +314845,16 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 19,
+      "EX-TARGET": 22,
       "EX-THEORY": 6,
       "EX-PHOT": 2,
-      "EX-NOMOL": 3,
+      "EX-NOMOL": 4,
       "EX-MASER": 4
      },
      "B": {
-      "EX-TARGET": 20,
+      "EX-TARGET": 23,
       "EX-PHOT": 3,
-      "EX-NOMOL": 3,
+      "EX-NOMOL": 4,
       "EX-THEORY": 4,
       "EX-MASER": 3
      }
@@ -299891,7 +314875,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 21,
-    "joint": 29,
+    "joint": 33,
     "outcomes": {
      "included": 18,
      "excluded": 2,
@@ -299908,35 +314892,35 @@ window.ATLAS = {
      "both": 19,
      "a_only": 1,
      "b_only": 1,
-     "neither": 29
+     "neither": 33
     }
    },
    {
     "year": 2009,
     "query_version": 4,
     "run": "2026-10-05T10:24:49+00:00",
-    "hits": 50,
+    "hits": 55,
     "screened": {
-     "A": 50,
-     "B": 50
+     "A": 55,
+     "B": 55
     },
     "passed": {
-     "A": 15,
-     "B": 15
+     "A": 16,
+     "B": 16
     },
     "codes": {
      "A": {
-      "EX-TARGET": 18,
+      "EX-TARGET": 20,
       "EX-THEORY": 8,
       "EX-ISM": 1,
-      "EX-NOMOL": 2,
+      "EX-NOMOL": 4,
       "EX-PHOT": 4,
       "EX-TYPE": 1,
       "EX-MASER": 1
      },
      "B": {
-      "EX-TARGET": 24,
-      "EX-NOMOL": 4,
+      "EX-TARGET": 26,
+      "EX-NOMOL": 6,
       "EX-THEORY": 4,
       "EX-ISM": 1,
       "EX-PHOT": 1,
@@ -299945,48 +314929,49 @@ window.ATLAS = {
     },
     "check": "passed",
     "check_passed": true,
-    "overturned_inclusions": 2,
+    "overturned_inclusions": 3,
     "overturned_exclusions": 0,
     "sampled": 10,
-    "to_fulltext": 15,
+    "to_fulltext": 16,
     "no_fulltext": 0,
-    "excluded_fulltext": 2,
+    "excluded_fulltext": 3,
     "fulltext_codes": {
      "EX-TARGET": 1,
-     "EX-PHOT": 1
+     "EX-PHOT": 1,
+     "EX-CITED": 1
     },
     "included": 13,
     "pending": 0,
     "done": true,
-    "either": 17,
-    "joint": 33,
+    "either": 19,
+    "joint": 36,
     "outcomes": {
      "included": 13,
-     "excluded": 2,
+     "excluded": 3,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
-    "dropped": 2,
+    "dropped": 3,
     "kept_out": 0,
-    "confirmed": 15,
+    "confirmed": 16,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.91,
+    "kappa": 0.83,
     "agree": {
      "both": 15,
-     "a_only": 1,
-     "b_only": 1,
-     "neither": 33
+     "a_only": 2,
+     "b_only": 2,
+     "neither": 36
     }
    },
    {
     "year": 2008,
     "query_version": 4,
     "run": "2026-10-06T07:06:31+00:00",
-    "hits": 47,
+    "hits": 52,
     "screened": {
-     "A": 47,
-     "B": 47
+     "A": 52,
+     "B": 52
     },
     "passed": {
      "A": 10,
@@ -299994,17 +314979,18 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 17,
+      "EX-TARGET": 20,
       "EX-MASER": 7,
       "EX-THEORY": 6,
-      "EX-NOMOL": 4,
-      "EX-ISM": 3
+      "EX-NOMOL": 5,
+      "EX-ISM": 3,
+      "EX-PHOT": 1
      },
      "B": {
-      "EX-TARGET": 17,
+      "EX-TARGET": 21,
       "EX-MASER": 7,
       "EX-THEORY": 5,
-      "EX-NOMOL": 3,
+      "EX-NOMOL": 4,
       "EX-ISM": 2,
       "EX-CITED": 1
      }
@@ -300025,7 +315011,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 19,
-    "joint": 28,
+    "joint": 33,
     "outcomes": {
      "included": 14,
      "excluded": 2,
@@ -300037,12 +315023,12 @@ window.ATLAS = {
     "confirmed": 16,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.91,
+    "kappa": 0.92,
     "agree": {
      "both": 17,
      "a_only": 0,
      "b_only": 2,
-     "neither": 28
+     "neither": 33
     }
    },
    {
@@ -300120,19 +315106,19 @@ window.ATLAS = {
     "year": 2006,
     "query_version": 4,
     "run": "2026-10-06T08:01:02+00:00",
-    "hits": 49,
+    "hits": 56,
     "screened": {
-     "A": 49,
-     "B": 49
+     "A": 56,
+     "B": 56
     },
     "passed": {
-     "A": 10,
-     "B": 13
+     "A": 11,
+     "B": 14
     },
     "codes": {
      "A": {
-      "EX-TARGET": 13,
-      "EX-NOMOL": 5,
+      "EX-TARGET": 17,
+      "EX-NOMOL": 7,
       "EX-THEORY": 11,
       "EX-MASER": 5,
       "EX-ISM": 2,
@@ -300140,8 +315126,8 @@ window.ATLAS = {
       "EX-CITED": 1
      },
      "B": {
-      "EX-TARGET": 18,
-      "EX-NOMOL": 3,
+      "EX-TARGET": 22,
+      "EX-NOMOL": 5,
       "EX-THEORY": 7,
       "EX-MASER": 4,
       "EX-PHOT": 3,
@@ -300153,7 +315139,7 @@ window.ATLAS = {
     "overturned_inclusions": 2,
     "overturned_exclusions": 0,
     "sampled": 10,
-    "to_fulltext": 15,
+    "to_fulltext": 16,
     "no_fulltext": 0,
     "excluded_fulltext": 3,
     "fulltext_codes": {
@@ -300161,56 +315147,56 @@ window.ATLAS = {
      "EX-CITED": 1,
      "EX-PHOT": 1
     },
-    "included": 12,
+    "included": 13,
     "pending": 0,
     "done": true,
-    "either": 17,
-    "joint": 32,
+    "either": 18,
+    "joint": 38,
     "outcomes": {
-     "included": 12,
+     "included": 13,
      "excluded": 3,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 2,
     "kept_out": 0,
-    "confirmed": 15,
+    "confirmed": 16,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.91,
+    "kappa": 0.92,
     "agree": {
-     "both": 15,
+     "both": 16,
      "a_only": 0,
      "b_only": 2,
-     "neither": 32
+     "neither": 38
     }
    },
    {
     "year": 2005,
     "query_version": 4,
     "run": "2026-10-08T13:06:14+00:00",
-    "hits": 53,
+    "hits": 57,
     "screened": {
-     "A": 53,
-     "B": 53
+     "A": 57,
+     "B": 57
     },
     "passed": {
-     "A": 13,
-     "B": 12
+     "A": 15,
+     "B": 14
     },
     "codes": {
      "A": {
       "EX-THEORY": 8,
       "EX-NOMOL": 8,
-      "EX-TARGET": 14,
-      "EX-PHOT": 3,
+      "EX-TARGET": 15,
+      "EX-PHOT": 4,
       "EX-ISM": 3,
       "EX-MASER": 4
      },
      "B": {
-      "EX-NOMOL": 6,
+      "EX-NOMOL": 7,
       "EX-THEORY": 8,
-      "EX-TARGET": 19,
+      "EX-TARGET": 20,
       "EX-PHOT": 3,
       "EX-MASER": 4,
       "EX-CITED": 1
@@ -300221,61 +315207,62 @@ window.ATLAS = {
     "overturned_inclusions": 2,
     "overturned_exclusions": 0,
     "sampled": 22,
-    "to_fulltext": 16,
+    "to_fulltext": 18,
     "no_fulltext": 0,
-    "excluded_fulltext": 4,
+    "excluded_fulltext": 5,
     "fulltext_codes": {
      "EX-TARGET": 2,
+     "EX-CITED": 1,
      "EX-ISM": 2
     },
-    "included": 12,
+    "included": 13,
     "pending": 0,
     "done": true,
-    "either": 18,
-    "joint": 35,
+    "either": 20,
+    "joint": 37,
     "outcomes": {
-     "included": 12,
-     "excluded": 4,
+     "included": 13,
+     "excluded": 5,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 2,
     "kept_out": 0,
-    "confirmed": 16,
+    "confirmed": 18,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.87,
+    "kappa": 0.88,
     "agree": {
-     "both": 15,
+     "both": 17,
      "a_only": 2,
      "b_only": 1,
-     "neither": 35
+     "neither": 37
     }
    },
    {
     "year": 2004,
     "query_version": 4,
     "run": "2026-10-13T17:07:42+00:00",
-    "hits": 42,
+    "hits": 45,
     "screened": {
-     "A": 42,
-     "B": 42
+     "A": 45,
+     "B": 45
     },
     "passed": {
-     "A": 8,
-     "B": 6
+     "A": 9,
+     "B": 7
     },
     "codes": {
      "A": {
       "EX-ISM": 3,
-      "EX-TARGET": 18,
+      "EX-TARGET": 20,
       "EX-THEORY": 3,
       "EX-MASER": 6,
       "EX-NOMOL": 4
      },
      "B": {
       "EX-ISM": 2,
-      "EX-TARGET": 23,
+      "EX-TARGET": 25,
       "EX-THEORY": 2,
       "EX-MASER": 5,
       "EX-NOMOL": 3,
@@ -300287,45 +315274,45 @@ window.ATLAS = {
     "overturned_inclusions": 4,
     "overturned_exclusions": 0,
     "sampled": 18,
-    "to_fulltext": 11,
+    "to_fulltext": 12,
     "no_fulltext": 0,
     "excluded_fulltext": 2,
     "fulltext_codes": {
      "EX-CITED": 1,
      "EX-NOMOL": 1
     },
-    "included": 9,
+    "included": 10,
     "pending": 0,
     "done": true,
-    "either": 15,
-    "joint": 27,
+    "either": 16,
+    "joint": 29,
     "outcomes": {
-     "included": 9,
+     "included": 10,
      "excluded": 2,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 4,
     "kept_out": 0,
-    "confirmed": 11,
+    "confirmed": 12,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.72,
+    "kappa": 0.74,
     "agree": {
-     "both": 10,
+     "both": 11,
      "a_only": 4,
      "b_only": 1,
-     "neither": 27
+     "neither": 29
     }
    },
    {
     "year": 2003,
     "query_version": 4,
     "run": "2026-10-13T17:10:11+00:00",
-    "hits": 36,
+    "hits": 38,
     "screened": {
-     "A": 36,
-     "B": 36
+     "A": 38,
+     "B": 38
     },
     "passed": {
      "A": 5,
@@ -300335,23 +315322,23 @@ window.ATLAS = {
      "A": {
       "EX-NOMOL": 6,
       "EX-THEORY": 6,
-      "EX-TARGET": 14,
+      "EX-TARGET": 16,
       "EX-PHOT": 2,
       "EX-ISM": 2,
       "EX-MASER": 1
      },
      "B": {
-      "EX-NOMOL": 4,
+      "EX-NOMOL": 5,
       "EX-THEORY": 5,
       "EX-TARGET": 17,
       "EX-PHOT": 2,
       "EX-ISM": 2,
-      "EX-MASER": 1
+      "EX-MASER": 2
      }
     },
     "check": "passed",
     "check_passed": true,
-    "overturned_inclusions": 2,
+    "overturned_inclusions": 3,
     "overturned_exclusions": 0,
     "sampled": 23,
     "to_fulltext": 6,
@@ -300364,35 +315351,35 @@ window.ATLAS = {
     "included": 4,
     "pending": 0,
     "done": true,
-    "either": 8,
-    "joint": 28,
+    "either": 9,
+    "joint": 29,
     "outcomes": {
      "included": 4,
      "excluded": 2,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
-    "dropped": 2,
+    "dropped": 3,
     "kept_out": 0,
     "confirmed": 6,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.6,
+    "kappa": 0.54,
     "agree": {
      "both": 4,
      "a_only": 2,
-     "b_only": 2,
-     "neither": 28
+     "b_only": 3,
+     "neither": 29
     }
    },
    {
     "year": 2002,
     "query_version": 4,
     "run": "2026-10-13T17:13:21+00:00",
-    "hits": 28,
+    "hits": 30,
     "screened": {
-     "A": 28,
-     "B": 28
+     "A": 30,
+     "B": 30
     },
     "passed": {
      "A": 8,
@@ -300401,7 +315388,7 @@ window.ATLAS = {
     "codes": {
      "A": {
       "EX-NOMOL": 6,
-      "EX-TARGET": 9,
+      "EX-TARGET": 11,
       "EX-THEORY": 2,
       "EX-ISM": 2,
       "EX-MASER": 1
@@ -300410,7 +315397,7 @@ window.ATLAS = {
       "EX-NOMOL": 4,
       "EX-PHOT": 1,
       "EX-THEORY": 2,
-      "EX-TARGET": 9,
+      "EX-TARGET": 11,
       "EX-ISM": 3,
       "EX-MASER": 1
      }
@@ -300419,7 +315406,7 @@ window.ATLAS = {
     "check_passed": true,
     "overturned_inclusions": 3,
     "overturned_exclusions": 0,
-    "sampled": 18,
+    "sampled": 20,
     "to_fulltext": 7,
     "no_fulltext": 0,
     "excluded_fulltext": 4,
@@ -300432,7 +315419,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 10,
-    "joint": 18,
+    "joint": 20,
     "outcomes": {
      "included": 3,
      "excluded": 4,
@@ -300449,41 +315436,41 @@ window.ATLAS = {
      "both": 8,
      "a_only": 1,
      "b_only": 1,
-     "neither": 18
+     "neither": 20
     }
    },
    {
     "year": 2001,
     "query_version": 4,
     "run": "2026-10-13T17:21:38+00:00",
-    "hits": 40,
+    "hits": 44,
     "screened": {
-     "A": 40,
-     "B": 40
+     "A": 44,
+     "B": 44
     },
     "passed": {
      "A": 11,
-     "B": 12
+     "B": 13
     },
     "codes": {
      "A": {
-      "EX-TARGET": 9,
+      "EX-TARGET": 10,
       "EX-THEORY": 1,
       "EX-MASER": 8,
       "EX-ISM": 3,
-      "EX-NOMOL": 8
+      "EX-NOMOL": 11
      },
      "B": {
-      "EX-TARGET": 13,
+      "EX-TARGET": 14,
       "EX-MASER": 8,
-      "EX-NOMOL": 5,
+      "EX-NOMOL": 7,
       "EX-THEORY": 1,
       "EX-ISM": 1
      }
     },
     "check": "passed",
     "check_passed": true,
-    "overturned_inclusions": 1,
+    "overturned_inclusions": 2,
     "overturned_exclusions": 0,
     "sampled": 14,
     "to_fulltext": 21,
@@ -300496,35 +315483,35 @@ window.ATLAS = {
     "included": 17,
     "pending": 0,
     "done": true,
-    "either": 22,
-    "joint": 18,
+    "either": 23,
+    "joint": 21,
     "outcomes": {
      "included": 17,
      "excluded": 2,
      "no_fulltext": 2
     },
     "awaiting_verdict": 0,
-    "dropped": 1,
+    "dropped": 2,
     "kept_out": 0,
     "confirmed": 21,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.75,
+    "kappa": 0.73,
     "agree": {
      "both": 17,
      "a_only": 2,
-     "b_only": 3,
-     "neither": 18
+     "b_only": 4,
+     "neither": 21
     }
    },
    {
     "year": 2000,
     "query_version": 4,
     "run": "2026-10-13T17:34:31+00:00",
-    "hits": 50,
+    "hits": 51,
     "screened": {
-     "A": 50,
-     "B": 50
+     "A": 51,
+     "B": 51
     },
     "passed": {
      "A": 4,
@@ -300532,7 +315519,7 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 23,
+      "EX-TARGET": 24,
       "EX-THEORY": 8,
       "EX-NOMOL": 8,
       "EX-ISM": 2,
@@ -300540,7 +315527,7 @@ window.ATLAS = {
       "EX-MASER": 1
      },
      "B": {
-      "EX-TARGET": 25,
+      "EX-TARGET": 26,
       "EX-THEORY": 7,
       "EX-NOMOL": 8,
       "EX-PHOT": 3,
@@ -300560,7 +315547,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 7,
-    "joint": 43,
+    "joint": 44,
     "outcomes": {
      "included": 4,
      "excluded": 0,
@@ -300577,17 +315564,17 @@ window.ATLAS = {
      "both": 5,
      "a_only": 0,
      "b_only": 2,
-     "neither": 43
+     "neither": 44
     }
    },
    {
     "year": 1999,
     "query_version": 4,
     "run": "2026-10-14T12:14:23+00:00",
-    "hits": 35,
+    "hits": 36,
     "screened": {
-     "A": 35,
-     "B": 35
+     "A": 36,
+     "B": 36
     },
     "passed": {
      "A": 6,
@@ -300597,14 +315584,14 @@ window.ATLAS = {
      "A": {
       "EX-THEORY": 3,
       "EX-NOMOL": 6,
-      "EX-TARGET": 14,
+      "EX-TARGET": 15,
       "EX-MASER": 5,
       "EX-PHOT": 1
      },
      "B": {
       "EX-THEORY": 2,
       "EX-NOMOL": 3,
-      "EX-TARGET": 16,
+      "EX-TARGET": 17,
       "EX-ISM": 1,
       "EX-MASER": 3
      }
@@ -300627,7 +315614,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 15,
-    "joint": 20,
+    "joint": 21,
     "outcomes": {
      "included": 7,
      "excluded": 4,
@@ -300639,22 +315626,22 @@ window.ATLAS = {
     "confirmed": 12,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.62,
+    "kappa": 0.63,
     "agree": {
      "both": 9,
      "a_only": 2,
      "b_only": 4,
-     "neither": 20
+     "neither": 21
     }
    },
    {
     "year": 1998,
     "query_version": 4,
     "run": "2026-10-14T12:20:24+00:00",
-    "hits": 40,
+    "hits": 43,
     "screened": {
-     "A": 40,
-     "B": 40
+     "A": 43,
+     "B": 43
     },
     "passed": {
      "A": 4,
@@ -300662,16 +315649,16 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 11,
-      "EX-NOMOL": 13,
+      "EX-TARGET": 13,
+      "EX-NOMOL": 14,
       "EX-THEORY": 2,
       "EX-MASER": 7,
       "EX-ISM": 2,
       "EX-PHOT": 1
      },
      "B": {
-      "EX-TARGET": 16,
-      "EX-NOMOL": 7,
+      "EX-TARGET": 18,
+      "EX-NOMOL": 8,
       "EX-MASER": 7,
       "EX-ISM": 2,
       "EX-PHOT": 1,
@@ -300695,7 +315682,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 13,
-    "joint": 27,
+    "joint": 30,
     "outcomes": {
      "included": 8,
      "excluded": 3,
@@ -300712,34 +315699,34 @@ window.ATLAS = {
      "both": 11,
      "a_only": 0,
      "b_only": 2,
-     "neither": 27
+     "neither": 30
     }
    },
    {
     "year": 1997,
     "query_version": 4,
     "run": "2026-10-14T12:26:57+00:00",
-    "hits": 42,
+    "hits": 48,
     "screened": {
-     "A": 42,
-     "B": 42
+     "A": 48,
+     "B": 48
     },
     "passed": {
-     "A": 5,
-     "B": 8
+     "A": 6,
+     "B": 9
     },
     "codes": {
      "A": {
-      "EX-TARGET": 17,
-      "EX-THEORY": 5,
+      "EX-TARGET": 21,
+      "EX-THEORY": 6,
       "EX-NOMOL": 8,
       "EX-PHOT": 2,
       "EX-MASER": 4,
       "EX-TYPE": 1
      },
      "B": {
-      "EX-TARGET": 18,
-      "EX-THEORY": 4,
+      "EX-TARGET": 22,
+      "EX-THEORY": 5,
       "EX-NOMOL": 3,
       "EX-MASER": 5,
       "EX-PHOT": 3,
@@ -300751,10 +315738,11 @@ window.ATLAS = {
     "overturned_inclusions": 5,
     "overturned_exclusions": 0,
     "sampled": 23,
-    "to_fulltext": 9,
+    "to_fulltext": 10,
     "no_fulltext": 0,
-    "excluded_fulltext": 3,
+    "excluded_fulltext": 4,
     "fulltext_codes": {
+     "EX-CITED": 1,
      "EX-TYPE": 1,
      "EX-PHOT": 1,
      "EX-NOMOL": 1
@@ -300762,35 +315750,35 @@ window.ATLAS = {
     "included": 6,
     "pending": 0,
     "done": true,
-    "either": 14,
-    "joint": 28,
+    "either": 15,
+    "joint": 33,
     "outcomes": {
      "included": 6,
-     "excluded": 3,
+     "excluded": 4,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 5,
     "kept_out": 0,
-    "confirmed": 9,
+    "confirmed": 10,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.63,
+    "kappa": 0.67,
     "agree": {
-     "both": 8,
+     "both": 9,
      "a_only": 1,
      "b_only": 5,
-     "neither": 28
+     "neither": 33
     }
    },
    {
     "year": 1996,
     "query_version": 4,
     "run": "2026-10-14T16:48:29+00:00",
-    "hits": 36,
+    "hits": 38,
     "screened": {
-     "A": 36,
-     "B": 36
+     "A": 38,
+     "B": 38
     },
     "passed": {
      "A": 6,
@@ -300802,20 +315790,20 @@ window.ATLAS = {
       "EX-NOMOL": 5,
       "EX-THEORY": 6,
       "EX-ISM": 1,
-      "EX-TARGET": 14
+      "EX-TARGET": 16
      },
      "B": {
-      "EX-MASER": 4,
+      "EX-MASER": 5,
       "EX-NOMOL": 4,
       "EX-ISM": 1,
-      "EX-TARGET": 16,
+      "EX-TARGET": 17,
       "EX-THEORY": 5,
       "EX-CITED": 1
      }
     },
     "check": "passed",
     "check_passed": true,
-    "overturned_inclusions": 3,
+    "overturned_inclusions": 4,
     "overturned_exclusions": 0,
     "sampled": 21,
     "to_fulltext": 7,
@@ -300827,35 +315815,35 @@ window.ATLAS = {
     "included": 6,
     "pending": 0,
     "done": true,
-    "either": 10,
-    "joint": 26,
+    "either": 11,
+    "joint": 27,
     "outcomes": {
      "included": 6,
      "excluded": 1,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
-    "dropped": 3,
+    "dropped": 4,
     "kept_out": 0,
     "confirmed": 7,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.93,
+    "kappa": 0.86,
     "agree": {
      "both": 9,
      "a_only": 1,
-     "b_only": 0,
-     "neither": 26
+     "b_only": 1,
+     "neither": 27
     }
    },
    {
     "year": 1995,
     "query_version": 4,
     "run": "2026-10-14T16:51:09+00:00",
-    "hits": 45,
+    "hits": 48,
     "screened": {
-     "A": 45,
-     "B": 45
+     "A": 48,
+     "B": 48
     },
     "passed": {
      "A": 7,
@@ -300863,14 +315851,14 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-NOMOL": 12,
+      "EX-NOMOL": 14,
       "EX-TARGET": 20,
       "EX-THEORY": 2,
-      "EX-MASER": 4
+      "EX-MASER": 5
      },
      "B": {
-      "EX-NOMOL": 10,
-      "EX-TARGET": 24,
+      "EX-NOMOL": 12,
+      "EX-TARGET": 25,
       "EX-THEORY": 1,
       "EX-ISM": 1,
       "EX-MASER": 4
@@ -300881,8 +315869,8 @@ window.ATLAS = {
     "overturned_inclusions": 5,
     "overturned_exclusions": 0,
     "sampled": 10,
-    "to_fulltext": 8,
-    "no_fulltext": 0,
+    "to_fulltext": 9,
+    "no_fulltext": 1,
     "excluded_fulltext": 2,
     "fulltext_codes": {
      "EX-THEORY": 1,
@@ -300891,35 +315879,35 @@ window.ATLAS = {
     "included": 6,
     "pending": 0,
     "done": true,
-    "either": 13,
-    "joint": 32,
+    "either": 14,
+    "joint": 34,
     "outcomes": {
      "included": 6,
      "excluded": 2,
-     "no_fulltext": 0
+     "no_fulltext": 1
     },
     "awaiting_verdict": 0,
     "dropped": 5,
     "kept_out": 0,
-    "confirmed": 8,
+    "confirmed": 9,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.62,
+    "kappa": 0.58,
     "agree": {
      "both": 7,
-     "a_only": 4,
+     "a_only": 5,
      "b_only": 2,
-     "neither": 32
+     "neither": 34
     }
    },
    {
     "year": 1994,
     "query_version": 4,
     "run": "2026-10-14T16:54:21+00:00",
-    "hits": 45,
+    "hits": 47,
     "screened": {
-     "A": 45,
-     "B": 45
+     "A": 47,
+     "B": 47
     },
     "passed": {
      "A": 6,
@@ -300927,16 +315915,16 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-NOMOL": 6,
-      "EX-TARGET": 22,
+      "EX-NOMOL": 7,
+      "EX-TARGET": 23,
       "EX-THEORY": 6,
       "EX-ISM": 1,
       "EX-MASER": 3,
       "EX-TYPE": 1
      },
      "B": {
-      "EX-TARGET": 25,
-      "EX-NOMOL": 5,
+      "EX-TARGET": 26,
+      "EX-NOMOL": 6,
       "EX-THEORY": 3,
       "EX-ISM": 1,
       "EX-MASER": 4
@@ -300957,7 +315945,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 12,
-    "joint": 33,
+    "joint": 35,
     "outcomes": {
      "included": 8,
      "excluded": 1,
@@ -300969,32 +315957,32 @@ window.ATLAS = {
     "confirmed": 9,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.74,
+    "kappa": 0.75,
     "agree": {
      "both": 8,
      "a_only": 1,
      "b_only": 3,
-     "neither": 33
+     "neither": 35
     }
    },
    {
     "year": 1993,
     "query_version": 4,
     "run": "2026-10-15T18:23:10+00:00",
-    "hits": 37,
+    "hits": 39,
     "screened": {
-     "A": 37,
-     "B": 37
+     "A": 39,
+     "B": 39
     },
     "passed": {
-     "A": 2,
-     "B": 2
+     "A": 3,
+     "B": 4
     },
     "codes": {
      "A": {
       "EX-TARGET": 13,
       "EX-THEORY": 6,
-      "EX-NOMOL": 10,
+      "EX-NOMOL": 11,
       "EX-PHOT": 1,
       "EX-ISM": 1,
       "EX-CITED": 1,
@@ -301015,33 +316003,34 @@ window.ATLAS = {
     "overturned_inclusions": 1,
     "overturned_exclusions": 0,
     "sampled": 28,
-    "to_fulltext": 5,
-    "no_fulltext": 2,
-    "excluded_fulltext": 1,
+    "to_fulltext": 7,
+    "no_fulltext": 3,
+    "excluded_fulltext": 2,
     "fulltext_codes": {
-     "EX-THEORY": 1
+     "EX-THEORY": 1,
+     "EX-CITED": 1
     },
     "included": 2,
     "pending": 0,
     "done": true,
-    "either": 6,
+    "either": 8,
     "joint": 31,
     "outcomes": {
      "included": 2,
-     "excluded": 1,
-     "no_fulltext": 2
+     "excluded": 2,
+     "no_fulltext": 3
     },
     "awaiting_verdict": 0,
     "dropped": 1,
     "kept_out": 0,
-    "confirmed": 5,
+    "confirmed": 7,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.77,
+    "kappa": 0.72,
     "agree": {
-     "both": 4,
+     "both": 5,
      "a_only": 1,
-     "b_only": 1,
+     "b_only": 2,
      "neither": 31
     }
    },
@@ -301112,10 +316101,10 @@ window.ATLAS = {
     "year": 1991,
     "query_version": 4,
     "run": "2026-10-15T18:27:21+00:00",
-    "hits": 22,
+    "hits": 25,
     "screened": {
-     "A": 22,
-     "B": 22
+     "A": 25,
+     "B": 25
     },
     "passed": {
      "A": 0,
@@ -301123,25 +316112,27 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 8,
+      "EX-TARGET": 9,
       "EX-THEORY": 7,
-      "EX-NOMOL": 3,
+      "EX-NOMOL": 4,
       "EX-CITED": 1,
-      "EX-MASER": 3
+      "EX-MASER": 3,
+      "EX-ISM": 1
      },
      "B": {
-      "EX-TARGET": 10,
+      "EX-TARGET": 11,
       "EX-THEORY": 5,
-      "EX-NOMOL": 1,
+      "EX-NOMOL": 2,
       "EX-CITED": 1,
-      "EX-MASER": 3
+      "EX-MASER": 3,
+      "EX-PHOT": 1
      }
     },
     "check": "passed",
     "check_passed": true,
     "overturned_inclusions": 2,
     "overturned_exclusions": 0,
-    "sampled": 17,
+    "sampled": 20,
     "to_fulltext": 3,
     "no_fulltext": 0,
     "excluded_fulltext": 0,
@@ -301150,7 +316141,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 5,
-    "joint": 17,
+    "joint": 20,
     "outcomes": {
      "included": 3,
      "excluded": 0,
@@ -301162,12 +316153,12 @@ window.ATLAS = {
     "confirmed": 3,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.7,
+    "kappa": 0.71,
     "agree": {
      "both": 3,
      "a_only": 0,
      "b_only": 2,
-     "neither": 17
+     "neither": 20
     }
    },
    {
@@ -301300,10 +316291,10 @@ window.ATLAS = {
     "year": 1988,
     "query_version": 4,
     "run": "2026-10-16T16:49:54+00:00",
-    "hits": 29,
+    "hits": 30,
     "screened": {
-     "A": 29,
-     "B": 29
+     "A": 30,
+     "B": 30
     },
     "passed": {
      "A": 6,
@@ -301312,13 +316303,13 @@ window.ATLAS = {
     "codes": {
      "A": {
       "EX-TARGET": 8,
-      "EX-NOMOL": 4,
+      "EX-NOMOL": 5,
       "EX-THEORY": 8,
       "EX-MASER": 2,
       "EX-ISM": 1
      },
      "B": {
-      "EX-TARGET": 11,
+      "EX-TARGET": 12,
       "EX-CITED": 1,
       "EX-THEORY": 7,
       "EX-NOMOL": 1,
@@ -301330,7 +316321,7 @@ window.ATLAS = {
     "check_passed": true,
     "overturned_inclusions": 1,
     "overturned_exclusions": 0,
-    "sampled": 21,
+    "sampled": 22,
     "to_fulltext": 7,
     "no_fulltext": 1,
     "excluded_fulltext": 2,
@@ -301342,7 +316333,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 8,
-    "joint": 21,
+    "joint": 22,
     "outcomes": {
      "included": 4,
      "excluded": 2,
@@ -301359,17 +316350,17 @@ window.ATLAS = {
      "both": 8,
      "a_only": 0,
      "b_only": 0,
-     "neither": 21
+     "neither": 22
     }
    },
    {
     "year": 1987,
     "query_version": 4,
     "run": "2026-10-16T16:53:49+00:00",
-    "hits": 20,
+    "hits": 22,
     "screened": {
-     "A": 20,
-     "B": 20
+     "A": 22,
+     "B": 22
     },
     "passed": {
      "A": 3,
@@ -301378,16 +316369,16 @@ window.ATLAS = {
     "codes": {
      "A": {
       "EX-THEORY": 4,
-      "EX-TARGET": 2,
-      "EX-NOMOL": 5,
+      "EX-TARGET": 3,
+      "EX-NOMOL": 6,
       "EX-TYPE": 1,
       "EX-CITED": 1,
       "EX-MASER": 4
      },
      "B": {
       "EX-THEORY": 4,
-      "EX-TARGET": 2,
-      "EX-NOMOL": 2,
+      "EX-TARGET": 3,
+      "EX-NOMOL": 3,
       "EX-CITED": 4,
       "EX-MASER": 4
      }
@@ -301396,7 +316387,7 @@ window.ATLAS = {
     "check_passed": true,
     "overturned_inclusions": 2,
     "overturned_exclusions": 0,
-    "sampled": 12,
+    "sampled": 14,
     "to_fulltext": 6,
     "no_fulltext": 0,
     "excluded_fulltext": 0,
@@ -301405,7 +316396,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 8,
-    "joint": 12,
+    "joint": 14,
     "outcomes": {
      "included": 6,
      "excluded": 0,
@@ -301417,25 +316408,25 @@ window.ATLAS = {
     "confirmed": 6,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.89,
+    "kappa": 0.9,
     "agree": {
      "both": 7,
      "a_only": 0,
      "b_only": 1,
-     "neither": 12
+     "neither": 14
     }
    },
    {
     "year": 1986,
     "query_version": 4,
     "run": "2026-10-16T16:55:18+00:00",
-    "hits": 25,
+    "hits": 27,
     "screened": {
-     "A": 25,
-     "B": 25
+     "A": 27,
+     "B": 27
     },
     "passed": {
-     "A": 6,
+     "A": 7,
      "B": 3
     },
     "codes": {
@@ -301443,26 +316434,26 @@ window.ATLAS = {
       "EX-ISM": 1,
       "EX-NOMOL": 3,
       "EX-TYPE": 1,
-      "EX-PHOT": 1,
+      "EX-PHOT": 2,
       "EX-THEORY": 3,
       "EX-TARGET": 2,
       "EX-MASER": 8
      },
      "B": {
       "EX-ISM": 1,
-      "EX-NOMOL": 4,
+      "EX-NOMOL": 5,
       "EX-CITED": 1,
       "EX-TARGET": 3,
       "EX-THEORY": 4,
       "EX-MASER": 8,
-      "EX-PHOT": 1
+      "EX-PHOT": 2
      }
     },
     "check": "passed",
     "check_passed": true,
-    "overturned_inclusions": 1,
+    "overturned_inclusions": 2,
     "overturned_exclusions": 0,
-    "sampled": 11,
+    "sampled": 12,
     "to_fulltext": 13,
     "no_fulltext": 1,
     "excluded_fulltext": 3,
@@ -301474,35 +316465,35 @@ window.ATLAS = {
     "included": 9,
     "pending": 0,
     "done": true,
-    "either": 14,
-    "joint": 11,
+    "either": 15,
+    "joint": 12,
     "outcomes": {
      "included": 9,
      "excluded": 3,
      "no_fulltext": 1
     },
     "awaiting_verdict": 0,
-    "dropped": 1,
+    "dropped": 2,
     "kept_out": 0,
     "confirmed": 13,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.76,
+    "kappa": 0.71,
     "agree": {
      "both": 11,
-     "a_only": 3,
+     "a_only": 4,
      "b_only": 0,
-     "neither": 11
+     "neither": 12
     }
    },
    {
     "year": 1985,
     "query_version": 4,
     "run": "2026-10-18T12:44:18+00:00",
-    "hits": 10,
+    "hits": 12,
     "screened": {
-     "A": 10,
-     "B": 10
+     "A": 12,
+     "B": 12
     },
     "passed": {
      "A": 0,
@@ -301512,17 +316503,17 @@ window.ATLAS = {
      "A": {
       "EX-THEORY": 1,
       "EX-PHOT": 2,
-      "EX-TARGET": 2,
+      "EX-TARGET": 3,
       "EX-NOMOL": 3,
-      "EX-MASER": 1,
+      "EX-MASER": 2,
       "EX-ISM": 1
      },
      "B": {
       "EX-THEORY": 1,
       "EX-PHOT": 2,
-      "EX-TARGET": 3,
+      "EX-TARGET": 4,
       "EX-NOMOL": 2,
-      "EX-MASER": 1,
+      "EX-MASER": 2,
       "EX-ISM": 1
      }
     },
@@ -301530,46 +316521,46 @@ window.ATLAS = {
     "check_passed": true,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
-    "sampled": 9,
-    "to_fulltext": 1,
-    "no_fulltext": 0,
+    "sampled": 10,
+    "to_fulltext": 2,
+    "no_fulltext": 1,
     "excluded_fulltext": 0,
     "fulltext_codes": {},
     "included": 1,
     "pending": 0,
     "done": true,
-    "either": 1,
-    "joint": 9,
+    "either": 2,
+    "joint": 10,
     "outcomes": {
      "included": 1,
      "excluded": 0,
-     "no_fulltext": 0
+     "no_fulltext": 1
     },
     "awaiting_verdict": 0,
     "dropped": 0,
     "kept_out": 0,
-    "confirmed": 1,
+    "confirmed": 2,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
     "kappa": 1.0,
     "agree": {
-     "both": 1,
+     "both": 2,
      "a_only": 0,
      "b_only": 0,
-     "neither": 9
+     "neither": 10
     }
    },
    {
     "year": 1984,
     "query_version": 4,
     "run": "2026-10-18T12:44:27+00:00",
-    "hits": 18,
+    "hits": 19,
     "screened": {
-     "A": 18,
-     "B": 18
+     "A": 19,
+     "B": 19
     },
     "passed": {
-     "A": 1,
+     "A": 2,
      "B": 1
     },
     "codes": {
@@ -301583,7 +316574,7 @@ window.ATLAS = {
      },
      "B": {
       "EX-MASER": 3,
-      "EX-TARGET": 6,
+      "EX-TARGET": 7,
       "EX-THEORY": 3,
       "EX-NOMOL": 1,
       "EX-PHOT": 4
@@ -301594,33 +316585,34 @@ window.ATLAS = {
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
     "sampled": 12,
-    "to_fulltext": 6,
+    "to_fulltext": 7,
     "no_fulltext": 0,
-    "excluded_fulltext": 2,
+    "excluded_fulltext": 3,
     "fulltext_codes": {
      "EX-PHOT": 1,
+     "EX-TARGET": 1,
      "EX-CITED": 1
     },
     "included": 4,
     "pending": 0,
     "done": true,
-    "either": 6,
+    "either": 7,
     "joint": 12,
     "outcomes": {
      "included": 4,
-     "excluded": 2,
+     "excluded": 3,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 0,
     "kept_out": 0,
-    "confirmed": 6,
+    "confirmed": 7,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.56,
+    "kappa": 0.46,
     "agree": {
      "both": 3,
-     "a_only": 2,
+     "a_only": 3,
      "b_only": 1,
      "neither": 12
     }
@@ -301691,10 +316683,10 @@ window.ATLAS = {
     "year": 1982,
     "query_version": 4,
     "run": "2026-10-18T12:44:30+00:00",
-    "hits": 21,
+    "hits": 22,
     "screened": {
-     "A": 21,
-     "B": 21
+     "A": 22,
+     "B": 22
     },
     "passed": {
      "A": 4,
@@ -301702,14 +316694,14 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-THEORY": 3,
+      "EX-THEORY": 4,
       "EX-NOMOL": 7,
       "EX-TARGET": 2,
       "EX-MASER": 3,
       "EX-PHOT": 2
      },
      "B": {
-      "EX-THEORY": 3,
+      "EX-THEORY": 4,
       "EX-NOMOL": 5,
       "EX-TARGET": 3,
       "EX-ISM": 1,
@@ -301721,7 +316713,7 @@ window.ATLAS = {
     "check_passed": true,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
-    "sampled": 14,
+    "sampled": 15,
     "to_fulltext": 7,
     "no_fulltext": 0,
     "excluded_fulltext": 3,
@@ -301733,7 +316725,7 @@ window.ATLAS = {
     "pending": 0,
     "done": true,
     "either": 7,
-    "joint": 14,
+    "joint": 15,
     "outcomes": {
      "included": 4,
      "excluded": 3,
@@ -301750,7 +316742,7 @@ window.ATLAS = {
      "both": 5,
      "a_only": 2,
      "b_only": 0,
-     "neither": 14
+     "neither": 15
     }
    },
    {
@@ -301883,10 +316875,10 @@ window.ATLAS = {
     "year": 1979,
     "query_version": 4,
     "run": "2026-10-18T12:44:48+00:00",
-    "hits": 19,
+    "hits": 21,
     "screened": {
-     "A": 19,
-     "B": 19
+     "A": 21,
+     "B": 21
     },
     "passed": {
      "A": 4,
@@ -301894,27 +316886,27 @@ window.ATLAS = {
     },
     "codes": {
      "A": {
-      "EX-TARGET": 2,
-      "EX-THEORY": 4,
+      "EX-TARGET": 3,
+      "EX-THEORY": 5,
       "EX-NOMOL": 1,
       "EX-PHOT": 2,
       "EX-MASER": 6
      },
      "B": {
-      "EX-THEORY": 4,
+      "EX-THEORY": 5,
       "EX-TARGET": 2,
       "EX-NOMOL": 1,
       "EX-PHOT": 3,
-      "EX-MASER": 6
+      "EX-MASER": 7
      }
     },
     "check": "passed",
     "check_passed": true,
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
-    "sampled": 9,
-    "to_fulltext": 10,
-    "no_fulltext": 0,
+    "sampled": 10,
+    "to_fulltext": 11,
+    "no_fulltext": 1,
     "excluded_fulltext": 2,
     "fulltext_codes": {
      "EX-PHOT": 2
@@ -301922,35 +316914,35 @@ window.ATLAS = {
     "included": 8,
     "pending": 0,
     "done": true,
-    "either": 10,
-    "joint": 9,
+    "either": 11,
+    "joint": 10,
     "outcomes": {
      "included": 8,
      "excluded": 2,
-     "no_fulltext": 0
+     "no_fulltext": 1
     },
     "awaiting_verdict": 0,
     "dropped": 0,
     "kept_out": 0,
-    "confirmed": 10,
+    "confirmed": 11,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.9,
+    "kappa": 0.81,
     "agree": {
      "both": 9,
      "a_only": 1,
-     "b_only": 0,
-     "neither": 9
+     "b_only": 1,
+     "neither": 10
     }
    },
    {
     "year": 1978,
     "query_version": 4,
     "run": "2026-10-18T12:44:49+00:00",
-    "hits": 20,
+    "hits": 21,
     "screened": {
-     "A": 20,
-     "B": 20
+     "A": 21,
+     "B": 21
     },
     "passed": {
      "A": 4,
@@ -301960,14 +316952,14 @@ window.ATLAS = {
      "A": {
       "EX-TARGET": 1,
       "EX-THEORY": 4,
-      "EX-NOMOL": 3,
+      "EX-NOMOL": 4,
       "EX-MASER": 7,
       "EX-ISM": 1
      },
      "B": {
       "EX-TARGET": 2,
       "EX-THEORY": 5,
-      "EX-MASER": 6,
+      "EX-MASER": 7,
       "EX-ISM": 1,
       "EX-PHOT": 1,
       "EX-NOMOL": 2
@@ -301978,8 +316970,8 @@ window.ATLAS = {
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
     "sampled": 9,
-    "to_fulltext": 11,
-    "no_fulltext": 0,
+    "to_fulltext": 12,
+    "no_fulltext": 1,
     "excluded_fulltext": 3,
     "fulltext_codes": {
      "EX-ISM": 1,
@@ -301989,24 +316981,24 @@ window.ATLAS = {
     "included": 8,
     "pending": 0,
     "done": true,
-    "either": 11,
+    "either": 12,
     "joint": 9,
     "outcomes": {
      "included": 8,
      "excluded": 3,
-     "no_fulltext": 0
+     "no_fulltext": 1
     },
     "awaiting_verdict": 0,
     "dropped": 0,
     "kept_out": 0,
-    "confirmed": 11,
+    "confirmed": 12,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.8,
+    "kappa": 0.71,
     "agree": {
      "both": 9,
      "a_only": 2,
-     "b_only": 0,
+     "b_only": 1,
      "neither": 9
     }
    },
@@ -302014,10 +317006,10 @@ window.ATLAS = {
     "year": 1977,
     "query_version": 4,
     "run": "2026-10-18T12:44:50+00:00",
-    "hits": 13,
+    "hits": 14,
     "screened": {
-     "A": 13,
-     "B": 13
+     "A": 14,
+     "B": 14
     },
     "passed": {
      "A": 5,
@@ -302027,13 +317019,13 @@ window.ATLAS = {
      "A": {
       "EX-ISM": 1,
       "EX-TARGET": 1,
-      "EX-MASER": 5,
+      "EX-MASER": 6,
       "EX-PHOT": 1
      },
      "B": {
       "EX-ISM": 1,
       "EX-TARGET": 2,
-      "EX-MASER": 5,
+      "EX-MASER": 6,
       "EX-NOMOL": 1,
       "EX-PHOT": 1
      }
@@ -302043,29 +317035,31 @@ window.ATLAS = {
     "overturned_inclusions": 1,
     "overturned_exclusions": 0,
     "sampled": 3,
-    "to_fulltext": 9,
+    "to_fulltext": 10,
     "no_fulltext": 0,
-    "excluded_fulltext": 0,
-    "fulltext_codes": {},
+    "excluded_fulltext": 1,
+    "fulltext_codes": {
+     "EX-TARGET": 1
+    },
     "included": 9,
     "pending": 0,
     "done": true,
-    "either": 10,
+    "either": 11,
     "joint": 3,
     "outcomes": {
      "included": 9,
-     "excluded": 0,
+     "excluded": 1,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 1,
     "kept_out": 0,
-    "confirmed": 9,
+    "confirmed": 10,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.65,
+    "kappa": 0.66,
     "agree": {
-     "both": 8,
+     "both": 9,
      "a_only": 2,
      "b_only": 0,
      "neither": 3
@@ -302075,20 +317069,20 @@ window.ATLAS = {
     "year": 1976,
     "query_version": 4,
     "run": "2026-10-18T12:44:52+00:00",
-    "hits": 15,
+    "hits": 17,
     "screened": {
-     "A": 15,
-     "B": 15
+     "A": 17,
+     "B": 17
     },
     "passed": {
      "A": 1,
-     "B": 0
+     "B": 1
     },
     "codes": {
      "A": {
       "EX-NOMOL": 1,
-      "EX-MASER": 5,
-      "EX-THEORY": 5,
+      "EX-MASER": 6,
+      "EX-THEORY": 6,
       "EX-PHOT": 3
      },
      "B": {
@@ -302096,15 +317090,15 @@ window.ATLAS = {
       "EX-THEORY": 6,
       "EX-CITED": 1,
       "EX-PHOT": 4,
-      "EX-MASER": 3
+      "EX-MASER": 4
      }
     },
     "check": "passed",
     "check_passed": true,
-    "overturned_inclusions": 1,
+    "overturned_inclusions": 2,
     "overturned_exclusions": 0,
     "sampled": 9,
-    "to_fulltext": 5,
+    "to_fulltext": 6,
     "no_fulltext": 0,
     "excluded_fulltext": 3,
     "fulltext_codes": {
@@ -302113,9 +317107,9 @@ window.ATLAS = {
      "EX-TARGET": 1
     },
     "included": 2,
-    "pending": 0,
-    "done": true,
-    "either": 6,
+    "pending": 1,
+    "done": false,
+    "either": 8,
     "joint": 9,
     "outcomes": {
      "included": 2,
@@ -302123,16 +317117,16 @@ window.ATLAS = {
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
-    "dropped": 1,
+    "dropped": 2,
     "kept_out": 0,
-    "confirmed": 5,
+    "confirmed": 6,
     "confirmed_joint": 0,
-    "awaiting_extraction": 0,
-    "kappa": 0.55,
+    "awaiting_extraction": 1,
+    "kappa": 0.49,
     "agree": {
-     "both": 3,
+     "both": 4,
      "a_only": 3,
-     "b_only": 0,
+     "b_only": 1,
      "neither": 9
     }
    },
@@ -302140,10 +317134,10 @@ window.ATLAS = {
     "year": 1975,
     "query_version": 4,
     "run": "2026-10-18T12:44:53+00:00",
-    "hits": 11,
+    "hits": 12,
     "screened": {
-     "A": 11,
-     "B": 11
+     "A": 12,
+     "B": 12
     },
     "passed": {
      "A": 0,
@@ -302152,13 +317146,13 @@ window.ATLAS = {
     "codes": {
      "A": {
       "EX-THEORY": 5,
-      "EX-MASER": 5,
+      "EX-MASER": 6,
       "EX-TARGET": 1
      },
      "B": {
       "EX-THEORY": 5,
       "EX-TARGET": 2,
-      "EX-MASER": 4
+      "EX-MASER": 5
      }
     },
     "check": "passed",
@@ -302166,32 +317160,32 @@ window.ATLAS = {
     "overturned_inclusions": 0,
     "overturned_exclusions": 0,
     "sampled": 6,
-    "to_fulltext": 5,
+    "to_fulltext": 6,
     "no_fulltext": 0,
     "excluded_fulltext": 3,
     "fulltext_codes": {
      "EX-CITED": 2,
      "EX-THEORY": 1
     },
-    "included": 2,
+    "included": 3,
     "pending": 0,
     "done": true,
-    "either": 5,
+    "either": 6,
     "joint": 6,
     "outcomes": {
-     "included": 2,
+     "included": 3,
      "excluded": 3,
      "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 0,
     "kept_out": 0,
-    "confirmed": 5,
+    "confirmed": 6,
     "confirmed_joint": 0,
     "awaiting_extraction": 0,
-    "kappa": 0.81,
+    "kappa": 0.83,
     "agree": {
-     "both": 4,
+     "both": 5,
      "a_only": 1,
      "b_only": 0,
      "neither": 6
