@@ -703,7 +703,8 @@
   },
   "FR Set": {
     "simbad_query": "FR Sct",
-    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'FR Sct' (e for c). The paper's B1950 position 18 20 34 -12 42 36 precesses to within 14\" of SIMBAD's V* FR Sct (approximate precession; checked 2026-12-14). SIMBAD: symbiotic star (Sy*), M0/2 II; the paper surveys it as an M supergiant and gives no class of its own, so SIMBAD's type stands (cbordiu, 2026-12-14)."
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'FR Sct' (e for c). The paper's B1950 position 18 20 34 -12 42 36 precesses to within 14\" of SIMBAD's V* FR Sct (approximate precession; checked 2026-12-14). Table I gives 'FR Sct | -10415 | 18 20 34 | -12 42 36 | M2.5 Iab'; SIMBAD: symbiotic star (Sy*), M0/2 II (1978A&AS...34..409S). Red supergiant candidate by cbordiu, 2026-12-14.",
+    "type": "Red supergiant candidate"
   },
   "ULac": {
     "simbad_query": "U Lac",
@@ -712,5 +713,57 @@
   "NMLCyg": {
     "simbad_query": "NML Cyg",
     "reason": "2004NewA....9..545H writes the star both ways: 'NML Cyg: Justtanont et al. [1996] took it as a RSG' (Table 3 notes) and 'the three well known RSGs: 07209-2540, 19244+1115 and NML Cyg'."
+  },
+  "fx Cep": {
+    "simbad_query": "mu Cep",
+    "reason": "1975AJ.....80..512B, Table I (scan): the row reads 'μ Cep | +60325 | 21 41 56 | +58 32 43 | M2e Ia'; the OCR reads μ as 'fx'. IRC +60325 is * mu. Cep, and the B1950 position precesses to within 28\" of it; V* FX Cep (a cataclysmic variable at +66°) matches no row. Confirmed by cbordiu, 2026-12-14."
+  },
+  "Z Mic": {
+    "simbad_query": "V419 Cep",
+    "reason": "1975AJ.....80..512B, Table I (scan): the row reads 'Z Mic | +60305 | 21 11 34 | +59 54 21 | M3 Ib'. The name contradicts the row: V* Z Mic is an RR Lyrae star at -30°, matching no row. IRC +60305 is V* V419 Cep (M2 Ib), and the B1950 position precesses to within about 1' of it. Confirmed by cbordiu, 2026-12-14."
+  },
+  "XY Lyr": {
+    "type": "Red supergiant candidate",
+    "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'XY Lyr | +40323 | 18 36 27 | +39 37 35 | M4 Ib'. SIMBAD: LP*, M4.5-M5+II (1989ApJS...71..245K), a bright giant. Red supergiant candidate by cbordiu, 2026-12-14."
+  },
+  "Y Lyn": {
+    "type": "Red supergiant candidate",
+    "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'Y Lyn | +50180 | 07 24 36 | +46 05 36 | M5 I'. SIMBAD: S*, M6S (1954ApJ...120..484K), an S-type star. Red supergiant candidate by cbordiu, 2026-12-14."
+  },
+  "SW Cep": {
+    "type": "Red supergiant candidate",
+    "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'SW Cep | +60317 | 21 24 33 | +62 21 22 | M3.5 I'. SIMBAD: AB*, M5 (1967ApJ...150..349A, no luminosity class); IRC +60317 is V* SW Cep. Red supergiant candidate by cbordiu, 2026-12-14."
+  },
+  "IRAS 10197-5750": {
+    "drop": true,
+    "reason": "2004NewA....9..545H, Table 3: '10197 - 5750 | WR*', a type the notes say comes from SIMBAD ('Object types from SIMBAD except several coming from literatures'), not from the authors. SIMBAD now: MR 22 (Roberts 22), PN, A2 Ie, a post-AGB object. Dropped by cbordiu, 2026-12-14."
+  },
+  "HV 12149": {
+    "drop": true,
+    "reason": "2018MNRAS.473.3835G, Sect. 3: 'HV 12149 has an initial mass of around 4 - 5 M⊙, and is likely to have just initiated HBB'; its K-band flux is only called 'typical of a RSG'. SIMBAD: AB*. Dropped as an AGB star by cbordiu, 2026-12-14 (as IRAS 00483-7347 from the same paper, 2026-11-23)."
+  },
+  "MSX SMC 018": {
+    "drop": true,
+    "reason": "2018MNRAS.473.3835G, Sect. 3: 'The source shows deep TiO bands, characteristic of oxygen-rich evolved AGB (as opposed to RSG) stars'. SIMBAD: AB*. Dropped as an AGB star by cbordiu, 2026-12-14."
+  },
+  "BMB-B75": {
+    "drop": true,
+    "reason": "2018MNRAS.473.3835G gives no class of its own (Table 1: L = 58 × 10^3 L⊙, period 761 d, M6a; the sample is 'AGB stars and red supergiants'). SIMBAD: Mi* (Mira), M6.0 (1980ApJ...242..938B). Dropped as a likely AGB star by cbordiu, 2026-12-14."
+  },
+  "IRAS 01074-7140": {
+    "drop": true,
+    "reason": "2018MNRAS.473.3835G, Sect. 3: 'This source has also shown to be Li-enhanced, indicative of HBB'; Table 1: L = 34 × 10^3 L⊙, period 523 d, M5d. SIMBAD: HV 12956, Mi*, M5e. Dropped as an AGB star by cbordiu, 2026-12-14."
+  },
+  "2MASS J18203644-1602589": {
+    "type": "Red supergiant candidate",
+    "reason": "2026ApJ..1012..188T, Table 2 ('RSGs with Detected SiO Maser Emission Used in This Study'): '[MCM2005b] 4 | DEG10A'; Sect. 2.2.1: Deguchi et al. (2010a) 'selected RSG candidates using infrared color criteria [...] In [MCM2005b] 4, six RSG candidates were found, one of which was detected in SiO maser emission.' It is Mc4-02 in 2010PASJ...62..391D. SIMBAD: sg?. Red supergiant candidate by cbordiu, 2026-12-14, as the other Mercer-cluster stars."
+  },
+  "2MASS J18283530-1056364": {
+    "drop": true,
+    "reason": "2026ApJ..1012..188T, Table 2, lists it as an RSG of [MCM2005b] 8 from Deguchi et al. (2010a), whose paper (2010PASJ...62..391D, Mc8-01 = IRAS 18258-1058) says: 'The SiO radial velocity (∼74 km s-1) suggests that this object is not the member of Mercer et al.'s #8, and is possibly associated with the Galactic bulge.' SIMBAD: Mi*. Dropped by cbordiu, 2026-12-14."
+  },
+  "2MASS J18392891-0556435": {
+    "drop": true,
+    "reason": "2026ApJ..1012..188T, Table 2, lists it as an RSG of RSGC2 from Deguchi et al. (2010a), whose paper (2010PASJ...62..391D, St2-17) says: 'The radial velocity of St2-17 is shifted by more than 40 km s-1 from the velocities of the other stars. Therefore, we conclude that St2-17 is not a member of Stephenson #2.' SIMBAD: Mi*. Dropped by cbordiu, 2026-12-14, as Mc8-01."
   }
 }

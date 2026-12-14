@@ -415,7 +415,7 @@
   "resolved_by": "2MASS J18203644-1602589",
   "name": "2MASS J18203644-1602589",
   "otype": "sg?",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "18 20 36.44",
   "dec": "-16 02 58.9",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=2MASS%20J18203644-1602589",
@@ -428,7 +428,13 @@
    "TIC 116431698",
    "[DNZ2010] Mc4-2"
   ],
-  "ascii": "2MASS J18203644-1602589"
+  "ascii": "2MASS J18203644-1602589",
+  "overrides": {
+   "2MASS J18203644-1602589": {
+    "type": "Red supergiant candidate",
+    "reason": "2026ApJ..1012..188T, Table 2 ('RSGs with Detected SiO Maser Emission Used in This Study'): '[MCM2005b] 4 | DEG10A'; Sect. 2.2.1: Deguchi et al. (2010a) 'selected RSG candidates using infrared color criteria [...] In [MCM2005b] 4, six RSG candidates were found, one of which was detected in SiO maser emission.' It is Mc4-02 in 2010PASJ...62..391D. SIMBAD: sg?. Red supergiant candidate by cbordiu, 2026-12-14, as the other Mercer-cluster stars."
+   }
+  }
  },
  {
   "id": "2mass-j18251119-1228401",
@@ -1933,45 +1939,6 @@
   "ascii": "BD+35 4077"
  },
  {
-  "id": "bmb-b-75",
-  "status": "queued",
-  "names_seen": [
-   "BMB-B75"
-  ],
-  "found_in": [
-   "2018MNRAS.473.3835G"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "BMB-B  75",
-  "resolved_by": "BMB-B75",
-  "name": "BMB-B 75",
-  "otype": "Mi*",
-  "type": "Evolved massive star",
-  "ra": "00 52 12.93",
-  "dec": "-73 08 53.1",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=BMB-B%20%2075",
-  "aliases": [
-   "2MASS J00521293-7308530",
-   "2MASSI J0052129-730853",
-   "BMB-B 75",
-   "DCMC J005212.92-730852.6",
-   "EV* SMC V0881",
-   "Gaia DR2 4685938821845281280",
-   "Gaia DR3 4685938821845281280",
-   "ISO-MCMS J005212.9-730852",
-   "LEGC A100",
-   "MACHO 212.16078.3",
-   "MSX SMC 145",
-   "OGLE J005212.93-730852.6",
-   "OGLE SMC-LPV-9518",
-   "OGLE SMC-SC6 116176",
-   "SSTISAGE1C J005212.88-730852.8"
-  ],
-  "ascii": "BMB-B 75"
- },
- {
   "id": "bsd96-1",
   "status": "queued",
   "names_seen": [
@@ -3297,7 +3264,7 @@
   "resolved_by": "FR Sct",
   "name": "FR Sct",
   "otype": "Sy*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "18 23 22.79",
   "dec": "-12 40 51.7",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20FR%20Sct",
@@ -3321,41 +3288,11 @@
   "overrides": {
    "FR Set": {
     "simbad_query": "FR Sct",
-    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'FR Sct' (e for c). The paper's B1950 position 18 20 34 -12 42 36 precesses to within 14\" of SIMBAD's V* FR Sct (approximate precession; checked 2026-12-14). SIMBAD: symbiotic star (Sy*), M0/2 II; the paper surveys it as an M supergiant and gives no class of its own, so SIMBAD's type stands (cbordiu, 2026-12-14)."
+    "reason": "1975AJ.....80..512B (scanned; table columns scrambled in the text): OCR of 'FR Sct' (e for c). The paper's B1950 position 18 20 34 -12 42 36 precesses to within 14\" of SIMBAD's V* FR Sct (approximate precession; checked 2026-12-14). Table I gives 'FR Sct | -10415 | 18 20 34 | -12 42 36 | M2.5 Iab'; SIMBAD: symbiotic star (Sy*), M0/2 II (1978A&AS...34..409S). Red supergiant candidate by cbordiu, 2026-12-14.",
+    "type": "Red supergiant candidate"
    }
   },
   "ascii": "FR Sct"
- },
- {
-  "id": "fx-cep",
-  "status": "queued",
-  "names_seen": [
-   "fx Cep"
-  ],
-  "found_in": [
-   "1975AJ.....80..512B"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "V* FX Cep",
-  "resolved_by": "fx Cep",
-  "name": "FX Cep",
-  "otype": "CV*",
-  "type": "Evolved massive star",
-  "ra": "21 03 06.58",
-  "dec": "+66 10 32.3",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20FX%20Cep",
-  "aliases": [
-   "2MASS J21030658+6610324",
-   "AAVSO 2101+65",
-   "Gaia DR2 2221753321994545920",
-   "Gaia DR3 2221753321994545920",
-   "SV* GR 95",
-   "TIC 387831124",
-   "FX Cep"
-  ],
-  "ascii": "FX Cep"
  },
  {
   "id": "fz-per",
@@ -5265,41 +5202,6 @@
   "ascii": "IRAS 18104-1755"
  },
  {
-  "id": "iras-18258-1058",
-  "status": "queued",
-  "names_seen": [
-   "2MASS J18283530-1056364"
-  ],
-  "found_in": [
-   "2026ApJ..1012..188T"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "IRAS 18258-1058",
-  "resolved_by": "2MASS J18283530-1056364",
-  "name": "IRAS 18258-1058",
-  "otype": "Mi*",
-  "type": "Evolved massive star",
-  "ra": "18 28 35.29",
-  "dec": "-10 56 36.3",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=IRAS%2018258-1058",
-  "sesame": "vizier.cfa.harvard.edu",
-  "aliases": [
-   "2MASS J18283530-1056364",
-   "DENIS J182835.3-105635",
-   "Gaia DR2 4153439194385255680",
-   "Gaia DR3 4153439194385255680",
-   "IRAS 18258-1058",
-   "MSX6C G020.6034+00.0234",
-   "OGLE DG1091.13.13726",
-   "OGLE GD-LPV-18187",
-   "TIC 213265176",
-   "[DNZ2010] Mc8-1"
-  ],
-  "ascii": "IRAS 18258-1058"
- },
- {
   "id": "iras-18576+0341",
   "status": "queued",
   "names_seen": [
@@ -6601,45 +6503,6 @@
   "ascii": "[MFD2010] 8"
  },
  {
-  "id": "mr-22",
-  "status": "queued",
-  "names_seen": [
-   "IRAS 10197-5750"
-  ],
-  "found_in": [
-   "2004NewA....9..545H"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "MR  22",
-  "resolved_by": "IRAS 10197-5750",
-  "name": "MR 22",
-  "otype": "PN",
-  "type": "Evolved massive star",
-  "ra": "10 21 33.85",
-  "dec": "-58 05 47.6",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MR%20%2022",
-  "aliases": [
-   "2MASS J10213385-5805476",
-   "AKARI-IRC-V1 J1021337-580547",
-   "ASAS J102135-5805.9",
-   "CSI-57-10198",
-   "DENIS J102133.8-580548",
-   "GLMP 272",
-   "GSC 08608-00509",
-   "GSC2 S1111110556",
-   "Hen 3-404",
-   "IRAS 10197-5750",
-   "MR 22",
-   "MSX6C G284.1766-00.7903",
-   "OH 284.177-00.790",
-   "OH 284.18-00.79",
-   "OH 284.2-00.8"
-  ],
-  "ascii": "MR 22"
- },
- {
   "id": "mr-35",
   "status": "queued",
   "names_seen": [
@@ -6890,41 +6753,6 @@
   "ascii": "Stephenson 2 DFK 3"
  },
  {
-  "id": "msx6c-g026-2800-00-0617",
-  "status": "queued",
-  "names_seen": [
-   "2MASS J18392891-0556435"
-  ],
-  "found_in": [
-   "2026ApJ..1012..188T"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "MSX6C G026.2800-00.0617",
-  "resolved_by": "2MASS J18392891-0556435",
-  "name": "MSX6C G026.2800-00.0617",
-  "otype": "Mi*",
-  "type": "Evolved massive star",
-  "ra": "18 39 28.90",
-  "dec": "-05 56 43.5",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=MSX6C%20G026.2800-00.0617",
-  "sesame": "vizier.cfa.harvard.edu",
-  "aliases": [
-   "2MASS J18392891-0556435",
-   "Stephenson 2 DFK 22",
-   "DENIS J183928.9-055643",
-   "Gaia DR2 4256464773956146304",
-   "Gaia DR3 4256464773956146304",
-   "MSX6C G026.2800-00.0617",
-   "OGLE DG1002.11.15533",
-   "OGLE GD-LPV-19497",
-   "TIC 328281999",
-   "[DNZ2010] St2-17"
-  ],
-  "ascii": "MSX6C G026.2800-00.0617"
- },
- {
   "id": "msx6c-g026-4700+00-0207",
   "status": "queued",
   "names_seen": [
@@ -7014,6 +6842,7 @@
   "status": "queued",
   "names_seen": [
    "Mu Cep",
+   "fx Cep",
    "k Cep",
    "mu Cephei",
    "u Cep",
@@ -7023,6 +6852,7 @@
    "μ Cep"
   ],
   "found_in": [
+   "1975AJ.....80..512B",
    "1992PASJ...44L.259M",
    "1994JKAS...27..133L",
    "1995A&A...293..594B",
@@ -7079,6 +6909,10 @@
    "u Cep": {
     "simbad_query": "mu. Cep",
     "reason": "The text layer of 1995A&A...293..594B reads the Greek mu as 'u'; its Table 2 gives the position '21 | 43 | 30446 | 58 | 46 | 48.40' (J2000), which is mu Cep, not u Cep (HD 5679)."
+   },
+   "fx Cep": {
+    "simbad_query": "mu Cep",
+    "reason": "1975AJ.....80..512B, Table I (scan): the row reads 'μ Cep | +60325 | 21 41 56 | +58 32 43 | M2e Ia'; the OCR reads μ as 'fx'. IRC +60325 is * mu. Cep, and the B1950 position precesses to within 28\" of it; V* FX Cep (a cataclysmic variable at +66°) matches no row. Confirmed by cbordiu, 2026-12-14."
    }
   }
  },
@@ -7584,37 +7418,6 @@
     "reason": "2004NewA....9..545H writes the star both ways: 'NML Cyg: Justtanont et al. [1996] took it as a RSG' (Table 3 notes) and 'the three well known RSGs: 07209-2540, 19244+1115 and NML Cyg'."
    }
   }
- },
- {
-  "id": "ogle-j004631-61-732846-0",
-  "status": "queued",
-  "names_seen": [
-   "MSX SMC 018"
-  ],
-  "found_in": [
-   "2018MNRAS.473.3835G"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "OGLE J004631.61-732846.0",
-  "resolved_by": "MSX SMC 018",
-  "name": "OGLE J004631.61-732846.0",
-  "otype": "AB*",
-  "type": "Evolved massive star",
-  "ra": "00 46 31.59",
-  "dec": "-73 28 46.4",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=OGLE%20J004631.61-732846.0",
-  "aliases": [
-   "2MASS J00463159-7328464",
-   "MSX SMC 018",
-   "OGLE J004631.61-732846.0",
-   "OGLE SMC-LPV-5887",
-   "OGLE SMC-SC4 51362",
-   "SSTISAGEMA J004631.56-732846.3",
-   "TIC 180414172"
-  ],
-  "ascii": "OGLE J004631.61-732846.0"
  },
  {
   "id": "oh-025-284-00-156",
@@ -9129,81 +8932,6 @@
   "ascii": "SV* HV 11417"
  },
  {
-  "id": "sv-hv-12149",
-  "status": "queued",
-  "names_seen": [
-   "HV 12149"
-  ],
-  "found_in": [
-   "2018MNRAS.473.3835G"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "SV* HV 12149",
-  "resolved_by": "HV 12149",
-  "name": "SV* HV 12149",
-  "otype": "AB*",
-  "type": "Evolved massive star",
-  "ra": "00 58 50.18",
-  "dec": "-72 18 35.5",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=SV%2A%20HV%2012149",
-  "aliases": [
-   "2MASS J00585016-7218355",
-   "AP J00585016-7218355",
-   "EV* SMC V1444",
-   "Gaia DR2 4689002306059371520",
-   "Gaia DR3 4689002306059371520",
-   "MSX SMC 210",
-   "OGLE SMC-LPV-13460",
-   "OGLE SMC-SC8 104156",
-   "SSTISAGEMA J005850.17-721835.5",
-   "SV* HV 12149",
-   "TIC 181880018",
-   "[GDN2015] SMC311"
-  ],
-  "ascii": "SV* HV 12149"
- },
- {
-  "id": "sv-hv-12956",
-  "status": "queued",
-  "names_seen": [
-   "IRAS 01074-7140"
-  ],
-  "found_in": [
-   "2018MNRAS.473.3835G"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "SV* HV 12956",
-  "resolved_by": "IRAS 01074-7140",
-  "name": "SV* HV 12956",
-  "otype": "Mi*",
-  "type": "Evolved massive star",
-  "ra": "01 09 02.26",
-  "dec": "-71 24 10.2",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=SV%2A%20HV%2012956",
-  "aliases": [
-   "2MASS J01090225-7124102",
-   "AKARI-IRC-V1 J0109022-712409",
-   "ASASSN-V J010902.26-712410.3",
-   "EV* SMC V2104",
-   "Gaia DR2 4690567048501034624",
-   "Gaia DR3 4690567048501034624",
-   "IRAS 01074-7140",
-   "IRAS F01074-7140",
-   "LI-SMC 185",
-   "OGLE SMC-LPV-17525",
-   "SSTISAGEMA J010902.23-712410.2",
-   "SSTISAGEMC J010902.23-712410.2",
-   "SV* HV 12956",
-   "TIC 52118787",
-   "WISE J010902.24-712410.2"
-  ],
-  "ascii": "SV* HV 12956"
- },
- {
   "id": "sv-hv-1652",
   "status": "queued",
   "names_seen": [
@@ -9340,7 +9068,7 @@
   "resolved_by": "SW Cep",
   "name": "SW Cep",
   "otype": "AB*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "21 25 45.91",
   "dec": "+62 34 26.4",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20SW%20Cep",
@@ -9361,7 +9089,13 @@
    "PPM 22882",
    "RAFGL 2765"
   ],
-  "ascii": "SW Cep"
+  "ascii": "SW Cep",
+  "overrides": {
+   "SW Cep": {
+    "type": "Red supergiant candidate",
+    "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'SW Cep | +60317 | 21 24 33 | +62 21 22 | M3.5 I'. SIMBAD: AB*, M5 (1967ApJ...150..349A, no luminosity class); IRC +60317 is V* SW Cep. Red supergiant candidate by cbordiu, 2026-12-14."
+   }
+  }
  },
  {
   "id": "t-per",
@@ -9776,6 +9510,51 @@
    "Gaia DR3 458414989228047744"
   ],
   "ascii": "V403 Per"
+ },
+ {
+  "id": "v419-cep",
+  "status": "queued",
+  "names_seen": [
+   "Z Mic"
+  ],
+  "found_in": [
+   "1975AJ.....80..512B"
+  ],
+  "summary": "",
+  "distance_kpc": null,
+  "resolved": true,
+  "simbad_id": "V* V419 Cep",
+  "resolved_by": "V419 Cep",
+  "name": "V419 Cep",
+  "otype": "s*r",
+  "type": "Red supergiant",
+  "ra": "21 12 47.24",
+  "dec": "+60 05 52.8",
+  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20V419%20Cep",
+  "aliases": [
+   "2MASS J21124723+6005527",
+   "AAVSO 2110+59",
+   "AG+59 1417",
+   "BD+59 2342",
+   "CSV 102073",
+   "Cl Trumpler 37 1651",
+   "GC 29684",
+   "GCRV 13343",
+   "GEN# +1.00202380",
+   "GSC 04248-01430",
+   "Gaia DR2 2192289403968737280",
+   "Gaia DR3 2192289403968737280",
+   "HD 202380",
+   "HIC 104719",
+   "HIP 104719"
+  ],
+  "overrides": {
+   "Z Mic": {
+    "simbad_query": "V419 Cep",
+    "reason": "1975AJ.....80..512B, Table I (scan): the row reads 'Z Mic | +60305 | 21 11 34 | +59 54 21 | M3 Ib'. The name contradicts the row: V* Z Mic is an RR Lyrae star at -30°, matching no row. IRC +60305 is V* V419 Cep (M2 Ib), and the B1950 position precesses to within about 1' of it. Confirmed by cbordiu, 2026-12-14."
+   }
+  },
+  "ascii": "V419 Cep"
  },
  {
   "id": "v460-car",
@@ -11515,7 +11294,7 @@
   "resolved_by": "XY Lyr",
   "name": "XY Lyr",
   "otype": "LP*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "18 38 06.47",
   "dec": "+39 40 05.9",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20XY%20Lyr",
@@ -11536,7 +11315,13 @@
    "HIC 91373",
    "HIP 91373"
   ],
-  "ascii": "XY Lyr"
+  "ascii": "XY Lyr",
+  "overrides": {
+   "XY Lyr": {
+    "type": "Red supergiant candidate",
+    "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'XY Lyr | +40323 | 18 36 27 | +39 37 35 | M4 Ib'. SIMBAD: LP*, M4.5-M5+II (1989ApJS...71..245K), a bright giant. Red supergiant candidate by cbordiu, 2026-12-14."
+   }
+  }
  },
  {
   "id": "y-lyn",
@@ -11554,7 +11339,7 @@
   "resolved_by": "Y Lyn",
   "name": "Y Lyn",
   "otype": "S*",
-  "type": "Evolved massive star",
+  "type": "Red supergiant candidate",
   "ra": "07 28 11.61",
   "dec": "+45 59 26.2",
   "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20Y%20Lyn",
@@ -11575,7 +11360,13 @@
    "HD 58521",
    "HIC 36288"
   ],
-  "ascii": "Y Lyn"
+  "ascii": "Y Lyn",
+  "overrides": {
+   "Y Lyn": {
+    "type": "Red supergiant candidate",
+    "reason": "1975AJ.....80..512B, Table I ('M supergiants observed at 1612 MHz'): 'Y Lyn | +50180 | 07 24 36 | +46 05 36 | M5 I'. SIMBAD: S*, M6S (1954ApJ...120..484K), an S-type star. Red supergiant candidate by cbordiu, 2026-12-14."
+   }
+  }
  },
  {
   "id": "yz-per",
@@ -11616,45 +11407,6 @@
    "IRAS 02347+5649"
   ],
   "ascii": "YZ Per"
- },
- {
-  "id": "z-mic",
-  "status": "queued",
-  "names_seen": [
-   "Z Mic"
-  ],
-  "found_in": [
-   "1975AJ.....80..512B"
-  ],
-  "summary": "",
-  "distance_kpc": null,
-  "resolved": true,
-  "simbad_id": "V* Z Mic",
-  "resolved_by": "Z Mic",
-  "name": "Z Mic",
-  "otype": "RR*",
-  "type": "Evolved massive star",
-  "ra": "21 16 22.70",
-  "dec": "-30 17 03.0",
-  "simbad": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A%20Z%20Mic",
-  "aliases": [
-   "2MASS J21162269-3017030",
-   "AN 48.1913",
-   "ASAS J211623-3017.0",
-   "CD-30 18489",
-   "CPD-30 605",
-   "CRTS J211622.6-301705",
-   "GCRV 72010",
-   "GEN# -0.03018489",
-   "Gaia DR2 6787617919184986496",
-   "Gaia DR3 6787617919184986496",
-   "HIC 105026",
-   "HIP 105026",
-   "SV* HV 3364",
-   "TIC 89358641",
-   "TYC 7472-67-1"
-  ],
-  "ascii": "Z Mic"
  },
  {
   "id": "ztf-j184522-53-032226-2",

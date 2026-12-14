@@ -38,9 +38,9 @@
    "v717-cyg",
    "ky-cyg",
    "rw-cyg",
-   "z-mic",
+   "v419-cep",
    "az-cyg",
-   "fx-cep",
+   "mu-cep",
    "sw-cep",
    "vv-cep",
    "az-cep",
@@ -75,9 +75,9 @@
    "V717 Cyg": "v717-cyg",
    "KY Cyg": "ky-cyg",
    "RW Cyg": "rw-cyg",
-   "Z Mic": "z-mic",
+   "Z Mic": "v419-cep",
    "AZ Cyg": "az-cyg",
-   "fx Cep": "fx-cep",
+   "fx Cep": "mu-cep",
    "SW Cep": "sw-cep",
    "VV Cep": "vv-cep",
    "AZ Cep": "az-cep",
@@ -4039,14 +4039,12 @@
   "stars": [
    "vy-cma",
    "nml-cyg",
-   "irc-+10420",
-   "mr-22"
+   "irc-+10420"
   ],
   "target_ids": {
    "IRAS 07209-2540": "vy-cma",
    "NMLCyg": "nml-cyg",
-   "IRAS 19244+1115": "irc-+10420",
-   "IRAS 10197-5750": "mr-22"
+   "IRAS 19244+1115": "irc-+10420"
   },
   "search_year": 2004,
   "control": false
@@ -8367,20 +8365,12 @@
   "stars": [
    "iras-f00486-7308",
    "sv-hv-11417",
-   "sv-hv-12956",
-   "ngc-371-le-29",
-   "sv-hv-12149",
-   "bmb-b-75",
-   "ogle-j004631-61-732846-0"
+   "ngc-371-le-29"
   ],
   "target_ids": {
    "IRAS F00486-7308": "iras-f00486-7308",
    "IRAS 00591-7307": "sv-hv-11417",
-   "IRAS 01074-7140": "sv-hv-12956",
-   "OGLE SMC-LPV-15504": "ngc-371-le-29",
-   "HV 12149": "sv-hv-12149",
-   "BMB-B75": "bmb-b-75",
-   "MSX SMC 018": "ogle-j004631-61-732846-0"
+   "OGLE SMC-LPV-15504": "ngc-371-le-29"
   },
   "search_year": 2018,
   "control": false
@@ -10021,14 +10011,12 @@
    "fmr2006-4",
    "oh-025-284-00-156",
    "2mass-j18203644-1602589",
-   "iras-18258-1058",
    "msx6c-g020-6156-00-0476",
    "msx6c-g020-6545-00-0562",
    "msx6c-g026-0708-00-0208",
    "stephenson-2-dfk-1",
    "stephenson-2-dfk-49",
    "irc-10447",
-   "msx6c-g026-2800-00-0617",
    "irc-+00389",
    "msx6c-g033-8179-00-3008"
   ],
@@ -10059,14 +10047,12 @@
    "2MASS J18375090-0653382": "fmr2006-4",
    "2MASS J18375890-0652321": "oh-025-284-00-156",
    "2MASS J18203644-1602589": "2mass-j18203644-1602589",
-   "2MASS J18283530-1056364": "iras-18258-1058",
    "2MASS J18285207-1057576": "msx6c-g020-6156-00-0476",
    "2MASS J18285844-1056069": "msx6c-g020-6545-00-0562",
    "2MASS J18385699-0606459": "msx6c-g026-0708-00-0208",
    "2MASS J18390238-0605106": "stephenson-2-dfk-1",
    "2MASS J18390558-0604265": "stephenson-2-dfk-49",
    "2MASS J18391961-0600408": "irc-10447",
-   "2MASS J18392891-0556435": "msx6c-g026-2800-00-0617",
    "2MASS J18535249+0039313": "irc-+00389",
    "2MASS J18540749+0039039": "msx6c-g033-8179-00-3008"
   },
