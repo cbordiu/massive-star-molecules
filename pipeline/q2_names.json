@@ -7,7 +7,8 @@
     "ePeg": "garbled by the text layer of 1994AJ....107..747G (eps Peg)",
     "rj Per": "garbled by the text layer of 1994AJ....107..747G (eta Per)",
     "A Vel": "garbled by the text layer of 1994AJ....107..747G (lambda Vel); matched 'Vel' alone in the probe of 2026-11-04",
-    "a Ori": "garbled Greek letter (alpha Ori); matched 'Ori' alone in the probe of 2026-11-04 (3,458 hits)"
+    "a Ori": "garbled Greek letter (alpha Ori); matched 'Ori' alone in the probe of 2026-11-04 (3,458 hits)",
+    "a Her": "garbled Greek letter (alpha Her), added to the star's names by an extraction after the Q2 run of 2026-11-06; matched 718 off-topic hits (Hercules X-1, the Hercules cluster) in the probe of 2026-12-14"
   },
   "context": {
     "Antares": "also the ANTARES neutrino telescope (probe of 2026-11-04)"

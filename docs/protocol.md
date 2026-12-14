@@ -1,10 +1,52 @@
 # Literature search and screening protocol
 
-Version 10, 2026-11-14. Any change to this document is dated and versioned
+Version 11, 2026-12-14. Any change to this document is dated and versioned
 here; each year's records name the protocol and query version they were made
 under.
 
 Changes:
+- **v11 (2026-12-14):** query version 6. Q1 and Q2 add the molecule terms
+  `OH` and `hydroxyl`, and Q1 adds `maser` and `masers` (Q2 has had them
+  since v9, which left Q1's terms unchanged). Every phase-1 year (1975–2026)
+  is searched again with Q1 and every star with Q2; the new hits are merged
+  into each year (`search.py --update`): hits already screened keep their
+  decisions and verdicts, and only the new hits are screened and, if they
+  pass, added to the human check. Reason: maser papers are in scope since
+  v5, yet neither query named OH, the molecule of the 1612, 1665 and
+  1667 MHz masers, and Q1 did not name masers at all; the atlas's OH records
+  came in through other terms. A probe of the recall check (2026-12-14,
+  counts only, nothing screened; `docs/q2-probe-2026-12-14/`) found that the
+  prototype corpus's 2015A&A...580A..36D (VY CMa, TiO2, ALMA) was lost when
+  v9 dropped Q2's band and facility terms (ADS matches `TiO` to *TiO*, not
+  *TiO2*), and that 2006ApJS..163..173G (η Car, HST/STIS) names no molecule
+  in its abstract, so no title or abstract query finds it. The probe tested
+  in Q2 the band and facility terms of query version 4 and 36 molecule terms
+  for species the atlas holds and the queries do not name. New hits (not
+  returned by query version 5):
+
+  | Added to Q2 | New hits | What they are |
+  |---|---:|---|
+  | Band and facility terms (query version 4) | 95 | mostly continuum, dust, transients and imaging |
+  | `OH`, `hydroxyl` | 18 | among them OH maser surveys the `maser` term missed |
+  | Other molecule terms that ADS searches as formulas | 3 | |
+  | `AlF`, `ScO`, `NaCl`, `NS`, `NH`, `CH`, `SH`, `SiN`, `PN` | 480 | ADS matches *alf* (alpha), *Sco*, *neutron star*, *planetary nebula*… |
+
+  The band and facility terms stay out (v9). Of the molecule terms only OH is
+  added: most of the others cannot be searched in ADS as a formula, and those
+  that can brought 3 hits. Q1 over 1975–2026 with OH, hydroxyl, maser and
+  masers: 77 new hits (maser alone: 13, most of them also matched by OH),
+  about two thirds of them on galaxies' oxygen abundances, because ADS
+  matches `OH` to *O/H*; restricting the term to `"OH maser"` would lose
+  thermal OH lines, and the off-topic hits are cheap to exclude. Q2 with OH:
+  5 more, all before 2000. Other maser molecules were tested in Q1:
+  `methanol OR CH3OH` brought 1 hit (a star-forming region), and
+  `"HCN maser"`, `"NH3 maser"`, `"H2S maser"` and `"SiS maser"` none; SiO
+  and H2O are already terms. The two prototype papers enter through Other
+  sources (*known*) and are screened like any other hit; the change was not
+  made to catch them (OH finds neither), and they still count as misses in
+  the recall check. The name rule leaves out `a Her` (α Her), a name an
+  extraction added after the Q2 run of 2026-11-06, which matched 718
+  off-topic hits (Hercules X-1, the Hercules cluster).
 - **v10 (2026-11-14):** phase 2 is the name query Q2 alone; the reference
   lists of included papers are not checked, and the *citation* source is not
   used. Query versions are unchanged. Reasons: (1) PRISMA 2020 lists citation
@@ -211,7 +253,7 @@ year's `query.md`. The record of identification is the **result list**
 (bibcodes, titles, abstracts, hit counts), not the query string: ADS's index
 changes, so re-running the same string later can return different hits.
 
-**Query version 5** (v9, 2026-11-06: Q2 takes Q1's molecule terms plus maser, leaves out earth science, and follows the name rule; v7: Q1 and Q2 add the molecule terms 12CO and 13CO; v6: Q1 adds "evolved massive binary". Version 2 had the Q1 and Q2 strings of version 1 and changed when Q2 runs. Q1 is the same in versions 4 and 5)
+**Query version 6** (v11, 2026-12-14: Q1 and Q2 add OH and hydroxyl, Q1 adds maser and masers; v9, 2026-11-06: Q2 takes Q1's molecule terms plus maser, leaves out earth science, and follows the name rule; v7: Q1 and Q2 add the molecule terms 12CO and 13CO; v6: Q1 adds "evolved massive binary". Version 2 had the Q1 and Q2 strings of version 1 and changed when Q2 runs. Q1 is the same in versions 4 and 5)
 
 Both queries are restricted to ADS's astronomy collection and journal articles.
 Without that filter, "LBV" (laminar burning velocity), "RSG" and "ammonia" pull
@@ -229,7 +271,8 @@ abs:("luminous blue variable" OR LBV OR "yellow hypergiant" OR hypergiant
      OR "evolved massive binary")
 abs:(molecul* OR "CO" OR "carbon monoxide" OR SiO OR HCN OR HNC OR "HCO+" OR "N2H+"
      OR NH3 OR ammonia OR H2O OR water OR "SO" OR SO2 OR "CN" OR "H2" OR TiO OR AlO
-     OR chemistry OR bandhead OR "band head" OR 12CO OR 13CO)
+     OR chemistry OR bandhead OR "band head" OR 12CO OR 13CO OR OH OR hydroxyl
+     OR maser OR masers)
 ```
 
 Q2, per object (phase 2), for every star studied by an included paper, over
@@ -243,7 +286,8 @@ collection:astronomy doctype:article property:refereed year:Y -collection:earths
      abs:(<the class terms of Q1> OR supergiant OR supergiants)))
 abs:(molecul* OR "CO" OR "carbon monoxide" OR SiO OR HCN OR HNC OR "HCO+" OR "N2H+"
      OR NH3 OR ammonia OR H2O OR water OR "SO" OR SO2 OR "CN" OR "H2" OR TiO OR AlO
-     OR chemistry OR bandhead OR "band head" OR 12CO OR 13CO OR maser OR masers)
+     OR chemistry OR bandhead OR "band head" OR 12CO OR 13CO OR maser OR masers
+     OR OH OR hydroxyl)
 ```
 
 **Name rule** (v9). The names of a star are recorded with its query, with
@@ -283,7 +327,8 @@ merged silently into the query hits):
   checked; see Changes).
 - *known*: papers already in the corpus that neither phase found. They are
   listed for the record but enter the corpus only if they pass screening like
-  any other paper.
+  any other paper. Each is added to its year's hits with `queries: ["known"]`
+  and where it came from (`search.py --known`, v11).
 
 ## Screening (title and abstract)
 
