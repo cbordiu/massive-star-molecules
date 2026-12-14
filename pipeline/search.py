@@ -21,9 +21,19 @@ query.md. Hits are added to their year's files: a new hit with `phase: 2`, a
 phase-1 hit gains `Q2` in its queries and keeps its decisions. Nothing already
 in a year is removed or changed otherwise, so screening resumes on the new hits.
 
+Re-running Q1 after a query change (--update, protocol v11) merges instead of
+overwriting: a new hit is added with `phase: 1` and the query version that
+found it, a hit already there keeps its queries, phase and decisions (Q2 hits
+included), and the run is appended to the year's `updates` and query.md.
+Known papers (--known, Other sources in the protocol) are added the same way
+with `queries: ["known"]` and where they came from; they are screened like any
+other hit and still count as misses in the recall check.
+
 Usage:
     python pipeline/search.py --year 2025 [--force]
+    python pipeline/search.py --year 2025 --update
     python pipeline/search.py --phase 2 [--force]
+    python pipeline/search.py --known BIBCODE [BIBCODE ...] --source "..."
 """
 
 import argparse
@@ -138,14 +148,35 @@ def q2_query(Q: dict, names: list[str], context: list[str], rules: dict) -> str 
     return f"{flt} {Q['Q2_filter']} ({' OR '.join(parts)}) {Q['Q2_topic']}"
 
 
-def merge_phase2(results: dict, abstracts: dict, docs: list[dict], stars_of: dict[str, list[str]]) -> int:
+def merge_hits(results: dict, abstracts: dict, docs: list[dict], qid: str, phase, version: int, **extra) -> int:
+    """Add the hits of query `qid` to one year's results in place; returns the number of new hits. A new hit
+    records its phase and the query version that found it (and `extra`); a hit already there keeps its own."""
+    have = {h["bibcode"]: h for h in results["hits"]}
+    new = 0
+    for d in docs:
+        h = have.get(d["bibcode"])
+        if h is None:
+            h = hit_record(d, phase) | {"query_version": version} | extra
+            abstracts[h["bibcode"]] = h.pop("abstract")
+            results["hits"].append(h)
+            have[h["bibcode"]] = h
+            new += 1
+        if qid not in h.setdefault("queries", []):
+            h["queries"].append(qid)
+    results["hits"].sort(key=lambda h: h["bibcode"])
+    results["counts"][qid] = sum(1 for h in results["hits"] if qid in h.get("queries", []))
+    return new
+
+
+def merge_phase2(results: dict, abstracts: dict, docs: list[dict], stars_of: dict[str, list[str]],
+                 version: int | None = None) -> int:
     """Add Q2 hits to one year's results in place; returns the number of new hits."""
     have = {h["bibcode"]: h for h in results["hits"]}
     new = 0
     for d in docs:
         h = have.get(d["bibcode"])
         if h is None:
-            h = hit_record(d, 2)
+            h = hit_record(d, 2) | ({"query_version": version} if version is not None else {})
             abstracts[h["bibcode"]] = h.pop("abstract")
             results["hits"].append(h)
             have[h["bibcode"]] = h
@@ -195,7 +226,7 @@ def phase2(force: bool) -> None:
             raise SystemExit(f"{year}: Q2 returned hits for a year phase 1 has not searched")
         results = json.loads((ydir / "ads_results.json").read_text())
         abstracts = json.loads((ydir / "abstracts.json").read_text()) if (ydir / "abstracts.json").exists() else {}
-        new = merge_phase2(results, abstracts, docs, stars_of)
+        new = merge_phase2(results, abstracts, docs, stars_of, Q["version"])
         results["phase2"] = {"query_version": Q["version"], "protocol": Q["protocol"], "run": run,
                              "record": "corpus/phase2/q2.json"}
         (ydir / "abstracts.json").write_text(json.dumps(abstracts, indent=1, ensure_ascii=False))
@@ -221,6 +252,58 @@ def phase2(force: bool) -> None:
     log("search", f"phase 2: {len(docs_by_bib)} unique hits, {total_new} new -> {PHASE2.relative_to(ROOT)}")
 
 
+def read_year(year: int) -> tuple[Path, dict, dict]:
+    ydir = YEARS / str(year)
+    if not (ydir / "ads_results.json").exists():
+        raise SystemExit(f"{year}: not identified yet; run search.py --year {year} first")
+    abstracts = json.loads((ydir / "abstracts.json").read_text()) if (ydir / "abstracts.json").exists() else {}
+    return ydir, json.loads((ydir / "ads_results.json").read_text()), abstracts
+
+
+def write_year(ydir: Path, results: dict, abstracts: dict, note: str) -> None:
+    (ydir / "abstracts.json").write_text(json.dumps(abstracts, indent=1, ensure_ascii=False))
+    (ydir / "ads_results.json").write_text(json.dumps(results, indent=1, ensure_ascii=False))
+    with (ydir / "query.md").open("a") as f:
+        f.write("\n" + note)
+
+
+def update_phase1(year: int) -> None:
+    """Re-run the phase-1 queries for `year` under the current query version and merge (protocol v11)."""
+    Q = json.loads(QUERIES.read_text())
+    ydir, results, abstracts = read_year(year)
+    run = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    flt = Q["filter"].format(year=year)
+    entry = {"query_version": Q["version"], "protocol": Q["protocol"], "run": run, "counts": {}, "new": {}}
+    for qid in Q["phase1"]:
+        docs = ads(f"{flt} {Q[qid]}")
+        entry["counts"][qid] = len(docs)
+        entry["new"][qid] = merge_hits(results, abstracts, docs, qid, 1, Q["version"])
+    results.setdefault("updates", []).append(entry)
+    lines = [f"## Phase 1 again, query version {Q['version']}", "",
+             f"Run {run}; protocol: {Q['protocol']}. Hits merged into the earlier run's: a hit already here keeps "
+             "its decisions.", "", "| Query | Hits | New |", "|---|---:|---:|",
+             *[f"| {qid} | {entry['counts'][qid]} | {entry['new'][qid]} |" for qid in Q["phase1"]], "", "Exact strings:", ""]
+    for qid in Q["phase1"]:
+        lines += ["```", f"{flt} {Q[qid]}", "```", ""]
+    write_year(ydir, results, abstracts, "\n".join(lines))
+    log("search", f"{year}: Q1 version {Q['version']}: {entry['counts']} hits, {entry['new']} new")
+
+
+def add_known(bibcodes: list[str], source: str) -> None:
+    """Other sources, *known*: papers neither query found, added to their year to be screened like any hit."""
+    Q = json.loads(QUERIES.read_text())
+    run = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    for b in bibcodes:
+        docs = ads(f'bibcode:"{b}"')
+        if len(docs) != 1:
+            raise SystemExit(f"{b}: ADS returned {len(docs)} records")
+        ydir, results, abstracts = read_year(int(docs[0]["year"]))
+        new = merge_hits(results, abstracts, docs, "known", "known", Q["version"], source=source, added=run)
+        write_year(ydir, results, abstracts, f"## Other sources: known\n\n{b} added {run}" +
+                   (f" ({source})" if new else " (already a hit; marked known)") + ".\n")
+        log("search", f"{b}: {'added as known' if new else 'already a hit, marked known'} ({ydir.name})")
+
+
 def count(q: str | None) -> int:
     if not q:
         return 0
@@ -233,9 +316,20 @@ def main() -> None:
     ap.add_argument("--year", type=int)
     ap.add_argument("--phase", type=int, choices=[1, 2], default=1)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--update", action="store_true", help="re-run Q1 and merge into the year (keeps every hit)")
+    ap.add_argument("--known", nargs="+", metavar="BIBCODE", help="add papers found by neither query (Other sources)")
+    ap.add_argument("--source", help="where the --known papers come from")
     args = ap.parse_args()
+    if args.known:
+        if not args.source:
+            ap.error("--known needs --source")
+        return add_known(args.known, args.source)
     if args.phase == 2:
         return phase2(args.force)
+    if args.update:
+        if args.year is None:
+            ap.error("--update needs --year")
+        return update_phase1(args.year)
     if args.year is None:
         ap.error("--year is required for phase 1")
 

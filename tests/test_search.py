@@ -91,3 +91,46 @@ class RecallLine(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class UpdatePhase1(unittest.TestCase):
+    """Protocol v11: Q1 run again under a new query version merges into the year instead of overwriting it."""
+
+    def setUp(self):
+        self.root = F.tempdir()
+        self.ydir = F.write_year(self.root, 2099, {"2099OLD.......A": "include"})
+        r = json.loads((self.ydir / "ads_results.json").read_text())
+        r["hits"].append({"bibcode": "2099QTWO......A", "title": "Q2 only", "queries": ["Q2"], "phase": 2})
+        r.setdefault("counts", {})
+        (self.ydir / "ads_results.json").write_text(json.dumps(r))
+        (self.ydir / "query.md").write_text("# Identification, 2099\n")
+        self.saved = search.YEARS, search.ads
+        search.YEARS = self.root
+
+    def tearDown(self):
+        search.YEARS, search.ads = self.saved
+
+    def test_new_hits_merge_and_old_ones_stay(self):
+        before = (self.ydir / "screening.jsonl").read_text()
+        search.ads = lambda q: [{"bibcode": "2099OLD.......A", "year": "2099"},
+                                {"bibcode": "2099NEWQ1.....A", "year": "2099", "title": ["New"], "abstract": "OH masers."}]
+        search.update_phase1(2099)
+        r = json.loads((self.ydir / "ads_results.json").read_text())
+        hits = {h["bibcode"]: h for h in r["hits"]}
+        self.assertEqual(set(hits), {"2099OLD.......A", "2099QTWO......A", "2099NEWQ1.....A"})  # the Q2 hit stays
+        self.assertEqual(hits["2099QTWO......A"]["queries"], ["Q2"])
+        new = hits["2099NEWQ1.....A"]
+        self.assertEqual((new["phase"], new["queries"], new["query_version"]), (1, ["Q1"], Q["version"]))
+        self.assertEqual(r["updates"][-1]["new"], {"Q1": 1})
+        self.assertEqual(json.loads((self.ydir / "abstracts.json").read_text())["2099NEWQ1.....A"], "OH masers.")
+        self.assertIn("Phase 1 again", (self.ydir / "query.md").read_text())
+        self.assertEqual((self.ydir / "screening.jsonl").read_text(), before)
+        self.assertIn("2099NEWQ1.....A", gate.hit_list(self.ydir))
+
+    def test_known_papers_are_added_with_their_source(self):
+        search.ads = lambda q: [{"bibcode": "2099KNOWN.....A", "year": "2099", "title": ["Known"], "abstract": "x"}]
+        search.add_known(["2099KNOWN.....A"], "prototype corpus")
+        hits = {h["bibcode"]: h for h in json.loads((self.ydir / "ads_results.json").read_text())["hits"]}
+        k = hits["2099KNOWN.....A"]
+        self.assertEqual((k["queries"], k["phase"], k["source"]), (["known"], "known", "prototype corpus"))
+        self.assertNotIn("Q1", k["queries"])  # so the recall check still counts it as a Q1 miss

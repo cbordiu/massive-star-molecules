@@ -127,7 +127,7 @@ def main() -> None:
             decision, reason = check(result, hit["bibcode"], validator)
             attempts.append({"seconds": round(time.time() - t0, 1), "ok": decision is not None,
                              "reason": reason, "usage": result.get("usage"), "session": result.get("conversation_id")})
-            if decision is not None or (reason and "quota" in reason.lower()):
+            if decision is not None or extract.usage_limited(reason):
                 break
         line = {"bibcode": hit["bibcode"], "screened": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                 "screener": screener, "attempts": attempts}
