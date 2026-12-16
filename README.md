@@ -5,15 +5,18 @@ environments of evolved massive stars (RSGs, YHGs, LBVs, B[e] supergiants, WRs).
 You can explore and compare the chemical inventory of each star, and every
 number traces back to a verbatim quote and a page in the refereed paper it came from.
 
-**Status (2026-10-27):** being rebuilt by a systematic literature search
-(`docs/protocol.md`, version 9; phase 1 under query version 4, Q2 set in version 5). 1975–2026 are screened by
-both screeners, checked and extracted: 216 included papers, 263 stars,
-105 species, 1,368 records. 34 scanned papers were read from OCR text and
-are flagged (`text_source.py`): 15 from a publisher OCR layer, 19 OCR'd by
-the atlas, whose records await a check on the scan. 24 stars were looked up
-on a SIMBAD mirror during a CDS outage and await a re-check (`TODO.md`).
-The hand-selected prototype (η Car, 15 papers, 2006–2026) is archived in
-`archive/prototype-2026-09-30/` as a recall test.
+**Status (2026-12-16):** the systematic literature search (`docs/protocol.md`,
+version 11; query version 6) is complete for 1975–2026, in both phases (class
+query Q1, name query Q2): screened by both screeners, checked and extracted. The
+atlas holds 419 papers, 274 stars, 127 species and 1,986 records. 417 papers
+come from the search; two were added outside it, are flagged, and are left out
+of the counts of the review paper (in preparation). Nine papers have no
+retrievable full text (`extractions/failed/`). 119 papers are scans read from
+OCR text and are flagged (`text_source.py`): 78 from a publisher OCR layer, 41
+OCR'd by the atlas. Some stars were looked up on a SIMBAD mirror during CDS
+outages and await a re-check (`TODO.md`). The hand-selected prototype (seven
+stars, 69 papers, 2006–2026) is archived in `archive/prototype-2026-09-30/` as a
+recall test.
 
 ## Why
 

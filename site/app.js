@@ -2912,10 +2912,10 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
     // pipeline overview: each stage with the file that records it
     const stage = (n, title, what, file, human) => `<div class="pl-stage${human ? " human" : ""}"><div class="pl-n">${n}</div><div><b>${title}</b><div class="small muted">${what}</div><div class="small">${file}</div></div></div>`;
     const pipeline = `<div class="pipeline">
-      ${stage(1, "Identification", "NASA ADS class query Q1, one publication year at a time", src("corpus/years", "corpus/years/<Y>/ads_results.json"))}
+      ${stage(1, "Identification", "NASA ADS, two queries: by stellar class (Q1), one publication year at a time, then by name (Q2) for every star found", src("corpus/years", "corpus/years/<Y>/ads_results.json"))}
       ${stage(2, "Screening ×2", `Title and abstract, two independent models: A ${esc(scr.A?.model || "")}, B ${esc(scr.B?.model || "")}`, src("corpus/years", "screening.jsonl"))}
       ${stage(3, "Human check (gate)", "Every paper either screener passed, and a random sample of joint exclusions. Nothing is read in full before it passes.", src("corpus/years", "human_check.md"), true)}
-      ${stage(4, "Full text", "PDF (arXiv, else publisher) converted to Markdown with page markers and figure text. Scans are flagged: their text is the OCR layer, and a scan without one is not read", "corpus/text/ (local only)")}
+      ${stage(4, "Full text", "PDF (arXiv, else publisher) converted to Markdown with page markers and figure text. Scans are flagged: their text is the publisher's OCR layer, or OCR made by the atlas where there is none", "corpus/text/ (local only)")}
       ${stage(5, "Extraction", `One read per paper by ${esc(ex.model || "")}: eligibility, targets, records, searches, stellar parameters; then a completeness pass`, src("extractions", "extractions/<bibcode>.json"))}
       ${stage(6, "Audit", "Deterministic string matching, no model: every quote on its page, every number in its quote", src("pipeline/verify.py"))}
       ${stage(7, "Stars", "Targets resolved in SIMBAD; class from the papers", src("pipeline/classify.py", "promote.py · classify.py"))}
@@ -3007,11 +3007,11 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
       </section>
 
       <section id="m-identification"><h2>Identification</h2>
-        <p>One NASA ADS query by stellar class (Q1), run once per publication year, restricted to refereed astronomy journal articles. The record of identification is the saved result list (bibcodes, titles, hit counts), not the query string, since ADS's index changes. Query version ${esc(M.queries?.version ?? "")}.</p>
+        <p>Two NASA ADS queries, restricted to refereed astronomy journal articles: one by stellar class (Q1), run once per publication year, and then one by name (Q2) for every star studied by a paper already included. The record of identification is the saved result list (bibcodes, titles, hit counts), not the query string, since ADS's index changes. Query version ${esc(M.queries?.version ?? "")}.</p>
         <div class="eyebrow">Filter</div><pre class="code">${esc(M.queries?.filter || "")}</pre>
         <div class="eyebrow">Q1, discovery by stellar class (phase 1)</div><pre class="code">${esc(M.queries?.Q1 || "")}</pre>
-        <div class="eyebrow">Q2, per discovered star (phase 2, after all years)</div><pre class="code">${esc(M.queries?.Q2 || "")}</pre>
-        <p class="small muted">No star gets a search of its own before it has been discovered by Q1, so every star in the corpus entered the same way. Phase 2 also checks the reference lists of all included papers. A recall check counts how many papers of the hand-selected prototype corpus Q1 returns for each year.</p>
+        <div class="eyebrow">Q2, by name for each discovered star (phase 2)</div><pre class="code">${esc(M.queries?.Q2 || "")}</pre>
+        <p class="small muted">No star gets a search of its own before it has been discovered by Q1, so every star in the corpus entered the same way. Reference lists of included papers are not checked. A recall check counts how many papers of the hand-selected prototype corpus Q1 returns for each year.</p>
       </section>
 
       <section id="m-screening"><h2>Screening</h2>
@@ -3091,7 +3091,7 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
 
       <section id="m-limits"><h2>Limitations</h2>
         <ul class="small">
-          <li>One database (NASA ADS). Phase 2 (name queries, reference lists) has not run yet; until it does, stars never described in class terms in an abstract cannot be discovered.</li>
+          <li>One database (NASA ADS), searched by title and abstract. A paper is missed if they name neither a stellar class nor a star already found, or no molecule the queries list. Reference lists are not checked.</li>
           <li>One extraction model. The audit checks that quotes exist, not that they were read correctly; a second, independent extraction waits for the known-answer set.</li>
           <li>Discovery covers ${span(years.filter((y) => y.done))} so far${years.some((y) => !y.done) ? `; ${years.filter((y) => !y.done).map((y) => y.year).join(", ")} are in progress` : ""}.</li>
           <li>The protocol is versioned in the repository but not registered externally.</li>
