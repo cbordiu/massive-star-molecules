@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-12-16T09:51:51+00:00",
+ "generated": "2026-12-16T10:23:03+00:00",
  "corpus_query": "Query version 6 (docs/protocol.md, version 11 (2026-12-14)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR OH OR hydroxyl OR maser OR masers)",
  "stars": [
   {
@@ -135093,6 +135093,10 @@ window.ATLAS = {
    },
    "search_year": 2006,
    "control": false,
+   "outside_search": {
+    "source": "prototype corpus (archive/prototype-2026-09-30), recall check of 2026-12-14; neither query returns it (protocol v11)",
+    "added": "2026-12-14"
+   },
    "label": "Gull et al. 2006",
    "pdf_url": null,
    "fulltext": true,
@@ -167904,6 +167908,10 @@ window.ATLAS = {
    },
    "search_year": 2015,
    "control": false,
+   "outside_search": {
+    "source": "prototype corpus (archive/prototype-2026-09-30), recall check of 2026-12-14; neither query returns it (protocol v11)",
+    "added": "2026-12-14"
+   },
    "label": "De Beck et al. 2015",
    "pdf_url": "https://arxiv.org/pdf/1506.00818",
    "fulltext": true,
@@ -313899,6 +313907,11 @@ window.ATLAS = {
    "date": "2026-12-14",
    "changes": [
     {
+     "version": "v11 amendment",
+     "date": "2026-12-16",
+     "text": "papers added as *known* stay in the atlas, flagged, and the published review leaves them out of its counts."
+    },
+    {
      "version": "v11",
      "date": "2026-12-14",
      "text": "query version 6."
@@ -314031,6 +314044,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-16T16:56:34+00:00",
     "hits": 72,
+    "known": 0,
     "screened": {
      "A": 72,
      "B": 72
@@ -314096,6 +314110,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T18:34:21+00:00",
     "hits": 72,
+    "known": 0,
     "screened": {
      "A": 72,
      "B": 72
@@ -314165,6 +314180,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T18:33:55+00:00",
     "hits": 70,
+    "known": 0,
     "screened": {
      "A": 70,
      "B": 70
@@ -314232,6 +314248,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T18:33:49+00:00",
     "hits": 46,
+    "known": 0,
     "screened": {
      "A": 46,
      "B": 46
@@ -314295,6 +314312,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T18:33:38+00:00",
     "hits": 62,
+    "known": 0,
     "screened": {
      "A": 62,
      "B": 62
@@ -314360,6 +314378,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T18:33:28+00:00",
     "hits": 50,
+    "known": 0,
     "screened": {
      "A": 50,
      "B": 50
@@ -314426,6 +314445,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T18:33:21+00:00",
     "hits": 51,
+    "known": 0,
     "screened": {
      "A": 51,
      "B": 51
@@ -314494,6 +314514,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T18:33:12+00:00",
     "hits": 38,
+    "known": 0,
     "screened": {
      "A": 38,
      "B": 38
@@ -314556,6 +314577,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T18:32:56+00:00",
     "hits": 54,
+    "known": 0,
     "screened": {
      "A": 54,
      "B": 54
@@ -314618,6 +314640,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T18:32:46+00:00",
     "hits": 40,
+    "known": 0,
     "screened": {
      "A": 40,
      "B": 40
@@ -314686,6 +314709,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T20:13:08+00:00",
     "hits": 51,
+    "known": 0,
     "screened": {
      "A": 51,
      "B": 51
@@ -314752,6 +314776,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T20:17:26+00:00",
     "hits": 55,
+    "known": 1,
     "screened": {
      "A": 55,
      "B": 55
@@ -314818,6 +314843,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T20:27:22+00:00",
     "hits": 52,
+    "known": 0,
     "screened": {
      "A": 52,
      "B": 52
@@ -314882,6 +314908,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T20:30:07+00:00",
     "hits": 54,
+    "known": 0,
     "screened": {
      "A": 54,
      "B": 54
@@ -314950,6 +314977,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-02T20:32:09+00:00",
     "hits": 70,
+    "known": 0,
     "screened": {
      "A": 70,
      "B": 70
@@ -315012,6 +315040,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-04T10:57:32+00:00",
     "hits": 43,
+    "known": 0,
     "screened": {
      "A": 43,
      "B": 43
@@ -315078,6 +315107,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-13T17:02:53+00:00",
     "hits": 54,
+    "known": 0,
     "screened": {
      "A": 54,
      "B": 54
@@ -315143,6 +315173,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-05T10:24:49+00:00",
     "hits": 55,
+    "known": 0,
     "screened": {
      "A": 55,
      "B": 55
@@ -315212,6 +315243,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-06T07:06:31+00:00",
     "hits": 52,
+    "known": 0,
     "screened": {
      "A": 52,
      "B": 52
@@ -315279,6 +315311,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-06T07:52:03+00:00",
     "hits": 47,
+    "known": 0,
     "screened": {
      "A": 47,
      "B": 47
@@ -315350,6 +315383,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-06T08:01:02+00:00",
     "hits": 56,
+    "known": 1,
     "screened": {
      "A": 56,
      "B": 56
@@ -315419,6 +315453,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-08T13:06:14+00:00",
     "hits": 57,
+    "known": 0,
     "screened": {
      "A": 57,
      "B": 57
@@ -315487,6 +315522,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-13T17:07:42+00:00",
     "hits": 45,
+    "known": 0,
     "screened": {
      "A": 45,
      "B": 45
@@ -315553,6 +315589,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-13T17:10:11+00:00",
     "hits": 38,
+    "known": 0,
     "screened": {
      "A": 38,
      "B": 38
@@ -315620,6 +315657,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-13T17:13:21+00:00",
     "hits": 30,
+    "known": 0,
     "screened": {
      "A": 30,
      "B": 30
@@ -315687,6 +315725,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-13T17:21:38+00:00",
     "hits": 44,
+    "known": 0,
     "screened": {
      "A": 44,
      "B": 44
@@ -315752,6 +315791,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-13T17:34:31+00:00",
     "hits": 51,
+    "known": 0,
     "screened": {
      "A": 51,
      "B": 51
@@ -315815,6 +315855,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-14T12:14:23+00:00",
     "hits": 36,
+    "known": 0,
     "screened": {
      "A": 36,
      "B": 36
@@ -315882,6 +315923,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-14T12:20:24+00:00",
     "hits": 43,
+    "known": 0,
     "screened": {
      "A": 43,
      "B": 43
@@ -315950,6 +315992,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-14T12:26:57+00:00",
     "hits": 48,
+    "known": 0,
     "screened": {
      "A": 48,
      "B": 48
@@ -316019,6 +316062,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-14T16:48:29+00:00",
     "hits": 38,
+    "known": 0,
     "screened": {
      "A": 38,
      "B": 38
@@ -316084,6 +316128,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-14T16:51:09+00:00",
     "hits": 48,
+    "known": 0,
     "screened": {
      "A": 48,
      "B": 48
@@ -316149,6 +316194,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-14T16:54:21+00:00",
     "hits": 47,
+    "known": 0,
     "screened": {
      "A": 47,
      "B": 47
@@ -316214,6 +316260,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-15T18:23:10+00:00",
     "hits": 39,
+    "known": 0,
     "screened": {
      "A": 39,
      "B": 39
@@ -316283,6 +316330,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-15T18:25:44+00:00",
     "hits": 24,
+    "known": 0,
     "screened": {
      "A": 24,
      "B": 24
@@ -316346,6 +316394,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-15T18:27:21+00:00",
     "hits": 25,
+    "known": 0,
     "screened": {
      "A": 25,
      "B": 25
@@ -316410,6 +316459,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-16T16:41:22+00:00",
     "hits": 25,
+    "known": 0,
     "screened": {
      "A": 25,
      "B": 25
@@ -316472,6 +316522,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-16T16:46:02+00:00",
     "hits": 24,
+    "known": 0,
     "screened": {
      "A": 24,
      "B": 24
@@ -316536,6 +316587,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-16T16:49:54+00:00",
     "hits": 30,
+    "known": 0,
     "screened": {
      "A": 30,
      "B": 30
@@ -316602,6 +316654,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-16T16:53:49+00:00",
     "hits": 22,
+    "known": 0,
     "screened": {
      "A": 22,
      "B": 22
@@ -316665,6 +316718,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-16T16:55:18+00:00",
     "hits": 27,
+    "known": 0,
     "screened": {
      "A": 27,
      "B": 27
@@ -316735,6 +316789,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:18+00:00",
     "hits": 12,
+    "known": 0,
     "screened": {
      "A": 12,
      "B": 12
@@ -316801,6 +316856,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:27+00:00",
     "hits": 19,
+    "known": 0,
     "screened": {
      "A": 19,
      "B": 19
@@ -316868,6 +316924,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:28+00:00",
     "hits": 17,
+    "known": 0,
     "screened": {
      "A": 17,
      "B": 17
@@ -316930,6 +316987,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:30+00:00",
     "hits": 22,
+    "known": 0,
     "screened": {
      "A": 22,
      "B": 22
@@ -316996,6 +317054,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:38+00:00",
     "hits": 19,
+    "known": 0,
     "screened": {
      "A": 19,
      "B": 19
@@ -317061,6 +317120,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:47+00:00",
     "hits": 13,
+    "known": 0,
     "screened": {
      "A": 13,
      "B": 13
@@ -317122,6 +317182,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:48+00:00",
     "hits": 21,
+    "known": 0,
     "screened": {
      "A": 21,
      "B": 21
@@ -317186,6 +317247,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:49+00:00",
     "hits": 21,
+    "known": 0,
     "screened": {
      "A": 21,
      "B": 21
@@ -317254,6 +317316,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:50+00:00",
     "hits": 14,
+    "known": 0,
     "screened": {
      "A": 14,
      "B": 14
@@ -317317,6 +317380,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:52+00:00",
     "hits": 17,
+    "known": 0,
     "screened": {
      "A": 17,
      "B": 17
@@ -317382,6 +317446,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-18T12:44:53+00:00",
     "hits": 12,
+    "known": 0,
     "screened": {
      "A": 12,
      "B": 12
@@ -317443,6 +317508,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-28T18:03:59+00:00",
     "hits": 2,
+    "known": 0,
     "screened": {
      "A": 2,
      "B": 2
@@ -317499,6 +317565,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-28T18:04:24+00:00",
     "hits": 1,
+    "known": 0,
     "screened": {
      "A": 1,
      "B": 1
@@ -317553,6 +317620,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-28T18:04:47+00:00",
     "hits": 2,
+    "known": 0,
     "screened": {
      "A": 2,
      "B": 2
@@ -317608,6 +317676,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-28T18:05:09+00:00",
     "hits": 1,
+    "known": 0,
     "screened": {
      "A": 1,
      "B": 1
@@ -317662,6 +317731,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-28T18:05:41+00:00",
     "hits": 0,
+    "known": 0,
     "screened": {
      "A": 0,
      "B": 0
@@ -317712,6 +317782,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-28T18:05:55+00:00",
     "hits": 3,
+    "known": 0,
     "screened": {
      "A": 3,
      "B": 3
@@ -317768,6 +317839,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-28T18:11:03+00:00",
     "hits": 0,
+    "known": 0,
     "screened": {
      "A": 0,
      "B": 0
@@ -317818,6 +317890,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-28T18:11:20+00:00",
     "hits": 0,
+    "known": 0,
     "screened": {
      "A": 0,
      "B": 0
@@ -317868,6 +317941,7 @@ window.ATLAS = {
     "query_version": 4,
     "run": "2026-10-28T18:15:14+00:00",
     "hits": 1,
+    "known": 0,
     "screened": {
      "A": 1,
      "B": 1
