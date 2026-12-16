@@ -13,10 +13,10 @@ come from the search; two were added outside it, are flagged, and are left out
 of the counts of the review paper (in preparation). Nine papers have no
 retrievable full text (`extractions/failed/`). 119 papers are scans read from
 OCR text and are flagged (`text_source.py`): 78 from a publisher OCR layer, 41
-OCR'd by the atlas. Some stars were looked up on a SIMBAD mirror during CDS
-outages and await a re-check (`TODO.md`). The hand-selected prototype (seven
-stars, 69 papers, 2006–2026) is archived in `archive/prototype-2026-09-30/` as a
-recall test.
+OCR'd by the atlas. All star names were re-checked against CDS SIMBAD on
+2026-12-16; four remain unresolved (`TODO.md`). The hand-selected prototype
+(seven stars, 69 papers, 2006–2026) is archived in
+`archive/prototype-2026-09-30/` as a recall test.
 
 ## Why
 
