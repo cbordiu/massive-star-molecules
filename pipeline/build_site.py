@@ -593,7 +593,7 @@ def method_block() -> dict:
         F = year_summary.facts(ydir)
         st, scr, hits, ids = F["st"], F["scr"], F["hits"], F["ids"]
         y = {"year": int(ydir.name), "query_version": F["res"].get("query_version"), "run": F["res"].get("run"),
-             "hits": len(hits), "screened": {s: len(F["mine"][s]) for s in ids},
+             "hits": len(hits), "known": sum(1 for h in hits.values() if h.get("queries") == ["known"]), "screened": {s: len(F["mine"][s]) for s in ids},
              "passed": {s: F["dec"][s]["include"] + F["dec"][s]["maybe"] for s in ids},
              "codes": {s: dict(F["codes"][s]) for s in ids}, "check": st["state"], "check_passed": st["passed"],
              "overturned_inclusions": len(st.get("overturned_inclusions", [])),
@@ -645,6 +645,17 @@ def method_block() -> dict:
     }
 
 
+def outside_search() -> dict[str, dict]:
+    """Papers neither query returned (`queries: ["known"]`, docs/protocol.md, Other sources): bibcode -> where each
+    came from. The atlas holds them, flagged; a count of what the search found leaves them out."""
+    out = {}
+    for f in sorted((ROOT / "corpus" / "years").glob("*/ads_results.json")):
+        for h in json.loads(f.read_text())["hits"]:
+            if h.get("queries") == ["known"]:
+                out[h["bibcode"]] = {"source": h.get("source", ""), "added": h.get("added", "")[:10]}
+    return out
+
+
 def author_label(p: dict) -> str:
     last = p["first_author"].split(",")[0]
     if p["n_authors"] == 1:
@@ -675,7 +686,10 @@ def main() -> None:
     stellar_params: dict[str, list] = {}  # star id -> cited parameters from the per-paper extractions
     dropped_params: dict[str, list] = {}  # star id -> parameters dropped during integration (amend.py), shown with the reason
     sources = text_source.load()
+    outside = outside_search()
     for p in papers:
+        if p["bibcode"] in outside:
+            p["outside_search"] = outside[p["bibcode"]]
         p["label"] = author_label(p)
     disambiguate_labels(papers)
     for p in papers:

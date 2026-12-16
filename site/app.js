@@ -29,6 +29,9 @@
   const verified = (p) => p?.text_source === "scan_ocr" || p?.text_source === "scan_ocr_local"
     ? `<span class="badge ok" title="${esc(SCAN[p.text_source].tip)}">${ICON.ok}${p.text_source === "scan_ocr" ? "Verified in OCR text" : "Found in atlas OCR text"}</span>`
     : `<span class="badge ok">${ICON.ok}Verified</span>`;
+  // papers neither query of the literature search returned (protocol, "Other sources"): in the atlas, but outside the review
+  const OUTSIDE_TIP = "Not returned by the literature search (queries Q1 and Q2). The paper was added by hand, then screened, checked and extracted like any other. Counts of the published review leave it out.";
+  const outsideTag = (p) => p?.outside_search ? `<span class="badge neutral" title="${esc(OUTSIDE_TIP)}">Added outside the search</span>` : "";
   const scanTag = (p) => SCAN[p?.text_source] ? `<span class="badge neutral" title="${esc(SCAN[p.text_source].tip)}">${SCAN[p.text_source].label}</span>` : "";
   const EMISSION = { thermal: "Thermal lines", maser: "Maser lines only", thermal_and_maser: "Thermal and maser lines" };
   const emissionOf = (r) => r.emission || "thermal";
@@ -243,6 +246,9 @@
     }));
   }
 
+  // "December 16, 2026" from an ISO date, as written (no time-zone shift)
+  const longDate = (iso) => new Date(`${iso.slice(0, 10)}T00:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+
   function viewHome() {
 
     const plainSp = (k) => sp(k).html.replace(/<sup>(.*?)<\/sup>/g, (_, t) => [...t].map((c) => "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻"["0123456789+-".indexOf(c)] || c).join(""))
@@ -314,6 +320,7 @@
           return `<svg class="ridges ${mode}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Stylised spectra of the richest inventories">${g}</svg>`;
         })("temp")}</div><div class="hero hero-under"><h1>What molecules survive around the most massive stars?</h1>
 <p class="lede">A curated atlas of refereed molecular detections in circumstellar environments. Every value traces back to a verbatim quote and page in its source paper.</p>
+<p class="hero-updated">Last updated: ${longDate(A.generated)}</p>
 ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO”")}
 <div class="search-hints">Try ${ranked.slice(0, 3).map(({ s }) => s).map((s) => `<a href="#/star/${s.id}">${esc(s.name)}</a>`).join("")}${sample.map((k) => `<a href="#/molecule/${encodeURIComponent(k)}">${sp(k).html}</a>`).join("")}</div><p class="hero-cap">One trace per star, for the richest inventories. Peaks sit at the rest frequencies of lines of species detected around that star, from OH at 1.6 GHz to CO at 345 GHz; their heights are illustrative.</p></div>
 
@@ -1104,6 +1111,7 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
               <div class="eyebrow" style="margin:8px 0 6px">Evidence · ${esc(r.evidence.location || "")}, page ${esc(page)}</div>
               <blockquote class="quote">${esc(r.evidence.quote)}</blockquote>
               ${p.text_source === "scan_ocr" || p.text_source === "scan_ocr_local" ? `<div class="small amend">${esc(SCAN[p.text_source].tip)}</div>` : ""}
+              ${p.outside_search ? `<div class="small amend">${esc(OUTSIDE_TIP)}</div>` : ""}
               ${r.evidence.amended ? `<div class="small amend">Quote amended during integration: ${esc(r.evidence.amended.reason)}<br><span class="muted">Extractor’s original: “${esc(r.evidence.original_quote)}”</span></div>` : ""}
               ${r.added ? `<div class="small amend">Record added during integration by ${esc(r.added.by)} (the extractor left it out): ${esc(r.added.reason)}</div>` : ""}
               ${Object.entries(r.amended_fields || {}).map(([f, a]) => `<div class="small amend">${{ species: "Species", status: "Status", emission: "Emission", transitions: "Transitions", facility: "Facility", observations: "Searches", first_detection_claim: "First-detection claim" }[f] || esc(f)} corrected during integration by ${esc(a.by)}: ${esc(a.reason)}<br><span class="muted">Extractor’s original: ${a.original === "" && f === "emission" ? "none (a record made before maser lines were flagged, read as thermal)" : esc([].concat(a.original).join("; "))}</span></div>`).join("")}
@@ -2809,7 +2817,7 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
     const starName = (id) => byId[id]?.name || id;
     // scans whose text is OCR (publisher's or the atlas's): their quotes were matched against OCR text
     const isOCR = (p) => p.text_source === "scan_ocr" || p.text_source === "scan_ocr_local";
-    const nOCR = A.papers.filter(isOCR).length;
+    const nOCR = A.papers.filter(isOCR).length, nOutside = A.papers.filter((p) => p.outside_search).length;
     const rows = [...A.papers].sort((a, b) => b.year - a.year).map((p) => {
       const per = Object.entries(p.by_star || {});
       const badges = per.map(([sid, v]) => {
@@ -2830,8 +2838,8 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
       const starPill = (sid) => byId[sid]?.status === "curated" ? `<a class="pill" href="#/star/${sid}">${esc(starName(sid))}</a>` : `<span class="pill">${esc(starName(sid))}</span>`;
       const stars = p.stars || [];
       const terms = [p.label, p.title, p.bibcode, p.doi, p.year, p.journal, ...stars.flatMap((sid) => [starName(sid), byId[sid]?.ascii, ...(byId[sid]?.aliases || [])])].filter(Boolean).map(norm);
-      return { terms, ocr: isOCR(p), html: `<tr class="paper" tabindex="0" aria-expanded="false">
-        <td style="white-space:nowrap"><b>${esc(p.label)}</b>${p.control ? ` <span class="pill pill-sm">control</span>` : ""}${scanTag(p) ? ` ${scanTag(p)}` : ""}<div class="small muted journal">${esc(p.journal || "")} ${esc(p.volume || "")}${p.page ? `, ${esc(p.page)}` : ""}</div></td>
+      return { terms, ocr: isOCR(p), outside: !!p.outside_search, html: `<tr class="paper" tabindex="0" aria-expanded="false">
+        <td style="white-space:nowrap"><b>${esc(p.label)}</b>${p.control ? ` <span class="pill pill-sm">control</span>` : ""}${scanTag(p) ? ` ${scanTag(p)}` : ""}${outsideTag(p) ? ` ${outsideTag(p)}` : ""}<div class="small muted journal">${esc(p.journal || "")} ${esc(p.volume || "")}${p.page ? `, ${esc(p.page)}` : ""}</div></td>
         <td class="paper-title"><div class="t">${esc(p.title)}</div><div class="when-open">${notes}
           <div class="small" style="margin-top:4px;display:flex;gap:12px;flex-wrap:wrap">
             ${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI ↗</a>` : ""}
@@ -2849,15 +2857,17 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
       <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:26px">
         <div style="flex:1 1 320px;max-width:520px">${searchBox("pq", "Filter papers…", true)}</div>
         <label class="cx-toggle" title="Scanned papers whose text is OCR (the publisher's or the atlas's): their quotes were matched against OCR text, not the printed page. Untick to leave them out."><input type="checkbox" id="p-ocr"> Include OCR'd scans (${nOCR})</label>
+        ${nOutside ? `<label class="cx-toggle" title="${esc(OUTSIDE_TIP)} Untick to see only the papers the search returned."><input type="checkbox" id="p-outside"> Include papers added outside the search (${nOutside})</label>` : ""}
       </div>
       <div id="papers-list"></div>`;
     const root = document.getElementById("papers-list"), state = { page: 0 };
-    const input = document.getElementById("pq"), ocrBox = document.getElementById("p-ocr");
+    const input = document.getElementById("pq"), ocrBox = document.getElementById("p-ocr"), outBox = document.getElementById("p-outside");
     input.value = route.params.get("q") || "";
     ocrBox.checked = route.params.get("ocr") !== "0";
+    if (outBox) outBox.checked = route.params.get("outside") !== "0";
     const render = () => {
       const q = norm(input.value);
-      const shown = rows.filter((r) => (ocrBox.checked || !r.ocr) && (!q || r.terms.some((t) => t.includes(q))));
+      const shown = rows.filter((r) => (ocrBox.checked || !r.ocr) && (!outBox || outBox.checked || !r.outside) && (!q || r.terms.some((t) => t.includes(q))));
       root.innerHTML = shown.length ? `<div class="card"><div class="table-wrap"><table><thead><tr><th>Paper</th><th>Title · extraction note</th><th>Stars</th><th>Records</th><th>Audit</th></tr></thead><tbody>${pageOf(shown, state).map((r) => r.html).join("")}</tbody></table></div></div>${pagerHTML(state, shown.length, "papers")}` : `<div class="empty">No paper matches this filter.</div>`;
       root.querySelectorAll("tr.paper").forEach((tr) => {
         const toggle = () => {
@@ -2874,11 +2884,13 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
       const q = new URLSearchParams();
       if (input.value) q.set("q", input.value);
       if (!ocrBox.checked) q.set("ocr", "0");
+      if (outBox && !outBox.checked) q.set("outside", "0");
       history.replaceState(null, "", `#/papers${q.size ? "?" + q.toString() : ""}`);
       render();
     };
     input.addEventListener("input", update);
     ocrBox.addEventListener("change", update);
+    outBox?.addEventListener("change", update);
     render();
   }
 
@@ -2911,6 +2923,7 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
     </div>`;
 
     // PRISMA-style flow, summed over the years screened by both screeners
+    const nOut = A.papers.filter((p) => p.outside_search).length;
     const outc = (k) => sum(both, (y) => y.outcomes?.[k]);
     // per-year κ and check states, summarised (each year is in the table below)
     const kappas = both.map((y) => y.kappa).filter((k) => typeof k === "number").sort((a, b) => a - b);
@@ -2922,7 +2935,7 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
     const box = (title, n, note = "", cls = "") => `<div class="fl-box ${cls}"><div class="fl-n">${n}</div><div><b>${title}</b>${note ? `<div class="small muted">${note}</div>` : ""}</div></div>`;
     const flow = both.length ? `<div class="flow">
       <div class="fl-stage">Identification</div>
-      ${box("Records identified", sum(both, (y) => y.hits), `ADS Q1, ${span(both)}, unique hits`)}<div></div>
+      ${box("Records identified", sum(both, (y) => y.hits), `ADS queries Q1 and Q2, ${span(both)}, unique hits${nOut ? `; includes ${plural(nOut, "paper")} added outside the search` : ""}`)}<div></div>
       ${down}
       <div class="fl-stage">Screening</div>
       ${box("Passed by either screener", sum(both, (y) => y.either), `A passed ${sum(both, (y) => y.passed.A)}, B passed ${sum(both, (y) => y.passed.B)}; ${kappaNote}`)}
@@ -2939,7 +2952,7 @@ ${searchBox("q", "Search a star or a molecule — try “IRC +10420” or “SiO
       ${box("Excluded at full text", outc("excluded"), "with code and quote", "out")}
       ${down}
       <div class="fl-stage">Included</div>
-      ${box("Papers in the atlas", outc("included"), `${A.stars.filter((s) => s.status === "curated").length} stars, ${A.records.length} records`, "in")}<div></div>
+      ${box("Papers in the atlas", outc("included"), `${A.stars.filter((s) => s.status === "curated").length} stars, ${A.records.length} records${nOut ? `; ${outc("included") - nOut} papers come from the search and ${nOut} were added outside it (flagged in <a href="#/papers">Papers</a>)` : ""}`, "in")}<div></div>
     </div>` : `<div class="empty">No year has been screened by both screeners yet.</div>`;
 
     const yearRows = years.map((y) => `<tr>

@@ -63,7 +63,7 @@ class MethodBlock(unittest.TestCase):
 
 class Build(unittest.TestCase):
     def setUp(self):
-        root = F.tempdir()
+        root = self.root = F.tempdir()
         (root / "pipeline").mkdir()
         shutil.copy(F.ROOT / "pipeline" / "queries.json", root / "pipeline" / "queries.json")
         F.write_texts(root / "corpus" / "text")
@@ -83,6 +83,11 @@ class Build(unittest.TestCase):
                  "stars": ["star-a", "star-b"], "target_ids": {"Star A": "star-a", "Star B": "star-b"}}
         (root / "corpus" / "papers.json").write_text(json.dumps([paper]))
         stars = [{"id": s, "name": s, "type": "Red supergiant", "status": "queued"} for s in ("star-a", "star-b")]
+        year = root / "corpus" / "years" / "2099"
+        year.mkdir(parents=True)
+        (year / "ads_results.json").write_text(json.dumps({"hits": [
+            {"bibcode": F.BIB, "queries": ["known"], "source": "a hand-made list", "added": "2099-01-02T00:00:00+00:00"},
+            {"bibcode": "2099Other", "queries": ["Q1", "known"]}, {"bibcode": "2099Old"}]}))
         sources = root / "corpus" / "text_sources.json"
         sources.write_text(json.dumps({F.BIB: {"source": "scan_ocr", "pages": 2, "scanned_pages": 2, "scanned_without_text": 0}}))
         out = root / "site" / "data" / "atlas.js"
@@ -134,6 +139,11 @@ class Build(unittest.TestCase):
 
     def test_scanned_paper_flagged(self):
         self.assertEqual(self.atlas["papers"][0]["text_source"], "scan_ocr")
+
+    def test_paper_neither_query_returned_is_flagged(self):
+        self.assertEqual(self.atlas["papers"][0]["outside_search"], {"source": "a hand-made list", "added": "2099-01-02"})
+        with mock.patch.object(build_site, "ROOT", self.root):
+            self.assertEqual(list(build_site.outside_search()), [F.BIB])  # a paper a query also returned is not flagged
 
     def test_star_with_records_is_curated(self):
         self.assertEqual({s["id"]: s["status"] for s in self.atlas["stars"]}, {"star-a": "curated", "star-b": "curated"})

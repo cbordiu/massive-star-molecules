@@ -5,6 +5,16 @@ here; each year's records name the protocol and query version they were made
 under.
 
 Changes:
+- **v11 amendment (2026-12-16):** papers added as *known* stay in the atlas, flagged, and the published review leaves them out of its counts. There
+  are two, 2006ApJS..163..173G and 2015A&A...580A..36D. Reason: they come
+  from the hand-selected prototype, not from Q1 or Q2, so counting them would
+  mix a hand selection into the results of the search. The atlas is a living
+  resource and can hold papers found in other ways, if they pass the same
+  screening, human check, extraction and audit. The review reports both as
+  known misses of the search. `build_site.py` marks these papers
+  (`outside_search`, with where each came from) and counts them per year
+  (`known`); the site labels them and can filter them out. Queries, screening
+  and extraction are unchanged.
 - **v11 (2026-12-14):** query version 6. Q1 and Q2 add the molecule terms
   `OH` and `hydroxyl`, and Q1 adds `maser` and `masers` (Q2 has had them
   since v9, which left Q1's terms unchanged). Every phase-1 year (1975–2026)
@@ -328,7 +338,9 @@ merged silently into the query hits):
 - *known*: papers already in the corpus that neither phase found. They are
   listed for the record but enter the corpus only if they pass screening like
   any other paper. Each is added to its year's hits with `queries: ["known"]`
-  and where it came from (`search.py --known`, v11).
+  and where it came from (`search.py --known`, v11). They are in the
+  atlas, flagged, and outside the counts of the published review (v11
+  amendment).
 
 ## Screening (title and abstract)
 
