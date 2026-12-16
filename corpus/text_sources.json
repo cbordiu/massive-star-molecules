@@ -215,6 +215,12 @@
   "scanned_pages": 24,
   "scanned_without_text": 0
  },
+ "1978MNRAS.182...93G": {
+  "source": "scan_ocr",
+  "pages": 6,
+  "scanned_pages": 6,
+  "scanned_without_text": 0
+ },
  "1978MNRAS.183..111C": {
   "source": "scan_ocr",
   "pages": 8,
@@ -520,6 +526,16 @@
   "pages": 11,
   "scanned_pages": 11,
   "scanned_without_text": 0
+ },
+ "1985RMxAA..11..139R": {
+  "source": "scan_ocr_local",
+  "pages": 4,
+  "scanned_pages": 4,
+  "scanned_without_text": 4,
+  "ocr": {
+   "sha256": "16fcca92a6ed6c4d13490b3fea0dd78c4bd647fe27a09b66c52ba2ef5da5af1b",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
  },
  "1986A&A...159..166G": {
   "source": "scan_ocr_local",
@@ -873,6 +889,16 @@
    "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
   }
  },
+ "1993ApJ...411..323J": {
+  "source": "scan_ocr_local",
+  "pages": 13,
+  "scanned_pages": 13,
+  "scanned_without_text": 13,
+  "ocr": {
+   "sha256": "17a2cfef3635d14a86a078829ad93b5319c1240407b7c37bc06a13a56f8ace83",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
  "1993MNRAS.262..301R": {
   "source": "scan_ocr",
   "pages": 5,
@@ -974,6 +1000,16 @@
   "scanned_without_text": 11,
   "ocr": {
    "sha256": "ce24b1f7c1ea10fd47ad567f2d88fc23968690c0ce62c1947df43b855d507040",
+   "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
+  }
+ },
+ "1995A&A...302..137R": {
+  "source": "scan_ocr_local",
+  "pages": 17,
+  "scanned_pages": 17,
+  "scanned_without_text": 17,
+  "ocr": {
+   "sha256": "8224bc862648c8809fe60d768c95ccfc249d23549206696f74b4a6af598ef30e",
    "tools": "ocrmypdf 16.13.0+dfsg1, tesseract 5.5.0"
   }
  },

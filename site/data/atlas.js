@@ -1,5 +1,5 @@
 window.ATLAS = {
- "generated": "2026-12-14T20:07:14+00:00",
+ "generated": "2026-12-16T09:51:51+00:00",
  "corpus_query": "Query version 6 (docs/protocol.md, version 11 (2026-12-14)), run once per publication year.\nQ1: collection:astronomy doctype:article property:refereed year:Y abs:(\"luminous blue variable\" OR LBV OR \"yellow hypergiant\" OR hypergiant OR \"yellow supergiant\" OR \"post-red supergiant\" OR \"red supergiant\" OR RSG OR \"B[e] supergiant\" OR \"B[e] star\" OR \"sgB[e]\" OR \"Wolf-Rayet\" OR \"WR star\" OR \"WR nebula\" OR \"ring nebula\" OR \"evolved massive star\" OR \"massive evolved star\" OR \"evolved massive binary\") abs:(molecul* OR \"CO\" OR \"carbon monoxide\" OR SiO OR HCN OR HNC OR \"HCO+\" OR \"N2H+\" OR NH3 OR ammonia OR H2O OR water OR \"SO\" OR SO2 OR \"CN\" OR \"H2\" OR TiO OR AlO OR chemistry OR bandhead OR \"band head\" OR 12CO OR 13CO OR OH OR hydroxyl OR maser OR masers)",
  "stars": [
   {
@@ -105204,7 +105204,7 @@ window.ATLAS = {
    "page": "L195",
    "doi": "10.1086/182211",
    "arxiv": null,
-   "citations": 51,
+   "citations": 52,
    "stars": [
     "irc-+10420",
     "rw-cep",
@@ -316113,9 +316113,10 @@ window.ATLAS = {
     "overturned_exclusions": 0,
     "sampled": 10,
     "to_fulltext": 9,
-    "no_fulltext": 1,
-    "excluded_fulltext": 2,
+    "no_fulltext": 0,
+    "excluded_fulltext": 3,
     "fulltext_codes": {
+     "EX-TARGET": 1,
      "EX-THEORY": 1,
      "EX-ISM": 1
     },
@@ -316126,8 +316127,8 @@ window.ATLAS = {
     "joint": 34,
     "outcomes": {
      "included": 6,
-     "excluded": 2,
-     "no_fulltext": 1
+     "excluded": 3,
+     "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 5,
@@ -316247,11 +316248,11 @@ window.ATLAS = {
     "overturned_exclusions": 0,
     "sampled": 28,
     "to_fulltext": 7,
-    "no_fulltext": 3,
-    "excluded_fulltext": 2,
+    "no_fulltext": 2,
+    "excluded_fulltext": 3,
     "fulltext_codes": {
      "EX-THEORY": 1,
-     "EX-CITED": 1
+     "EX-CITED": 2
     },
     "included": 2,
     "pending": 0,
@@ -316260,8 +316261,8 @@ window.ATLAS = {
     "joint": 31,
     "outcomes": {
      "included": 2,
-     "excluded": 2,
-     "no_fulltext": 3
+     "excluded": 3,
+     "no_fulltext": 2
     },
     "awaiting_verdict": 0,
     "dropped": 1,
@@ -316766,9 +316767,11 @@ window.ATLAS = {
     "overturned_exclusions": 0,
     "sampled": 10,
     "to_fulltext": 2,
-    "no_fulltext": 1,
-    "excluded_fulltext": 0,
-    "fulltext_codes": {},
+    "no_fulltext": 0,
+    "excluded_fulltext": 1,
+    "fulltext_codes": {
+     "EX-NOMOL": 1
+    },
     "included": 1,
     "pending": 0,
     "done": true,
@@ -316776,8 +316779,8 @@ window.ATLAS = {
     "joint": 10,
     "outcomes": {
      "included": 1,
-     "excluded": 0,
-     "no_fulltext": 1
+     "excluded": 1,
+     "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 0,
@@ -317214,12 +317217,13 @@ window.ATLAS = {
     "overturned_exclusions": 0,
     "sampled": 9,
     "to_fulltext": 12,
-    "no_fulltext": 1,
-    "excluded_fulltext": 3,
+    "no_fulltext": 0,
+    "excluded_fulltext": 4,
     "fulltext_codes": {
      "EX-ISM": 1,
      "EX-PHOT": 1,
-     "EX-THEORY": 1
+     "EX-THEORY": 1,
+     "EX-CITED": 1
     },
     "included": 8,
     "pending": 0,
@@ -317228,8 +317232,8 @@ window.ATLAS = {
     "joint": 9,
     "outcomes": {
      "included": 8,
-     "excluded": 3,
-     "no_fulltext": 1
+     "excluded": 4,
+     "no_fulltext": 0
     },
     "awaiting_verdict": 0,
     "dropped": 0,
